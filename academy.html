@@ -45,19 +45,19 @@
 </details>
 <details id="E04" class="lesson">
 <summary><span class="code">E04</span> Разрешение и отклонение</summary>
-<p>В этих двух задачах нужен модуль разности. Для относительного отклонения разделите его на модуль ненулевого опорного значения и умножьте на 100 %.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Опорная длина 50 мм, показание 50,2 мм. Модуль отклонения, мм?</p>
-<form data-id="E04-1" data-answer="0.2">
+<p><strong>Задача 1.</strong> Цифровой индикатор отображает длину с шагом 0,1 мм. При неизменном объекте показание 50,2 мм, эталонное значение 50,24 мм. Какой вывод верен: 1 — разрешение равно 0,04 мм; 2 — шаг индикации 0,1 мм, наблюдаемое отклонение −0,04 мм; 3 — точность гарантированно ±0,1 мм?</p>
+<form data-id="E04-1" data-answer="2">
 <label for="E04-1">Числовой ответ</label><div class="controls"><input id="E04-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>|50,2 − 50| = 0,2 мм.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Опорное значение 100 мм, показание 99 мм. Чему равен модуль относительного отклонения, %?</p>
-<form data-id="E04-2" data-answer="1">
+<details class="solution"><summary>Разбор решения</summary><p>Шаг индикации и отклонение от эталона — разные характеристики.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Два индикатора имеют одинаковый шаг 0,1 мм. При сравнении с эталоном первый показывает 50,0 мм, второй 50,5 мм. Можно ли по одинаковому шагу признать их одинаково точными? 1 — да; 2 — нет.</p>
+<form data-id="E04-2" data-answer="2">
 <label for="E04-2">Числовой ответ</label><div class="controls"><input id="E04-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>|99 − 100| / 100 × 100 % = 1 %.</p></details></div>
-<p class="reference"><a href="https://jcgm.bipm.org/vim/en/2.16.html">JCGM VIM · Погрешность измерения, 2.16</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Разрешение само по себе не устанавливает точность.</p></details></div>
+<p class="reference">Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="E05" class="lesson">
 <summary><span class="code">E05</span> Перевод единиц напряжения</summary>
@@ -141,19 +141,19 @@
 </details>
 <details id="E10" class="lesson">
 <summary><span class="code">E10</span> Итоговый кейс: цепь и измерение</summary>
-<p>В модели идеального резистора при постоянном напряжении I = U/R. При этих условиях электрическая мощность P = UI.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> При U=24 В и R=120 Ом ток, А?</p>
-<form data-id="E10-1" data-answer="0.2">
+<p><strong>Задача 1.</strong> В учебной цепи источник поддерживает 24 В. Последовательно соединены нагрузка 120 Ом и неизвестное сопротивление проводов. Измеренный ток 0,16 А. Каково суммарное сопротивление проводов, Ом, если модель идеальна?</p>
+<form data-id="E10-1" data-answer="30">
 <label for="E10-1">Числовой ответ</label><div class="controls"><input id="E10-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>24/120=0,2 А.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> При U=24 В и I=0,2 А мощность, Вт?</p>
-<form data-id="E10-2" data-answer="4.8">
+<details class="solution"><summary>Разбор решения</summary><p>Общее сопротивление 24/0,16=150 Ом. Из него 120 Ом приходится на нагрузку.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> После устранения предполагаемого дополнительного сопротивления ток восстановился до 0,2 А. Какой вывод допустим: 1 — доказано место первоначального дефекта; 2 — данные согласуются с устранением дополнительного сопротивления, но место дефекта не доказано; 3 — источник обязательно был неисправен?</p>
+<form data-id="E10-2" data-answer="2">
 <label for="E10-2">Числовой ответ</label><div class="controls"><input id="E10-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>24×0,2=4,8 Вт.</p></details></div>
-<p class="reference"><a href="https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law">OpenStax · Закон Ома, §9.4</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Совпадение с расчётной моделью не локализует исходный дефект.</p></details></div>
+<p class="reference">Предметное ревью и проверка источников не завершены.</p>
 </details>
 </section>
 <section class="group" id="group-A"><h2>Автоматизация</h2>
@@ -353,19 +353,19 @@
 </details>
 <details id="C02" class="lesson">
 <summary><span class="code">C02</span> Редакции чертежа</summary>
-<p>Редакции в примере нумеруются последовательными целыми числами. Для подсчёта действующих изменений исключите отменённые. Записи об отмене остаются частью истории.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> После редакции 3 выпущены две последовательные редакции. Номер последней?</p>
-<form data-id="C02-1" data-answer="5">
+<p><strong>Задача 1.</strong> В учебном комплекте чертёж R4 утверждён для изготовления, R5 подготовлен, но не утверждён. На участке найдена распечатка R5. Какую редакцию использовать по заданному правилу: 4 или 5?</p>
+<form data-id="C02-1" data-answer="4">
 <label for="C02-1">Числовой ответ</label><div class="controls"><input id="C02-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>3 + 2 = 5.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> В журнале 12 изменений, 3 отменены. Сколько остаётся действующих записей?</p>
-<form data-id="C02-2" data-answer="9">
+<details class="solution"><summary>Разбор решения</summary><p>В данной модели применима утверждённая редакция R4, а не просто последняя по номеру.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> В журнале сказано, что R5 заменяет R4 после утверждения, но запись об утверждении отсутствует. Как поступить: 1 — принять R5 по большему номеру; 2 — проверить статус выпуска и применимость до замены; 3 — объединить размеры обеих редакций?</p>
+<form data-id="C02-2" data-answer="2">
 <label for="C02-2">Числовой ответ</label><div class="controls"><input id="C02-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>12 − 3 = 9.</p></details></div>
-<p class="reference"><a href="https://www.nasa.gov/reference/6-5-configuration-management/">NASA · Управление конфигурацией, §6.5</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Номер редакции не заменяет сведения о статусе и применимости.</p></details></div>
+<p class="reference">Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="C04" class="lesson">
 <summary><span class="code">C04</span> Зазор и натяг</summary>
@@ -401,18 +401,18 @@
 </details>
 <details id="C06" class="lesson">
 <summary><span class="code">C06</span> Базирование и отклонения</summary>
-<p>Для одной заданной координаты вычислите |факт − номинал|. Это расстояние по выбранной оси. Оценка пространственного положения потребовала бы дополнительных данных.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Номинальная координата 10 мм, фактическая 10,3 мм. Модуль разности, мм?</p>
-<form data-id="C06-1" data-answer="0.3">
+<p><strong>Задача 1.</strong> Жёсткую деталь моделируют в трёхмерном пространстве с шестью степенями свободы. Идеальная схема базирования исключает три независимые степени свободы первичной базой и две вторичной. Сколько ещё требуется исключить для полной фиксации положения?</p>
+<form data-id="C06-1" data-answer="1">
 <label for="C06-1">Числовой ответ</label><div class="controls"><input id="C06-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>|10,3 − 10| = 0,3 мм.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Номинальная координата 15 мм, фактическая 14,8 мм. Модуль разности, мм?</p>
-<form data-id="C06-2" data-answer="0.2">
+<details class="solution"><summary>Разбор решения</summary><p>При независимых ограничениях остаётся 6−3−2=1 степень свободы.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Все шесть контактов предложенной схемы расположены в одной плоскости и имеют нормали в одном направлении. Может ли одно лишь количество контактов гарантировать ограничение всех шести степеней свободы? 1 — да; 2 — нет.</p>
+<form data-id="C06-2" data-answer="2">
 <label for="C06-2">Числовой ответ</label><div class="controls"><input id="C06-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>|14,8 − 15| = 0,2 мм.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Независимость ограничений определяется их геометрией, а не количеством контактов.</p></details></div>
 
 </details>
 <details id="C07" class="lesson">
@@ -433,50 +433,50 @@
 </details>
 <details id="C08" class="lesson">
 <summary><span class="code">C08</span> Проверка читаемости чертежа</summary>
-<p>В учебной ведомости известны число обязательных полей и число заполненных. Для доли пропусков используйте общее число проверенных позиций.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Из 12 обязательных полей заполнены 9. Сколько отсутствует?</p>
-<form data-id="C08-1" data-answer="3">
+<p><strong>Задача 1.</strong> На учебном чертеже общий габарит задан 100 мм, два последовательных участка обозначены 40 и 65 мм. Все три размера относятся к одной размерной цепи без перекрытия. Каково противоречие в миллиметрах?</p>
+<form data-id="C08-1" data-answer="5">
 <label for="C08-1">Числовой ответ</label><div class="controls"><input id="C08-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>12−9=3.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Из 20 размеров 2 не имеют единицы в учебной ведомости. Доля, %?</p>
-<form data-id="C08-2" data-answer="10">
+<details class="solution"><summary>Разбор решения</summary><p>Сумма участков 105 мм, что на 5 мм больше габарита.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> В другом чертеже линейный размер отсутствует, но его можно приблизительно измерить по изображению. Как поступить перед изготовлением: 1 — считать измерение изображения обязательным размером; 2 — запросить однозначное требование; 3 — выбрать ближайшее круглое значение?</p>
+<form data-id="C08-2" data-answer="2">
 <label for="C08-2">Числовой ответ</label><div class="controls"><input id="C08-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>2/20×100=10%.</p></details></div>
-<p class="reference"><a href="https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/pages/related-resources/drawing_and_sketching/">MIT · Нанесение размеров на чертёж</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Приблизительное измерение изображения не заменяет отсутствующее требование.</p></details></div>
+<p class="reference">Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="C09" class="lesson">
 <summary><span class="code">C09</span> Трассируемость редакций</summary>
-<p>Одна запись может иметь несколько связей. Для доли записей без ссылки берите число записей в знаменателе, даже если общее число ссылок другое.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> У 8 изменений по 2 связанных протокола. Всего связей?</p>
-<form data-id="C09-1" data-answer="16">
+<p><strong>Задача 1.</strong> Для детали зарегистрированы чертёж R3, протокол испытаний T7 со ссылкой на R2 и запись об изменении R2→R3. Можно ли считать T7 непосредственным доказательством испытания R3? 1 — да; 2 — нет.</p>
+<form data-id="C09-1" data-answer="2">
 <label for="C09-1">Числовой ответ</label><div class="controls"><input id="C09-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>8×2=16.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> В журнале 24 записи, 6 не имеют ссылки. Доля без ссылки, %?</p>
-<form data-id="C09-2" data-answer="25">
+<details class="solution"><summary>Разбор решения</summary><p>Протокол относится к R2; применимость к R3 требует отдельного обоснования.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Изменение R3 затронуло только маркировку. Какие сведения нужны для обоснованного переноса результата T7: 1 — только дата; 2 — анализ влияния изменения на испытанное требование и документированное решение; 3 — новый номер протокола без проверки?</p>
+<form data-id="C09-2" data-answer="2">
 <label for="C09-2">Числовой ответ</label><div class="controls"><input id="C09-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>6/24×100=25%.</p></details></div>
-<p class="reference"><a href="https://www.nasa.gov/reference/6-2-requirements-management/">NASA · Прослеживаемость требований, §6.2</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Трассируемость должна показывать, почему результат прежней конфигурации применим к новой.</p></details></div>
+<p class="reference">Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="C10" class="lesson">
 <summary><span class="code">C10</span> Итоговая проверка детали</summary>
-<p>Для симметричного интервала N ± t верхняя граница равна N + t, нижняя N − t. Здесь нужно вычислить границы по условию.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Размер 40±0,3 мм. Верхняя граница, мм?</p>
-<form data-id="C10-1" data-answer="40.3">
+<p><strong>Задача 1.</strong> В учебной модели размер допустим от 39,7 до 40,3 мм. Правило приёмки требует, чтобы весь интервал измеренного значения ±0,1 мм входил в допуск. Измерено 40,25 мм. Можно ли принять деталь по этому правилу? 1 — да; 2 — нет.</p>
+<form data-id="C10-1" data-answer="2">
 <label for="C10-1">Числовой ответ</label><div class="controls"><input id="C10-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>40+0,3=40,3 мм.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Размер 40±0,3 мм. Нижняя граница, мм?</p>
-<form data-id="C10-2" data-answer="39.7">
+<details class="solution"><summary>Разбор решения</summary><p>Верхняя граница интервала 40,35 мм выходит за допуск; условие приёмки не выполнено.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Измерено 40,0 мм с тем же интервалом ±0,1 мм, но обязательная проверка другого размера не выполнена. Каков статус всей детали: 1 — полностью принята; 2 — недостаточно данных для полной приёмки; 3 — доказан брак?</p>
+<form data-id="C10-2" data-answer="2">
 <label for="C10-2">Числовой ответ</label><div class="controls"><input id="C10-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>40−0,3=39,7 мм.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Соответствие одного размера не подтверждает все обязательные требования.</p></details></div>
 
 </details>
 </section>
@@ -515,19 +515,19 @@
 </details>
 <details id="M03" class="lesson">
 <summary><span class="code">M03</span> Термообработка: параметры процесса</summary>
-<p>Этапы в условии следуют один за другим. Сложите их продолжительности или умножьте длительность одинакового цикла на число циклов. Температуры и производственные режимы здесь не назначаются.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Нагрев длится 15 мин, выдержка 30 мин, охлаждение 45 мин. Полная длительность, мин?</p>
-<form data-id="M03-1" data-answer="90">
+<p><strong>Задача 1.</strong> Для условного процесса требуется непрерывная выдержка детали при 600–620 °C не менее 30 минут. Запись: 12 минут при 610 °C, затем 5 минут при 590 °C, затем 25 минут при 610 °C. Какова максимальная непрерывная выдержка в заданном диапазоне, мин?</p>
+<form data-id="M03-1" data-answer="25">
 <label for="M03-1">Числовой ответ</label><div class="controls"><input id="M03-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>15 + 30 + 45 = 90 мин.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Три одинаковых цикла по 40 мин каждый. Общая длительность, мин?</p>
-<form data-id="M03-2" data-answer="120">
+<details class="solution"><summary>Разбор решения</summary><p>Выход за диапазон прерывает непрерывную выдержку; длиннейший участок равен 25 минутам.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Печь выдерживала 610 °C 40 минут, но температура детали не измерялась. Можно ли по одной температуре печи доказать выполнение требования к температуре детали? 1 — да; 2 — нет.</p>
+<form data-id="M03-2" data-answer="2">
 <label for="M03-2">Числовой ответ</label><div class="controls"><input id="M03-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>3 × 40 = 120 мин.</p></details></div>
-<p class="reference"><a href="https://www.asminternational.org/hts/about/what-is/">ASM Heat Treating Society · Этапы термообработки</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Температура печи и детали могут отличаться; нужна подтверждённая модель либо измерение.</p></details></div>
+<p class="reference">Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="M04" class="lesson">
 <summary><span class="code">M04</span> Полимер и температурный интервал</summary>
@@ -627,19 +627,19 @@
 </details>
 <details id="M10" class="lesson">
 <summary><span class="code">M10</span> Выбор материала: масса</summary>
-<p>Сравните массы по формуле m = ρV для заданных плотностей и объёмов. Чтобы выбрать материал для детали, отдельно проверяют требования к её работе.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Плотность 8 г/см³, объём 15 см³. Масса, г?</p>
-<form data-id="M10-1" data-answer="120">
+<p><strong>Задача 1.</strong> Для условной детали требуется масса не более 100 г и допустимая нагрузка не менее 500 Н. Вариант 1: 80 г и 450 Н; вариант 2: 95 г и 600 Н; вариант 3: 120 г и 800 Н. Какой вариант удовлетворяет обоим требованиям?</p>
+<form data-id="M10-1" data-answer="2">
 <label for="M10-1">Числовой ответ</label><div class="controls"><input id="M10-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>8×15=120 г.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Плотность 3 г/см³, объём 40 см³. Масса, г?</p>
-<form data-id="M10-2" data-answer="120">
+<details class="solution"><summary>Разбор решения</summary><p>Только вариант 2 проходит оба числовых ограничения.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> У варианта 2 отсутствуют данные о коррозионной стойкости в обязательной рабочей среде. Можно ли завершить выбор по массе и нагрузке? 1 — да; 2 — нет.</p>
+<form data-id="M10-2" data-answer="2">
 <label for="M10-2">Числовой ответ</label><div class="controls"><input id="M10-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>3×40=120 г.</p></details></div>
-<p class="reference"><a href="https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure">OpenStax · Плотность, §14.1</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Обязательное требование к среде остаётся непроверенным.</p></details></div>
+<p class="reference">Предметное ревью и проверка источников не завершены.</p>
 </details>
 </section>
 <section class="group" id="group-Q"><h2>Контроль качества</h2>
@@ -661,19 +661,19 @@
 </details>
 <details id="Q02" class="lesson">
 <summary><span class="code">Q02</span> Поверка и калибровка</summary>
-<p>В этих задачах нужна аддитивная поправка. Уравнение «показание + поправка = опорное значение» определяет её знак.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Эталон 100 единиц, показание 102. Поправка, которую нужно прибавить к показанию, единиц?</p>
-<form data-id="Q02-1" data-answer="-2">
+<p><strong>Задача 1.</strong> При калибровочном сравнении опорное значение 100 единиц, показание 102. Поправка равна −2 единицам. Доказывает ли вычисление поправки само по себе прохождение поверки? 1 — да; 2 — нет.</p>
+<form data-id="Q02-1" data-answer="2">
 <label for="Q02-1">Числовой ответ</label><div class="controls"><input id="Q02-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>100 − 102 = −2.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Эталон 50 единиц, показание 49,5. Поправка к показанию, единиц?</p>
-<form data-id="Q02-2" data-answer="0.5">
+<details class="solution"><summary>Разбор решения</summary><p>Поправка не заменяет выполнение установленной процедуры и принятие решения по её критериям.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Для учебной проверки установлен предел абсолютного отклонения 1 единица, неопределённость в этой модели не учитывается. Опорное значение 50, показание 49,5. Выполнен ли именно заданный числовой критерий? 1 — да; 2 — нет.</p>
+<form data-id="Q02-2" data-answer="1">
 <label for="Q02-2">Числовой ответ</label><div class="controls"><input id="Q02-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>50 − 49,5 = 0,5.</p></details></div>
-<p class="reference"><a href="https://jcgm.bipm.org/vim/en/2.53.html">JCGM VIM · Поправка, 2.53</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Модуль отклонения 0,5 меньше 1; вывод относится только к заданной учебной модели.</p></details></div>
+<p class="reference">Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="Q03" class="lesson">
 <summary><span class="code">Q03</span> Неопределённость: простая модель</summary>
@@ -709,67 +709,67 @@
 </details>
 <details id="Q05" class="lesson">
 <summary><span class="code">Q05</span> Протокол контроля</summary>
-<p>Считайте только запрошенную категорию. Количество оставшихся измерений и количество действительных записей находят вычитанием из соответствующего общего числа.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Планируется 20 измерений, выполнено 17. Сколько осталось?</p>
-<form data-id="Q05-1" data-answer="3">
+<p><strong>Задача 1.</strong> Протокол содержит измеренное значение 12,03 мм и итог «годен», но отсутствуют идентификатор детали и применённый критерий. Что обосновано: 1 — принять протокол как полное доказательство; 2 — запросить недостающие сведения; 3 — признать деталь дефектной?</p>
+<form data-id="Q05-1" data-answer="2">
 <label for="Q05-1">Числовой ответ</label><div class="controls"><input id="Q05-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>20 − 17 = 3.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> В протоколе 30 записей, 2 признаны недействительными. Сколько действительных?</p>
-<form data-id="Q05-2" data-answer="28">
+<details class="solution"><summary>Разбор решения</summary><p>Без идентификации объекта и требования результат нельзя надёжно связать с решением.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Два протокола относят разные измерения к одному идентификатору детали, но один не содержит времени и версии метода. Можно ли однозначно установить, какой результат применим? 1 — да; 2 — нет.</p>
+<form data-id="Q05-2" data-answer="2">
 <label for="Q05-2">Числовой ответ</label><div class="controls"><input id="Q05-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>30 − 2 = 28.</p></details></div>
-<p class="reference"><a href="https://www.nasa.gov/reference/5-3-product-verification/">NASA · Проверка изделия, §5.3</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Недостаточно сведений для восстановления последовательности и применимости измерений.</p></details></div>
+<p class="reference">Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="Q06" class="lesson">
 <summary><span class="code">Q06</span> Несоответствие и дефект</summary>
-<p>Счёт дефектов и счёт изделий с дефектами различаются. В первой задаче каждый из шести дефектов обнаружен на отдельном изделии.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> В партии из 20 изделий обнаружено 6 дефектов, каждый на отдельном изделии. Сколько изделий без дефектов?</p>
-<form data-id="Q06-1" data-answer="14">
+<p><strong>Задача 1.</strong> Условие заказчика требует маркировку синего цвета. Деталь красная, функциональные испытания успешны. Есть ли несоответствие заданному требованию? 1 — да; 2 — нет.</p>
+<form data-id="Q06-1" data-answer="1">
 <label for="Q06-1">Числовой ответ</label><div class="controls"><input id="Q06-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>20−6=14.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> В 50 изделиях 5 несоответствующих. Доля несоответствующих, %?</p>
-<form data-id="Q06-2" data-answer="10">
+<details class="solution"><summary>Разбор решения</summary><p>Выполнение функциональных требований не отменяет отдельного требования к маркировке.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> На другой детали обнаружено отклонение цвета, но его влияние на предполагаемое использование неизвестно. Можно ли автоматически заключить, что деталь непригодна к использованию? 1 — да; 2 — нет.</p>
+<form data-id="Q06-2" data-answer="2">
 <label for="Q06-2">Числовой ответ</label><div class="controls"><input id="Q06-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>5/50×100=10%.</p></details></div>
-<p class="reference"><a href="https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc331.htm">NIST · Счёт дефектов, §6.3.3.1</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Несоответствие и вывод о пригодности требуют различения; для второго недостаточно данных.</p></details></div>
+<p class="reference">Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="Q07" class="lesson">
 <summary><span class="code">Q07</span> Проверка гипотез причин</summary>
-<p>Отделяйте число проверенных гипотез от числа испытаний, прошедших критерий. Для доли успешных испытаний используйте число испытаний в знаменателе.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Из 8 гипотез 3 проверены. Сколько не проверены?</p>
-<form data-id="Q07-1" data-answer="5">
+<p><strong>Задача 1.</strong> После смены поставщика одновременно изменили настройки станка; доля брака выросла. Какой вывод обоснован: 1 — виноват поставщик; 2 — виноваты настройки; 3 — имеющиеся наблюдения не разделяют влияние факторов?</p>
+<form data-id="Q07-1" data-answer="3">
 <label for="Q07-1">Числовой ответ</label><div class="controls"><input id="Q07-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>8−3=5.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Из 12 испытаний 9 подтвердили заданный критерий. Доля, %?</p>
-<form data-id="Q07-2" data-answer="75">
+<details class="solution"><summary>Разбор решения</summary><p>Одновременное изменение факторов не позволяет приписать результат одному из них.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Для учебного эксперимента можно независимо выбирать прежние и новые настройки и две партии сырья. Сколько сочетаний требуется для полного двухфакторного плана без учёта повторов?</p>
+<form data-id="Q07-2" data-answer="4">
 <label for="Q07-2">Числовой ответ</label><div class="controls"><input id="Q07-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>9/12×100=75%.</p></details></div>
-<p class="reference"><a href="https://asq.org/quality-resources/eight-disciplines-8d">ASQ · Проверка причин и корректирующих действий, D4–D6</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Два уровня каждого из двух факторов дают 2×2=4 сочетания; для оценки разброса нужны повторы.</p></details></div>
+<p class="reference">Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="Q08" class="lesson">
 <summary><span class="code">Q08</span> Корректирующее действие</summary>
-<p>Абсолютное снижение равно исходному значению минус новое. Для относительного снижения делите разность на исходное значение. Этот расчёт сам по себе не устанавливает причину изменения.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> До изменения 20 событий, после 12. Абсолютное снижение?</p>
-<form data-id="Q08-1" data-answer="8">
+<p><strong>Задача 1.</strong> До действия 20 дефектных из 100 изделий, после 12 из 40. На сколько процентных пунктов изменилась доля дефектных (после минус до)?</p>
+<form data-id="Q08-1" data-answer="10">
 <label for="Q08-1">Числовой ответ</label><div class="controls"><input id="Q08-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>20−12=8.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> До изменения 20 событий, после 12. Относительное снижение к исходному, %?</p>
-<form data-id="Q08-2" data-answer="40">
+<details class="solution"><summary>Разбор решения</summary><p>До: 20%; после: 30%. Доля выросла на 10 процентных пунктов.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> После другого действия доля дефектных уменьшилась при одинаковом объёме выборки, но одновременно заменили сырьё. Доказывает ли наблюдение эффект именно действия? 1 — да; 2 — нет.</p>
+<form data-id="Q08-2" data-answer="2">
 <label for="Q08-2">Числовой ответ</label><div class="controls"><input id="Q08-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>8/20×100=40%.</p></details></div>
-<p class="reference"><a href="https://asq.org/quality-resources/eight-disciplines-8d">ASQ · Проверка причин и корректирующих действий, D4–D6</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Одновременная замена сырья мешает однозначному причинному выводу.</p></details></div>
+<p class="reference">Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="Q09" class="lesson">
 <summary><span class="code">Q09</span> Потери процесса</summary>
@@ -789,19 +789,19 @@
 </details>
 <details id="Q10" class="lesson">
 <summary><span class="code">Q10</span> Итоговый кейс качества</summary>
-<p>В заданной группе каждое изделие относят к одной из двух категорий. По этому условию можно посчитать долю несоответствующих и число соответствующих. Для решения по всей партии нужен план контроля.</p>
+<p>Авторский учебный сценарий. Определите, какие данные позволяют сделать вывод и какие ограничения остаются. Сценарий не является рабочей инструкцией.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Из 120 изделий 6 несоответствующих. Доля, %?</p>
-<form data-id="Q10-1" data-answer="5">
+<p><strong>Задача 1.</strong> Учебный план требует проверить три обязательные характеристики каждой детали. Из 100 деталей 90 прошли все проверки, 5 не соответствуют, у 5 отсутствует один результат. Сколько деталей можно принять по этому плану?</p>
+<form data-id="Q10-1" data-answer="90">
 <label for="Q10-1">Числовой ответ</label><div class="controls"><input id="Q10-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>6/120×100=5%.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Из 120 изделий 6 несоответствующих. Сколько соответствующих?</p>
-<form data-id="Q10-2" data-answer="114">
+<details class="solution"><summary>Разбор решения</summary><p>Принять можно только 90 деталей с подтверждённым выполнением всех требований.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Руководитель предлагает считать 5 деталей с неполными результатами годными, поскольку обнаруженных дефектов нет. Какой ответ обоснован: 1 — принять; 2 — оставить статус неопределённым до завершения проверок; 3 — считать доказанным браком?</p>
+<form data-id="Q10-2" data-answer="2">
 <label for="Q10-2">Числовой ответ</label><div class="controls"><input id="Q10-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>120−6=114.</p></details></div>
-<p class="reference"><a href="https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc22.htm">NIST · Выборочный контроль партий, §6.2.2</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Отсутствие результата не является ни подтверждением соответствия, ни доказательством дефекта.</p></details></div>
+<p class="reference">Предметное ревью и проверка источников не завершены.</p>
 </details>
 </section>
 </main></body></html>
