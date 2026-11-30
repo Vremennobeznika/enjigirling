@@ -13,18 +13,18 @@
 <section class="group" id="group-E"><h2>Электротехника и измерения</h2>
 <details id="E01" class="lesson">
 <summary><span class="code">E01</span> Единицы и размерности</summary>
-<p>Приставка милли соответствует множителю 10⁻³, кило — 10³. При смене единицы численное значение меняется обратно её масштабу.</p>
+<p>Вводная практика: выберите смысл операции и проверьте единицы и базу сравнения.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> 2,5 А перевести в мА.</p>
-<form data-id="E01-1" data-answer="2500">
+<p><strong>Задача 1.</strong> В ведомости ток указан как 0,025 А, а программа ожидает мА. Какое число нужно передать программе?</p>
+<form data-id="E01-1" data-answer="25">
 <label for="E01-1">Числовой ответ</label><div class="controls"><input id="E01-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>2,5 × 1000 = 2500 мА.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> 4700 Ом перевести в кОм.</p>
-<form data-id="E01-2" data-answer="4.7">
+<details class="solution"><summary>Разбор решения</summary><p>0,025 А = 25 мА; численное значение зависит от единицы.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> В отчёте сопротивление записано как 4,7 кОм, а расчёт использует омы. Какое число следует подставить?</p>
+<form data-id="E01-2" data-answer="4700">
 <label for="E01-2">Числовой ответ</label><div class="controls"><input id="E01-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>4700 / 1000 = 4,7 кОм.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>4,7 кОм = 4700 Ом.</p></details></div>
 <p class="reference"><a href="https://www.bipm.org/en/measurement-units/si-prefixes">BIPM · Приставки СИ</a></p>
 </details>
 <details id="E03" class="lesson">
@@ -61,18 +61,18 @@
 </details>
 <details id="E05" class="lesson">
 <summary><span class="code">E05</span> Перевод единиц напряжения</summary>
-<p>В одном вольте тысяча милливольт. Упражнения проверяют перевод единиц. Для выбора измерительного прибора и его диапазона нужны характеристики оборудования.</p>
+<p>Вводная практика: дополнительный тренажёр контроля единиц, связанный с E01.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Сколько милливольт составляют 1,25 В?</p>
-<form data-id="E05-1" data-answer="1250">
+<p><strong>Задача 1.</strong> В таблице входных данных напряжение указано 750 мВ. Расчёт мощности требует напряжения в вольтах. Какое число следует передать?</p>
+<form data-id="E05-1" data-answer="0.75">
 <label for="E05-1">Числовой ответ</label><div class="controls"><input id="E05-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>1,25 × 1000 = 1250 мВ.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Сколько вольт составляют 750 мВ?</p>
-<form data-id="E05-2" data-answer="0.75">
+<details class="solution"><summary>Разбор решения</summary><p>750 мВ = 0,75 В.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Программа ошибочно трактует 750 мВ как 750 В. Во сколько раз завышено значение напряжения?</p>
+<form data-id="E05-2" data-answer="1000">
 <label for="E05-2">Числовой ответ</label><div class="controls"><input id="E05-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>750 / 1000 = 0,75 В.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>750/0,75=1000. Это упражнение на контроль единиц, а не отдельная инженерная компетенция.</p></details></div>
 <p class="reference"><a href="https://www.bipm.org/en/measurement-units/si-prefixes">BIPM · Приставки СИ</a></p>
 </details>
 <details id="E06" class="lesson">
@@ -93,18 +93,18 @@
 </details>
 <details id="E07" class="lesson">
 <summary><span class="code">E07</span> Период и частота</summary>
-<p>Период T — время одного повторения. Для периодического сигнала f = 1/T, где T &gt; 0. На осциллограмме умножьте число делений за период на время одного деления.</p>
+<p>Вводная практика: выберите смысл операции и проверьте единицы и базу сравнения.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Период 0,02 с. Частота, Гц?</p>
+<p><strong>Задача 1.</strong> На записи осциллограммы между первым и пятым одинаковыми фазовыми положениями сигнала прошло 80 мс. Какова частота, Гц?</p>
 <form data-id="E07-1" data-answer="50">
 <label for="E07-1">Числовой ответ</label><div class="controls"><input id="E07-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>1 / 0,02 = 50 Гц.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Один период занимает 4 деления по 5 мс. Частота, Гц?</p>
+<details class="solution"><summary>Разбор решения</summary><p>Между пятью положениями четыре периода: 80/4=20 мс, частота 50 Гц.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> За 0,2 с зарегистрировано 10 полных периодов. Какова частота, Гц?</p>
 <form data-id="E07-2" data-answer="50">
 <label for="E07-2">Числовой ответ</label><div class="controls"><input id="E07-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>4 × 5 мс = 0,02 с; 1 / 0,02 = 50 Гц.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>10/0,2=50 Гц.</p></details></div>
 <p class="reference"><a href="https://openstax.org/books/university-physics-volume-1/pages/15-key-equations">OpenStax · Период и частота, гл. 15</a></p>
 </details>
 <details id="E08" class="lesson">
@@ -337,18 +337,18 @@
 <section class="group" id="group-C"><h2>Чертежи и допуски</h2>
 <details id="C01" class="lesson">
 <summary><span class="code">C01</span> Масштаб чертежа</summary>
-<p>Масштаб задаёт отношение длины изображения к соответствующей длине объекта. Используйте масштаб из условия и приведите обе длины к одной единице.</p>
+<p>Вводная практика: выберите смысл операции и проверьте единицы и базу сравнения.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> При масштабе 1:2 длина на чертеже 30 мм. Реальная длина, мм?</p>
-<form data-id="C01-1" data-answer="60">
+<p><strong>Задача 1.</strong> На чертеже 1:2 изображение имеет длину 30 мм, но размерная надпись указывает 62 мм. По условию надпись является обязательным требованием. Какую длину изготовить, мм?</p>
+<form data-id="C01-1" data-answer="62">
 <label for="C01-1">Числовой ответ</label><div class="controls"><input id="C01-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>30 × 2 = 60 мм.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> При масштабе 2:1 реальная длина 20 мм. Длина изображения, мм?</p>
-<form data-id="C01-2" data-answer="40">
+<details class="solution"><summary>Разбор решения</summary><p>Размерная надпись имеет приоритет согласно условию.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Для эскиза без размерной надписи масштаб заявлен 2:1, изображение 40 мм. Какова расчётная длина, мм, если масштаб действительно соблюдён?</p>
+<form data-id="C01-2" data-answer="20">
 <label for="C01-2">Числовой ответ</label><div class="controls"><input id="C01-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>20 × 2 = 40 мм.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>40/2=20 мм; результат условен и не заменяет утверждённый размер.</p></details></div>
 
 </details>
 <details id="C02" class="lesson">
@@ -483,18 +483,18 @@
 <section class="group" id="group-M"><h2>Материалы и производство</h2>
 <details id="M01" class="lesson">
 <summary><span class="code">M01</span> Плотность и масса материала</summary>
-<p>Для однородного материала с заданной плотностью ρ масса m = ρV. При плотности в г/см³ и объёме в см³ результат получают в граммах.</p>
+<p>Вводная практика: выберите смысл операции и проверьте единицы и базу сравнения.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Плотность 2,7 г/см³, объём 10 см³. Масса, г?</p>
-<form data-id="M01-1" data-answer="27">
+<p><strong>Задача 1.</strong> Деталь объёмом 10 см³ имеет массу 27 г. Какова средняя плотность, г/см³?</p>
+<form data-id="M01-1" data-answer="2.7">
 <label for="M01-1">Числовой ответ</label><div class="controls"><input id="M01-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>2,7 × 10 = 27 г.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Плотность 7,8 г/см³, объём 5 см³. Масса, г?</p>
-<form data-id="M01-2" data-answer="39">
+<details class="solution"><summary>Разбор решения</summary><p>27/10=2,7 г/см³.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Заготовка из однородного материала плотностью 2,7 г/см³ имеет объём 15 см³, из неё удалено 5 см³. Какова масса остатка, г?</p>
+<form data-id="M01-2" data-answer="27">
 <label for="M01-2">Числовой ответ</label><div class="controls"><input id="M01-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>7,8 × 5 = 39 г.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>(15−5)×2,7=27 г.</p></details></div>
 <p class="reference"><a href="https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure">OpenStax · Плотность, §14.1</a></p>
 </details>
 <details id="M02" class="lesson">
@@ -611,18 +611,18 @@
 </details>
 <details id="M09" class="lesson">
 <summary><span class="code">M09</span> Выход годных изделий</summary>
-<p>Делите число годных деталей на общее число деталей в заданной группе. Во второй задаче остальные после отбраковки считаются годными.</p>
+<p>Вводная практика: выберите смысл операции и проверьте единицы и базу сравнения.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Из 200 деталей 190 годных. Выход, %?</p>
-<form data-id="M09-1" data-answer="95">
+<p><strong>Задача 1.</strong> Из 200 деталей 180 прошли контроль сразу, ещё 10 — после доработки. Каков выход годных с первого предъявления, %?</p>
+<form data-id="M09-1" data-answer="90">
 <label for="M09-1">Числовой ответ</label><div class="controls"><input id="M09-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>190 / 200 × 100 = 95%.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Из 80 деталей 6 забракованы. Выход годных, %?</p>
-<form data-id="M09-2" data-answer="92.5">
+<details class="solution"><summary>Разбор решения</summary><p>180/200×100=90%.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Каков итоговый выход годных из той же партии, %?</p>
+<form data-id="M09-2" data-answer="95">
 <label for="M09-2">Числовой ответ</label><div class="controls"><input id="M09-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>(80 − 6) / 80 × 100 = 92,5%.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>(180+10)/200×100=95%. Показатели имеют разные определения.</p></details></div>
 <p class="reference"><a href="https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc332.htm">NIST · Выборочная доля несоответствующих, §6.3.3.2</a></p>
 </details>
 <details id="M10" class="lesson">
@@ -693,18 +693,18 @@
 </details>
 <details id="Q04" class="lesson">
 <summary><span class="code">Q04</span> Доля несоответствий</summary>
-<p>Выборочная доля несоответствующих изделий равна их числу, делённому на общее число проверенных изделий. Каждое изделие считают один раз.</p>
+<p>Вводная практика: выберите смысл операции и проверьте единицы и базу сравнения.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Проверено 100 изделий, 7 несоответствующих. Доля, %?</p>
-<form data-id="Q04-1" data-answer="7">
+<p><strong>Задача 1.</strong> Партия A: 7 несоответствующих из 100; партия B: 10 из 250. На сколько процентных пунктов доля B ниже A?</p>
+<form data-id="Q04-1" data-answer="3">
 <label for="Q04-1">Числовой ответ</label><div class="controls"><input id="Q04-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>7 / 100 × 100 = 7%.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Проверено 250 изделий, 5 несоответствующих. Доля, %?</p>
-<form data-id="Q04-2" data-answer="2">
+<details class="solution"><summary>Разбор решения</summary><p>7%−4%=3 процентных пункта.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Если объединить партии, какова общая доля несоответствующих, %? Округлите до двух знаков.</p>
+<form data-id="Q04-2" data-answer="4.86">
 <label for="Q04-2">Числовой ответ</label><div class="controls"><input id="Q04-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>5 / 250 × 100 = 2%.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>17/350×100≈4,86%; нельзя усреднять проценты без учёта объёмов.</p></details></div>
 <p class="reference"><a href="https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc332.htm">NIST · Выборочная доля несоответствующих, §6.3.3.2</a></p>
 </details>
 <details id="Q05" class="lesson">
