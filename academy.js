@@ -6,7 +6,7 @@
   const search = document.getElementById('search');
   const matches = document.getElementById('matches');
   const progress = document.getElementById('progress');
-  const prefix = 'enjigirling:academy:practice:';
+  const prefix = 'enjigirling:academy:practice:v2:';
   const sessionCredit = new Set();
   function showProgress() {
     let count = 0;
@@ -42,6 +42,24 @@
     target.scrollIntoView();
   }
   for (const form of forms) {
+    const prompt = form.closest('.exercise')?.querySelector('p')?.textContent || '';
+    const choices = [...prompt.matchAll(/(?:^|[\s;:])([123])\s*—\s*([^;?]+?)(?=;\s*[123]\s*—|\?\s*$|\.\s*$|$)/g)];
+    if (choices.length >= 2 && new Set(choices.map(m=>m[1])).size === choices.length && choices.some(m=>m[1]===form.dataset.answer)) {
+      const input = form.elements.answer;
+      const select = document.createElement('select');
+      select.name = input.name;
+      select.id = input.id;
+      select.required = true;
+      const placeholder = new Option('Выберите ответ', '');
+      placeholder.disabled = true;
+      placeholder.selected = true;
+      select.add(placeholder);
+      for (const match of choices) select.add(new Option(match[2].trim(), match[1]));
+      input.replaceWith(select);
+      const label = form.querySelector('label');
+      if (label) label.textContent = 'Вариант ответа';
+      form.dataset.kind = 'choice';
+    }
     form.addEventListener('submit', event => {
       event.preventDefault();
       const raw = form.elements.answer.value.trim().replace(/−/g, '-').replace(',', '.');
@@ -54,7 +72,7 @@
         return;
       }
       if (Math.abs(value - answer) > Math.max(1e-8, Math.abs(answer) * 1e-9)) {
-        result.textContent = 'Проверьте знак, единицы и ход расчёта. Ниже можно открыть разбор.';
+        result.textContent = form.dataset.kind === 'choice' ? 'Проверьте, какие выводы действительно следуют из условия. Ниже доступен разбор.' : 'Проверьте знак, единицы и ход расчёта. Ниже можно открыть разбор.';
         return;
       }
       const id = form.dataset.id;
