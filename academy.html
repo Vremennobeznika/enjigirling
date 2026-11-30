@@ -29,18 +29,18 @@
 </details>
 <details id="E03" class="lesson">
 <summary><span class="code">E03</span> Последовательные и параллельные резисторы</summary>
-<p>В идеальной цепи последовательные сопротивления складываются. Для двух положительных сопротивлений в параллельных ветвях R = R₁R₂/(R₁+R₂).</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> 120 Ом и 330 Ом последовательно: общее сопротивление, Ом?</p>
-<form data-id="E03-1" data-answer="450">
+<p><strong>Задача 1.</strong> Два одинаковых резистора по 120 Ом подключены параллельно. Измеренное сопротивление после отключения одной ветви стало 120 Ом. На сколько Ом выросло сопротивление идеальной цепи?</p>
+<form data-id="E03-1" data-answer="60">
 <label for="E03-1">Числовой ответ</label><div class="controls"><input id="E03-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>120 + 330 = 450 Ом.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Два резистора по 200 Ом параллельно: общее сопротивление, Ом?</p>
-<form data-id="E03-2" data-answer="100">
+<details class="solution"><summary>Разбор решения</summary><p>До отключения 60 Ом, после 120 Ом. Разность 60 Ом.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> В другой цепи два резистора по 120 Ом подключены последовательно. Один закорочен идеальной перемычкой. Каково сопротивление цепи, Ом?</p>
+<form data-id="E03-2" data-answer="120">
 <label for="E03-2">Числовой ответ</label><div class="controls"><input id="E03-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>200 × 200 / 400 = 100 Ом.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Перемычка исключает один резистор из последовательного пути.</p></details></div>
 <p class="reference"><a href="https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel">OpenStax · Последовательное и параллельное соединение, §10.2</a></p>
 </details>
 <details id="E04" class="lesson">
@@ -77,18 +77,18 @@
 </details>
 <details id="E06" class="lesson">
 <summary><span class="code">E06</span> Постоянная времени RC</summary>
-<p>Для идеальной последовательной RC-цепи постоянная времени τ = RC. Подставляйте сопротивление в омах, ёмкость в фарадах, чтобы получить секунды.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> R = 1000 Ом, C = 0,001 Ф. τ, с?</p>
-<form data-id="E06-1" data-answer="1">
+<p><strong>Задача 1.</strong> В идеальной RC-цепи сопротивление увеличили вдвое, а ёмкость уменьшили вчетверо. Исходная постоянная времени 8 мс. Какова новая, мс?</p>
+<form data-id="E06-1" data-answer="4">
 <label for="E06-1">Числовой ответ</label><div class="controls"><input id="E06-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>1000 × 0,001 = 1 с.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> R = 2000 Ом, C = 500 мкФ. τ, с?</p>
-<form data-id="E06-2" data-answer="1">
+<details class="solution"><summary>Разбор решения</summary><p>Произведение RC уменьшается вдвое.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Для идеальной цепи с постоянной времени 2 с через 2 с после начала заряда напряжение достигает примерно 63,2% конечного. Требуется не менее 95%. Достаточно ли ждать 2 с? 1 — да; 2 — нет.</p>
+<form data-id="E06-2" data-answer="2">
 <label for="E06-2">Числовой ответ</label><div class="controls"><input id="E06-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>500 мкФ = 0,0005 Ф; τ = 1 с.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Одна постоянная времени даёт около 63,2%, не 95%.</p></details></div>
 <p class="reference"><a href="https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits">OpenStax · RC-цепи, §10.5</a></p>
 </details>
 <details id="E07" class="lesson">
@@ -109,34 +109,34 @@
 </details>
 <details id="E08" class="lesson">
 <summary><span class="code">E08</span> Повторяемость измерений</summary>
-<p>Среднее — сумма показаний, делённая на их число. Размах — разность максимума и минимума. Для вывода о повторяемости нужно также знать условия измерения.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Три показания: 10, 12, 14 мм. Среднее, мм?</p>
-<form data-id="E08-1" data-answer="12">
+<p><strong>Задача 1.</strong> При одинаковых условиях получены серии показаний: A — 10, 10, 10 мм; B — 9, 10, 11 мм. Какая серия имеет меньший наблюдаемый размах? 1 — A; 2 — B.</p>
+<form data-id="E08-1" data-answer="1">
 <label for="E08-1">Числовой ответ</label><div class="controls"><input id="E08-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>(10 + 12 + 14) / 3 = 12 мм.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Три показания: 10, 12, 14 мм. Размах, мм?</p>
-<form data-id="E08-2" data-answer="4">
+<details class="solution"><summary>Разбор решения</summary><p>Размах A равен нулю, B — 2 мм.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Эталонное значение 11 мм. Прибор A трижды показывает 10 мм. Доказывает ли нулевой размах отсутствие систематического отклонения? 1 — да; 2 — нет.</p>
+<form data-id="E08-2" data-answer="2">
 <label for="E08-2">Числовой ответ</label><div class="controls"><input id="E08-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>14 − 10 = 4 мм.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Повторяемость не исключает смещения относительно эталона.</p></details></div>
 <p class="reference"><a href="https://jcgm.bipm.org/vim/en/2.20.html">JCGM VIM · Условия повторяемости, 2.20</a></p>
 </details>
 <details id="E09" class="lesson">
 <summary><span class="code">E09</span> Измерение и допуск</summary>
-<p>Прибавьте соответствующее отклонение со знаком к номиналу. Здесь вычисляются границы заданного интервала. Для реальной приёмки потребуется правило принятия решения.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Номинал 20 мм, нижнее отклонение −0,1 мм. Нижняя граница, мм?</p>
-<form data-id="E09-1" data-answer="19.9">
+<p><strong>Задача 1.</strong> Номинал 20 мм, допустимый интервал 19,9–20,2 мм. Показание 20,15 мм; учебное правило требует включения всего интервала ±0,1 мм в допуск. На сколько миллиметров верхняя граница интервала измерения превышает допуск?</p>
+<form data-id="E09-1" data-answer="0.05">
 <label for="E09-1">Числовой ответ</label><div class="controls"><input id="E09-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>20 − 0,1 = 19,9 мм.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Номинал 20 мм, верхнее отклонение +0,2 мм. Верхняя граница, мм?</p>
-<form data-id="E09-2" data-answer="20.2">
+<details class="solution"><summary>Разбор решения</summary><p>20,15+0,1−20,2=0,05 мм.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Показание 20,0 мм с тем же интервалом. Выполняется ли заданное правило? 1 — да; 2 — нет.</p>
+<form data-id="E09-2" data-answer="1">
 <label for="E09-2">Числовой ответ</label><div class="controls"><input id="E09-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>20 + 0,2 = 20,2 мм.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Интервал 19,9–20,1 мм полностью входит в допуск.</p></details></div>
 
 </details>
 <details id="E10" class="lesson">
@@ -159,34 +159,34 @@
 <section class="group" id="group-A"><h2>Автоматизация</h2>
 <details id="A01" class="lesson">
 <summary><span class="code">A01</span> Ошибка регулирования</summary>
-<p>В этих задачах принята ошибка e = задание − измерение. Разность значений, записанных в процентах, выражается в процентных пунктах. Знак ошибки сам по себе не определяет команду приводу.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Задание 80 °C, измерено 74 °C. Ошибка e, °C?</p>
-<form data-id="A01-1" data-answer="6">
+<p><strong>Задача 1.</strong> Задание 80 °C, показание 74 °C. Независимый эталон показывает 77 °C. Насколько вычисленная по датчику ошибка r−y превышает ошибку относительно эталона, °C?</p>
+<form data-id="A01-1" data-answer="3">
 <label for="A01-1">Числовой ответ</label><div class="controls"><input id="A01-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>80 − 74 = 6 °C.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Задание 40%, измерено 52%. Чему равна ошибка в процентных пунктах?</p>
-<form data-id="A01-2" data-answer="-12">
+<details class="solution"><summary>Разбор решения</summary><p>Ошибки 6 и 3 °C, разница 3 °C.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> При положительной ошибке регулятор увеличивает выход. Доказывает ли это без знания направления действия объекта, что ошибка уменьшится? 1 — да; 2 — нет.</p>
+<form data-id="A01-2" data-answer="2">
 <label for="A01-2">Числовой ответ</label><div class="controls"><input id="A01-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>40 − 52 = −12.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Результат зависит от направления реакции объекта и модели регулирования.</p></details></div>
 <p class="reference"><a href="https://www.ni.com/en/shop/labview/pid-theory-explained.html">NI · Обратная связь и ошибка регулирования</a></p>
 </details>
 <details id="A02" class="lesson">
 <summary><span class="code">A02</span> Дискретная логика</summary>
-<p>Операция И даёт 1, когда оба входа равны 1. Для ИЛИ достаточно одного входа со значением 1. Здесь рассматривается только таблица истинности.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Входы И: 1 и 0. Выход?</p>
+<p><strong>Задача 1.</strong> В учебной логике разрешение P = R И НЕ B, где R — запрос, B — блокировка. При R=1, B=1 чему равно P?</p>
 <form data-id="A02-1" data-answer="0">
 <label for="A02-1">Числовой ответ</label><div class="controls"><input id="A02-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>1 И 0 = 0.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Входы ИЛИ: 0 и 1. Выход?</p>
-<form data-id="A02-2" data-answer="1">
+<details class="solution"><summary>Разбор решения</summary><p>При активной блокировке НЕ B=0, поэтому P=0.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Разработчик ошибочно заменил И на ИЛИ. Сколько из четырёх комбинаций R и B дают разные результаты у правильного и ошибочного выражений?</p>
+<form data-id="A02-2" data-answer="2">
 <label for="A02-2">Числовой ответ</label><div class="controls"><input id="A02-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>0 ИЛИ 1 = 1.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Выражения различаются при несовпадающих значениях R и НЕ B: две комбинации.</p></details></div>
 
 </details>
 <details id="A04" class="lesson">
@@ -207,34 +207,34 @@
 </details>
 <details id="A05" class="lesson">
 <summary><span class="code">A05</span> Циклическое выполнение логики</summary>
-<p>В модели период каждого цикла постоянен. Число полных циклов за интервал, кратный периоду, равно длительности интервала, делённой на период. Время отклика оборудования отдельно не задано.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Период цикла 10 мс. Сколько циклов в секунду?</p>
-<form data-id="A05-1" data-answer="100">
+<p><strong>Задача 1.</strong> Учебный ПЛК считывает вход только в моменты 0, 10, 20, 30 мс. Импульс активен с 12 до 18 мс. Сколько считываний зарегистрируют активный вход?</p>
+<form data-id="A05-1" data-answer="0">
 <label for="A05-1">Числовой ответ</label><div class="controls"><input id="A05-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>1 / 0,010 = 100.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Период цикла 20 мс. Сколько циклов за 2 секунды?</p>
-<form data-id="A05-2" data-answer="100">
+<details class="solution"><summary>Разбор решения</summary><p>Ни один момент считывания не попадает в интервал.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Импульс активен с 12 до 22 мс. Сколько считываний зарегистрируют его при той же модели?</p>
+<form data-id="A05-2" data-answer="1">
 <label for="A05-2">Числовой ответ</label><div class="controls"><input id="A05-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>2 / 0,020 = 100.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Только считывание в 20 мс попадает в интервал. Реальные модули могут иметь иные механизмы захвата.</p></details></div>
 <p class="reference"><a href="https://openstax.org/books/university-physics-volume-1/pages/15-key-equations">OpenStax · Период и частота, гл. 15</a></p>
 </details>
 <details id="A06" class="lesson">
 <summary><span class="code">A06</span> Таймеры и задержки</summary>
-<p>В модели таймера выход включается после непрерывной выдержки. При неизменно активном входе начиная с t = 0 время включённого выхода равно max(0, t − задержка).</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Задержка 3 с, вход непрерывно активен 5 с. Сколько секунд выход уже активен?</p>
-<form data-id="A06-1" data-answer="2">
+<p><strong>Задача 1.</strong> Учебный таймер TON имеет задержку 3 с и обнуляется при исчезновении входа. Вход активен 2 с, неактивен 1 с, затем активен 2 с. Сколько раз выход активировался?</p>
+<form data-id="A06-1" data-answer="0">
 <label for="A06-1">Числовой ответ</label><div class="controls"><input id="A06-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>5 − 3 = 2 с.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Задержка 4 с, вход непрерывно активен 2 с. Сколько секунд выход активен?</p>
-<form data-id="A06-2" data-answer="0">
+<details class="solution"><summary>Разбор решения</summary><p>Ни один непрерывный импульс не достигает 3 с.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Вместо TON выбран условный накопительный таймер, сохраняющий накопленное время между импульсами. Какое накопленное время, с, будет к концу той же последовательности?</p>
+<form data-id="A06-2" data-answer="4">
 <label for="A06-2">Числовой ответ</label><div class="controls"><input id="A06-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>Задержка ещё не истекла.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>В заданной накопительной модели суммируются два активных интервала по 2 с.</p></details></div>
 <p class="reference"><a href="https://content.helpme-codesys.com/en/libs/Standard/3.5.15.0/Timer/TON.html">CODESYS · Таймер TON, входы и выходы</a></p>
 </details>
 <details id="A07" class="lesson">
@@ -271,18 +271,18 @@
 </details>
 <details id="A09" class="lesson">
 <summary><span class="code">A09</span> Регистры Modbus: адреса в PDU и длина данных</summary>
-<p>Для функции 03 адрес первого регистра в PDU равен нулю. Нормальный ответ передаёт два байта данных на регистр. Служебные поля в Byte count не входят.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> В модели Modbus элемент holding-регистров имеет порядковый номер 16 (счёт от 1). Каков его адрес PDU (десятичный)?</p>
+<p><strong>Задача 1.</strong> В учебном устройстве holding-регистры пронумерованы от 1; адрес PDU отсчитывается от 0. Нужно прочитать регистры с порядковыми номерами 16–20 включительно. Каков начальный адрес PDU?</p>
 <form data-id="A09-1" data-answer="15">
 <label for="A09-1">Числовой ответ</label><div class="controls"><input id="A09-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>По § 4.4 адрес PDU = 16 − 1 = 15. Это модельная адресация, а не подтверждение маркировки адреса в документации устройства.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Функция 03 читает пять соседних holding-регистров. Каково значение поля <em>Byte count</em> в ответе, в байтах (без служебных полей)?</p>
+<details class="solution"><summary>Разбор решения</summary><p>Порядковому номеру 16 соответствует адрес 15.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Для чтения этих регистров функция 03 возвращает по два байта данных на регистр. Сколько байт составляет поле данных регистров, без служебных полей?</p>
 <form data-id="A09-2" data-answer="10">
 <label for="A09-2">Числовой ответ</label><div class="controls"><input id="A09-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>По § 6.3 каждый регистр занимает 2 байта, значит Byte count = 2 × 5 = 10 байт. Служебные поля здесь не включаются.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Пять регистров по два байта дают десять байт.</p></details></div>
 <p class="reference"><a href="https://www.modbus.org/file/secure/modbusprotocolspecification.pdf">Modbus · Application Protocol V1.1b3, §6.3</a></p>
 </details>
 <details id="A10" class="lesson">
@@ -369,34 +369,34 @@
 </details>
 <details id="C04" class="lesson">
 <summary><span class="code">C04</span> Зазор и натяг</summary>
-<p>В заданной одномерной модели вычислите диаметр отверстия минус диаметр вала. Отрицательный результат означает, что вал больше отверстия.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Отверстие 20,1 мм, вал 20,0 мм. Зазор, мм?</p>
-<form data-id="C04-1" data-answer="0.1">
+<p><strong>Задача 1.</strong> Отверстие имеет предельные размеры 20,00–20,04 мм, вал — 19,98–20,02 мм. Каков минимальный алгебраический зазор, мм?</p>
+<form data-id="C04-1" data-answer="-0.02">
 <label for="C04-1">Числовой ответ</label><div class="controls"><input id="C04-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>20,1−20,0=0,1 мм.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Отверстие 19,9 мм, вал 20,0 мм. Разность отверстие−вал, мм?</p>
-<form data-id="C04-2" data-answer="-0.1">
+<details class="solution"><summary>Разбор решения</summary><p>Минимум: 20,00−20,02=−0,02 мм, возможен натяг.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Каков максимальный алгебраический зазор для той же пары, мм?</p>
+<form data-id="C04-2" data-answer="0.06">
 <label for="C04-2">Числовой ответ</label><div class="controls"><input id="C04-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>19,9−20,0=−0,1 мм.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Максимум: 20,04−19,98=0,06 мм; возможны оба характера соединения.</p></details></div>
 
 </details>
 <details id="C05" class="lesson">
 <summary><span class="code">C05</span> Размерная цепь</summary>
-<p>Для звена A − B верхняя граница достигается при максимальном A и минимальном B, если такие значения могут сочетаться.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Длина A = 100 мм, B = 35 мм. Остаток A − B, мм?</p>
-<form data-id="C05-1" data-answer="65">
+<p><strong>Задача 1.</strong> Размер A=80±0,2 мм, B=30±0,1 мм. Остаток равен A−B. Какова ширина полного интервала возможных значений остатка, мм, при независимых предельных отклонениях?</p>
+<form data-id="C05-1" data-answer="0.6">
 <label for="C05-1">Числовой ответ</label><div class="controls"><input id="C05-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>100 − 35 = 65 мм.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> A = 80 ± 0,2 мм, B = 30 ± 0,1 мм. Наибольшее возможное A − B, мм?</p>
-<form data-id="C05-2" data-answer="50.3">
+<details class="solution"><summary>Разбор решения</summary><p>Предельные значения 49,7 и 50,3 мм.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Для остатка требуется 50±0,2 мм. Если допуск A остаётся ±0,1 мм после переработки, какова наибольшая допустимая симметричная полуширина допуска B при расчёте по худшему случаю, мм?</p>
+<form data-id="C05-2" data-answer="0.1">
 <label for="C05-2">Числовой ответ</label><div class="controls"><input id="C05-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>Amax = 80,2; Bmin = 29,9; разность 50,3 мм.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Сумма полуширин не должна превышать 0,2 мм.</p></details></div>
 
 </details>
 <details id="C06" class="lesson">
@@ -417,18 +417,18 @@
 </details>
 <details id="C07" class="lesson">
 <summary><span class="code">C07</span> Шероховатость: среднее отклонение</summary>
-<p>Сложите заданные модули отклонений и разделите на их число. Это среднее для перечисленных отсчётов. Для оценки шероховатости поверхности нужен измеренный профиль и условия его обработки.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Модули четырёх отклонений: 1, 2, 3, 2 мкм. Среднее, мкм?</p>
-<form data-id="C07-1" data-answer="2">
+<p><strong>Задача 1.</strong> В учебной модели профиля четыре равноценных отсчёта относительно заданной средней линии: −2, −1, 1, 2 мкм. Найдите среднее абсолютное отклонение, мкм.</p>
+<form data-id="C07-1" data-answer="1.5">
 <label for="C07-1">Числовой ответ</label><div class="controls"><input id="C07-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>(1+2+3+2)/4=2 мкм.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Модули отклонений 0,5 и 1,5 мкм. Среднее, мкм?</p>
+<details class="solution"><summary>Разбор решения</summary><p>Сумма модулей 6 мкм, делённая на 4, равна 1,5 мкм.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Другой профиль имеет отсчёты −3, 0, 0, 3 мкм. Одинаково ли среднее абсолютное отклонение у обоих профилей? 1 — да; 2 — нет.</p>
 <form data-id="C07-2" data-answer="1">
 <label for="C07-2">Числовой ответ</label><div class="controls"><input id="C07-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>(0,5+1,5)/2=1 мкм.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Одинаковое среднее не означает одинаковую геометрию поверхности. Это дискретная учебная модель, не нормативная процедура измерения Ra.</p></details></div>
 <p class="reference"><a href="https://physics.nist.gov/VSC/Help/SurfaceParameters/Height_Parameters.jsp">NIST · Параметры высоты профиля</a></p>
 </details>
 <details id="C08" class="lesson">
@@ -499,18 +499,18 @@
 </details>
 <details id="M02" class="lesson">
 <summary><span class="code">M02</span> Напряжение при растяжении</summary>
-<p>Номинальное инженерное напряжение при осевом растяжении равно силе, делённой на исходную площадь поперечного сечения. 1 Н/мм² = 1 МПа. Расчёт прочности детали требует дополнительных данных.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Сила 1000 Н, площадь 100 мм². Напряжение, МПа?</p>
-<form data-id="M02-1" data-answer="10">
+<p><strong>Задача 1.</strong> В учебной модели стержень несёт осевую силу 2 кН. В основной части площадь 100 мм², в сужении 40 мм². Каково номинальное напряжение в сужении, МПа, без учёта концентрации напряжений?</p>
+<form data-id="M02-1" data-answer="50">
 <label for="M02-1">Числовой ответ</label><div class="controls"><input id="M02-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>1000 / 100 = 10 МПа.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Сила 2 кН, площадь 50 мм². Напряжение, МПа?</p>
-<form data-id="M02-2" data-answer="40">
+<details class="solution"><summary>Разбор решения</summary><p>2000/40=50 Н/мм²=50 МПа.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Если установлен учебный предел номинального напряжения 40 МПа, какая минимальная площадь нужна при той же нагрузке, мм²?</p>
+<form data-id="M02-2" data-answer="50">
 <label for="M02-2">Числовой ответ</label><div class="controls"><input id="M02-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>2000 / 50 = 40 МПа.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>2000/40=50 мм². Реальный расчёт требует учёта геометрии и других факторов.</p></details></div>
 <p class="reference"><a href="https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus">OpenStax · Растягивающее напряжение, §12.3</a></p>
 </details>
 <details id="M03" class="lesson">
@@ -531,82 +531,82 @@
 </details>
 <details id="M04" class="lesson">
 <summary><span class="code">M04</span> Полимер и температурный интервал</summary>
-<p>Ширина интервала равна разности верхней и нижней границ. Запас до верхней границы отсчитывайте от рабочей температуры из условия. Вывод о пригодности марки полимера требует других данных.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Нижняя граница −20 °C, верхняя +80 °C. Ширина интервала, °C?</p>
-<form data-id="M04-1" data-answer="100">
+<p><strong>Задача 1.</strong> Для условного полимера допустимая температура детали не выше 80 °C. Среда нагрета до 60 °C, локальный источник даёт превышение температуры детали над средой на 25 °C. На сколько градусов превышен заданный предел?</p>
+<form data-id="M04-1" data-answer="5">
 <label for="M04-1">Числовой ответ</label><div class="controls"><input id="M04-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>80−(−20)=100 °C.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Рабочая температура 60 °C, верхняя граница модели 80 °C. Запас, °C?</p>
-<form data-id="M04-2" data-answer="20">
+<details class="solution"><summary>Разбор решения</summary><p>60+25−80=5 °C.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Если локальный нагрев неизвестен, достаточно ли температуры среды 60 °C для доказательства соблюдения предела детали? 1 — да; 2 — нет.</p>
+<form data-id="M04-2" data-answer="2">
 <label for="M04-2">Числовой ответ</label><div class="controls"><input id="M04-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>80−60=20 °C.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Нужны данные о локальной температуре детали; предел условный.</p></details></div>
 <p class="reference"><a href="https://www.ensingerplastics.com/en/plastic-material-selection/high-temperature-plastics">Ensinger · Рабочая температура полимеров</a></p>
 </details>
 <details id="M05" class="lesson">
 <summary><span class="code">M05</span> Скорость коррозионной потери</summary>
-<p>Средняя скорость потери толщины равна уменьшению толщины за интервал, делённому на его длительность. Экстраполяция во второй задаче предполагает постоянную скорость. Локальная потеря может отличаться от средней.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Потеря толщины 0,4 мм за 2 года. Средняя скорость, мм/год?</p>
+<p><strong>Задача 1.</strong> Толщина стенки была 8,0 мм, через два года стала 7,6 мм. При допущении равномерной постоянной потери какова средняя скорость, мм/год?</p>
 <form data-id="M05-1" data-answer="0.2">
 <label for="M05-1">Числовой ответ</label><div class="controls"><input id="M05-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>0,4/2=0,2 мм/год.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> При условной постоянной скорости 0,1 мм/год потеря за 3 года, мм?</p>
-<form data-id="M05-2" data-answer="0.3">
+<details class="solution"><summary>Разбор решения</summary><p>(8,0−7,6)/2=0,2 мм/год.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Измерение выявило локальный участок толщиной 6,5 мм при средней толщине 7,6 мм. Достаточно ли средней скорости для доказательства допустимости локального участка? 1 — да; 2 — нет.</p>
+<form data-id="M05-2" data-answer="2">
 <label for="M05-2">Числовой ответ</label><div class="controls"><input id="M05-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>0,1×3=0,3 мм.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>Локальная потеря и критерий допустимости требуют отдельной оценки.</p></details></div>
 <p class="reference"><a href="https://protect-perform.ampp.org/forms-of-corrosion/">AMPP · Локальная коррозия</a></p>
 </details>
 <details id="M06" class="lesson">
 <summary><span class="code">M06</span> Литьё: материальный баланс</summary>
-<p>За базу массового выхода принята масса залитого металла. Разность залитой массы и массы годных отливок сама по себе не показывает массу безвозвратных потерь.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Залито 100 кг, годные отливки 65 кг. Выход, %?</p>
-<form data-id="M06-1" data-answer="65">
+<p><strong>Задача 1.</strong> Учебный материальный баланс: залито 100 кг, отливки 65 кг, возвратный металл 30 кг, остальное — невозвратные потери. Сколько кг потерь?</p>
+<form data-id="M06-1" data-answer="5">
 <label for="M06-1">Числовой ответ</label><div class="controls"><input id="M06-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>65/100×100=65%.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Залито 80 кг, годные отливки 60 кг. Разница масс, кг?</p>
-<form data-id="M06-2" data-answer="20">
+<details class="solution"><summary>Разбор решения</summary><p>100−65−30=5 кг.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Из 30 кг возвратного металла в следующую плавку допускают только 24 кг. Какую массу свежего металла нужно добавить для шихты 100 кг при отсутствии иных компонентов?</p>
+<form data-id="M06-2" data-answer="76">
 <label for="M06-2">Числовой ответ</label><div class="controls"><input id="M06-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>80−60=20 кг.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>100−24=76 кг. Возвратный металл не равнозначен невозвратным потерям.</p></details></div>
 <p class="reference"><a href="https://www.castingsource.com/column/2025/07/16/what-are-cost-drivers-owned-foundry">Casting Source · Выход годных отливок</a></p>
 </details>
 <details id="M07" class="lesson">
 <summary><span class="code">M07</span> Мехобработка: время операции</summary>
-<p>При постоянной скорости подачи время одного рабочего прохода t = L/v. Если путь дан в миллиметрах, а подача в мм/мин, результат получится в минутах.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Путь 120 мм, подача 60 мм/мин. Время, мин?</p>
-<form data-id="M07-1" data-answer="2">
+<p><strong>Задача 1.</strong> Обработка включает рабочий ход 120 мм при 60 мм/мин и холостой возврат 120 мм при 240 мм/мин. Сколько минут длится один цикл без иных операций?</p>
+<form data-id="M07-1" data-answer="2.5">
 <label for="M07-1">Числовой ответ</label><div class="controls"><input id="M07-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>120/60=2 мин.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Путь 150 мм, подача 50 мм/мин. Время, мин?</p>
-<form data-id="M07-2" data-answer="3">
+<details class="solution"><summary>Разбор решения</summary><p>120/60+120/240=2,5 мин.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Для партии из 10 деталей дополнительно нужна однократная наладка 5 мин. Каково суммарное время, мин?</p>
+<form data-id="M07-2" data-answer="30">
 <label for="M07-2">Числовой ответ</label><div class="controls"><input id="M07-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>150/50=3 мин.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>10×2,5+5=30 мин; наладка учитывается один раз.</p></details></div>
 <p class="reference"><a href="https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions/milling-formulas-definitions?newsarchivetagfilter=Turning">Sandvik Coromant · Время рабочего прохода</a></p>
 </details>
 <details id="M08" class="lesson">
 <summary><span class="code">M08</span> Сварка: электрическая мощность и энергия (учебная модель)</summary>
-<p>В модели постоянного тока электрическая мощность P = UI. При постоянной мощности энергия E = Pt. Эти числа не задают тепловложение в шов или режим сварки.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Напряжение 20 В, ток 100 А. Электрическая мощность, Вт?</p>
-<form data-id="M08-1" data-answer="2000">
+<p><strong>Задача 1.</strong> В учебной модели дуги напряжение 20 В, ток 100 А, скорость 5 мм/с. Какова электрическая энергия на единицу длины, Дж/мм?</p>
+<form data-id="M08-1" data-answer="400">
 <label for="M08-1">Числовой ответ</label><div class="controls"><input id="M08-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>20×100=2000 Вт.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> При мощности 2000 Вт за 5 с электрическая энергия, Дж?</p>
-<form data-id="M08-2" data-answer="10000">
+<details class="solution"><summary>Разбор решения</summary><p>20×100/5=400 Дж/мм.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> При удвоении скорости и неизменной мощности какова энергия на единицу длины, Дж/мм?</p>
+<form data-id="M08-2" data-answer="200">
 <label for="M08-2">Числовой ответ</label><div class="controls"><input id="M08-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>2000×5=10000 Дж.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>При скорости 10 мм/с получается 200 Дж/мм. Это электрическая энергия, не доказательство качества шва и не тепловложение без учёта эффективности.</p></details></div>
 <p class="reference"><a href="https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power">OpenStax · Электрическая энергия и мощность, §9.5</a></p>
 </details>
 <details id="M09" class="lesson">
@@ -645,18 +645,18 @@
 <section class="group" id="group-Q"><h2>Контроль качества</h2>
 <details id="Q01" class="lesson">
 <summary><span class="code">Q01</span> Критерий приёмки</summary>
-<p>Сравнивайте число с обеими границами заданного замкнутого интервала. Это учебное правило с точными числами. В заданиях 1 означает «да», 0 — «нет».</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Норма от 10 до 12 мм. Измерено 11 мм. Соответствует: 1 — да, 0 — нет?</p>
-<form data-id="Q01-1" data-answer="1">
+<p><strong>Задача 1.</strong> Допуск 10–12 мм. По заданному учебному правилу интервал измерения ±0,2 мм должен целиком лежать в допуске. При показании 11,9 мм выполняется ли правило? 1 — да; 2 — нет.</p>
+<form data-id="Q01-1" data-answer="2">
 <label for="Q01-1">Числовой ответ</label><div class="controls"><input id="Q01-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>11 находится между 10 и 12.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Норма от 10 до 12 мм. Измерено 12,1 мм. Соответствует: 1 — да, 0 — нет?</p>
-<form data-id="Q01-2" data-answer="0">
+<details class="solution"><summary>Разбор решения</summary><p>Верхняя граница 12,1 мм превышает допуск.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Какое наибольшее показание, мм, допустимо при том же правиле?</p>
+<form data-id="Q01-2" data-answer="11.8">
 <label for="Q01-2">Числовой ответ</label><div class="controls"><input id="Q01-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>12,1 выше 12.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>12−0,2=11,8 мм.</p></details></div>
 
 </details>
 <details id="Q02" class="lesson">
@@ -677,18 +677,18 @@
 </details>
 <details id="Q03" class="lesson">
 <summary><span class="code">Q03</span> Неопределённость: простая модель</summary>
-<p>Для суммы независимых входных величин с коэффициентами чувствительности +1 и +1 комбинированная стандартная неопределённость u = √(u₁² + u₂²). При корреляции в формуле появляется член ковариации.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Для суммы двух входных величин с независимыми стандартными неопределённостями u1=3 единицы и u2=4 единицы и коэффициентами чувствительности +1 и +1 найдите комбинированную стандартную неопределённость u (в тех же единицах).</p>
+<p><strong>Задача 1.</strong> Для суммы двух величин стандартные неопределённости равны 3 и 4 единицам, коэффициенты чувствительности +1. При независимости какова комбинированная стандартная неопределённость?</p>
 <form data-id="Q03-1" data-answer="5">
 <label for="Q03-1">Числовой ответ</label><div class="controls"><input id="Q03-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>sqrt(3²+4²)=5.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Для суммы двух входных величин с независимыми стандартными неопределённостями u1=6 единиц и u2=8 единиц и коэффициентами чувствительности +1 и +1 найдите комбинированную стандартную неопределённость u (в тех же единицах).</p>
-<form data-id="Q03-2" data-answer="10">
+<details class="solution"><summary>Разбор решения</summary><p>Корень из 3²+4² равен 5.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Если вместо независимости задана полная положительная корреляция, какова комбинированная стандартная неопределённость при тех же коэффициентах?</p>
+<form data-id="Q03-2" data-answer="7">
 <label for="Q03-2">Числовой ответ</label><div class="controls"><input id="Q03-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>sqrt(6²+8²)=10.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>При корреляции +1 дисперсия равна 9+16+24=49, корень 7.</p></details></div>
 <p>Например, при стандартных неопределённостях 3 и 4 и корреляции 0,5 дисперсия суммы равна 9 + 16 + 12 = 37, а дисперсия разности — 9 + 16 − 12 = 13.</p><p class="reference"><a href="https://physics.nist.gov/cuu/Uncertainty/combination.html">NIST · Распространение неопределённости, уравнение (6)</a></p>
 </details>
 <details id="Q04" class="lesson">
@@ -773,18 +773,18 @@
 </details>
 <details id="Q09" class="lesson">
 <summary><span class="code">Q09</span> Потери процесса</summary>
-<p>Укажите базу сравнения. Для массовых потерь она задана в килограммах, для списания деталей — в штуках. В каждом случае числитель и знаменатель должны иметь одинаковую единицу.</p>
+<p>Авторская учебная модель. Сопоставьте условия двух задач и определите, какие допущения необходимы для вывода.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Из 500 кг сырья 25 кг потерь. Доля, %?</p>
+<p><strong>Задача 1.</strong> Из 500 кг сырья 25 кг потеряны безвозвратно, 50 кг возвращены в процесс. Какова доля именно невозвратных потерь, % от входа?</p>
 <form data-id="Q09-1" data-answer="5">
 <label for="Q09-1">Числовой ответ</label><div class="controls"><input id="Q09-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>25/500×100=5%.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Из 200 деталей 10 списаны. Доля списанных, %?</p>
-<form data-id="Q09-2" data-answer="5">
+<details class="solution"><summary>Разбор решения</summary><p>25/500×100=5%. Возврат не включён в потери по условию.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> В следующей партии вход 1000 кг, невозвратная потеря 40 кг. На сколько процентных пунктов изменилась доля потерь относительно первой партии (новая минус старая)?</p>
+<form data-id="Q09-2" data-answer="-1">
 <label for="Q09-2">Числовой ответ</label><div class="controls"><input id="Q09-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>10/200×100=5%.</p></details></div>
+<details class="solution"><summary>Разбор решения</summary><p>40/1000×100=4%; изменение −1 процентный пункт.</p></details></div>
 
 </details>
 <details id="Q10" class="lesson">
