@@ -191,19 +191,19 @@
 </details>
 <details id="A04" class="lesson">
 <summary><span class="code">A04</span> Диагностика аналогового сигнала</summary>
-<p>Для заданной линейной шкалы от 4 до 20 мА доля диапазона равна (I − 4)/16, где I выражен в миллиамперах. Диагностика реального устройства зависит от его документации.</p>
+<p>Учебный сценарий: сначала определите связи между условиями и требуемым результатом. Для реальной системы необходимы согласованные требования и документация оборудования.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Ток 20 мА на шкале 0–100%. Показание, %?</p>
-<form data-id="A04-1" data-answer="100">
+<p><strong>Задача 1.</strong> На испытательном стенде два независимых датчика измеряют одну температуру. Шкала обоих 0–200 °C, сигнал 4–20 мА. Первый выдаёт 12 мА, второй 16 мА. Допустимое расхождение показаний 5 °C. На сколько градусов расхождение превышает допустимое?</p>
+<form data-id="A04-1" data-answer="45">
 <label for="A04-1">Числовой ответ</label><div class="controls"><input id="A04-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>(20 − 4) / 16 × 100 = 100%.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Ток 4 мА на шкале 0–100%. Показание, %?</p>
-<form data-id="A04-2" data-answer="0">
+<details class="solution"><summary>Разбор решения</summary><p>Показания 100 и 150 °C; расхождение 50 °C, превышение 45 °C.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Оба датчика после перестановки между двумя входами ПЛК сохраняют свои прежние показания. Какой вывод обоснован: 1 — доказана неисправность первого датчика; 2 — расхождение следует за измерительными цепями, но виновный датчик не установлен; 3 — доказана неисправность входа ПЛК?</p>
+<form data-id="A04-2" data-answer="2">
 <label for="A04-2">Числовой ответ</label><div class="controls"><input id="A04-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>(4 − 4) / 16 × 100 = 0%.</p></details></div>
-<p class="reference"><a href="https://www.analog.com/en/resources/reference-designs/MAXREFDES15.html">Analog Devices · Пример шкалы 4–20 мА, MAXREFDES15</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Перестановка ослабляет гипотезу о неисправности конкретного входа, но без независимого эталона нельзя определить виновный датчик.</p></details></div>
+<p class="reference">Авторская учебная модель. Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="A05" class="lesson">
 <summary><span class="code">A05</span> Циклическое выполнение логики</summary>
@@ -239,35 +239,35 @@
 </details>
 <details id="A07" class="lesson">
 <summary><span class="code">A07</span> Конечный автомат</summary>
-<p>Используйте переход, заданный прямо в условии. Номер состояния служит меткой. Логика производственной установки и её защит здесь не моделируется.</p>
+<p>Учебный сценарий: сначала определите связи между условиями и требуемым результатом. Для реальной системы необходимы согласованные требования и документация оборудования.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Из состояния 0 по команде пуск переходим в состояние 1. Номер состояния?</p>
-<form data-id="A07-1" data-answer="1">
+<p><strong>Задача 1.</strong> Учебный автомат имеет состояния 0 — ожидание, 1 — работа, 2 — блокировка. Из ожидания разрешён пуск только при отсутствии блокировки; блокировка имеет приоритет над пуском. В одном цикле поступили обе команды. Какое состояние должно быть следующим?</p>
+<form data-id="A07-1" data-answer="2">
 <label for="A07-1">Числовой ответ</label><div class="controls"><input id="A07-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>Переход 0→1.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Из состояния 1 по команде стоп переходим в состояние 2. Номер состояния?</p>
-<form data-id="A07-2" data-answer="2">
+<details class="solution"><summary>Разбор решения</summary><p>Приоритет блокировки исключает переход в работу.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Автомат в блокировке. Сброс разрешён только после исчезновения причины и возвращает в ожидание; пуск возможен лишь в следующем цикле. Причина исчезла, одновременно поступили сброс и пуск. Какое состояние после этого цикла?</p>
+<form data-id="A07-2" data-answer="0">
 <label for="A07-2">Числовой ответ</label><div class="controls"><input id="A07-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>Переход 1→2.</p></details></div>
-<p class="reference"><a href="https://www.w3.org/TR/scxml/#CoreConstructs">W3C · Состояния и переходы, SCXML §3</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Сброс возвращает в ожидание; пуск в этом цикле не выполняется.</p></details></div>
+<p class="reference">Авторская учебная модель. Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="A08" class="lesson">
 <summary><span class="code">A08</span> Тревоги и HMI</summary>
-<p>Считайте подтверждение оператором и исчезновение условия тревоги разными событиями. Во второй задаче принято, что фиксация состояния отключена.</p>
+<p>Учебный сценарий: сначала определите связи между условиями и требуемым результатом. Для реальной системы необходимы согласованные требования и документация оборудования.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Возникли 5 тревог, 2 подтверждены. Сколько неподтверждённых?</p>
-<form data-id="A08-1" data-answer="3">
+<p><strong>Задача 1.</strong> В учебной модели тревога имеет два независимых признака: активность причины и подтверждение оператором. Причина сохраняется после подтверждения. Выберите состояние: 1 — активна и подтверждена; 2 — устранена; 3 — неактивна и не подтверждена.</p>
+<form data-id="A08-1" data-answer="1">
 <label for="A08-1">Числовой ответ</label><div class="controls"><input id="A08-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>5−2=3.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> В учебной модели без фиксации состояния из 8 активных тревог у 3 условия активации перестали выполняться. Сколько условий остаются активными?</p>
-<form data-id="A08-2" data-answer="5">
+<details class="solution"><summary>Разбор решения</summary><p>Подтверждение не устраняет физическую причину.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Причина второй тревоги исчезла до подтверждения. По заданному правилу запись остаётся в журнале до подтверждения. Выберите действие: 1 — удалить запись автоматически; 2 — сохранить запись как неактивную неподтверждённую; 3 — считать причину всё ещё активной.</p>
+<form data-id="A08-2" data-answer="2">
 <label for="A08-2">Числовой ответ</label><div class="controls"><input id="A08-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>8−3=5.</p></details></div>
-<p class="reference"><a href="https://literature.rockwellautomation.com/idc/groups/literature/documents/rm/proces-rm001_-en-p.pdf">Rockwell Automation · PlantPAx, гл. 4, состояния тревог</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Исчезновение причины и подтверждение — разные события; запись сохраняется согласно условию.</p></details></div>
+<p class="reference">Авторская учебная модель. Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="A09" class="lesson">
 <summary><span class="code">A09</span> Регистры Modbus: адреса в PDU и длина данных</summary>
@@ -287,51 +287,51 @@
 </details>
 <details id="A10" class="lesson">
 <summary><span class="code">A10</span> Протокол имитационных испытаний</summary>
-<p>Доля пройденных испытаний равна их числу, делённому на общее число. Во второй задаче все испытания завершены с одним из двух исходов. Процент прохождения не измеряет надёжность.</p>
+<p>Учебный сценарий: сначала определите связи между условиями и требуемым результатом. Для реальной системы необходимы согласованные требования и документация оборудования.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Из 20 тестов 17 пройдены. Доля пройденных, %?</p>
-<form data-id="A10-1" data-answer="85">
+<p><strong>Задача 1.</strong> Изменение затронуло масштабирование аналогового входа. Набор 1 проверяет только середину диапазона; набор 2 — обе границы, середину и значение вне диапазона по заданной спецификации; набор 3 — только запуск интерфейса. Какой набор лучше проверяет изменённую функцию?</p>
+<form data-id="A10-1" data-answer="2">
 <label for="A10-1">Числовой ответ</label><div class="controls"><input id="A10-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>17/20×100=85%.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Из 12 тестов 3 не пройдены. Сколько пройдено?</p>
-<form data-id="A10-2" data-answer="9">
+<details class="solution"><summary>Разбор решения</summary><p>Набор 2 охватывает границы и предусмотренное спецификацией поведение за пределами диапазона.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Все тесты масштабирования прошли, но зависимая сигнализация не проверялась. Выберите вывод: 1 — изменение полностью принято; 2 — регрессия сигнализации остаётся непроверенной; 3 — сигнализация заведомо неисправна.</p>
+<form data-id="A10-2" data-answer="2">
 <label for="A10-2">Числовой ответ</label><div class="controls"><input id="A10-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>12−3=9.</p></details></div>
-<p class="reference"><a href="https://www.nasa.gov/reference/5-3-product-verification/">NASA · Проверка изделия, §5.3</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Успех проверенных тестов не доказывает корректность непроверенной зависимости.</p></details></div>
+<p class="reference">Авторская учебная модель. Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="A11" class="lesson">
 <summary><span class="code">A11</span> Управление изменениями</summary>
-<p>В первой задаче версии имеют последовательные целые номера. Во второй учитываются изменения, которые остались после отмены. Их фактическое внедрение по этому счёту определить нельзя.</p>
+<p>Учебный сценарий: сначала определите связи между условиями и требуемым результатом. Для реальной системы необходимы согласованные требования и документация оборудования.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> После версии 7 выполнено 3 последовательных выпуска. Номер последней версии?</p>
-<form data-id="A11-1" data-answer="10">
+<p><strong>Задача 1.</strong> В учебной системе изменена шкала датчика с 0–100 до 0–200 единиц при неизменном токовом диапазоне. Сигнализация раньше сравнивала масштабированное значение с порогом 80. При токе 12 мА чему равно новое масштабированное значение?</p>
+<form data-id="A11-1" data-answer="100">
 <label for="A11-1">Числовой ответ</label><div class="controls"><input id="A11-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>7+3=10.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Из 15 изменений 4 отменены. Сколько остаётся?</p>
-<form data-id="A11-2" data-answer="11">
+<details class="solution"><summary>Разбор решения</summary><p>12 мА соответствует половине диапазона: 100 единиц.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> Перед выпуском обнаружено, что требования к порогу после изменения шкалы не согласованы. Выберите решение: 1 — выпустить, поскольку преобразование работает; 2 — автоматически удвоить порог; 3 — остановить выпуск до согласования требования и проверки зависимой сигнализации.</p>
+<form data-id="A11-2" data-answer="3">
 <label for="A11-2">Числовой ответ</label><div class="controls"><input id="A11-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>15−4=11.</p></details></div>
-<p class="reference"><a href="https://www.nasa.gov/reference/6-5-configuration-management/">NASA · Управление конфигурацией, §6.5</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Изменение шкалы не определяет автоматически смысл порога. Нужны согласованное требование, анализ влияния и регрессионная проверка.</p></details></div>
+<p class="reference">Авторская учебная модель. Предметное ревью и проверка источников не завершены.</p>
 </details>
 <details id="A12" class="lesson">
 <summary><span class="code">A12</span> Сквозной кейс автоматизации</summary>
-<p>Для линейного датчика пересчитайте долю диапазона 4–20 мА в долю шкалы. В задаче об ошибке вычтите измеренное значение из задания. Алгоритм управления здесь не задаётся.</p>
+<p>Учебный сценарий: сначала определите связи между условиями и требуемым результатом. Для реальной системы необходимы согласованные требования и документация оборудования.</p>
 <div class="exercise">
-<p><strong>Задача 1.</strong> Датчик 4–20 мА, шкала 0–100 единиц, сигнал 12 мА. Показание?</p>
-<form data-id="A12-1" data-answer="50">
+<p><strong>Задача 1.</strong> На учебном стенде датчик давления 0–10 бар выдаёт 12 мА. Контроллер ошибочно настроен на шкалу 0–20 бар. Независимый эталон показывает 5 бар. На сколько бар показание контроллера превышает эталон?</p>
+<form data-id="A12-1" data-answer="5">
 <label for="A12-1">Числовой ответ</label><div class="controls"><input id="A12-1" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>(12−4)/16×100=50.</p></details></div><div class="exercise">
-<p><strong>Задача 2.</strong> Задание 60, измерено 50. Ошибка r−y?</p>
-<form data-id="A12-2" data-answer="10">
+<details class="solution"><summary>Разбор решения</summary><p>При 12 мА доля диапазона 0,5. Контроллер показывает 10 бар вместо 5.</p></details></div><div class="exercise">
+<p><strong>Задача 2.</strong> После исправления шкалы показание совпало с эталоном в одной точке. Выберите следующий шаг: 1 — принять всю систему; 2 — проверить границы диапазона и зависимые функции по согласованным требованиям; 3 — изменить эталон.</p>
+<form data-id="A12-2" data-answer="2">
 <label for="A12-2">Числовой ответ</label><div class="controls"><input id="A12-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
-<details class="solution"><summary>Разбор решения</summary><p>60−50=10.</p></details></div>
-<p class="reference"><a href="https://www.analog.com/en/resources/reference-designs/MAXREFDES15.html">Analog Devices · Пример шкалы 4–20 мА, MAXREFDES15</a></p>
+<details class="solution"><summary>Разбор решения</summary><p>Одна точка не подтверждает корректность во всём диапазоне и работу зависимых функций.</p></details></div>
+<p class="reference">Авторская учебная модель. Предметное ревью и проверка источников не завершены.</p>
 </details>
 </section>
 <section class="group" id="group-C"><h2>Чертежи и допуски</h2>
