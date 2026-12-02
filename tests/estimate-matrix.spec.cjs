@@ -19,9 +19,21 @@ test('estimate matrix computes and exports clean native XLSX',async({page})=>{
  await page.getByLabel('Коэффициент',{exact:true}).fill('1.2');
  await expect(page.locator('#rate0')).toHaveText('—');
  await page.getByLabel('Основание коэффициента',{exact:true}).fill('Тест зимних условий');
+ await expect(page.locator('#rate0')).toHaveText('—');
+ async function proof(scope,detail){
+  await scope.getByLabel('Вид основания',{exact:true}).selectOption('commercial');
+  await scope.getByLabel('Ссылка или реквизиты документа',{exact:true}).fill('Синтетическое КП №1');
+  await scope.getByLabel('Пункт, значение, база начисления и применимость',{exact:true}).fill(detail);
+  await scope.getByLabel('Дата проверки основания',{exact:true}).fill('2026-12-02');
+  await scope.getByLabel('Значение и применимость сверены с документом',{exact:true}).check();
+  await scope.getByLabel('Затраты не включены в базовую цену и другие надбавки',{exact:true}).check();
+ }
+ await proof(page.locator('#matrix'),'20% к цене работ — синтетический тест');
  await expect(page.locator('#rate0')).toHaveText(/1\s200/);
  await page.locator('#extra').fill('7');
  await page.locator('#extraReason').fill('Тест');
+ await expect(page.locator('#summary')).toContainText('не рассчитано');
+ await proof(page.locator('#extraEvidence'),'7% к сумме работ — синтетический тест');
  await expect(page.locator('#summary')).toContainText(/6\s420/);
  const download=page.waitForEvent('download');
  await page.locator('#customerXlsx').click();
@@ -35,6 +47,7 @@ test('estimate matrix computes and exports clean native XLSX',async({page})=>{
  expect(data).toContain('<f>SUM(H4:H5)</f><v>6420</v>');
  expect(data).not.toContain('supplier0');
  expect(data).not.toContain('Тест зимних условий');
+ expect(data).not.toContain('Синтетическое КП');
  expect(errors).toEqual([]);
 });
 test('estimate matrix scroll stays inside mobile viewport',async({page})=>{
