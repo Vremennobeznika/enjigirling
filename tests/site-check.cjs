@@ -343,14 +343,14 @@ for (const file of ['index.html','calendar.html','resources.html','dictionary.ht
   assert.match(html, /src="navigation\.js"/, file + ': missing common navigation');
   assert.match(html, /href="section-ui\.css(?:\?[^"]*)?"/, file + ': missing shared responsive styles');
   const navItems = (html.match(/class="eng-tab(?: active)?"/g) || []).length;
-  assert.equal(navItems, 13, file + ': expected nine core tabs and four standalone tabs');
+  assert.equal(navItems, file==='index.html'?15:13, file + ': expected core routes and home-only academy and Lineage II links');
 }
 assert.match(sharedShell, /skip\.className='skip-link'/, 'site shell must add skip link where missing');
 assert.match(navigation, /aria-expanded/, 'mobile menu must report expanded state');
 assert.match(navigation, /document\.addEventListener\('click'/, 'mobile menu must close on outside click');
 assert.match(sharedStyles, /focus-visible/, 'keyboard focus style missing');
 assert.match(sharedStyles, /@media\(max-width:600px\)/, 'narrow-viewport rule missing');
-console.log('OK: 13-destination shared shell, navigation, focus and responsive checks');
+console.log('OK: shared shell with 13 core destinations and two home-only links, navigation, focus and responsive checks');
 
 /* Discoverability files should resolve to actual published resources. */
 const sitemap = fs.readFileSync('sitemap.xml','utf8');
