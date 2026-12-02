@@ -1,0 +1,1 @@
+"use strict";document.getElementById("search").addEventListener("input",e=>{const q=e.target.value.toLocaleLowerCase("ru");for(const r of document.querySelectorAll("tbody tr"))r.hidden=!r.textContent.toLocaleLowerCase("ru").includes(q);});
