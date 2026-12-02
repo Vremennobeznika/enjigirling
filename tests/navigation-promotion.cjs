@@ -9,8 +9,9 @@ for(const file of pages){
  const shell=html.match(/<nav id="site-main-navigation"[^>]*>([\s\S]*?)<\/nav>/);
  assert.ok(shell,file+' nav missing');
  const hrefs=[...shell[1].matchAll(/<a href="([^"]+)" class="eng-tab(?: active)?"/g)].map(m=>m[1]);
- assert.equal(hrefs.length,13,file+' link count');
- assert.deepEqual(new Set(hrefs),new Set(all),file+' leaked/duplicated nav target');
+ const expected=file==='index.html'?[...all,'academy-knowledge-map.html','lineage2.html']:all;
+ assert.equal(hrefs.length,expected.length,file+' link count');
+ assert.deepEqual(new Set(hrefs),new Set(expected),file+' leaked/duplicated nav target');
  const active=[...shell[1].matchAll(/<a href="([^"]+)" class="eng-tab active"/g)].map(m=>m[1]);
  assert.ok(active.length<=1,file+' multiple active navigation tabs');
  if(all.includes(file))assert.deepEqual(active,[file],file+' incorrect selected tab');
