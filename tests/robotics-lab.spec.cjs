@@ -5,7 +5,7 @@ test('independent robotics lab: controls, computations, keyboard, small screens'
   const external=[];page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:8765/'))external.push(r.url());});
   await page.goto('/robotics.html');
   await expect(page.locator('h1')).toContainText('Робототехника');
-  await expect(page.locator('nav.eng-tabs a')).toHaveCount(12);
+  await expect(page.locator('nav.eng-tabs a')).toHaveCount(13);
   await expect(page.locator('nav.eng-tabs a.active')).toHaveAttribute('href','robotics.html');
   await page.locator('#roboticsForce').fill('200');
   await page.locator('#roboticsLever').fill('0.2');

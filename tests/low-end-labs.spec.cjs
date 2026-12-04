@@ -12,7 +12,7 @@ test('low-end 4x CPU: isolated coding and robotics, 320px, no large atlas fetch'
    await page.setViewportSize({width,height:740});
    for(const p of ['/index.html','/coding.html','/robotics.html','/ai.html','/resources.html']){
     await page.goto(p,{waitUntil:'domcontentloaded'});
-    await expect(page.locator('nav.eng-tabs a')).toHaveCount(12);
+    await expect(page.locator('nav.eng-tabs a')).toHaveCount(p==='/index.html'?15:13);
     const widthDelta=await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth);
     expect(widthDelta,p+' at '+width+' px').toBeLessThanOrEqual(2);
    }
