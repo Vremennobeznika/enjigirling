@@ -142,5 +142,3 @@ for (const [name,content] of writes){
 }
 if(stale)process.exitCode=1;
 else console.log('OK: '+index.length+' knowledge records, cross-links valid'+(check?', exports current':''));
-
-try{require('./academy-patch.cjs')}catch(e){if(process.env.ACADEMY_PATCH_DEBUG)console.error(e)}
