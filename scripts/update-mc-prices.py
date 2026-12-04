@@ -91,8 +91,12 @@ def parse_archive(data, source_url, now=None):
                         amount=Decimal(price.replace(' ','').replace(',','.'))
                     except InvalidOperation:
                         raise ValueError('Unparseable tonne price in '+filename)
-                    if not amount.is_finite() or not Decimal('0')<amount<Decimal('100000000'):
+                    if not amount.is_finite() or not Decimal('0')<=amount<Decimal('100000000'):
                         raise ValueError('Invalid price in '+filename)
+                    # A zero quote means no current offer: skip it instead of failing the whole import.
+                    if amount==Decimal('0'):
+                        skipped['zero_price']=skipped.get('zero_price',0)+1
+                        continue
                     identity=f'{filename}:{row+1}:{offset+1}'
                     records.append({'id':identity,'document':filename,'section':section,'description':description,
                                     'sizes':sizes,'unit':'т','priceRUBPerTonne':float(amount),
@@ -105,7 +109,7 @@ def parse_archive(data, source_url, now=None):
     return {'schemaVersion':1,'supplier':'МЕТАЛЛСЕРВИС','region':'Москва — общий прайс',
             'retrievedAt':now.isoformat(),'maxAgeHours':MAX_AGE_HOURS,'vatIncluded':True,
             'sourceUrl':source_url,'archiveSha256':hashlib.sha256(data).hexdigest(),
-            'limitations':'Общий московский прайс. Склад, остаток и полный типоразмер не указаны; одинаковые строки не объединены. Цена для оценки, не подтверждённое предложение на поставку. Только фактические тонны; теоретические тонны, метры и штуки исключены.',
+            'limitations':'Общий московский прайс. Склад, остаток и полный типоразмер не указаны; одинаковые строки не объединены. Цена для оценки, не подтверждённое предложение на поставку. Только фактические тонны; теоретические тонны, метры и штуки исключены. Строки с нулевой ценой поставщика исключены как отсутствующее предложение.',
             'documents':documents,'skippedUnits':skipped,'items':records}
 
 def download(url):
