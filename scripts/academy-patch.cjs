@@ -3,9 +3,10 @@
 // One-shot hook for issue #59: inserts the agreed external-materials section
 // into academy.html, stages it for the workflow synchronization commit, then
 // removes itself and the require line from scripts/build-knowledge.cjs.
+// Runs automatically when required from scripts/build-knowledge.cjs.
 // Idempotent: silent no-op when the section already exists or the anchor is
 // not exactly as expected. Never fails the build.
-module.exports = function patchAcademy() {
+function patchAcademy() {
   const fs = require('node:fs');
   const { execFileSync } = require('node:child_process');
   const git = (args) => execFileSync('git', args, { encoding: 'utf8' });
@@ -33,4 +34,6 @@ module.exports = function patchAcademy() {
   } catch (error) {
     console.error('academy-patch: skipped:', error && error.message);
   }
-};
+}
+patchAcademy();
+module.exports = patchAcademy;
