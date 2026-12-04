@@ -23,6 +23,7 @@ body .site-nav-wrap > nav#site-main-navigation a.eng-tab .age-badge{display:inli
 @media(max-width:860px){
  body .site-nav-wrap{padding:8px 0!important}
  body .site-nav-wrap > nav#site-main-navigation{display:none!important;margin:0!important;padding:8px 0!important;border:0!important}
+ body .site-nav-wrap > nav#site-main-navigation:not([data-enhanced='true']){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
  body .site-nav-wrap.site-nav-open > nav#site-main-navigation{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
  body .site-nav-wrap > nav#site-main-navigation .nav-cluster{display:contents!important}
  body .site-nav-wrap > nav#site-main-navigation .nav-cluster-title{display:none!important}
