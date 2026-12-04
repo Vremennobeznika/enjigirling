@@ -28,6 +28,7 @@
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
 [Кодинг](https://vremennobeznika.github.io/enjigirling/coding.html)
 [Для ИИ](https://vremennobeznika.github.io/enjigirling/ai.html)
+[ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
 ИНСТРУМЕНТ / 01
 ## Сравнение профессий.
 Выберите от двух до четырёх специальностей. Данные взяты из существующего каталога; неподтверждённые зарплаты и статистика не используются.

@@ -18,6 +18,7 @@
 [Профессии](https://vremennobeznika.github.io/enjigirling/index.html)
 [Сравнение](https://vremennobeznika.github.io/enjigirling/compare.html)
 [Обучение](https://vremennobeznika.github.io/enjigirling/map.html)
+[Академия (бета)](https://vremennobeznika.github.io/enjigirling/academy-knowledge-map.html)
 Технологии
 [Процессы](https://vremennobeznika.github.io/enjigirling/processes.html)
 [Материалы](https://vremennobeznika.github.io/enjigirling/materials.html)
@@ -27,11 +28,13 @@
 [Словарь инженера](https://vremennobeznika.github.io/enjigirling/dictionary.html)
 Сообщество
 [Календарь праздников](https://vremennobeznika.github.io/enjigirling/calendar.html)
+[Lineage II — игровая помощь](https://vremennobeznika.github.io/enjigirling/lineage2.html)
 [Ресурсы сообщества 18+](https://vremennobeznika.github.io/enjigirling/resources.html)
 Лаборатории
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
 [Кодинг](https://vremennobeznika.github.io/enjigirling/coding.html)
 [Для ИИ](https://vremennobeznika.github.io/enjigirling/ai.html)
+[ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
 СПРАВОЧНИК ИНЖЕНЕРНЫХ ПРОФЕССИЙ / 2026
 ## Инженерия: профессии, материалы и технологии.
 Изучайте инженерные профессии, производственные процессы и материалы. Разделы объединены по задачам: карьера, технологии, лаборатории, инструменты, база знаний и сообщество.
@@ -41,7 +44,7 @@
 01 / КАРЬЕРА
 #### Выбрать инженерную профессию
 Изучите задачи, сравните направления и найдите варианты подготовки. Требования к квалификации сверяйте с актуальными программами и документами.
-[54 профессии](https://vremennobeznika.github.io/enjigirling/index.html#categories)[Сравнить](https://vremennobeznika.github.io/enjigirling/compare.html)[Академия](https://vremennobeznika.github.io/enjigirling/academy.html)
+[54 профессии](https://vremennobeznika.github.io/enjigirling/index.html#categories)[Сравнить](https://vremennobeznika.github.io/enjigirling/compare.html)[Академия (бета)](https://vremennobeznika.github.io/enjigirling/academy-knowledge-map.html)
 02 / ТЕХНОЛОГИИ
 #### Разобраться с производством
 Посмотрите процесс, связанные материалы и профессии. Описания обзорные: параметры и безопасность определяет документация конкретного производства.
@@ -6816,6 +6819,7 @@
 
 ## Калькуляторы
 Найдите задачу или выберите отрасль. Расчёты выполняются на вашем устройстве; введённые значения не отправляются на сервер.
+[Сметная матрица — объекты, рыночные расценки и обоснование](https://vremennobeznika.github.io/enjigirling/estimate-matrix.html)
 ### Найти расчёт
 Что нужно рассчитать?
 Отрасль Все отрасли
@@ -7373,6 +7377,7 @@ SMV на изделие, мин
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
 [Кодинг](https://vremennobeznika.github.io/enjigirling/coding.html)
 [Для ИИ](https://vremennobeznika.github.io/enjigirling/ai.html)
+[ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
 ИНСТРУМЕНТ / 01
 ## Сравнение профессий.
 Выберите от двух до четырёх специальностей. Данные взяты из существующего каталога; неподтверждённые зарплаты и статистика не используются.
@@ -7908,6 +7913,7 @@ SMV на изделие, мин
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
 [Кодинг](https://vremennobeznika.github.io/enjigirling/coding.html)
 [Для ИИ](https://vremennobeznika.github.io/enjigirling/ai.html)
+[ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
 СПРАВОЧНИК / 02
 ## Атлас производственных процессов.
 Технологические цепочки, типовые дефекты и связь с профессиями. Обзорные описания, не технологические инструкции.
@@ -10947,6 +10953,7 @@ SMV на изделие, мин
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
 [Кодинг](https://vremennobeznika.github.io/enjigirling/coding.html)
 [Для ИИ](https://vremennobeznika.github.io/enjigirling/ai.html)
+[ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
 СПРАВОЧНИК / 03
 ## Справочник материалов.
 Группы материалов и области применения. Численные характеристики появятся только с указанием марки, состояния, единиц и проверяемого источника.

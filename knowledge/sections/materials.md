@@ -28,6 +28,7 @@
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
 [Кодинг](https://vremennobeznika.github.io/enjigirling/coding.html)
 [Для ИИ](https://vremennobeznika.github.io/enjigirling/ai.html)
+[ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
 СПРАВОЧНИК / 03
 ## Справочник материалов.
 Группы материалов и области применения. Численные характеристики появятся только с указанием марки, состояния, единиц и проверяемого источника.

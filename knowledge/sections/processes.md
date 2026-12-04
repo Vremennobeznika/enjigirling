@@ -28,6 +28,7 @@
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
 [Кодинг](https://vremennobeznika.github.io/enjigirling/coding.html)
 [Для ИИ](https://vremennobeznika.github.io/enjigirling/ai.html)
+[ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
 СПРАВОЧНИК / 02
 ## Атлас производственных процессов.
 Технологические цепочки, типовые дефекты и связь с профессиями. Обзорные описания, не технологические инструкции.
