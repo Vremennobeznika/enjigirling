@@ -34,13 +34,20 @@ body .site-nav-wrap > nav#site-main-navigation a.eng-tab .age-badge{display:inli
    If the script never loads, reveal the original links after a short grace period.
    Browsers with scripting disabled keep the immediate static fallback. */
 @media(max-width:860px) and (scripting:enabled){
- body .site-nav-wrap > nav#site-main-navigation:not([data-enhanced='true']){animation:eng-nav-fallback 0s 2500ms backwards}
+ body .site-nav-wrap > nav#site-main-navigation:not([data-enhanced='true']){padding-block:0!important;animation:eng-nav-fallback 0s 2500ms backwards}
 }
 @keyframes eng-nav-fallback{
  from{max-height:0;overflow:hidden;visibility:hidden;clip-path:inset(50%)}
  to{max-height:none;overflow:visible;visibility:visible;clip-path:none}
 }
 
+/* The narrow breadcrumb's single row is reserved before navigation.js runs. */
+@media(max-width:860px) and (scripting:enabled){
+ :root{--eng-context-row-height:54px}
+ html:not([data-context-nav-missing]) body:has(.site-nav-wrap):not(:has(#context-nav)) main:not(:has(> .site-nav-wrap))::before,
+ html:not([data-context-nav-missing]) body:has(.site-nav-wrap):not(:has(#context-nav)) main > .site-nav-wrap::after{content:'';display:block;animation:eng-context-slot 0s 2500ms backwards}
+}
+@keyframes eng-context-slot{from{height:var(--eng-context-row-height)}}
 /* TYPOGRAPHY CONTRACT: common semantic hierarchy, independent of page stylesheet. */
 :root{--eng-type-body:1rem;--eng-type-small:.875rem;--eng-type-h1:clamp(1.625rem,2.5vw,2rem);--eng-type-h2:clamp(1.25rem,1.8vw,1.5rem);--eng-type-h3:1.125rem;--eng-type-h4:1rem;--eng-type-font:Arial,sans-serif}
 html{font-size:100%!important}

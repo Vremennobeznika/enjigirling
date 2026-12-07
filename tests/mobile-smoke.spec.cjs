@@ -39,8 +39,9 @@ for(const path of pages){
  });
 }
 
-test('slow navigation script does not flash the expanded menu at 320px',async({page})=>{
-  await page.setViewportSize({width:320,height:812});
+for(const width of [320,390]){
+ test('slow navigation keeps heading and primary menu stable at '+width+'px',async({page})=>{
+  await page.setViewportSize({width,height:812});
   let resume;
   const gate=new Promise(done=>{resume=done;});
   await page.route('**/navigation.js',async route=>{
@@ -50,28 +51,54 @@ test('slow navigation script does not flash the expanded menu at 320px',async({p
   const menu=page.locator('#site-main-navigation');
   const heading=page.locator('h1');
   const topbar=page.locator('.site-topbar');
-  let topbarY;
+  let topbarY,headingY;
   try{
     await page.goto('/index.html',{waitUntil:'commit'});
     await expect(heading).toBeVisible();
     await expect(menu).toBeHidden();
     topbarY=(await topbar.boundingBox()).y;
+    headingY=(await heading.boundingBox()).y;
   }finally{resume();}
   const toggle=page.locator('.site-nav-toggle');
   await expect(menu).toHaveAttribute('data-enhanced','true');
   await expect(page.locator('#context-nav')).toBeVisible();
   expect((await topbar.boundingBox()).y).toBe(topbarY);
+  expect((await heading.boundingBox()).y).toBe(headingY);
+  const crumbs=page.locator('#context-nav .crumb-compact');
+  const crumbToggle=crumbs.locator(':scope > summary');
+  await crumbToggle.focus();
+  await page.keyboard.press('Enter');
+  await expect(crumbs).toHaveAttribute('open','');
+  await expect(crumbs.getByText('Карта связей',{exact:true})).toBeVisible();
+  expect((await heading.boundingBox()).y).toBe(headingY);
+  await page.keyboard.press('Escape');
+  await expect(crumbs).not.toHaveAttribute('open','');
+  await expect(crumbToggle).toBeFocused();
   await expect(menu).toBeHidden();
   await toggle.click();
   await expect(menu).toBeVisible();
   await expect(toggle).toHaveAttribute('aria-expanded','true');
   await page.keyboard.press('Escape');
   await expect(menu).toBeHidden();
-});
+ });
+}
 
 test('static menu links recover if loading navigation.js fails',async({page})=>{
   await page.setViewportSize({width:320,height:812});
   await page.route('**/navigation.js',route=>route.abort());
   await page.goto('/index.html');
   await expect(page.locator('#site-main-navigation a[href="calculator.html"]')).toBeVisible({timeout:5000});
+});
+
+test('route without contextual navigation does not retain reserved space',async({page})=>{
+  await page.setViewportSize({width:320,height:812});
+  await page.route('**/unclassified.html',async route=>{
+    const response=await route.fetch({url:new URL('/index.html',route.request().url()).href});
+    await route.fulfill({response});
+  });
+  await page.goto('/unclassified.html');
+  await expect(page.locator('#site-main-navigation')).toHaveAttribute('data-enhanced','true');
+  await expect(page.locator('html')).toHaveAttribute('data-context-nav-missing','');
+  await expect(page.locator('#context-nav')).toHaveCount(0);
+  expect(await page.locator('.site-nav-wrap').evaluate(e=>e.getBoundingClientRect().height)).toBe(60);
 });
