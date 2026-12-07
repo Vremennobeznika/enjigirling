@@ -38,3 +38,40 @@ for(const path of pages){
   }finally{await context.close();}
  });
 }
+
+test('slow navigation script does not flash the expanded menu at 320px',async({page})=>{
+  await page.setViewportSize({width:320,height:812});
+  let resume;
+  const gate=new Promise(done=>{resume=done;});
+  await page.route('**/navigation.js',async route=>{
+    await gate;
+    await route.continue();
+  });
+  const menu=page.locator('#site-main-navigation');
+  const heading=page.locator('h1');
+  const topbar=page.locator('.site-topbar');
+  let topbarY;
+  try{
+    await page.goto('/index.html',{waitUntil:'commit'});
+    await expect(heading).toBeVisible();
+    await expect(menu).toBeHidden();
+    topbarY=(await topbar.boundingBox()).y;
+  }finally{resume();}
+  const toggle=page.locator('.site-nav-toggle');
+  await expect(menu).toHaveAttribute('data-enhanced','true');
+  await expect(page.locator('#context-nav')).toBeVisible();
+  expect((await topbar.boundingBox()).y).toBe(topbarY);
+  await expect(menu).toBeHidden();
+  await toggle.click();
+  await expect(menu).toBeVisible();
+  await expect(toggle).toHaveAttribute('aria-expanded','true');
+  await page.keyboard.press('Escape');
+  await expect(menu).toBeHidden();
+});
+
+test('static menu links recover if loading navigation.js fails',async({page})=>{
+  await page.setViewportSize({width:320,height:812});
+  await page.route('**/navigation.js',route=>route.abort());
+  await page.goto('/index.html');
+  await expect(page.locator('#site-main-navigation a[href="calculator.html"]')).toBeVisible({timeout:5000});
+});
