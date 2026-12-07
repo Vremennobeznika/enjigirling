@@ -106,6 +106,18 @@ def main():
         target = out / "ai-toolkit" / filename
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, target)
+    # Publish only the three static storefront documents. Never copy a pilot export.
+    for filename in (
+        "tochka-vitrina/index.html",
+        "tochka-vitrina/oferta/index.html",
+        "tochka-vitrina/demo/index.html",
+    ):
+        source = ROOT / filename
+        if not source.is_file() or source.is_symlink():
+            sys.exit("ERROR: missing reviewed storefront page: " + filename)
+        target = out / filename
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target)
     # Three publicly linked blank engineering forms; do not copy template folders wholesale.
     for filename in ("README.md", "material-evidence-register.csv", "production-defect-review.csv"):
         source = ROOT / "templates" / filename

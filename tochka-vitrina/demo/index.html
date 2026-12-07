@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Пример электронного отчёта «Точки отказа» на выдуманной переписке о запуске испытаний.">
+  <title>Пример отчёта · Точка отказа</title>
+  <style>
+    :root{color-scheme:dark;--bg:#141717;--tile:#1c2221;--ink:#f7f7ef;--muted:#c0cac5;--line:#45504c;--accent:#c8f374}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+    .wrap{width:min(68rem,calc(100% - 2rem));margin-inline:auto}
+    header,footer{border-block-end:1px solid var(--line)}
+    .bar,nav,.meta,.refs{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem 1rem}
+    .bar{justify-content:space-between;padding-block:.85rem}
+    a{color:var(--accent);text-underline-offset:.2em}
+    a:focus-visible{outline:2px solid var(--accent);outline-offset:.25rem}
+    .hero{padding-block:clamp(2rem,7vw,5rem) 2rem}
+    .eyebrow{display:block;color:var(--accent);font-weight:750;font-size:.82rem;letter-spacing:.075em;text-transform:uppercase}
+    h1,h2,h3{line-height:1.16;text-wrap:balance}
+    h1{font-size:clamp(2.1rem,6.6vw,4.2rem);letter-spacing:-.045em;margin:.4rem 0 1rem}
+    h2{font-size:clamp(1.55rem,4vw,2.2rem);margin:.1rem 0 .9rem}
+    h3{font-size:1.15rem;margin:.5rem 0 .6rem}
+    p{margin:.5rem 0}.lead{max-width:48rem;font-size:clamp(1.05rem,2.2vw,1.3rem)}
+    .meta,.muted,time{color:var(--muted)}.meta{margin-top:1.25rem}
+    .callout{border-inline-start:3px solid var(--accent);padding:.5rem 1rem;margin:1.1rem 0 0;background:var(--tile)}
+    .section{padding-block:1.4rem;scroll-margin-top:1rem}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}
+    .card{padding:1rem 1.15rem;background:var(--tile);border:1px solid var(--line);border-radius:.7rem;overflow-wrap:anywhere}
+    .label{font-size:.77rem;letter-spacing:.045em;font-weight:650;color:var(--muted)}
+    .refs{margin-top:.7rem;font-size:.92rem}.refs a{padding:.32rem .15rem}
+    .messages{list-style:none;padding-inline-start:0;margin:.8rem 0 0}
+    .messages li{padding:.75rem .9rem;border-block-start:1px solid var(--line);scroll-margin-top:1rem;overflow-wrap:anywhere}
+    .messages li:target{outline:2px solid var(--accent);outline-offset:-2px;background:var(--tile)}
+    .messages blockquote{margin:.25rem 0 0}.experiment{max-width:51rem}.experiment ul{padding-inline-start:1.3rem}
+    footer{border-block-start:1px solid var(--line);border-block-end:0;margin-top:1rem}
+    @media(max-width:42rem){.grid{grid-template-columns:1fr}}
+    @media print{ :root{color-scheme:light;--bg:#fff;--tile:#fff;--ink:#111;--muted:#333;--line:#aaa;--accent:#214000} .grid{display:block}.card{break-inside:avoid;margin-bottom:.6rem} .hero,.section{padding-block:1rem} header nav,footer nav{display:none} a{color:inherit} }
+  </style>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+  <strong>Точка отказа</strong>
+  <nav aria-label="Навигация по примеру">
+    <a href="../">Витрина</a><a href="#analysis">Разбор</a><a href="#source">Переписка</a>
+  </nav>
+</div></header>
+<main class="wrap">
+  <div class="hero">
+    <span class="eyebrow">Демонстрационный отчёт</span>
+    <h1>Почему испытания дважды остались без даты</h1>
+    <p class="lead">Три участника готовят проверку стенда. Цеху нужен день, чтобы выделить смену. Контроль качества не подтверждает запуск, пока не подписана карта испытаний.</p>
+    <p class="meta">Выдуманный производственный чат · 9 сообщений · 14–16 апреля</p>
+    <p class="callout"><strong>Это иллюстрация формата, не результат реального заказа.</strong> Все реплики придуманы. Страница ничего не загружает, не запрашивает контакты и не принимает оплату.</p>
+  </div>
+  <section class="section" id="analysis" aria-labelledby="analysis-heading">
+    <h2 id="analysis-heading">Разбор переписки</h2>
+    <div class="grid">
+      <article class="card">
+        <span class="label">01 · ПО ЧАТУ</span><h3>Что видно в целом</h3>
+        <p>Цех дважды запросил дату. В обоих случаях окончательного подтверждения не было. Позднее в чате появился условный резерв на 18 апреля, не разрешение на запуск.</p>
+        <p class="refs"><a href="#m1">[01]</a><a href="#m4">[04]</a><a href="#m5">[05]</a><a href="#m8">[08]</a></p>
+      </article>
+      <article class="card">
+        <span class="label">02 · ГИПОТЕЗА</span><h3>Где могла возникнуть задержка</h3>
+        <p>Запрос «когда испытания?» мог смешивать два решения: когда держать смену и когда можно запускать стенд. До 16 апреля в переписке эти решения явно не разводили.</p>
+        <p class="refs"><a href="#m1">[01]</a><a href="#m2">[02]</a><a href="#m7">[07]</a><a href="#m8">[08]</a></p>
+      </article>
+      <article class="card">
+        <span class="label">03 · ПО ЧАТУ</span><h3>Что нужно каждой роли</h3>
+        <p><strong>Цеху</strong> — заранее выделить смену. <strong>Контролю качества</strong> — подписанная карта. <strong>Координатору</strong> — отдельный статус по готовности карты и по резерву смены.</p>
+        <p class="refs"><a href="#m1">[01]</a><a href="#m2">[02]</a><a href="#m7">[07]</a></p>
+      </article>
+      <article class="card">
+        <span class="label">04 · ПО ЧАТУ</span><h3>Где не сходятся ожидания</h3>
+        <p>Цеху нужно решение до составления графика. Контроль качества может дать окончательное «да» только после проверки карты. Одно и то же сообщение не закрывает обе задачи.</p>
+        <p class="refs"><a href="#m4">[04]</a><a href="#m5">[05]</a><a href="#m7">[07]</a></p>
+      </article>
+      <article class="card">
+        <span class="label">05 · ПО ЧАТУ + ГИПОТЕЗА</span><h3>Что добавляет напряжения</h3>
+        <p>Цеху нужно дать ответ до 12:00. Повторный запрос может быть следствием этого дедлайна, а не конфликта между людьми. Как участники себя чувствовали, чат не показывает.</p>
+        <p class="refs"><a href="#m4">[04]</a><a href="#m5">[05]</a></p>
+      </article>
+      <article class="card">
+        <span class="label">06 · ГИПОТЕЗА</span><h3>Возможная связь событий</h3>
+        <p>Неподписанная карта блокирует допуск, но не обязательно резерв. Если считать резерв и допуск одним решением, график смены ждёт карту тоже. Это объяснение, не доказанная причина.</p>
+        <p class="refs"><a href="#m2">[02]</a><a href="#m4">[04]</a><a href="#m8">[08]</a></p>
+      </article>
+      <article class="card">
+        <span class="label">07 · ПО ЧАТУ</span><h3>Повторяющийся цикл</h3>
+        <p>Цех просит дату, контроль качества ждёт карту, дата остаётся открытой. На следующий день цех спрашивает снова и получает тот же ответ. Цикл наблюдался дважды, не доказано, что он повторялся раньше.</p>
+        <p class="refs"><a href="#m1">[01]</a><a href="#m2">[02]</a><a href="#m4">[04]</a><a href="#m5">[05]</a></p>
+      </article>
+      <article class="card">
+        <span class="label">08 · ПО ЧАТУ</span><h3>Хронология</h3>
+        <p><strong>14 апреля:</strong> первый запрос даты. <strong>15 апреля:</strong> второй запрос, в карте не хватает номера стенда. <strong>16 апреля:</strong> условно резервируют смену и назначают проверку карты.</p>
+        <p class="refs"><a href="#m1">[01]</a><a href="#m4">[04]</a><a href="#m6">[06]</a><a href="#m8">[08]</a><a href="#m9">[09]</a></p>
+      </article>
+      <article class="card">
+        <span class="label">09 · ПО ЧАТУ</span><h3>Слова и действия</h3>
+        <p>Цех сообщил о резерве, контроль качества назначил проверку. Чат не подтверждает, что резерв внесён в систему, карту подписали или испытания состоялись.</p>
+        <p class="refs"><a href="#m8">[08]</a><a href="#m9">[09]</a></p>
+      </article>
+      <article class="card">
+        <span class="label">10 · ПО ЧАТУ</span><h3>Как изменилась переписка</h3>
+        <p>Сначала участники обсуждали одну дату. Затем появилось два статуса: «смена зарезервирована» и «допуск ещё не подтверждён». Дальнейшего результата в выборке нет.</p>
+        <p class="refs"><a href="#m3">[03]</a><a href="#m7">[07]</a><a href="#m8">[08]</a><a href="#m9">[09]</a></p>
+      </article>
+      <article class="card">
+        <span class="label">11 · АЛЬТЕРНАТИВА</span><h3>Что ещё могло задержать решение</h3>
+        <p>В карте действительно не хватало номера стенда. Это отдельное объяснение задержки допуска: ясная формулировка в чате не заменяет завершение технической проверки.</p>
+        <p class="refs"><a href="#m6">[06]</a><a href="#m9">[09]</a></p>
+      </article>
+      <article class="card">
+        <span class="label">12 · ПО ЧАТУ</span><h3>На что это повлияло</h3>
+        <p>Цеху было сложнее составить график смены. Простоя, срыва отгрузки или финансовых потерь переписка не подтверждает.</p>
+        <p class="refs"><a href="#m1">[01]</a><a href="#m4">[04]</a><a href="#m8">[08]</a></p>
+      </article>
+    </div>
+  </section>
+  <section class="section experiment" id="experiment" aria-labelledby="experiment-heading">
+    <h2 id="experiment-heading">Что можно проверить на следующих трёх запусках</h2>
+    <p>Вместо одного вопроса о дате координатор публикует две строки в чате. У каждой свой ответственный и время следующего обновления.</p>
+    <ul>
+      <li><strong>Резерв смены:</strong> дата, подтверждение резерва, до какого времени держим.</li>
+      <li><strong>Допуск к испытаниям:</strong> что ещё нужно, кто подтверждает и когда обновит статус. Резерв не разрешает запуск.</li>
+    </ul>
+    <p><strong>Критерий:</strong> цех получает ответ по графику до своего дедлайна, а число повторных запросов о дате снижается. Если запросов меньше, но допуск не ускорился, проверяем карту и её согласование отдельно.</p>
+  </section>
+  <section class="section" id="source" aria-labelledby="source-heading">
+    <h2 id="source-heading">Исходная переписка</h2>
+    <p class="muted">Участники обозначены по ролям. По ссылкам в отчёте можно перейти к конкретным репликам.</p>
+    <ol class="messages">
+      <li id="m1"><strong>[01] Цех</strong> · <time>14 апреля, 09:10</time><blockquote>До обеда надо поставить смену в график. Когда испытания?</blockquote></li>
+      <li id="m2"><strong>[02] Контроль качества</strong> · <time>14 апреля, 09:22</time><blockquote>Не могу подтвердить запуск, пока не подписана карта испытаний.</blockquote></li>
+      <li id="m3"><strong>[03] Координатор</strong> · <time>14 апреля, 10:03</time><blockquote>Хорошо, тогда пока дату не фиксируем.</blockquote></li>
+      <li id="m4"><strong>[04] Цех</strong> · <time>15 апреля, 08:55</time><blockquote>Когда всё-таки испытания? Сегодня до 12:00 нужен ответ по смене.</blockquote></li>
+      <li id="m5"><strong>[05] Контроль качества</strong> · <time>15 апреля, 09:08</time><blockquote>Карта ещё без подписи, дату запуска пока не подтверждаю.</blockquote></li>
+      <li id="m6"><strong>[06] Координатор</strong> · <time>15 апреля, 10:16</time><blockquote>В карте не хватает номера стенда. Запросил номер у участка.</blockquote></li>
+      <li id="m7"><strong>[07] Координатор</strong> · <time>16 апреля, 09:04</time><blockquote>Давайте отдельно: цех держит смену на 18-е, контроль качества говорит, когда будет допуск. Без допуска не стартуем.</blockquote></li>
+      <li id="m8"><strong>[08] Цех</strong> · <time>16 апреля, 09:12</time><blockquote>Смену на 18-е резервирую до завтра, 12:00. Это резерв, не запуск.</blockquote></li>
+      <li id="m9"><strong>[09] Контроль качества</strong> · <time>16 апреля, 09:24</time><blockquote>Проверю обновлённую карту завтра к 10:00. Допуск пока не подтверждаю.</blockquote></li>
+    </ol>
+  </section>
+</main>
+<footer><div class="wrap bar"><span>Точка отказа · демонстрационный отчёт</span><nav aria-label="Ссылки в подвале"><a href="../">К витрине</a><a href="#top">В начало</a></nav></div></footer>
+</body>
+</html>
