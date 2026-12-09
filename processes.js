@@ -65,7 +65,7 @@ function cardMarkup(x){
   '<div class="process-card-meta"><span>'+esc(industries[x.industry]||'Отрасль не указана')+'</span>'+
   '<a href="#'+encodeURIComponent(x.id)+'" aria-label="Постоянная ссылка на процесс '+esc(x.name)+'"># Ссылка</a></div>'+
   '<h2>'+esc(x.name)+'</h2>'+parent+'<p>'+esc(x.description)+'</p>'+
-  '<h3>Типовая последовательность</h3><ol class="process-step-list">'+
+  '<p class="data-quality-note">Предметная аттестация не завершена. Обзор этапов, не технологическая карта, наряд-допуск или инструкция по безопасности.</p><h3>Обзор этапов процесса</h3><ol class="process-step-list">'+
    steps.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol>'+
   '<h3>Контроль и ограничения</h3><p>'+esc(x.checks)+'</p>'+
   '<h3>Связанные материалы</h3><p class="process-related">'+related+'</p>'+
