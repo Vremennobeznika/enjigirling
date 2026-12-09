@@ -1,0 +1,52 @@
+{
+  "checked_on": "2026-12-09",
+  "edition": {
+    "title": "Кулинарная книга дока NNM «Пельмешки без спешки»",
+    "compiler": "Avedzovg",
+    "date": "2013-07-22",
+    "announced_bytes": 2073187769,
+    "announced_entries": 3953,
+    "source": "https://nnmclub.to/forum/viewtopic.php?t=683760",
+    "original_file_obtained": false,
+    "license_confirmed": false,
+    "notes": "Описание указывает на конвертацию PNG в JPEG в самом издании. Сохранять именно байты издания, не восстанавливать предполагаемые прежние фотографии."
+  },
+  "sources": [
+    {
+      "url": "https://knigo.top/p/22ub",
+      "kind": "secondary catalog",
+      "finding": "Самиздат NoNaMe, третий том 2010 года, 821 рецепт; лицензия не указана."
+    },
+    {
+      "url": "https://pikabu.ru/story/bazyi_doka_pelmeshki_bez_speshki__bonus_10884636",
+      "kind": "derivative author's statement",
+      "finding": "Версия 2023 года меняет оформление и фотографии, добавляет материалы; не идентична изданию 2013 года."
+    },
+    {
+      "url": "https://noname.club/rules",
+      "kind": "current site rules",
+      "finding": "Редакция 02.06.2026, ответственность за авторские права возлагается на публикующего; явная лицензия на внешнее зеркало не обнаружена."
+    },
+    {
+      "url": "https://pikabu.ru/story/noname_vosstanovlenyi_doki_postyi_i_kommentarii_9318807",
+      "kind": "restoration announcement",
+      "finding": "Администратор сообщает о восстановлении дока; комментарии как возможный канал запроса."
+    },
+    {
+      "url": "https://t.me/nnmclube",
+      "kind": "official linked news channel",
+      "finding": "Подтверждена связь с noname.club; возможность отправки личного сообщения не подтверждена."
+    }
+  ],
+  "rights": {
+    "status": "unresolved",
+    "public_release": false,
+    "contact_sent": false,
+    "required": [
+      "Подтверждение полномочий лиц, предоставляющих разрешение",
+      "Разрешение на воспроизведение и публичное доведение сборника и включенных материалов",
+      "Проверка условий территориального охвата и срока",
+      "Проверка сохранения авторства и допустимости технического преобразования формата"
+    ]
+  }
+}
