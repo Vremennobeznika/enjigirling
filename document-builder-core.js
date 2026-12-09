@@ -145,7 +145,7 @@ function zip(files){const parts=[],central=[];let offset=0,size=0;function heade
 }
 function paragraphs(id,d){const t=types.find(x=>x[0]===id);if(!t)throw Error("Неизвестный тип документа");
  const issues=validate([id],d);if(issues.length)throw Error(issues.join(" "));
- const p=[{text:t[1]+(d.number?" № "+d.number:""),heading:true},{text:"Дата: "+d.date}];
+ const p=[{text:"ПРОЕКТ — НЕ УТВЕРЖДЕНО",bold:true},{text:t[1]+(d.number?" № "+d.number:""),heading:true},{text:"Дата: "+d.date},{text:"Не является проектной или рабочей документацией, инструкцией по выполнению работ, разрешением на эксплуатацию либо подтверждением безопасности. Технические решения и применимость нормативов требуют проверки ответственным специалистом.",bold:true}];
  function section(name,value){p.push({text:name,bold:true});for(const line of String(value).split("\n"))p.push({text:line});}
  if(id==="contract"){
   section("1. Стороны", "Заказчик: "+d.customer+"\nИсполнитель: "+d.executor);
@@ -160,7 +160,7 @@ function paragraphs(id,d){const t=types.find(x=>x[0]===id);if(!t)throw Error("Н
   section("Предмет",d.subject);
   section("Фактически выполненные работы",d.completed);section("Фактические объёмы и единицы измерения",d.measurement);
   section("Стоимость",d.amount+"\n"+d.tax);
-  section("Результат приёмки и замечания",d.acceptance);
+  section("Сведения о приёмке со слов составителя (не подтверждены)",d.acceptance);
  }else if(id==="offer"){
   section("Получатель",d.customer);section("Предложение",d.subject);
   section("Стоимость",d.amount+"\n"+d.tax);section("Условия и срок",d.payment+"\n"+d.period);section("Исполнитель",d.executor);
@@ -170,7 +170,7 @@ function paragraphs(id,d){const t=types.find(x=>x[0]===id);if(!t)throw Error("Н
  }else if(id==="letter"){
   section("Получатель",d.customer);section("Отправитель",d.executor);section("Тема",d.subject);section("Текст",d.body);
  }else if(id==="spec"){
-  section("Заказчик",d.customer);section("Исполнитель",d.executor);section("Цель и предмет",d.subject);section("Требования",d.requirements);section("Срок",d.period);section("Критерии приёмки",d.acceptance);
+  section("Заказчик",d.customer);section("Исполнитель",d.executor);section("Цель и предмет",d.subject);section("Предложенные требования (не аттестованы)",d.requirements);section("Срок",d.period);section("Критерии приёмки",d.acceptance);
  }
  if(["contract","act","spec"].includes(id))p.push({text:"Заказчик: "+(d.customerSigner||"")+" _____________________"},{text:"Исполнитель: "+(d.executorSigner||"")+" _____________________"});else p.push({text:"Подпись: _____________________"});
  return p;
