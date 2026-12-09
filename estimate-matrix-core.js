@@ -59,17 +59,18 @@ function adjustments(items){
 function calculate(q,base,quotes,k,reason,proof,conditions){
  const host=url=>{try{const u=new URL(url);return /^https?:$/.test(u.protocol)&&!u.username&&!u.password?u.hostname.replace(/^www\./,""):"";}catch{return "";}};
  const bySource=new Map();
- for(const x of quotes){
+ for(const x of Array.isArray(quotes)?quotes:[]){
+  if(!x||typeof x.detail!=="string")continue;
   const price=decimal(x.price), site=host(x.url);
   if(price?.n>0n&&site&&x.detail.trim()&&validDate(x.date)&&x.confirmed===true&&!["calculated","estimate","from","unknown"].includes(x.priceType))bySource.set(site,price);
  }
  const unique=[...bySource.values()].sort((a,b)=>{const s=Math.max(a.s,b.s), x=a.n*pow(s-a.s),y=b.n*pow(s-b.s);return x<y?-1:x>y?1:0;});
  const n=unique.length, middle=n?center(unique[(n-1)>>1],unique[n>>1]):null;
- const legacy=decimal(k), hasConditions=Array.isArray(conditions)&&conditions.length>0, separate=hasConditions?adjustments(conditions):null;
- const coefficient=hasConditions?(legacy&&legacy.n===pow(legacy.s)?separate:null):legacy, qty=quantity(q), basePrice=decimal(base);
+ const legacy=decimal(k), malformedConditions=conditions!==undefined&&!Array.isArray(conditions), hasConditions=Array.isArray(conditions)&&conditions.length>0, separate=hasConditions?adjustments(conditions):null;
+ const coefficient=malformedConditions?null:hasConditions?(legacy&&legacy.n===pow(legacy.s)?separate:null):legacy, qty=quantity(q), basePrice=decimal(base);
  const ok=!!(qty&&basePrice&&coefficient?.n>0n);
- const baseTotal=ok?rub(roundedCents(multiply(qty,basePrice))):null;
- const rate=ok&&middle&&(hasConditions||coefficient.n===pow(coefficient.s)||(reason.trim()&&evidence(proof)))?rub(roundedCents(multiply(middle,coefficient))):null;
+ const baseTotal=qty&&basePrice?rub(roundedCents(multiply(qty,basePrice))):null;
+ const rate=ok&&middle&&(hasConditions||coefficient.n===pow(coefficient.s)||(typeof reason==="string"&&reason.trim()&&evidence(proof)))?rub(roundedCents(multiply(middle,coefficient))):null;
  const total=rate===null?null:line(q,rate)?.total??null;
  const baseValue=basePrice?asNumber(basePrice):NaN;
  const delta=rate!==null&&baseValue>0?Math.round((rate/baseValue-1)*10000)/100:null;
