@@ -159,7 +159,7 @@ console.log('OK: all 13 destinations retain complete navigation, UTF-8 declarati
 
 for(const page of allPages){
   const html=fs.readFileSync(page,'utf8');
-  assert.equal(html.split('src="navigation.js"').length-1,1,page+': responsive navigation missing or duplicated');
+  assert.equal((html.match(/src="navigation\.js(?:\?[^"]*)?"/g)||[]).length,1,page+': responsive navigation missing or duplicated');
 }
 const navigationJs=fs.readFileSync('navigation.js','utf8');
 assert.match(navigationJs,/aria-expanded/,'mobile menu needs expanded state');
@@ -340,7 +340,7 @@ for (const file of ['index.html','calendar.html','resources.html','dictionary.ht
   const html = fs.readFileSync(file, 'utf8');
   assert.match(html, /<main\b/i, file + ': missing main landmark');
   assert.match(html, /src="site-shell\.js"/, file + ': missing common shell');
-  assert.match(html, /src="navigation\.js"/, file + ': missing common navigation');
+  assert.match(html, /src="navigation\.js(?:\?[^"]*)?"/, file + ': missing common navigation');
   assert.match(html, /href="section-ui\.css(?:\?[^"]*)?"/, file + ': missing shared responsive styles');
   const navItems = (html.match(/class="eng-tab(?: active)?"/g) || []).length;
   assert.equal(navItems, file==='index.html'?15:13, file + ': expected core routes and home-only academy and Lineage II links');

@@ -1,0 +1,101 @@
+/* ENJIGIRLING: shared public controls; no scaling, lifting or cross-page animation. */
+:root{--eng-invert-bg:#fff;--eng-invert-fg:#000;--eng-tile-radius:8px;--eng-tile-gap:12px}
+:root.theme-light{--eng-invert-bg:#000;--eng-invert-fg:#fff}
+html,body{scroll-behavior:auto}
+@view-transition{navigation:none}
+
+body .site-topbar .site-brand{min-width:0;color:var(--text-primary,var(--reading-ink,CanvasText));text-decoration:none}
+body .site-topbar .site-brand>span{white-space:nowrap}
+@media(max-width:600px){body .site-topbar .site-brand>span{display:none}}
+body .site-topbar .theme-toggle{flex:0 0 44px!important;width:44px!important;height:44px!important}
+.public-masthead{box-sizing:border-box;width:100%;max-width:1280px;margin-inline:auto;padding-inline:clamp(16px,3vw,32px)}
+body.public-reading>main#main-content{box-sizing:border-box;padding-top:0}
+body.public-reading .public-masthead .site-topbar{border-color:var(--reading-rule)}
+body .site-nav-wrap .site-nav-toggle{min-height:44px;border-radius:var(--eng-tile-radius)}
+#context-nav{--crumb-panel:var(--card-bg,var(--reading-panel,Canvas));--crumb-ink:var(--card-text,var(--reading-ink,CanvasText))}
+body #context-nav .crumb-menu{background:var(--crumb-panel);color:var(--crumb-ink)}
+body #context-nav .crumb-menu [aria-current=page]{font-weight:700;text-decoration:underline;text-underline-offset:.18em}
+body #context-nav .crumb-compact>summary{border-radius:var(--eng-tile-radius)}
+@media(min-width:861px){
+ body #context-nav .crumbs>details>.crumb-menu{inset-inline:var(--crumb-offset,0px) auto;width:min(24rem,75vw);max-width:75vw;min-width:0;box-sizing:border-box;padding:.5rem;max-height:min(65vh,30rem);overflow:auto}
+ body .site-nav-wrap > nav#site-main-navigation{margin-bottom:8px!important}
+}
+@media(min-width:1051px){
+ body .site-nav-wrap > nav#site-main-navigation{grid-template-columns:repeat(8,minmax(0,1fr))!important}
+}
+@media(max-width:860px){
+ body #context-nav .crumbs>details>.crumb-menu a{min-height:44px;display:flex;align-items:center}
+}
+
+/* Cards align to the same grid rhythm, but reading pages retain their line length. */
+body :is(.site-page,.eng-calendar-root) :is(.eng-grid,.atlas-grid,.calendar-grid,.ai-hub-grid,.coding-file-grid){gap:var(--eng-tile-gap);align-items:stretch}
+body :is(.site-page,.eng-calendar-root) :is(.eng-grid,.atlas-grid,.calendar-grid,.ai-hub-grid,.coding-file-grid)>*{min-width:0;box-sizing:border-box}
+body :is(.site-page,.eng-calendar-root) :is(.eng-card,.atlas-card,.holiday-card,.ai-hub-card,.coding-card){
+ border-radius:var(--eng-tile-radius);box-shadow:none;
+}
+body :is(.site-page,.eng-calendar-root) :is(.eng-card,.atlas-card,.holiday-card,.learning-path-card,.ai-hub-card,.coding-card){
+ transform:none!important;transition:none!important;
+}
+body .site-page .learning-path-card{display:flex;flex-direction:column;border-radius:var(--eng-tile-radius)}
+body .site-page .learning-path-card .learning-path-links{margin-top:auto}
+body .site-page .learning-path-links a{border-radius:var(--eng-tile-radius)}
+@media(max-width:600px){
+ body :is(.site-page,.eng-calendar-root) :is(.eng-grid,.atlas-grid,.calendar-grid,.ai-hub-grid,.coding-file-grid){grid-template-columns:minmax(0,1fr)}
+}
+
+/* Only the named controls get filled. Avoid recoloring static illustrations, fields or charts. */
+body :is(.site-page,.eng-calendar-root,.public-reading,.public-masthead) :is(
+ a.eng-card--link, .eng-card[role=button], .learning-path-links a, .atlas-card a, .ai-hub-card a,
+ .site-nav-toggle, .eng-filter-btn, .filter-reset, .footer-btn, .home-menu>summary, .record-route>summary
+):focus-visible,
+body .site-nav-wrap > nav#site-main-navigation a.eng-tab:focus-visible,
+body :is(#context-nav summary,#context-nav .crumb-menu a,.footer-donations--site .footer-btn,.site-topbar .theme-toggle):focus-visible{
+ background:var(--eng-invert-bg)!important;color:var(--eng-invert-fg)!important;border-color:var(--eng-invert-bg)!important;
+ outline:2px solid var(--eng-invert-bg)!important;outline-offset:3px;
+}
+@media (hover:hover), (pointer:none){
+ body :is(.site-page,.eng-calendar-root,.public-reading,.public-masthead) :is(
+  a.eng-card--link,.eng-card[role=button],#dictionaryGrid .eng-card,.learning-path-card,.atlas-card,.holiday-card,.ai-hub-card,.learning-path-links a,.atlas-card a,.ai-hub-card a,
+  .site-nav-toggle,.eng-filter-btn,.filter-reset,.footer-btn,.home-menu>summary,.record-route>summary
+ ):hover,
+ body .site-nav-wrap > nav#site-main-navigation a.eng-tab:hover,
+ body :is(#context-nav summary,#context-nav .crumb-menu a,.footer-donations--site .footer-btn,.site-topbar .theme-toggle):hover{
+  background:var(--eng-invert-bg)!important;color:var(--eng-invert-fg)!important;border-color:var(--eng-invert-bg)!important;
+ }
+ /* Nested controls on an inverted panel need the opposite fill, not invisible white-on-white. */
+ body :is(.site-page,.eng-calendar-root) :is(.learning-path-card,.atlas-card,.holiday-card,.ai-hub-card,#dictionaryGrid .eng-card):hover :is(a,summary):is(:hover,:focus-visible){
+  background:var(--eng-invert-fg)!important;color:var(--eng-invert-bg)!important;border-color:var(--eng-invert-fg)!important;outline-color:var(--eng-invert-fg)!important;
+ }
+ body :is(.site-page,.eng-calendar-root) :is(.learning-path-card,.atlas-card,.holiday-card,.ai-hub-card,#dictionaryGrid .eng-card):hover :is(h2,h3,p,li,dt,dd,small,.atlas-meta,.material-card-meta,.process-card-meta,.holiday-status,.holiday-source,.eng-desc),
+ body :is(.site-page,.eng-calendar-root) :is(.eng-card--link,.eng-card[role=button]):hover :is(h2,h3,p,small,span,.eng-title,.eng-card-summary,.eng-card-meta,.resource-card-bottom){
+  color:var(--eng-invert-fg)!important;
+ }
+ body :is(.site-page,.eng-calendar-root) :is(.holiday-card,.ai-hub-card,#dictionaryGrid .eng-card):hover :is(.prof-chip,.eng-tag){
+  background:var(--eng-invert-fg);color:var(--eng-invert-bg)!important;
+ }
+}
+body :is(.site-page,.eng-calendar-root) :is(.eng-card--link,.eng-card[role=button]):focus-visible :is(h2,h3,p,small,span,.eng-title,.eng-card-summary,.eng-card-meta,.resource-card-bottom){color:var(--eng-invert-fg)!important}
+@media(prefers-reduced-motion:reduce){
+ body :is(.site-nav-wrap,.public-masthead,#context-nav,.site-page,.public-reading) :is(a,button,summary,[role=button],.learning-chevron){transition:none!important;animation:none!important}
+}
+
+/* Keep the calendar navigation and content on the same left and right rails. */
+body > .eng-calendar-root > main.calendar-page{max-width:none;padding:0;box-sizing:border-box}
+body .calendar-controls :is(input,select,button){min-height:44px;border-radius:var(--eng-tile-radius)}
+body .calendar-controls input::placeholder{opacity:1;color:var(--card-muted)}
+body .calendar-page .months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:7px}
+body .calendar-page .month-btn{min-width:0;min-height:42px;padding:4px 2px;border-radius:var(--eng-tile-radius)}
+@media(max-width:1100px){body .calendar-page .months{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:660px){body .calendar-page .months{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:380px){body .calendar-page .months{grid-template-columns:repeat(3,minmax(0,1fr))}}
+body.rate-reference-reading #search{box-sizing:border-box;width:min(100%,30rem)}
+
+/* Give long categories the left column without dropping the permalink to a new row. */
+body .site-page .atlas-card :is(.material-card-meta,.process-card-meta){
+ width:100%;display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:.45rem;min-height:44px;align-items:center;
+}
+body .site-page .atlas-card :is(.material-card-meta,.process-card-meta)>a{
+ white-space:nowrap;box-sizing:border-box;min-height:36px;margin:0;padding:4px 8px;
+}
+
+@media print{body .public-masthead,body #context-nav,body .footer-donations--site{display:none!important}}

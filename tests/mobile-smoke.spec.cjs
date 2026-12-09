@@ -51,9 +51,10 @@ for(const path of pages){
 for(const width of [320,390]){
  test('slow navigation keeps heading and primary menu stable at '+width+'px',async({page})=>{
   await page.setViewportSize({width,height:812});
+  await page.route(url=>!['127.0.0.1','localhost'].includes(url.hostname),route=>route.abort());
   let resume;
   const gate=new Promise(done=>{resume=done;});
-  await page.route('**/navigation.js',async route=>{
+  await page.route(/\/navigation\.js(?:\?|$)/,async route=>{
     await gate;
     await route.continue();
   });
@@ -94,7 +95,7 @@ for(const width of [320,390]){
 
 test('static menu links recover if loading navigation.js fails',async({page})=>{
   await page.setViewportSize({width:320,height:812});
-  await page.route('**/navigation.js',route=>route.abort());
+  await page.route(/\/navigation\.js(?:\?|$)/,route=>route.abort());
   await page.goto('/index.html');
   await page.locator('.home-menu summary').click();
   await expect(page.locator('#site-main-navigation a[href="calculator.html"]')).toBeVisible({timeout:5000});

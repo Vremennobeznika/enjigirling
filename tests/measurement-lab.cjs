@@ -16,7 +16,7 @@ assert.ok(!html.includes('src="resources-data.js"'),'embedded instruments must r
 assert.ok(!html.includes('<iframe'),'do not embed uncontrolled third-party frames');
 assert.equal((html.match(/class="eng-tab(?: active)?"/g)||[]).length,13,'13 navigation links preserved');
 for(const file of ['measurement-lab.css','measurement-lab.js','measurement-builtins.js','measurement-electronics.js','site-shell.js','navigation.js','theme.js']){
- assert.ok(html.includes('src="'+file+'"')||html.includes('href="'+file+'"'),'missing dependency '+file);
+ assert.ok(['src','href'].some(attr=>html.includes(attr+'="'+file+'"')||html.includes(attr+'="'+file+'?')),'missing dependency '+file);
 }
 for(const id of ['micRange','micValue','dialZero','angleRange','micGuess','dialGuess','angleGuess'])assert.ok(html.includes('id="'+id+'"'),'existing controls lost: '+id);
 for(const id of ['digitalZero','digitalUnit','digitalReset','vernierStep','meterVoltage','meterResistance','meterMode','oscFrequency','oscAmplitude','oscShape','oscTimebase'])assert.ok(built.includes(id)||electronics.includes(id),'new controls lost: '+id);

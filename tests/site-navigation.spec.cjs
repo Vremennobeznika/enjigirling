@@ -18,6 +18,7 @@ test('all public root pages: contextual links resolve to existing routes in both
   for(const route of routes){
    const response=await page.goto('/'+route,{waitUntil:'domcontentloaded'});
    expect([200,304],route).toContain(response.status());
+   if(route==='calculator-atlas.html')await expect(page).toHaveURL(/calculator\.html#calculatorCatalog$/);
    const nav=page.locator('#context-nav');
    await expect(nav,route).toHaveCount(1);
    const actual=new URL(page.url()).pathname.split('/').pop();
