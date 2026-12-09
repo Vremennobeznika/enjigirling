@@ -5,7 +5,7 @@
     if(typeof value!=='number'&&typeof value!=='string')return false;
     if(typeof value==='string'&&!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(value.trim()))return false;
     const n=Number(value);
-    return && Number.isFinite(n) && n<=max && (allowZero?n>=min:n>min);
+    return Number.isFinite(n) && n<=max && (allowZero?n>=min:n>min);
   }
   function torque(force,lever){
     if(!finiteRange(force,0,1000000,true)||!finiteRange(lever,0,50,true)) return null;
