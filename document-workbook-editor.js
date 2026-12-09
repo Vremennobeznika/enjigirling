@@ -36,7 +36,7 @@ const contains=(m,r,c)=>r>=m[0]&&c>=m[1]&&r<=m[2]&&c<=m[3];
 const crosses=(a,b)=>a[0]<=b[2]&&b[0]<=a[2]&&a[1]<=b[3]&&b[1]<=a[3];
 function edit(s,r,c,value,literal){
  if(value.length>32767)throw Error("Ячейка "+api.address(r,c)+" длиннее 32 767 символов.");
- const k=key(r,c),v=s.cells[k]||api.emptyCell();
+ const k=key(r,c),{percentNumber,...v}=s.cells[k]||api.emptyCell();
  return s.cells[k]={...v,value,literal};
 }
 function grid(){
@@ -113,9 +113,10 @@ $("bookAddSheet").onclick=()=>{
  let index=1;while(sheets.some(s=>s.name.toLowerCase()===("Лист "+index).toLowerCase()))index++;
  sheets.push(api.makeSheet("Лист "+index));active=sheets.length-1;offset=0;dirty=true;render();$("bookGrid").querySelector("input")?.focus();
 };
-const sheetRef=/'(?:[^']|'')+'!|[\p{L}_][\p{L}\p{N}_.]*!/gu;
+const sheetRef=/"(?:[^"]|"")*"|'(?:[^']|'')+'!|[\p{L}_][\p{L}\p{N}_.]*!/gu;
 function referenced(f,name,replace){
  return f.replace(sheetRef,reference=>{
+  if(reference.startsWith('"'))return reference;
   const raw=reference.slice(0,-1),n=raw.startsWith("'")?raw.slice(1,-1).replace(/''/g,"'"):raw;
   return n.toLowerCase()===name.toLowerCase()?replace(reference):reference;
  });
@@ -143,7 +144,7 @@ $("bookApply").onclick=()=>action(()=>{
  onCells(box,(r,c)=>{const k=key(r,c);s.cells[k]={...(s.cells[k]||api.emptyCell()),...styled,format};});
  dirty=true;grid();status("Формат применён.");
 });
-$("bookClear").onclick=()=>action(()=>{const box=range(),s=sheet();onCells(box,(r,c)=>{const v=s.cells[key(r,c)];if(v){v.value="";v.literal=false;}});dirty=true;grid();});
+$("bookClear").onclick=()=>action(()=>{const box=range(),s=sheet();onCells(box,(r,c)=>{const v=s.cells[key(r,c)];if(v){v.value="";v.literal=false;delete v.percentNumber;}});dirty=true;grid();});
 $("bookMerge").onclick=()=>action(()=>{
  const b=range(),s=sheet();if(b[0]===b[2]&&b[1]===b[3])throw Error("Укажите две или больше ячеек.");
  if(s.merges.length>=100||s.merges.some(m=>crosses(m,b)))throw Error("Диапазон пересекает объединение или достигнут предел.");
@@ -153,6 +154,21 @@ $("bookMerge").onclick=()=>action(()=>{
 $("bookUnmerge").onclick=()=>action(()=>{const b=range(),s=sheet();s.merges=s.merges.filter(m=>!crosses(m,b));dirty=true;grid();});
 $("bookFreeze").onchange=()=>{sheet().freeze=$("bookFreeze").checked;dirty=true;};
 $("bookGridLines").onchange=()=>{sheet().grid=$("bookGridLines").checked;dirty=true;};
+$("bookOpen").onclick=()=>$("bookFile").click();
+$("bookFile").onchange=async()=>{
+ const input=$("bookFile"),file=input.files[0];input.value="";
+ if(!file)return;
+ const button=$("bookOpen");button.disabled=true;
+ try{
+  if(file.size>api.reopenLimit)throw Error("Книга слишком большая для редактора.");
+  const opened=api.reopen(await file.arrayBuffer());
+  if(dirty&&!confirm("Заменить текущую книгу? Нескачанные изменения пропадут."))return;
+  sheets.splice(0,sheets.length,...opened);active=0;offset=0;dirty=false;
+  $("bookName").value=file.name.replace(/\.xlsx$/i,"").slice(0,100);
+  render();$("bookGrid").querySelector("input")?.focus();status("Книга открыта. Листов: "+sheets.length+".");
+ }catch(err){status(err.message);}
+ finally{button.disabled=false;}
+};
 $("bookDownload").onclick=()=>action(()=>{
  const blob=new Blob([api.build(sheets)],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}),url=URL.createObjectURL(blob),a=e("a");
  a.href=url;a.download=($("bookName").value.trim().replace(/[<>:"/\\|?*\x00-\x1f]/g,"-").replace(/[. ]+$/g,"").replace(/\.xlsx$/i,"")||"Книга")+".xlsx";
