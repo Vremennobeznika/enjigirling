@@ -15,34 +15,39 @@ async function prepare(){
  try{
   ids=api.selected($("task").value);
   if(!ids.length)throw Error("Укажите тип: договор, акт, КП, счёт, письмо или ТЗ.");
-  let source=$("source").value;estimate=null;const files=[...$("files").files];
+  const sources=[{name:"Введённый текст",text:$("source").value}];estimate=null;const files=[...$("files").files];
   if(files.length>10||files.reduce((s,f)=>s+f.size,0)>24*1024*1024)throw Error("Не более 10 файлов и 24 МБ суммарно.");
   for(const f of files){if(f.size>api.MAX)throw Error("Файл превышает 8 МБ: "+f.name);
    const ext=f.name.split(".").pop().toLowerCase();
-   if(ext==="docx")source+="\n"+await api.extractDocx(await f.arrayBuffer());
-   else if(ext==="txt"||ext==="csv")source+="\n"+await f.text();
+   if(ext==="docx")sources.push({name:f.name,text:await api.extractDocx(await f.arrayBuffer())});
+   else if(ext==="txt"||ext==="csv")sources.push({name:f.name,text:await f.text()});
    else if(ext==="json"){
     let j;try{j=JSON.parse(await f.text());}catch{throw Error("Некорректный JSON: "+f.name);}
     if(j&&Array.isArray(j.rows)&&Array.isArray(j.objects)){if(estimate)throw Error("Загрузите только один проект сметы.");estimate=api.fromEstimate(j,window.estimateCalculate);}
-    else if(j&&typeof j==="object"&&!Array.isArray(j)){for(const [k,v] of Object.entries(j))if(typeof v==="string"||typeof v==="number")source+="\n"+k+": "+v;}
+    else if(j&&typeof j==="object"&&!Array.isArray(j)){sources.push({name:f.name,text:Object.entries(j).filter(([,v])=>typeof v==="string"||typeof v==="number").map(([k,v])=>k+": "+v).join("\n")});}
     else throw Error("Неподдерживаемый JSON: "+f.name);
    }else throw Error("Неподдерживаемый формат: "+f.name);
-   if(source.length>200000)throw Error("Суммарный текст превышает 200 000 символов.");
+   if(sources.reduce((sum,src)=>sum+src.text.length,0)>200000)throw Error("Суммарный текст превышает 200 000 символов.");
   }
   if(token!==generation)return;
-  const parsed=api.parse($("task").value,source);data=parsed.data;
+  const parsed=api.mergeSources($("task").value,sources);data=parsed.data;
   if(estimate){
    const work=estimate.rows.map(r=>r.name+" — "+r.qty.map((q,i)=>estimate.objects[i]+": "+q+" "+r.unit).join("; ")+"; "+r.rate.toLocaleString("ru-RU")+" руб./"+r.unit+"; "+r.total.toLocaleString("ru-RU")+" руб.").join("\n");
    data.subject=(data.subject?data.subject+"\n":"")+work;
    $("estimateInfo").textContent="Из сметы перенесены "+estimate.rows.length+" позиций; итог "+estimate.total.toLocaleString("ru-RU")+" руб. Укажите или проверьте сумму с учётом НДС.";
-   if(!data.amount)parsed.unassigned.push("Итого из сметы: "+estimate.total.toLocaleString("ru-RU")+" руб.; НДС не указан.");
+   if(!data.amount)data.amount=estimate.total.toLocaleString("ru-RU",{maximumFractionDigits:2})+" руб.";
   }else $("estimateInfo").textContent="";
   const needed=[...new Set(api.types.filter(t=>ids.includes(t[0])).flatMap(t=>t[3]))],missing=api.missing(ids,data,parsed.conflicts);
   $("chosen").textContent="Комплект: "+api.types.filter(t=>ids.includes(t[0])).map(t=>t[1]).join(", ");
   $("fields").replaceChildren();$("knownFields").replaceChildren();$("found").hidden=true;
   for(const k of needed){const req=missing.includes(k);editor(req?$("fields"):$("knownFields"),k,data[k],req);if(!req)$("found").hidden=false;}
   if(parsed.conflicts.length){$("reviewStatus").textContent="Противоречивые сведения: "+parsed.conflicts.map(k=>api.labels[k]).join(", ")+". Уточните их перед формированием.";for(const k of parsed.conflicts){data[k]="";const inp=$("doc-"+k);if(inp)inp.value="";}}
-  $("unassigned").hidden=!parsed.unassigned.length;$("unassignedText").textContent=parsed.unassigned.join("\n");
+  $("unassigned").hidden=!parsed.unassigned.length;$("unassignedText").replaceChildren();
+  for(const fragment of parsed.unassigned){
+   const section=e("section");section.append(e("strong",fragment.name),e("pre",fragment.text));
+   for(const role of ["customer","executor"]){const btn=e("button",role==="customer"?"Это заказчик":"Это исполнитель");btn.type="button";btn.addEventListener("click",()=>{const input=$("doc-"+role);if(!input)return;if(input.value.trim()&&!confirm("Заменить текущие реквизиты?"))return;input.value=fragment.text;data[role]=fragment.text;$("results").hidden=true;section.remove();$("unassigned").hidden=!$("unassignedText").children.length;});section.append(btn);}
+   $("unassignedText").append(section);
+  }
   $("review").hidden=false;
   $("fileStatus").textContent=files.length?"Обработано файлов: "+files.length+".":"";
   $("review").scrollIntoView({block:"start",behavior:"smooth"});
