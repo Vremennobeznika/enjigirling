@@ -1,0 +1,42 @@
+const {test,expect}=require('@playwright/test');
+const pages=[
+ ['index.html','профессии'],['calendar.html','Календарь'],['resources.html','Ресурсы'],
+ ['dictionary.html','Словарь'],['map.html','Обучение'],['calculator.html','Калькуляторы'],
+ ['compare.html','Сравнение'],['processes.html','Атлас'],['materials.html','материалов'],
+ ['robotics.html','Робототехника'],['coding.html','Кодинг'],['ai.html','Для ИИ'],
+ ['engineering-lessons.html','практикум'],['measurement-lab.html','Измерительные'],
+ ['estimate-matrix.html','Сметная матрица'],['estimate-reference.html','Справочник'],
+ ['academy.html','академия'],['academy-preview.html','академия'],
+ ['iishnitsa.html','ИИШНИЦА'],['lineage2.html','Lineage II'],
+ ['tochka-vitrina/','Точка отказа'],['tochka-vitrina/oferta/','оферта'],
+ ['tochka-vitrina/demo/index.html','Пример отчёта']
+];
+for(const [route,title] of pages){
+ test('public section fits phone and desktop: '+route,async({page})=>{
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.route(url=>url.hostname!=='127.0.0.1',r=>r.abort());
+  for(const width of [320,390,1366]){
+   await page.setViewportSize({width,height:844});
+   const response=await page.goto('/'+route);
+   expect(response.status(),route).toBe(200);
+   await expect(page).toHaveTitle(new RegExp(title,'iu'));
+   const horizontal=await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth);
+   expect(horizontal,route+' at '+width+'px').toBeLessThanOrEqual(2);
+  }
+  expect(errors).toEqual([]);
+ });
+}
+test('demo theme survives reload and evidence links point to the quoted message',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('/tochka-vitrina/demo/index.html');
+ const switcher=page.getByRole('button',{name:'Переключить тему'});
+ await switcher.click();
+ await expect(page.locator('html')).toHaveAttribute('data-theme','light');
+ await page.reload();
+ await expect(page.locator('html')).toHaveAttribute('data-theme','light');
+ await page.getByRole('link',{name:'Проверить по репликам'}).click();
+ await expect(page).toHaveURL(/#qa$/);
+ await page.locator('#qa').getByRole('link',{name:'Реплика 1',exact:true}).first().click();
+ await expect(page).toHaveURL(/#m1$/);
+ await expect(page.locator('#m1 blockquote')).toContainText('чуть не набрал');
+});

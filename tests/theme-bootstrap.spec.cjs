@@ -6,6 +6,9 @@ for(const mode of ['dark','light']){
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   for(const path of paths){
    await page.goto('/'+path,{waitUntil:'domcontentloaded'});
+   if(path==='calculator-atlas.html'){
+    await page.waitForURL(/\/calculator\.html#calculatorCatalog$/,{waitUntil:'domcontentloaded'});
+   }
    const info=await page.evaluate(()=>({
      dark:document.documentElement.classList.contains('theme-dark'),
      light:document.documentElement.classList.contains('theme-light'),

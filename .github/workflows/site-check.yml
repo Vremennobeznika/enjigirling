@@ -53,12 +53,17 @@ jobs:
           python3 scripts/build-resource-pdfs.py
       - name: Install browser test tooling
         run: npm install --no-audit --no-fund
-      - name: Install Chromium and WebKit
+      - name: Install Chromium, Firefox, and WebKit
         run: |
           cat /etc/os-release
-          npx playwright install chromium webkit
+          npx playwright install chromium webkit firefox
       - name: Test site at desktop and mobile widths
         run: npx playwright test
+      - name: Run the same compatibility matrix in three engines
+        if: always()
+        env:
+          HOME: /root
+        run: npx playwright test -c playwright.cross-browser.config.cjs
       - name: Save failure screenshots and traces
         if: failure()
         uses: actions/upload-artifact@v4
