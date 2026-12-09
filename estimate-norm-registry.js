@@ -6,9 +6,17 @@ const records=[
     "group": "ГОСТ",
     "pattern": "скуд|контрол.*доступ|считывател|турникет|электрозам",
     "url": "https://protect.gost.ru/gost/details/b6aab7df-fac3-40d3-8c34-42e037e737c5",
-    "scope": "Классификация, требования к устройствам СКУД и испытания; изменение № 1.",
+    "scope": "Противокриминальная защита: классификация, общие требования и испытания СКУД. Не подтверждает пожарную безопасность или возможность эвакуации.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "card_and_scope_read",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "video",
@@ -18,7 +26,15 @@ const records=[
     "url": "https://protect.gost.ru/gost/details/7aa15ac5-0bcc-49e3-b9c3-0a9f25447a8e",
     "scope": "Охранные телевизионные системы; изменение № 1.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "electric",
@@ -28,7 +44,15 @@ const records=[
     "url": "https://protect.gost.ru/sp/details/e7468d76-0b61-4d89-b386-c3b2682caee5",
     "scope": "Монтаж и наладка электротехнических устройств в пределах области применения.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "earth",
@@ -38,7 +62,15 @@ const records=[
     "url": "https://protect.gost.ru/gost/details/45fc74f0-6fce-4163-8982-f2a89c8d1792",
     "scope": "Низковольтные электроустановки: заземление и защитные проводники.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "fire",
@@ -48,7 +80,15 @@ const records=[
     "url": "https://protect.gost.ru/sp/details/e891a0d8-5003-42a3-8b86-682f26c69f6d",
     "scope": "Проектирование пожарной сигнализации и автоматики; изменение № 1.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "card_and_scope_read",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "bridge",
@@ -56,9 +96,17 @@ const records=[
     "group": "СП",
     "pattern": "мостов.*сооружен|строительств.*мост|ремонт.*мост|пролетн.*строен",
     "url": "https://protect.gost.ru/sp/details/9b61b384-f44e-497e-aa3e-1832c75ddbb2",
-    "scope": "Производство и приемка работ по сооружению и ремонту постоянных мостов и труб; не общий норматив монтажа на мосту.",
+    "scope": "Сооружение, реконструкция и ремонт постоянных мостовых сооружений и труб в области применения СП. Не универсальный норматив монтажных работ на мосту.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "card_and_scope_read",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "method",
@@ -68,7 +116,15 @@ const records=[
     "url": "https://www.consultant.ru/document/cons_doc_LAW_362957/",
     "scope": "Методика сметной стоимости; редакция, указанная в открытом оглавлении: 30.01.2026. Коммерческие коэффициенты отдельно.",
     "status": "contents",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "winter",
@@ -78,7 +134,15 @@ const records=[
     "url": "https://www.consultant.ru/document/cons_doc_LAW_391837/6eaefe5dd2381c6144513da73cab01bb582005e5/",
     "scope": "Раздел II, редакция 30.03.2026. Страница идентифицирована, полный текст ограничен расписанием доступа; коэффициент не извлечен.",
     "status": "restricted",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "height",
@@ -88,7 +152,15 @@ const records=[
     "url": "https://www.consultant.ru/document/cons_doc_LAW_371453/57cf502ba1b1b7847e4b21a6014b65c4576cd503/",
     "scope": "Раздел I, п. 3: классификация по риску падения; п. 7: наряд-допуск для работ с высоким риском и отдельных условий. Не коэффициент цены.",
     "status": "section",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "electricsafety",
@@ -98,7 +170,15 @@ const records=[
     "url": "https://www.consultant.ru/document/cons_doc_LAW_372952/",
     "scope": "Разделы II, IX–XVI, XXXVII, XLVII: допуск, подготовка места, кабельные линии и работы в действующих электроустановках; оглавление редакции 29.04.2025.",
     "status": "contents",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "accessguide",
@@ -108,7 +188,15 @@ const records=[
     "url": "https://rags.ru/documents/prod/metodicheskie-rekomendacii/1/r.html",
     "scope": "Рекомендации Росгвардии: разделы 2, 3, 5, 6, 7 — устройства, требования, проектирование, размещение и ввод СКУД в эксплуатацию. Оглавление сверено по копии.",
     "status": "contents",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "evac",
@@ -118,7 +206,15 @@ const records=[
     "url": "https://protect.gost.ru/sp/details/9fdcb635-708c-4c67-81a7-83e6baad9ab3",
     "scope": "Требования к эвакуационным путям и выходам, в том числе при размещении устройств контроля доступа на этих путях. Изменения № 1–3.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "voice",
@@ -128,7 +224,15 @@ const records=[
     "url": "https://protect.gost.ru/sp/details/adbbe747-e283-43c0-bb61-0efd01572113",
     "scope": "Системы оповещения и управления эвакуацией при пожаре; требования при проектировании.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "card_and_scope_read",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "firepower",
@@ -138,7 +242,15 @@ const records=[
     "url": "https://protect.gost.ru/sp/details/40528e45-0061-4e4f-816d-8789a254389f",
     "scope": "Пожарная безопасность низковольтных электроустановок, питание, кабели и связь противопожарных систем; дата введения в карточке 29.06.2026.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "source_access_failed",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "cablefire",
@@ -148,7 +260,15 @@ const records=[
     "url": "https://protect.gost.ru/gost/details/1ec12685-51c3-482f-aa46-84d87e03a378",
     "scope": "Пожарная безопасность кабельной продукции; поправка ИУС 12-2025.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "pue",
@@ -158,7 +278,15 @@ const records=[
     "url": null,
     "scope": "Правила устройства электроустановок; применимость конкретной главы определяется проектом.",
     "status": "candidate",
-    "reviewed": null
+    "reviewed": null,
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "gesnm8",
@@ -166,9 +294,17 @@ const records=[
     "group": "ГЭСНм",
     "pattern": "электромонтаж|силов.*кабел|электропровод|заземлен|освещен|электрооборуд",
     "url": "https://meganorm.ru/mega_doc/norm_update_01052026/sbornik/sbornik_0.html",
-    "scope": "Электротехнические установки. Конкретный шифр зависит от операции. Обозначение сверено по указателю сборников с редакциями от 17.02.2026; точную норму и последующие изменения не проверяли.",
+    "scope": "Электротехнические установки. Конкретный шифр зависит от операции. Ссылка на указатель сборников; конкретная норма и редакция не аттестованы.",
     "status": "index",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "gesnm10",
@@ -176,9 +312,17 @@ const records=[
     "group": "ГЭСНм",
     "pattern": "видеонаблюд|видеокамер|монтаж камер|скуд|считывател|турникет|связь|сигнализац|оповещен|соуэ|скс",
     "url": "https://meganorm.ru/mega_doc/norm_update_01052026/sbornik/sbornik_0.html",
-    "scope": "Оборудование связи. Состав и единицу нормы сверять по ФСНБ. Обозначение сверено по указателю сборников с редакциями от 17.02.2026; точную норму и последующие изменения не проверяли.",
+    "scope": "Оборудование связи. Состав и единицу нормы сверять по ФСНБ. Ссылка на указатель сборников; конкретная норма и редакция не аттестованы.",
     "status": "index",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "gesnm11",
@@ -186,9 +330,17 @@ const records=[
     "group": "ГЭСНм",
     "pattern": "кип|датчик|асу тп|автоматизац",
     "url": "https://meganorm.ru/mega_doc/norm_update_01052026/sbornik/sbornik_0.html",
-    "scope": "Приборы, средства автоматизации и вычислительной техники; кандидат для монтажа. Обозначение сверено по указателю сборников с редакциями от 17.02.2026; точную норму и последующие изменения не проверяли.",
+    "scope": "Приборы, средства автоматизации и вычислительной техники; кандидат для монтажа. Ссылка на указатель сборников; конкретная норма и редакция не аттестованы.",
     "status": "index",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "gesnp2",
@@ -198,7 +350,15 @@ const records=[
     "url": null,
     "scope": "Автоматизированные системы управления. Только соответствующие операции ПНР.",
     "status": "candidate",
-    "reviewed": null
+    "reviewed": null,
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "gesnp1",
@@ -208,7 +368,15 @@ const records=[
     "url": null,
     "scope": "Электротехнические устройства; кандидат для пусконаладки.",
     "status": "candidate",
-    "reviewed": null
+    "reviewed": null,
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "gesn30",
@@ -216,9 +384,17 @@ const records=[
     "group": "ГЭСН",
     "pattern": "строительств.*мост|ремонт.*мост|пролетн.*строен",
     "url": "https://meganorm.ru/mega_doc/norm_update_01052026/sbornik/sbornik_0.html",
-    "scope": "Мосты и трубы. Не переносить на монтаж оборудования без сверки состава. Обозначение сверено по указателю сборников с редакциями от 17.02.2026; точную норму и последующие изменения не проверяли.",
+    "scope": "Мосты и трубы. Не переносить на монтаж оборудования без сверки состава. Ссылка на указатель сборников; конкретная норма и редакция не аттестованы.",
     "status": "index",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "gesn9",
@@ -228,7 +404,15 @@ const records=[
     "url": null,
     "scope": "Строительные металлические конструкции.",
     "status": "candidate",
-    "reviewed": null
+    "reviewed": null,
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "gesn1",
@@ -238,7 +422,15 @@ const records=[
     "url": null,
     "scope": "Земляные работы.",
     "status": "candidate",
-    "reviewed": null
+    "reviewed": null,
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "gesn6",
@@ -248,7 +440,15 @@ const records=[
     "url": null,
     "scope": "Бетонные и железобетонные монолитные конструкции.",
     "status": "candidate",
-    "reviewed": null
+    "reviewed": null,
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "gesn15",
@@ -258,7 +458,15 @@ const records=[
     "url": null,
     "scope": "Отделочные работы.",
     "status": "candidate",
-    "reviewed": null
+    "reviewed": null,
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "overhead",
@@ -268,7 +476,15 @@ const records=[
     "url": null,
     "scope": "Нормативы накладных расходов; отдельная база расчета.",
     "status": "candidate",
-    "reviewed": null
+    "reviewed": null,
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "profit",
@@ -278,7 +494,15 @@ const records=[
     "url": null,
     "scope": "Нормативы сметной прибыли; отдельная база расчета.",
     "status": "candidate",
-    "reviewed": null
+    "reviewed": null,
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "telecom",
@@ -288,7 +512,15 @@ const records=[
     "url": "https://protect.gost.ru/sp/details/b8acbe38-84cc-4813-8b47-5807ef276d6c",
     "scope": "Проектирование систем электросвязи зданий и сооружений; изменение № 1.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "fire-install",
@@ -296,9 +528,17 @@ const records=[
     "group": "ГОСТ",
     "pattern": "пожарн.*сигнализац|(^|\\s)спс(\\s|$)",
     "url": "https://protect.gost.ru/gost/details/afb408c1-5af0-4e49-91c1-356ee2c4d610",
-    "scope": "Проектирование, монтаж, обслуживание, ремонт и испытания пожарной сигнализации. Изменение №1; карточка сверена.",
+    "scope": "Проектирование, монтаж, обслуживание, ремонт и испытания пожарной сигнализации. Изменение №1.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "card_and_scope_read",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "voice-install",
@@ -306,9 +546,17 @@ const records=[
     "group": "ГОСТ",
     "pattern": "соуэ|оповещен.*пожар|речев.*оповещ",
     "url": "https://protect.gost.ru/gost/details/25e6e9dc-31c2-4660-8db7-45f530b36be0",
-    "scope": "Монтаж, обслуживание и испытания СОУЭ. Изменение №1; карточка сверена.",
+    "scope": "Монтаж, обслуживание и испытания СОУЭ. Изменение №1.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "extinguish-install",
@@ -318,7 +566,15 @@ const records=[
     "url": "https://protect.gost.ru/gost/details/8b969bb8-fec5-4d77-947f-7427d59cf179",
     "scope": "Автоматическое пожаротушение: монтаж новых или реконструируемых установок, обслуживание и испытания. Изменение №1.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "electric-test",
@@ -328,7 +584,15 @@ const records=[
     "url": "https://protect.gost.ru/gost/details/92a6e7ce-18d4-4a2c-9e69-fdf1a34dc98e",
     "scope": "Приёмо-сдаточные и периодические испытания низковольтных электроустановок. Проверить состав испытаний по проекту.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "design-docs",
@@ -336,9 +600,17 @@ const records=[
     "group": "ГОСТ",
     "pattern": "проектн.*документац|рабоч.*документац|проектирован.*строительств|рабоч.*чертеж",
     "url": "https://protect.gost.ru/gost/details/17bc12e8-6579-4145-b141-56855e772e7f",
-    "scope": "Проектная и рабочая документация для строительства; заменил редакцию 2020 с 01.04.2026.",
+    "scope": "Основные требования к проектной и рабочей документации; редакция 2026 введена 01.04.2026. Содержание и поправки требуют проверки.",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "card_and_scope_read",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "pipe-mount",
@@ -348,17 +620,33 @@ const records=[
     "url": null,
     "scope": "Кандидат: технологические трубопроводы. Полный текст источника недоступен; шифр операции не подтверждён.",
     "status": "candidate",
-    "reviewed": null
+    "reviewed": null,
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "as-tz",
     "title": "ГОСТ 34.602-2020",
     "url": "https://protect.gost.ru/gost/details/5876f733-ee91-431a-8cb6-9e02ea2436ac",
-    "scope": "Содержание ТЗ на создание, развитие и модернизацию автоматизированной системы; карточка и область применения сверены, поправки 2022 и 2023.",
+    "scope": "Содержание ТЗ на создание, развитие и модернизацию автоматизированной системы; поправки 2022 и 2023.",
     "group": "ГОСТ",
     "pattern": "асу тп|автоматизированн.*систем|автоматизац.*управлен|систем.*автоматизац",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "as-test",
@@ -368,7 +656,15 @@ const records=[
     "group": "ГОСТ",
     "pattern": "асу тп|автоматизированн.*систем|автоматизац.*управлен|систем.*автоматизац",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
   },
   {
     "id": "as-stages",
@@ -378,10 +674,57 @@ const records=[
     "group": "ГОСТ",
     "pattern": "асу тп|автоматизированн.*систем|автоматизац.*управлен|систем.*автоматизац",
     "status": "card",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "not_rechecked_in_safety_audit",
+      "fullText": false,
+      "clause": null,
+      "independentReview": false,
+      "projectApplicability": false
+    }
+  },
+  {
+    "id": "law-building",
+    "title": "384-ФЗ, статья 15",
+    "group": "Технический регламент",
+    "pattern": "строител|монтаж|проект|реконструкц|капитальн.*ремонт|мост|конструкц|инженерн",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_95720/4a26a6f92ff426799b232f66c99512b5d9ce6573/",
+    "scope": "Обоснование решений по безопасности в проектной документации. Применимость к объекту и конкретным решениям устанавливает ответственное лицо.",
+    "status": "section",
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "article_read",
+      "fullText": false,
+      "clause": "ст. 15, ч. 5–7",
+      "independentReview": false,
+      "projectApplicability": false
+    }
+  },
+  {
+    "id": "law-fire",
+    "title": "123-ФЗ, статья 6",
+    "group": "Технический регламент",
+    "pattern": "пожар|соуэ|скуд|эвакуац|турникет|электрозам|огнезащит|аупт",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_78699/f27fa3d38eeacc9ea8a5670722496031c7c0c297/",
+    "scope": "Условия соответствия объекта требованиям пожарной безопасности; подбор ссылок не является подтверждением соответствия.",
+    "status": "section",
+    "reviewed": "2026-12-09",
+    "attestation": {
+      "status": "BLOCKED",
+      "identity": "article_read",
+      "fullText": false,
+      "clause": "ст. 6, ч. 1, 7",
+      "independentReview": false,
+      "projectApplicability": false
+    }
   }
 ];
 const conditions={winter:"зима",height:"высотные работы",bridge:"мостовые работы",restricted:"стесненность",night:"ночные работы",other:""};
 function match(row){const name=String(row.name||"").trim();if(!name)return [];const text=[name,row.reason||"",...(row.conditions||[]).map(a=>(conditions[a.type]||"")+" "+(a.reason||""))].join(" ").toLowerCase().replace(/ё/g,"е");return records.filter(d=>new RegExp(d.pattern,"i").test(text));}
-const api={records,match};if(typeof module!=="undefined")module.exports=api;else root.estimateNorms=api;
+// No public client-side action can certify a norm or the safety of a project.
+const releaseStatus="BLOCKED";
+const attestationLabel="Не аттестовано: только библиографический кандидат, не техническое требование";
+const api={records,match,releaseStatus,attestationLabel};if(typeof module!=="undefined")module.exports=api;else root.estimateNorms=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
