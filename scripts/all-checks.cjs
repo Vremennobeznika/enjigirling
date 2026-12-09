@@ -8,6 +8,7 @@ const scripts=fs.readdirSync(path.join(root,'scripts')).filter(name=>name.endsWi
 const tests=fs.readdirSync(path.join(root,'tests')).filter(name=>name.endsWith('.js')||name.endsWith('.cjs')).map(name=>'tests/'+name);
 const files=[...new Set([...rootJs,...scripts,...tests,'playwright.config.cjs'])];
 const steps=[
+ ['SITE current technical claim inventory and all academy answers',()=>[['node',['tests/site-claim-inventory.cjs']],['node',['tests/academy-independent-answers.cjs']]]],
  ['TECHNICAL model safety inventory and export boundaries',()=>[['node',['tests/technical-attestation-gate.cjs']]]],
  ['DOCUMENT builder source attribution, DOCX and work list',()=>[['node',['tests/document-builder.cjs']],['python3',['tests/document-builder-ooxml.py']]]],
  ['ESTIMATE normative registry and commercial adjustment rules',()=>[['node',['tests/estimate-norm-registry.cjs']]]],
