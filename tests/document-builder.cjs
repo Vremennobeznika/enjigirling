@@ -1,0 +1,11 @@
+const assert=require("node:assert/strict");const api=require("../document-builder-core.js");const calc=require("../estimate-matrix-core.js");
+assert.deepEqual(api.selected("договор на монтаж, акт, КП"),["contract","act","offer"]);
+assert.deepEqual(api.selected("неизвестный документ"),[]);
+const parsed=api.mergeSources("КП на монтаж",[{name:"text",text:"Заказчик:\nООО Тест\nИНН 0000000000\nСтоимость: 1000 руб.\nНДС: не указан\nСрок: 5 дней\nОплата: по согласованию\nДата: 01.01.2020"},{name:"card.txt",text:"ООО Другой\nИНН 1111111111"}]);
+assert.equal(parsed.data.customer,"ООО Тест\nИНН 0000000000");assert.equal(parsed.data.subject,"монтаж");assert.deepEqual(parsed.unassigned.map(x=>x.text),["ООО Другой\nИНН 1111111111"]);assert.ok(api.missing(["offer"],parsed.data).includes("executor"));
+assert.throws(()=>api.docx("offer",parsed.data));
+parsed.data.executor="ООО А & Б <тест>";const bytes=api.docx("offer",parsed.data);const str=Buffer.from(bytes).toString("utf8");assert.equal(Buffer.from(bytes).readUInt32LE(0),0x04034b50);assert.ok(str.includes("word/document.xml"));assert.ok(str.includes("ООО А &amp; Б &lt;тест&gt;"));assert.ok(!str.includes("undefined"));
+const pack=api.zip({"КП.docx":bytes,"Письмо.docx":bytes});assert.equal(Buffer.from(pack).readUInt32LE(0),0x04034b50);
+const conflict=api.mergeSources("КП",[{name:"a",text:"Заказчик: А"},{name:"b",text:"Заказчик: Б"}]);assert.ok(conflict.conflicts.includes("customer"));assert.ok(api.missing(["offer"],conflict.data,conflict.conflicts).includes("customer"));
+const project={objects:["Объект"],rows:[{name:"Монтаж",unit:"шт.",qty:[2],base:100,k:1,reason:"",quotes:[0,1,2].map(i=>({price:100,url:"https://site"+i+".example",detail:"Synthetic",date:"2020-01-01",confirmed:true}))}],extra:0};
+assert.equal(api.fromEstimate(project,calc).total,200);assert.throws(()=>api.fromEstimate({...project,rows:[{...project.rows[0],quotes:[]}]},calc));console.log("PASS document-builder: selection, conflict handling, source attribution, ZIP and DOCX escaping, estimate transfer");
