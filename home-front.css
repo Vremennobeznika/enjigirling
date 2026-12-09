@@ -1,0 +1,29 @@
+/* Trial homepage only; keep the site's fonts, surfaces and chosen theme. */
+.home-front .site-topbar{position:relative}
+.home-front .home-all-sections{margin:.5rem 0 0}
+.home-front .home-all-sections>summary{
+ display:list-item;width:max-content;max-width:100%;min-height:44px;
+ padding:.65rem .9rem;border:1px solid var(--card-border);
+ border-radius:8px;cursor:pointer;background:var(--card-bg);color:var(--card-text);
+}
+.home-front .home-all-sections>summary:focus-visible,
+.home-front .learning-path-links a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.home-front .home-all-sections .site-nav-toggle{display:none!important}
+.home-front .home-all-sections[open] #site-main-navigation{display:flex!important}
+.home-front>.site-page>#context-nav{display:none!important}
+.home-front .page-header{margin:clamp(16px,3vw,34px) 0 14px;padding:0}
+.home-front .page-header h1{margin:0 0 .45rem}
+.home-front .page-header p{margin:0 auto}
+.home-front .global-search{margin:0;padding:0 0 .5rem;max-width:none}
+.home-front .learning-paths{margin:12px 0 24px}
+.home-front .learning-path-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.home-front .learning-path-card{padding:clamp(12px,2.1vw,22px)}
+.home-front .learning-path-card h3{margin:0 0 .55rem;font-size:clamp(15px,2vw,20px)}
+.home-front .learning-path-card p{margin:0 0 .5rem}
+.home-front .learning-path-links{margin-top:auto;gap:.3rem .6rem}
+.home-front .learning-path-links a{min-height:44px;min-width:0;max-width:100%;display:inline-flex;align-items:center;overflow-wrap:anywhere}
+@media (max-width:550px){
+ .home-front .learning-path-card p{display:none}
+ .home-front .learning-path-links a{padding:.35rem .45rem}
+ .home-front .learning-path-grid{gap:7px}
+}

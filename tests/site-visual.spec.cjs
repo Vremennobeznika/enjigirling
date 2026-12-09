@@ -13,13 +13,13 @@ for(const viewport of [{width:320,height:720},{width:390,height:844},{width:768,
    if(overflow){const offenders=await page.evaluate(()=>[...document.querySelectorAll('*')].filter(el=>el.getBoundingClientRect().right>window.innerWidth+2).slice(0,12).map(el=>({tag:el.tagName,cls:el.className?.toString().slice(0,80),right:Math.round(el.getBoundingClientRect().right),width:Math.round(el.getBoundingClientRect().width)})));console.log('OVERFLOW DIAG',pageName,viewport.width,JSON.stringify(offenders),await page.evaluate(()=>({doc:document.documentElement.scrollWidth,body:document.body.scrollWidth,inner:innerWidth,wide:[...document.querySelectorAll('*')].filter(e=>e.scrollWidth>e.clientWidth+3&&getComputedStyle(e).overflowX==='visible').slice(0,12).map(e=>[e.tagName,e.className?.toString().slice(0,55),e.scrollWidth,e.clientWidth])})));}
    expect(overflow,'horizontal document overflow').toBeFalsy();
    if(viewport.width<=860){
-    const toggle=page.locator('.site-nav-toggle');
+    const toggle=page.locator(pageName==='index.html'?'.home-all-sections summary':'.site-nav-toggle');
     await expect(toggle).toBeVisible();
     await toggle.click();
     await expect(page.locator('nav.eng-tabs a')).toHaveCount(pageName==='index.html'?15:13);
     await expect(page.locator('nav.eng-tabs')).toBeVisible();
-    await page.keyboard.press('Escape');
-    await expect(toggle).toHaveAttribute('aria-expanded','false');
+    if(pageName==='index.html'){await toggle.click();await expect(page.locator('nav.eng-tabs')).toBeHidden();}
+    else{await page.keyboard.press('Escape');await expect(toggle).toHaveAttribute('aria-expanded','false');}
    }
    expect(errors,'uncaught browser exceptions').toEqual([]);
    if([390,1440].includes(viewport.width)) await page.screenshot({path:'visual-review/'+pageName.replace('.html','')+'-'+viewport.width+'.png',fullPage:true,animations:'disabled'});

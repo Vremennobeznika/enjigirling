@@ -40,12 +40,13 @@
 <link rel="alternate" type="text/markdown" title="ENJIGIRLING complete AI context" href="knowledge/ai-context.md">
 <link rel="canonical" href="https://vremennobeznika.github.io/enjigirling/">
 <link rel="stylesheet" href="header-stable.css?v=3">
+<link rel="stylesheet" href="home-front.css">
 </head>
-<body>
+<body class="home-front">
 <a class="skip-link" href="#main-content">Перейти к содержимому</a>
 <main class="site-page" id="main-content">
   <div class="site-topbar"><a class="site-brand" href="index.html" aria-label="ENJIGIRLING — главная">ENJIGIRLING <span>/ ENGINEERING INDEX</span></a><button class="theme-toggle theme-toggle-top" id="themeToggle" type="button" aria-label="Переключить тему">☾</button></div>
-  <div class="site-nav-wrap"><button type="button" class="site-nav-toggle" aria-controls="site-main-navigation" aria-expanded="false" aria-label="Открыть разделы сайта">Разделы сайта</button><nav id="site-main-navigation" class="eng-tabs" aria-label="Основная навигация">
+  <details class="home-all-sections"><summary>Все разделы</summary><div class="site-nav-wrap"><button type="button" class="site-nav-toggle" aria-controls="site-main-navigation" aria-expanded="false" aria-label="Открыть разделы сайта">Разделы сайта</button><nav id="site-main-navigation" data-enhanced="true" class="eng-tabs" aria-label="Основная навигация">
 <div class="nav-cluster" role="group" aria-label="Карьера">
 <span class="nav-cluster-title" aria-hidden="true">Карьера</span>
 <a href="index.html" class="eng-tab active" aria-current="page">Профессии</a>
@@ -79,35 +80,32 @@
 <a href="ai.html" class="eng-tab">Для ИИ</a>
 <a href="iishnitsa.html" class="eng-tab">ИИШНИЦА</a>
 </div>
-</nav><noscript><style>@media(max-width:860px){.site-nav-wrap>.eng-tabs{display:flex!important}.site-nav-wrap>.site-nav-toggle{display:none!important}}</style></noscript></div>
+</nav><noscript><style>@media(max-width:860px){.site-nav-wrap>.eng-tabs{display:flex!important}.site-nav-wrap>.site-nav-toggle{display:none!important}}</style></noscript></div></details>
 
 
 <header class="page-header">
-    <span class="hero-eyebrow">СПРАВОЧНИК ИНЖЕНЕРНЫХ ПРОФЕССИЙ / 2026</span>
-    <h1>Инженерия: профессии, материалы и технологии.</h1>
-    <p>Изучайте инженерные профессии, производственные процессы и материалы. Разделы объединены по задачам: карьера, технологии, лаборатории, инструменты, база знаний и сообщество.</p>
-    <div class="hero-stats"><span><strong>54</strong> профессии</span><span><strong>18</strong> направлений</span><span><strong>9</strong> разделов</span></div>
+    <h1>Инженерный справочник</h1>
+    <p>Профессии, технологии и инструменты в одном месте.</p>
   </header>
-
-  <section class="learning-paths" aria-labelledby="learningPathsHeading">
-    <div class="catalog-section-heading"><h2 id="learningPathsHeading">С чего начать</h2><span>Три маршрута по связанным разделам</span></div>
-    <div class="learning-path-grid">
-      <article class="learning-path-card"><span class="learning-path-number">01 / КАРЬЕРА</span><h3>Выбрать инженерную профессию</h3><p>Изучите задачи, сравните направления и найдите варианты подготовки. Требования к квалификации сверяйте с актуальными программами и документами.</p><div class="learning-path-links"><a href="index.html#categories">54 профессии</a><a href="compare.html">Сравнить</a><a href="academy-knowledge-map.html">Академия (бета)</a></div></article>
-      <article class="learning-path-card"><span class="learning-path-number">02 / ТЕХНОЛОГИИ</span><h3>Разобраться с производством</h3><p>Посмотрите процесс, связанные материалы и профессии. Описания обзорные: параметры и безопасность определяет документация конкретного производства.</p><div class="learning-path-links"><a href="processes.html">210 процессов</a><a href="materials.html">172 материала</a><a href="dictionary.html">Термины</a></div></article>
-      <article class="learning-path-card"><span class="learning-path-number">03 / ИНСТРУМЕНТЫ</span><h3>Рассчитать и проверить</h3><p>Переводите единицы и разбирайте инженерные сигналы. Результат калькулятора проверяйте по исходным данным, допущениям и применяемым стандартам.</p><div class="learning-path-links"><a href="calculator.html">Калькуляторы</a><a href="resources.html">Источники</a></div></article>
-    </div>
-  </section>
-
   <section class="global-search" aria-labelledby="globalSearchTitle">
-    <h2 id="globalSearchTitle">Поиск по инженерному справочнику</h2>
-    <p>Профессии, материалы, производственные процессы и термины словаря. Остальные разделы доступны в меню.</p>
+    <h2 class="sr-only" id="globalSearchTitle">Поиск по инженерному справочнику</h2>
+
     <label for="globalSearch" class="sr-only">Поиск по всему справочнику</label>
     <input id="globalSearch" type="search" placeholder="Например: сварка, сталь, КИП…" autocomplete="off">
     <p id="globalSearchStatus" role="status" aria-live="polite"></p>
     <div id="globalSearchResults" class="global-results" hidden></div>
   </section>
+  <section class="learning-paths" aria-labelledby="learningPathsHeading">
+    <h2 class="sr-only" id="learningPathsHeading">С чего начать</h2>
+    <div class="learning-path-grid">
+      <article class="learning-path-card"><h3>Учиться и выбирать профессию</h3><p>Найдите направление, практикум или место обучения.</p><div class="learning-path-links"><a href="map.html">Обучение</a><a href="#profession-catalog">Профессии</a></div></article>
+      <article class="learning-path-card"><h3>Найти процесс или материал</h3><p>Проверьте, где применяется материал и чем его обрабатывают.</p><div class="learning-path-links"><a href="processes.html">Процессы</a><a href="materials.html">Материалы</a></div></article>
+      <article class="learning-path-card"><h3>Посчитать</h3><p>Калькуляторы и измерительные тренажёры.</p><div class="learning-path-links"><a href="calculator.html">Калькуляторы</a><a href="measurement-lab.html">Измерения</a></div></article>
+      <article class="learning-path-card"><h3>ИИ</h3><p>Инструменты, обучение и база знаний для работы с ИИ.</p><div class="learning-path-links"><a href="ai.html">Раздел ИИ</a><a href="iishnitsa.html">ИИШНИЦА</a></div></article>
+    </div>
+  </section>
 
-  <div class="profession-tools">
+  <div class="profession-tools" id="profession-catalog">
     <div class="profession-search-wrap">
       <label for="professionSearch" class="sr-only">Поиск по профессиям</label>
       <input id="professionSearch" type="search" placeholder="Название профессии или направление…" autocomplete="off">

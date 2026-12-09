@@ -31,7 +31,10 @@ test('shared navigation reaches every section without 404',async({page})=>{
   if(await link.count()===0){
    await page.goto('/'+section,{waitUntil:'load'});
   }else{
-   if(!await link.isVisible())await page.locator('.site-nav-toggle').click();
+   if(!await link.isVisible()){
+    const home=page.locator('.home-all-sections summary');
+    await (await home.count()?home:page.locator('.site-nav-toggle')).click();
+   }
    await link.click();
   }
   await expect(page).toHaveURL(new RegExp('/'+section.replace('.','\\.')+'$'));

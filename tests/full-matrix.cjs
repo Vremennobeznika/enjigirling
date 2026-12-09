@@ -243,7 +243,7 @@ check('five navigation groups preserve all nine original page routes', () => {
  }
  const home=fs.readFileSync('index.html','utf8');
  assert.ok(home.includes('class="learning-paths"'),'landing task routes missing');
- assert.equal((home.match(/class="learning-path-card"/g)||[]).length,3,'three task routes expected');
+ assert.equal((home.match(/class="learning-path-card"/g)||[]).length,4,'four task routes expected');
  const source=fs.readFileSync('script.js','utf8');
  assert.ok(source.includes('function renderRelatedTechnology('),'reverse profession-to-process links missing');
  assert.ok(source.includes('href="processes.html#'),'profession process deep link missing');
