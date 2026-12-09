@@ -61,6 +61,8 @@ jobs:
         run: npx playwright test
       - name: Run the same compatibility matrix in three engines
         if: always()
+        env:
+          HOME: /root
         run: npx playwright test -c playwright.cross-browser.config.cjs
       - name: Save failure screenshots and traces
         if: failure()
