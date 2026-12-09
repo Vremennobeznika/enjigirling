@@ -12,7 +12,7 @@ function proofFields(parent,proof){
  for(const [key,label] of [["checked","Значение и применимость сверены с документом"],["excluded","Затраты не включены в базовую цену и другие надбавки"]]){const l=el("label",label+" ");const c=el("input");c.type="checkbox";c.checked=proof[key]===true;c.onchange=()=>{proof[key]=c.checked;recalc();};l.append(c);box.append(l);}
  parent.append(box);
 }
-const normRules=[["кабел|электромонтаж|электропровод|заземлен|освещен|электрооборуд|электр.*налад","СП 76.13330.2016","https://protect.gost.ru/sp/details/e7468d76-0b61-4d89-b386-c3b2682caee5","Монтаж электротехнических устройств"],["видеонаблюд|видеокамер|камер.*охран|охран.*камер|камер.*наруж","ГОСТ Р 51558-2014","https://protect.gost.ru/gost/details/7aa15ac5-0bcc-49e3-b9c3-0a9f25447a8e","Охранные телевизионные системы"],["скуд|контрол.*доступ|считывател|турникет","ГОСТ Р 51241-2008","https://protect.gost.ru/gost/details/b6aab7df-fac3-40d3-8c34-42e037e737c5","Контроль и управление доступом"],["пожар|спс|соуэ","СП 484.1311500.2020","https://protect.gost.ru/sp/details/e891a0d8-5003-42a3-8b86-682f26c69f6d","Проектирование пожарной сигнализации и автоматики"],["мост|путепровод|виадук","СП 46.13330.2012","https://protect.gost.ru/sp/details/9b61b384-f44e-497e-aa3e-1832c75ddbb2","Сооружение, реконструкция и ремонт мостов"],["зимн|мороз|отрицательн.*температур|обогрев","Приказ Минстроя 325/пр","https://sudact.ru/law/prikaz-minstroia-rossii-ot-25052021-n-325pr/metodika-opredeleniia-dopolnitelnykh-zatrat-pri/ii/","Методика зимних затрат; не готовый коммерческий коэффициент"]];
+const normRules=[["кабел|электромонтаж|электропровод|заземлен|освещен|электрооборуд|электр.*налад","СП 76.13330.2016","https://protect.gost.ru/sp/details/e7468d76-0b61-4d89-b386-c3b2682caee5","Монтаж электротехнических устройств"],["видеонаблюд|видеокамер|камер.*охран|охран.*камер|камер.*наруж","ГОСТ Р 51558-2014","https://protect.gost.ru/gost/details/7aa15ac5-0bcc-49e3-b9c3-0a9f25447a8e","Охранные телевизионные системы"],["скуд|контрол.*доступ|считывател|турникет","ГОСТ Р 51241-2008","https://protect.gost.ru/gost/details/b6aab7df-fac3-40d3-8c34-42e037e737c5","Контроль и управление доступом"],["пожарн.*сигнализац|спс","СП 484.1311500.2020","https://protect.gost.ru/sp/details/e891a0d8-5003-42a3-8b86-682f26c69f6d","Проектирование пожарной сигнализации и автоматики"],["мост|путепровод|виадук","СП 46.13330.2012","https://protect.gost.ru/sp/details/9b61b384-f44e-497e-aa3e-1832c75ddbb2","Сооружение, реконструкция и ремонт мостов"],["зимн|мороз|отрицательн.*температур|обогрев","Приказ Минстроя 325/пр","https://sudact.ru/law/prikaz-minstroia-rossii-ot-25052021-n-325pr/metodika-opredeleniia-dopolnitelnykh-zatrat-pri/ii/","Методика зимних затрат; не готовый коммерческий коэффициент"]];
 normRules.push(
  ["кабел|электромонтаж|электропровод|заземлен|освещен|электрооборуд|высот","ГЭСНм 81-03-08-2022","https://base.garant.ru/403413947/","Сборник 8. Электротехнические установки. Кандидат по виду работ; текст и редакция не сверены полностью."],
  ["видеонаблюд|камер|скуд|считывател|связь|сигнализац|оповещен","ГЭСНм 81-03-10-2022","https://base.garant.ru/403413943/","Сборник 10. Оборудование связи. Проверить состав конкретной нормы; не готовая расценка."],
@@ -22,7 +22,22 @@ normRules.push(
  ["зимн|мороз|зима|отрицательн.*температур","325/пр — раздел II","https://sudact.ru/law/prikaz-minstroia-rossii-ot-25052021-n-325pr/metodika-opredeleniia-dopolnitelnykh-zatrat-pri/ii/","Пункты 18–26: вид объекта, температурная зона, состав затрат. Не универсальный коэффициент к коммерческому прайсу."]
 );
 function matchingNorms(r){const name=(r.name+" "+r.reason+" "+(r.conditions||[]).map(a=>conditionLabels[a.type]+" "+a.reason).join(" ")).toLowerCase().replace(/ё/g,"е");return normRules.filter(([pattern])=>new RegExp(pattern,"i").test(name));}
-function normLinks(r,box){box.replaceChildren();const matches=matchingNorms(r);box.append(el("small",matches.length?"Возможные нормативы · проверьте применимость":"Нет совпадения в справочнике. Уточните вид работ."));for(const [,title,url,description] of matches){const a=el("a",title);a.href=url;a.target="_blank";a.rel="noopener noreferrer";box.append(a,el("small",description));}const index=el("a","ФСНБ-2022 — указатель сборников");index.href="https://base.garant.ru/77322595/";index.target="_blank";index.rel="noopener noreferrer";box.append(index,el("small","Справочный указатель; наличие конкретного шифра и действующую редакцию нужно сверить с ФРСН."));const general=el("a","421/пр — методика сметной стоимости");general.href="https://www.consultant.ru/document/cons_doc_LAW_362957/";general.target="_blank";general.rel="noopener noreferrer";box.append(general,el("small","Справочные ссылки, не автоматическое основание коэффициента. Актуальность редакции и применимость конкретного пункта требуют проверки."));}
+function normLinks(r,box){
+ box.replaceChildren();
+ const matches=matchingNorms(r);
+ box.append(el("p",matches.length?"Документы по выбранной работе":"Нет совпадения по названию работы."));
+ const list=el("div");list.className="norm-document-list";box.append(list);
+ function card(title,url,description,status){
+  const item=el("article");item.className="norm-document";
+  const heading=el("h3");const link=el("a",title);link.href=url;link.target="_blank";link.rel="noopener noreferrer";heading.append(link);item.append(heading,el("p",description),el("small",status));list.append(item);
+ }
+ for(const [,title,url,description] of matches){
+  if(title==="ГОСТ Р 51241-2008")card(title,url,"СКУД: классификация, технические требования и испытания. Не устанавливает стоимость монтажа.","Действует; карточка Росстандарта проверена 09.12.2026.");
+  else if(title==="ГЭСНм 81-03-10-2022")card(title,url,"Сборник 10 — оборудование связи. Конкретный шифр зависит от монтируемого устройства и операции.","Сборник идентифицирован; конкретная норма не подтверждена.");
+  else card(title,url,description,"Справочный кандидат; применимость не подтверждена.");
+ }
+ card("421/пр — методика сметной стоимости","https://www.consultant.ru/document/cons_doc_LAW_362957/","Правила формирования сметной стоимости; не источник готового коммерческого коэффициента.","Редакция от 30.01.2026; оглавление проверено 09.12.2026.");
+}
 function disclosure(title){const d=el("details");d.append(el("summary",title));return d;}
 function button(txt,fn){const b=el("button",txt);b.type="button";b.onclick=fn;return b;}
 function cell(tr,child,tag="td"){const c=el(tag);c.append(child);tr.append(c);return c;}
