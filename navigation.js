@@ -5,6 +5,12 @@
     const nav=document.querySelector('nav.eng-tabs');
     if(!nav || nav.dataset.enhanced==='true') return;
     nav.dataset.enhanced='true';
+    if(!nav.querySelector('a[href="document-builder.html"]')){
+      const cluster=nav.querySelector('.nav-cluster[aria-label="Инструменты"]')||nav;
+      const link=document.createElement('a');link.href=new URL('document-builder.html',document.currentScript?.src||location.href).href;link.className='eng-tab';link.textContent='Документы';
+      if(location.pathname.endsWith('/document-builder.html'))link.classList.add('active');
+      cluster.appendChild(link);
+    }
     // Reuse server-rendered navigation, avoiding a large layout shift.
     // Older pages without static markup remain backward compatible.
     const wrapper=nav.parentElement.classList.contains('site-nav-wrap')?nav.parentElement:document.createElement('div');
@@ -54,7 +60,8 @@
  ['Карьера','index.html',[['index.html','Профессии'],['compare.html','Сравнение'],['map.html','Обучение']]],
  ['Академия','academy-knowledge-map.html',[['academy-knowledge-map.html','Карта знаний'],['academy.html','Каталог задач'],['engineering-lessons.html','Вводный практикум'],['academy-preview.html','Об академии']]],
  ['Технологии','processes.html',[['processes.html','Процессы'],['materials.html','Материалы']]],
- ['Инструменты','calculator.html',[['calculator.html','Калькуляторы'],['calculator-atlas.html','Атлас расчётов'],['measurement-lab.html','Измерительная лаборатория'],['estimate-matrix.html','Сметная матрица'],['estimate-reference.html','Справочник расценок']]],
+ ['Инструменты','calculator.html',[['calculator.html','Калькуляторы'],['calculator-atlas.html','Атлас расчётов'],['measurement-lab.html','Измерительная лаборатория']]],
+ ['Документы','document-builder.html',[['document-builder.html','Конструктор документов'],['estimate-reference.html','Справочник расценок'],['estimate-matrix.html','Сметная матрица (прежний вход)']]],
  ['База знаний','dictionary.html',[['dictionary.html','Словарь']]],
  ['Лаборатории','robotics.html',[['robotics.html','Робототехника'],['coding.html','Кодинг'],['ai.html','Для ИИ'],['ai-training.html','Обучение ИИ'],['iishnitsa.html','ИИШНИЦА']]],
  ['Сообщество','calendar.html',[['calendar.html','Календарь'],['lineage2.html','Lineage II'],['resources.html','Ресурсы']]]
@@ -70,7 +77,7 @@
  // Secondary memberships are editorial, not inferred similarity.
  const memberships=[["engineering-lessons.html","Инструменты"],["measurement-lab.html","Академия"],["dictionary.html","Академия"],["calculator.html","Технологии"],["materials.html","База знаний"],["processes.html","База знаний"],["robotics.html","Технологии"],["map.html","Академия"]];
  for(const [url,name] of memberships){const target=groups.find(g=>g[0]===name);if(target&&pages.has(url)&&!target[2].some(p=>p[0]===url))target[2].push([url,pages.get(url)]);}
- const groupIds=['career','academy','technology','tools','knowledge','labs','community'];
+ const groupIds=['career','academy','technology','tools','documents','knowledge','labs','community'];
  const primary=new Map();for(const [url] of pages){const secondary=new Set(memberships.filter(m=>m[0]===url).map(m=>m[1]));primary.set(url,groups.find(g=>g[2].some(p=>p[0]===url)&&!secondary.has(g[0])));}
  const related=(page)=>groups.filter(g=>g[2].some(p=>p[0]===page));
  const contextUrl=(url,g)=>url+'?navctx='+encodeURIComponent(groupIds[groups.indexOf(g)]);
@@ -81,7 +88,7 @@
  ['map.html','coding.html'],['map.html','robotics.html'],['academy-knowledge-map.html','map.html'],
  ['academy.html','engineering-lessons.html'],['engineering-lessons.html','calculator.html'],
  ['materials.html','dictionary.html'],['processes.html','calculator.html'],['estimate-matrix.html','estimate-reference.html'],
- ['calculator.html','estimate-matrix.html'],['measurement-lab.html','dictionary.html'],['resources.html','ai.html'],
+ ['measurement-lab.html','dictionary.html'],['resources.html','ai.html'],
  ['resources.html','coding.html'],['iishnitsa.html','resources.html'],['ai-training.html','map.html'],
  ['robotics.html','processes.html'],['calculator-atlas.html','processes.html']
  ];
