@@ -2,7 +2,7 @@
 "use strict";
 const api=window.documentBuilder,$=id=>document.getElementById(id);
 const e=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
-let ids=[],data={},estimate=null,downloads={},generation=0,matchedNorms=[];
+let ids=[],data={},estimate=null,downloads={},generation=0,matchedNorms=[],expectedScope="";
 function reset(){generation++;$("review").hidden=true;$("results").hidden=true;downloads={};$("downloads").replaceChildren();$("preview").replaceChildren();}
 $("works").addEventListener("input",reset);$("source").addEventListener("input",reset);$("task").addEventListener("input",reset);$("files").addEventListener("change",reset);
 $("includeEstimate").addEventListener("change",reset);
@@ -35,10 +35,10 @@ async function prepare(){
    if(sources.reduce((sum,src)=>sum+src.text.length,0)>200000)throw Error("Суммарный текст превышает 200 000 символов.");
   }
   if(token!==generation)return;
-  const parsed=api.mergeSources($("task").value,sources);data=estimate?parsed.data:api.applyWorks(parsed.data,workText);
+  const parsed=api.mergeSources($("task").value,sources);data=estimate?parsed.data:api.applyWorks(parsed.data,workText);expectedScope="";
   if(estimate){
    const work=estimate.rows.map(r=>r.name+" — "+r.qty.map((q,i)=>estimate.objects[i]+": "+q+" "+r.unit).join("; ")+"; "+r.rate.toLocaleString("ru-RU")+" руб./"+r.unit+"; "+r.total.toLocaleString("ru-RU")+" руб.").join("\n");
-   data.subject=(data.subject?data.subject+"\n":"")+work;
+   expectedScope=work;data.subject=(data.subject?data.subject+"\n":"")+work;
    $("estimateInfo").textContent="Из сметы (основной перечень работ) перенесены "+estimate.rows.length+" позиций; итог "+estimate.total.toLocaleString("ru-RU")+" руб. Укажите или проверьте сумму с учётом НДС.";
    if(!data.amount&&!(ids.length===1&&ids[0]==="act"))data.amount=estimate.total.toLocaleString("ru-RU",{maximumFractionDigits:2})+" руб.";
   }else $("estimateInfo").textContent="";
@@ -75,6 +75,7 @@ $("generate").addEventListener("click",()=>{
  $("reviewStatus").textContent="";$("results").hidden=true;downloads={};
  try{
   const missing=api.missing(ids,data);if(missing.length){$("reviewStatus").textContent="Заполните: "+missing.map(k=>api.labels[k]).join(", ");$("doc-"+missing[0])?.focus();return;}
+  if(estimate&&expectedScope&&!String(data.subject||"").includes(expectedScope))throw Error("Перечень и расценки из сметы изменены в тексте. Исправьте их в матрице и сформируйте документы заново.");
   const issues=api.validatePackage(ids,data,estimate);if(issues.length)throw Error(issues.join("\n"));
   if(estimate&&estimate.rows.some(r=>r.qa!=="Расчёт по выборке")&&!$("qaConfirmed").checked)throw Error("Подтвердите ознакомление с предупреждениями сметы.");
   const out=$("downloads"),preview=$("preview");out.replaceChildren();preview.replaceChildren();
