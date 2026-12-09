@@ -7,6 +7,8 @@ on:
       - 'estimate-*.js'
       - 'document-builder*'
       - 'tests/document-builder*'
+      - 'tests/estimate-norm-registry.cjs'
+      - 'navigation.js'
       - 'estimate-matrix.html'
       - 'estimate-matrix.css'
       - 'tests/estimate-matrix*'
@@ -29,6 +31,8 @@ on:
       - 'estimate-*.js'
       - 'document-builder*'
       - 'tests/document-builder*'
+      - 'tests/estimate-norm-registry.cjs'
+      - 'navigation.js'
       - 'estimate-matrix.html'
       - 'estimate-matrix.css'
       - 'tests/estimate-matrix*'
@@ -66,6 +70,8 @@ jobs:
           node tests/practical-calculator-unit.cjs
           node --test tests/estimate-matrix-core.test.cjs
           node tests/document-builder.cjs
+          node tests/estimate-norm-registry.cjs
+          python3 tests/document-builder-ooxml.py
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 18
