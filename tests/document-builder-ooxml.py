@@ -35,12 +35,15 @@ with tempfile.TemporaryDirectory() as name:
     with checked_zip(p/"offer.docx") as doc:
         tree=ET.fromstring(doc.read("word/document.xml"))
         text="\n".join(n.text or "" for n in tree.iter(W+"t"))
+        assert "ПРОЕКТ — НЕ УТВЕРЖДЕНО" in text
+        assert "Не является проектной или рабочей документацией" in text
         assert "ООО Монтаж" in text and "Монтаж СКУД" in text and "304,52 руб." in text
         assert tree.find(".//"+W+"sectPr/"+W+"titlePg") is not None
         assert ET.fromstring(doc.read("word/header1.xml")).find(".//"+W+"fldSimple") is not None
         assert tree.find(".//"+W+"pgMar").get(W+"gutter")=="0"
     with checked_zip(p/"estimate.xlsx") as x:
         tree=ET.fromstring(x.read("xl/worksheets/sheet1.xml"))
+        assert "КОММЕРЧЕСКИЙ РАСЧЁТ — НЕ НОРМАТИВНАЯ СМЕТА" in "".join(n.text or "" for n in tree.iter(S+"t"))
         cells={c.get("r"):c for c in tree.iter(S+"c")}
         values=[Decimal(c.find(S+"v").text) for c in cells.values() if c.find(S+"f") is not None]
         subtotal=Decimal("3")*Decimal("100.50")
