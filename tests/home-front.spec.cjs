@@ -6,7 +6,7 @@ for(const width of [320,390,1280])for(const theme of ['dark','light']){
   await page.goto('/index.html');
   await expect(page.locator('html')).toHaveClass(new RegExp('theme-'+theme));
   await expect(page.locator('.page-header h1')).toHaveText('Инженерия: профессии, материалы и технологии.');
-  const calendar=page.locator('.page-header').getByRole('link',{name:'Календарь праздников',exact:true});
+  const calendar=page.locator('.home-utility').getByRole('link',{name:'Календарь праздников',exact:true});
   await expect(calendar).toBeVisible();
   expect((await calendar.boundingBox()).y).toBeLessThan(700);
   expect(await page.locator('.learning-path-card h3').allTextContents()).toEqual(['Учиться и выбирать профессию','Найти процесс или материал','Посчитать','ИИ']);

@@ -3,14 +3,16 @@
   'use strict';
   function init(){
     const nav=document.querySelector('nav.eng-tabs');
-    if(!nav || nav.dataset.enhanced==='true') return;
-    nav.dataset.enhanced='true';
-    if(!nav.querySelector('a[href="document-builder.html"]')){
+    if(!nav)return;
+    const docsAvailable=!/^(?:www\.)?enjigirling\.ru$/i.test(location.hostname);
+    if(docsAvailable&&!Array.from(nav.querySelectorAll('a[href]')).some(a=>new URL(a.href).pathname.endsWith('/document-builder.html'))){
       const cluster=nav.querySelector('.nav-cluster[aria-label="Инструменты"]')||nav;
       const link=document.createElement('a');link.href=new URL('document-builder.html',document.currentScript?.src||location.href).href;link.className='eng-tab';link.textContent='Документы';
       if(location.pathname.endsWith('/document-builder.html'))link.classList.add('active');
       cluster.appendChild(link);
     }
+    if(nav.dataset.enhanced==='true')return;
+    nav.dataset.enhanced='true';
     // Reuse server-rendered navigation, avoiding a large layout shift.
     // Older pages without static markup remain backward compatible.
     const wrapper=nav.parentElement.classList.contains('site-nav-wrap')?nav.parentElement:document.createElement('div');
@@ -68,7 +70,7 @@
  ];
  // These routes still return 404 on the VM. Do not generate additional dead links there.
  const unavailable=/^(?:www\.)?enjigirling\.ru$/i.test(location.hostname)
-  ?new Set(['academy.html','academy-knowledge-map.html','estimate-matrix.html','estimate-reference.html']):new Set();
+  ?new Set(['academy.html','academy-knowledge-map.html','estimate-matrix.html','estimate-reference.html','document-builder.html']):new Set();
  for(const group of groups){
   group[2]=group[2].filter(([url])=>!unavailable.has(url));
   if(unavailable.has(group[1]))group[1]=group[2][0]?.[0];
@@ -233,15 +235,18 @@
  document.addEventListener('pointerdown',e=>{if(!nav.contains(e.target))nav.querySelectorAll('details').forEach(d=>d.open=false)});nav.addEventListener('keydown',e=>{if(e.key==='Escape'){const d=crumbs.querySelector('details[open]')||nav.querySelector('details[open]');if(d){d.open=false;d.querySelector('summary').focus()}}});
  const main=document.querySelector('main');
  const inlineMenu=main?.querySelector(':scope > .site-nav-wrap');
+ const readingHeader=document.documentElement.hasAttribute('data-public-reading')?main?.querySelector(':scope > .site-topbar'):null;
  const compact=window.matchMedia('(max-width: 860px)');
  const place=()=>{
    if(compact.matches){
      disclosure.append(crumbs);nav.append(disclosure);
-     if(inlineMenu)inlineMenu.after(nav);
+     if(readingHeader)readingHeader.after(nav);
+     else if(inlineMenu)inlineMenu.after(nav);
      else (main||document.body).prepend(nav);
    }else{
      disclosure.open=false;nav.append(crumbs);disclosure.remove();
-     (main||document.body).prepend(nav);
+     if(readingHeader)readingHeader.after(nav);
+     else (main||document.body).prepend(nav);
    }
  };
  place();

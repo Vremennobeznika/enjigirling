@@ -7,13 +7,21 @@ for(const path of pages){
     const errors=[];
     page.on('pageerror',e=>errors.push(e.message));
     await page.goto('/'+path);
-    await expect(page.locator('nav.eng-tabs a')).toHaveCount(path==='index.html'?15:13);
-    const nav=page.locator('.site-nav-toggle');
-    await expect(nav).toBeVisible();
-    await nav.click();
-    await expect(nav).toHaveAttribute('aria-expanded','true');
-    await page.keyboard.press('Escape');
-    await expect(nav).toHaveAttribute('aria-expanded','false');
+    await expect(page.locator('nav.eng-tabs a')).toHaveCount(path==='index.html'?16:14);
+    if(path==='index.html'){
+      const menu=page.locator('.home-menu');
+      await menu.locator('summary').click();
+      await expect(menu.locator('nav')).toBeVisible();
+      await menu.locator('summary').click();
+      await expect(menu.locator('nav')).toBeHidden();
+    }else{
+      const nav=page.locator('.site-nav-toggle');
+      await expect(nav).toBeVisible();
+      await nav.click();
+      await expect(nav).toHaveAttribute('aria-expanded','true');
+      await page.keyboard.press('Escape');
+      await expect(nav).toHaveAttribute('aria-expanded','false');
+    }
     const overflow=await page.evaluate(()=>({
       viewport:document.documentElement.clientWidth,
       page:document.documentElement.scrollWidth,
@@ -33,6 +41,7 @@ for(const path of pages){
   try{
    await page.goto('/'+path);
    await expect(page.locator('.site-nav-wrap > nav.eng-tabs a')).toHaveCount(path==='index.html'?15:13);
+   if(path==='index.html')await page.locator('.home-menu summary').click();
    await expect(page.locator('.site-nav-wrap > nav.eng-tabs a').first()).toBeVisible();
    await expect(page.locator('.site-nav-toggle')).toBeHidden();
   }finally{await context.close();}
@@ -53,7 +62,7 @@ for(const width of [320,390]){
   const topbar=page.locator('.site-topbar');
   let topbarY,headingY;
   try{
-    await page.goto('/index.html',{waitUntil:'commit'});
+    await page.goto('/compare.html',{waitUntil:'commit'});
     await expect(heading).toBeVisible();
     await expect(menu).toBeHidden();
     topbarY=(await topbar.boundingBox()).y;
@@ -87,13 +96,14 @@ test('static menu links recover if loading navigation.js fails',async({page})=>{
   await page.setViewportSize({width:320,height:812});
   await page.route('**/navigation.js',route=>route.abort());
   await page.goto('/index.html');
+  await page.locator('.home-menu summary').click();
   await expect(page.locator('#site-main-navigation a[href="calculator.html"]')).toBeVisible({timeout:5000});
 });
 
 test('route without contextual navigation does not retain reserved space',async({page})=>{
   await page.setViewportSize({width:320,height:812});
   await page.route('**/unclassified.html',async route=>{
-    const response=await route.fetch({url:new URL('/index.html',route.request().url()).href});
+    const response=await route.fetch({url:new URL('/compare.html',route.request().url()).href});
     await route.fulfill({response});
   });
   await page.goto('/unclassified.html');

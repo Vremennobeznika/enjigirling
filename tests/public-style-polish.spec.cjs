@@ -1,0 +1,59 @@
+const {test,expect}=require('@playwright/test');
+const reading=['academy-preview.html','academy.html','academy-knowledge-map.html','engineering-lessons.html','estimate-reference.html','lineage2.html','articles/utopia-math-analysis.html'];
+for(const width of [320,390,1366])for(const theme of ['dark','light']){
+ test(`home compact ${width} ${theme}`,async({page},info)=>{
+  await page.setViewportSize({width,height:768});
+  await page.addInitScript(t=>localStorage.setItem('theme',t),theme);
+  await page.goto('/index.html');
+  await expect(page.locator('html')).toHaveClass(new RegExp('theme-'+theme));
+  await expect(page.locator('.home-utility').getByRole('link',{name:'Календарь праздников'})).toBeVisible();
+  await expect(page.locator('#globalSearch')).toBeVisible();
+  await expect(page.locator('#context-nav')).toBeHidden();
+  const cards=page.locator('.learning-path-card');
+  expect(await cards.locator('h3').allTextContents()).toEqual(['Учиться и выбирать профессию','Найти процесс или материал','Посчитать','ИИ']);
+  expect(await cards.last().evaluate(x=>x.getBoundingClientRect().bottom)).toBeLessThan(768);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+  const menu=page.locator('.home-menu');
+  await expect(menu.locator('nav.eng-tabs')).toBeHidden();
+  if(info.project.name==='chromium'&&theme==='dark'&&[390,1366].includes(width))await page.screenshot({path:`../home-compact-${width}.png`});
+  await menu.locator('summary').focus();
+  await page.keyboard.press('Enter');
+  await expect(menu.locator('a.eng-tab')).toHaveCount(16);
+  await expect(menu.getByRole('link',{name:'Документы',exact:true})).toBeVisible();
+  await expect(menu.locator('a.eng-tab').first()).toBeVisible();
+  await page.keyboard.press('Enter');
+  await expect(menu.locator('nav.eng-tabs')).toBeHidden();
+  await expect(page.locator('footer').getByRole('link',{name:'Поддержать (Tribute)'})).toHaveCount(1);
+ });
+}
+for(const route of reading)test(`shared reading shell: ${route}`,async({page},info)=>{
+ await page.setViewportSize({width:390,height:820});
+ await page.addInitScript(()=>{if(!sessionStorage.getItem('theme-fixture')){localStorage.setItem('theme','dark');sessionStorage.setItem('theme-fixture','1');}});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('/'+route);
+ const title=page.locator('main#main-content h1').first();
+ await expect(title).toBeVisible();
+ await expect(page.locator('html')).toHaveClass(/theme-dark/);
+ const palette=()=>page.locator('body').evaluate(n=>getComputedStyle(n).backgroundColor);
+ expect(await palette()).toBe('rgb(16, 16, 16)');
+ expect(await title.evaluate(e=>getComputedStyle(e).fontFamily)).toMatch(/^Arial/i);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(391);
+ await expect(page.locator('.site-topbar .theme-toggle')).toHaveCount(1);
+ await page.locator('.site-topbar .theme-toggle').click();
+ await expect(page.locator('html')).toHaveClass(/theme-light/);
+ await expect.poll(palette).toBe('rgb(255, 255, 255)');
+ await page.reload();
+ await expect(page.locator('html')).toHaveClass(/theme-light/);
+ await expect(page.locator('footer').getByRole('link',{name:'Поддержать (CloudTips)'})).toHaveCount(1);
+ expect(errors).toEqual([]);
+ if(info.project.name==='chromium'&&route==='estimate-reference.html')await page.screenshot({path:'../standalone-style-reference.png'});
+});
+test('existing Lineage help and estimate reference filters still work',async({page})=>{
+ await page.goto('/lineage2.html');
+ await page.locator('#q').fill('перегруз');
+ await expect(page.getByText('Перегруз',{exact:true})).toBeVisible();
+ await page.goto('/estimate-reference.html');
+ await page.locator('#search').fill('кабель');
+ await expect(page.getByRole('cell',{name:'Кабель',exact:true})).toBeVisible();
+ await expect(page.getByRole('cell',{name:'Камеры наружные',exact:true})).toBeHidden();
+});

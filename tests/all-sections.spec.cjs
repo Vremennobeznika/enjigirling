@@ -11,7 +11,7 @@ for(const section of sections){
   });
   await page.goto('/'+section,{waitUntil:'load'});
   await expect(page.locator('main')).toHaveCount(1);
-  await expect(page.locator('nav.eng-tabs a')).toHaveCount(section==='index.html'?15:13);
+  await expect(page.locator('nav.eng-tabs a')).toHaveCount(section==='index.html'?16:14);
   const main=page.locator('main');
   await expect(main).toBeVisible();
   const dimensions=await page.evaluate(()=>({document:document.documentElement.scrollWidth,viewport:document.documentElement.clientWidth}));
@@ -22,16 +22,19 @@ for(const section of sections){
 }
 test('shared navigation reaches every section without 404',async({page})=>{
  await page.goto('/index.html');
- const expected=new Set([...sections,'robotics.html','coding.html','ai.html','iishnitsa.html','lineage2.html','academy-knowledge-map.html']);
+ const expected=new Set([...sections,'robotics.html','coding.html','ai.html','iishnitsa.html','lineage2.html','academy-knowledge-map.html','document-builder.html']);
  const links=page.locator('nav.eng-tabs a');
- const urls=await links.evaluateAll(nodes=>nodes.map(a=>(a.getAttribute('href')||'').split('#')[0]));
+ const urls=await links.evaluateAll(nodes=>nodes.map(a=>new URL(a.href).pathname.split('/').pop()));
  expect(new Set(urls)).toEqual(expected);
  for(const section of expected){
-  const link=page.locator('nav.eng-tabs a[href="'+section+'"]');
+  const link=page.locator('nav.eng-tabs a[href$="'+section+'"]');
   if(await link.count()===0){
    await page.goto('/'+section,{waitUntil:'load'});
   }else{
-   if(!await link.isVisible())await page.locator('.site-nav-toggle').click();
+   if(!await link.isVisible()){
+    const home=page.locator('.home-menu summary');
+    await (await home.count()?home:page.locator('.site-nav-toggle')).click();
+   }
    await link.click();
   }
   await expect(page).toHaveURL(new RegExp('/'+section.replace('.','\\.')+'$'));

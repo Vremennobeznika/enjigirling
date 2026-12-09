@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-context-nav-missing>
 <head>
+<meta charset="UTF-8">
+
 <style data-theme-bootstrap>html{background:#101010;color-scheme:dark}html.theme-light{background:#fff;color-scheme:light}html.theme-dark{background:#101010;color-scheme:dark}</style>
 <script data-theme-bootstrap>(function(){var light=false;try{light=localStorage.getItem('theme')==='light'}catch(e){}document.documentElement.classList.add(light?'theme-light':'theme-dark')})();</script>
 
 
 
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<meta charset="UTF-8">
 <meta name="author" content="Редакция ENJIGIRLING">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
@@ -41,12 +42,13 @@
 <link rel="canonical" href="https://vremennobeznika.github.io/enjigirling/">
 <link rel="stylesheet" href="header-stable.css?v=3">
 <link rel="stylesheet" href="support-links.css">
+<link rel="stylesheet" href="home-compact.css">
 </head>
-<body>
+<body class="home-compact">
 <a class="skip-link" href="#main-content">Перейти к содержимому</a>
 <main class="site-page" id="main-content">
   <div class="site-topbar"><a class="site-brand" href="index.html" aria-label="ENJIGIRLING — главная">ENJIGIRLING <span>/ ENGINEERING INDEX</span></a><button class="theme-toggle theme-toggle-top" id="themeToggle" type="button" aria-label="Переключить тему">☾</button></div>
-  <div class="site-nav-wrap"><button type="button" class="site-nav-toggle" aria-controls="site-main-navigation" aria-expanded="false" aria-label="Открыть разделы сайта">Разделы сайта</button><nav id="site-main-navigation" class="eng-tabs" aria-label="Основная навигация">
+  <div class="home-utility"><a class="footer-btn" href="calendar.html">Календарь праздников</a><details class="home-menu"><summary>Все разделы</summary><div class="site-nav-wrap"><button type="button" class="site-nav-toggle" aria-controls="site-main-navigation" aria-expanded="false" aria-label="Открыть разделы сайта">Разделы сайта</button><nav id="site-main-navigation" data-enhanced="true" class="eng-tabs" aria-label="Основная навигация">
 <div class="nav-cluster" role="group" aria-label="Карьера">
 <span class="nav-cluster-title" aria-hidden="true">Карьера</span>
 <a href="index.html" class="eng-tab active" aria-current="page">Профессии</a>
@@ -80,37 +82,33 @@
 <a href="ai.html" class="eng-tab">Для ИИ</a>
 <a href="iishnitsa.html" class="eng-tab">ИИШНИЦА</a>
 </div>
-</nav><noscript><style>@media(max-width:860px){.site-nav-wrap>.eng-tabs{display:flex!important}.site-nav-wrap>.site-nav-toggle{display:none!important}}</style></noscript></div>
+</nav><noscript><style>@media(max-width:860px){.site-nav-wrap>.eng-tabs{display:flex!important}.site-nav-wrap>.site-nav-toggle{display:none!important}}</style></noscript></div></details></div>
 
 
 <header class="page-header">
-    <span class="hero-eyebrow">СПРАВОЧНИК ИНЖЕНЕРНЫХ ПРОФЕССИЙ / 2026</span>
     <h1>Инженерия: профессии, материалы и технологии.</h1>
-    <p><a class="footer-btn" href="calendar.html">Календарь праздников</a></p>
-    <p>Изучайте инженерные профессии, производственные процессы и материалы. Разделы объединены по задачам: карьера, технологии, лаборатории, инструменты, база знаний и сообщество.</p>
-    <div class="hero-stats"><span><strong>54</strong> профессии</span><span><strong>18</strong> направлений</span><span><strong>9</strong> разделов</span></div>
+
+    <p>Найдите нужный раздел или начните с поиска.</p>
   </header>
-
-  <section class="learning-paths" aria-labelledby="learningPathsHeading">
-    <div class="catalog-section-heading"><h2 id="learningPathsHeading">С чего начать</h2><span>Четыре маршрута по связанным разделам</span></div>
-    <div class="learning-path-grid">
-      <article class="learning-path-card"><span class="learning-path-number">01 / КАРЬЕРА</span><h3>Учиться и выбирать профессию</h3><p>Задачи, направления подготовки и практикумы.</p><div class="learning-path-links"><a href="map.html">Обучение</a><a href="#profession-catalog">Профессии</a></div></article>
-      <article class="learning-path-card"><span class="learning-path-number">02 / ТЕХНОЛОГИИ</span><h3>Найти процесс или материал</h3><p>Производственные процессы и свойства материалов.</p><div class="learning-path-links"><a href="processes.html">210 процессов</a><a href="materials.html">172 материала</a></div></article>
-      <article class="learning-path-card"><span class="learning-path-number">03 / ИНСТРУМЕНТЫ</span><h3>Посчитать</h3><p>Инженерные калькуляторы и практика измерений.</p><div class="learning-path-links"><a href="calculator.html">Калькуляторы</a><a href="measurement-lab.html">Измерения</a></div></article>
-      <article class="learning-path-card"><span class="learning-path-number">04 / ИИ</span><h3>ИИ</h3><p>Инструменты, обучение и база знаний для работы с ИИ.</p><div class="learning-path-links"><a href="ai.html">Раздел ИИ</a><a href="iishnitsa.html">ИИШНИЦА</a></div></article>
-    </div>
-  </section>
-
   <section class="global-search" aria-labelledby="globalSearchTitle">
-    <h2 id="globalSearchTitle">Поиск по инженерному справочнику</h2>
-    <p>Профессии, материалы, производственные процессы и термины словаря. Остальные разделы доступны в меню.</p>
+    <h2 class="sr-only" id="globalSearchTitle">Поиск по инженерному справочнику</h2>
     <label for="globalSearch" class="sr-only">Поиск по всему справочнику</label>
     <input id="globalSearch" type="search" placeholder="Например: сварка, сталь, КИП…" autocomplete="off">
     <p id="globalSearchStatus" role="status" aria-live="polite"></p>
     <div id="globalSearchResults" class="global-results" hidden></div>
   </section>
+  <section class="learning-paths" aria-labelledby="learningPathsHeading">
+    <div class="catalog-section-heading"><h2 id="learningPathsHeading">С чего начать</h2></div>
+    <div class="learning-path-grid">
+      <article class="learning-path-card"><h3>Учиться и выбирать профессию</h3><p>Задачи, направления подготовки и практикумы.</p><div class="learning-path-links"><a href="map.html">Обучение</a><a href="#profession-catalog">Профессии</a></div></article>
+      <article class="learning-path-card"><h3>Найти процесс или материал</h3><p>Производственные процессы и свойства материалов.</p><div class="learning-path-links"><a href="processes.html">210 процессов</a><a href="materials.html">172 материала</a></div></article>
+      <article class="learning-path-card"><h3>Посчитать</h3><p>Инженерные калькуляторы и практика измерений.</p><div class="learning-path-links"><a href="calculator.html">Калькуляторы</a><a href="measurement-lab.html">Измерения</a></div></article>
+      <article class="learning-path-card"><h3>ИИ</h3><p>Инструменты, обучение и база знаний для работы с ИИ.</p><div class="learning-path-links"><a href="ai.html">Раздел ИИ</a><a href="iishnitsa.html">ИИШНИЦА</a></div></article>
+    </div>
+  </section>
 
-  <div class="profession-tools" id="profession-catalog">
+  <div class="catalog-section-heading" id="profession-catalog"><h2>Каталог профессий</h2><span id="professionCount" aria-live="polite"></span></div>
+  <div class="profession-tools">
     <div class="profession-search-wrap">
       <label for="professionSearch" class="sr-only">Поиск по профессиям</label>
       <input id="professionSearch" type="search" placeholder="Название профессии или направление…" autocomplete="off">
@@ -134,7 +132,6 @@
     <p class="standards-note-source">Правовая основа: <a href="https://www.consultant.ru/document/cons_doc_LAW_34683/e76d6076ad800a12efcec206f99ad6c59b58517e/" target="_blank" rel="noopener noreferrer">статья 195.3 ТК РФ</a>. Наличие ссылки на профстандарт в карточке профессии само по себе не означает его обязательности для каждой должности или организации.</p>
   </aside>
 
-  <div class="catalog-section-heading"><h2>Каталог профессий</h2><span id="professionCount" aria-live="polite"></span></div>
   <div class="eng-grid" id="professionsGrid"></div>
 </main>
 
@@ -149,6 +146,7 @@
   <p>© 2026 ENJIGIRLING · Редакционный инженерный справочник. <a href="https://t.me/enjigirling" target="_blank" rel="noopener noreferrer me">Канал редакции в Telegram</a>. <a href="https://github.com/Vremennobeznika/enjigirling" target="_blank" rel="noopener noreferrer">Исходный код и история изменений</a> · <a href="https://github.com/Vremennobeznika/enjigirling/blob/main/audit/release-engineering-and-links-2026-10-25.md" target="_blank" rel="noopener noreferrer">Предпубликационный аудит источников</a>.</p>
 
 <div class="footer-donations footer-donations--site" aria-label="Поддержать проект"><a href="https://web.tribute.tg/d/Mue" class="footer-btn footer-btn--donate" target="_blank" rel="noopener noreferrer">Поддержать (Tribute)</a><a href="https://pay.cloudtips.ru/p/72472d16" class="footer-btn footer-btn--donate" target="_blank" rel="noopener noreferrer">Поддержать (CloudTips)</a></div>
+ <p class="site-data-counts">В справочнике: <strong>54</strong> профессии, <strong>18</strong> направлений и <strong>9</strong> разделов.</p>
 </footer>
 
 <script src="data.js"></script>
