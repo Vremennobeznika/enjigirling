@@ -81,7 +81,7 @@ function mergeSources(task,sources){
 function money(value){
  const normalized=String(value??"").trim().replace(/[\u00A0\u202F]/g," ");
  const m=normalized.match(/^(\d{1,3}(?: \d{3})+|\d+)(?:[.,](\d{1,2}))?\s*(?:руб(?:\.|лей)?|₽|RUB)?$/i);
- if(!m)return null;
+ if(!m||m[1].replace(/ /g,"").length>12)return null;
  const n=BigInt(m[1].replace(/ /g,""))*100n+BigInt((m[2]||"").padEnd(2,"0"));
  return n>99999999999999n?null:n;
 }
@@ -102,8 +102,8 @@ function validate(ids,data,estimate){
   else if(estimate&&n!==money(String(estimate.total)))errors.push("Стоимость отличается от итога сметы.");
  }
  if(!validDocumentDate(data.date))errors.push("Введите существующую дату в формате ДД.ММ.ГГГГ или ГГГГ-ММ-ДД.");
- if(ids.includes("act")){
-  const t=String(data.tax||"").trim();if(!t||/не указан|неизвест|уточн/i.test(t))errors.push("Уточните налоговый статус цены для акта.");
+ if(ids.some(id=>["act","contract","invoice"].includes(id))){
+  const t=String(data.tax||"").trim();if(!t||/не указан|неизвест|уточн/i.test(t))errors.push("Уточните налоговый статус цены перед оформлением договора, акта или счёта.");
  }
  return errors;
 }
@@ -153,8 +153,15 @@ function docx(id,data){
 }
 function fromEstimate(project,calc){if(!project||!Array.isArray(project.objects)||!project.objects.length||!Array.isArray(project.rows)||!project.rows.length||project.rows.length>500||project.objects.length>50)throw Error("Некорректный проект сметы");
  if(project.objects.some(x=>typeof x!=="string"||!x.trim()))throw Error("Заполните объекты сметы");
- const rows=project.rows.map(r=>{if(!r||typeof r.name!=="string"||!r.name.trim()||typeof r.unit!=="string"||!r.unit.trim()||!Array.isArray(r.qty)||r.qty.length!==project.objects.length||!Array.isArray(r.quotes)||r.quotes.length>100)throw Error("Неполная позиция сметы");const z=calc(r.qty,r.base,r.quotes,r.k,r.reason,r.proof,r.conditions);if(z.rate===null||z.total===null||!Number.isFinite(z.rate)||!Number.isFinite(z.total))throw Error("Смета не рассчитана: "+r.name);return {name:r.name,unit:r.unit,qty:r.qty.slice(),rate:z.rate,total:z.total};});
- const extra=project.extra??0;if(Number(extra)!==0&&(!String(project.extraReason||"").trim()||!calc.evidence(project.extraProof)))throw Error("Надбавка сметы не подтверждена");
+ const scalar=x=>typeof x==="string"||typeof x==="number"&&Number.isFinite(x);
+ const rows=project.rows.map(r=>{
+  if(!r||typeof r.name!=="string"||!r.name.trim()||typeof r.unit!=="string"||!r.unit.trim()||!Array.isArray(r.qty)||r.qty.length!==project.objects.length||!r.qty.every(scalar)||!scalar(r.base)||!scalar(r.k)||typeof r.reason!=="string"||!Array.isArray(r.quotes)||r.quotes.length>100||!r.quotes.every(q=>q&&scalar(q.price)&&["url","detail","date"].every(k=>typeof q[k]==="string")&&typeof q.confirmed==="boolean"))throw Error("Неполная или повреждённая позиция сметы");
+  if(r.conditions!==undefined&&(!Array.isArray(r.conditions)||r.conditions.length>6||!r.conditions.every(a=>a&&calc.conditionTypes.includes(a.type)&&scalar(a.percent)&&typeof a.reason==="string")||new Set(r.conditions.map(a=>a.type)).size!==r.conditions.length))throw Error("Некорректные условия сметы: "+r.name);
+  const z=calc(r.qty,r.base,r.quotes,r.k,r.reason,r.proof,r.conditions);
+  if(z.rate===null||z.total===null||!Number.isFinite(z.rate)||!Number.isFinite(z.total))throw Error("Смета не рассчитана: "+r.name);
+  return {name:r.name,unit:r.unit,qty:r.qty.slice(),rate:z.rate,total:z.total,qa:z.status,sourceCount:z.n,priceBasis:"Расчёт по сопоставимым предложениям; не подтверждённое КП"};
+ });
+ const extra=project.extra??0;if(!scalar(extra))throw Error("Некорректная надбавка");if(Number(extra)!==0&&(!String(project.extraReason||"").trim()||!calc.evidence(project.extraProof)))throw Error("Надбавка сметы не подтверждена");
  const total=calc.totals(rows.map(r=>r.total),extra);if(!total)throw Error("Некорректный итог сметы");
  return {objects:project.objects.slice(),rows,extra,total:total.total};
 }
