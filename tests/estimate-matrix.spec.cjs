@@ -57,4 +57,32 @@ test('estimate matrix scroll stays inside mobile viewport',async({page})=>{
  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(322);
  await page.locator('#theme').click();
  await expect(page.locator('html')).toHaveClass(/estimate-light/);
+});test('half kopeck stays equal in browser and exported workbook',async({page})=>{
+ await page.goto('/estimate-matrix.html');
+ page.on('dialog',d=>d.accept());
+ await page.getByLabel('Количество Объект 1',{exact:true}).fill('1');
+ await page.getByLabel('Количество Объект 2',{exact:true}).fill('0');
+ for(let i=0;i<3;i++){
+  await page.getByRole('button',{name:'+ Прайс',exact:true}).click();
+  const q=page.locator('.quote').nth(i);
+  await q.getByLabel('Цена',{exact:true}).fill('100.50');
+  await q.getByLabel('URL',{exact:true}).fill('https://decimal'+i+'.example');
+  await q.getByLabel('Позиция прайса, регион, состав',{exact:true}).fill('Синтетический тест');
+  await q.getByLabel('Дата проверки',{exact:true}).fill('2026-12-09');
+  await q.getByRole('checkbox').check();
+ }
+ await page.locator('#extra').fill('1');await page.locator('#extraReason').fill('Тест');
+ const proof=page.locator('#extraEvidence');
+ await proof.getByLabel('Вид основания',{exact:true}).selectOption('commercial');
+ await proof.getByLabel('Ссылка или реквизиты документа',{exact:true}).fill('Синтетический документ');
+ await proof.getByLabel('Пункт, значение, база начисления и применимость',{exact:true}).fill('1% к работе');
+ await proof.getByLabel('Дата проверки основания',{exact:true}).fill('2026-12-09');
+ await proof.getByLabel('Значение и применимость сверены с документом',{exact:true}).check();
+ await proof.getByLabel('Затраты не включены в базовую цену и другие надбавки',{exact:true}).check();
+ await expect(page.locator('#summary')).toContainText('101,51');
+ const dl=page.waitForEvent('download');await page.locator('#customerXlsx').click();
+ const data=await fs.readFile(await (await dl).path(),'utf8');
+ expect(data).toContain('<f>ROUND(H4*1/100,2)</f><v>1.01</v>');
+ expect(data).toContain('<f>SUM(H4:H5)</f><v>101.51</v>');
+ expect(data).not.toContain('Синтетический документ');
 });
