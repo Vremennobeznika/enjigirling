@@ -3,7 +3,7 @@
 const api=window.documentBuilder,$=id=>document.getElementById(id);
 const e=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
 let ids=[],data={},estimate=null,downloads={},generation=0,matchedNorms=[],expectedScope="";
-function reset(){generation++;$("review").hidden=true;$("results").hidden=true;downloads={};$("downloads").replaceChildren();$("preview").replaceChildren();}
+function reset(){$("draftPreview").replaceChildren();generation++;$("review").hidden=true;$("results").hidden=true;downloads={};$("downloads").replaceChildren();$("preview").replaceChildren();}
 $("works").addEventListener("input",reset);$("source").addEventListener("input",reset);$("task").addEventListener("input",reset);$("files").addEventListener("change",reset);
 $("includeEstimate").addEventListener("change",reset);
 document.addEventListener("estimate:changed",()=>{if($("includeEstimate").checked)reset();});
@@ -78,7 +78,12 @@ $("generate").addEventListener("click",()=>{
   if(estimate&&expectedScope&&!String(data.subject||"").includes(expectedScope))throw Error("Перечень и расценки из сметы изменены в тексте. Исправьте их в матрице и сформируйте документы заново.");
   const issues=api.validatePackage(ids,data,estimate);if(issues.length)throw Error(issues.join("\n"));
   if(estimate&&estimate.rows.some(r=>r.qa!=="Расчёт по выборке")&&!$("qaConfirmed").checked)throw Error("Подтвердите ознакомление с предупреждениями сметы.");
-  const out=$("downloads"),preview=$("preview");out.replaceChildren();preview.replaceChildren();
+  const out=$("downloads"),preview=$("preview");out.replaceChildren();preview.replaceChildren();$("draftPreview").replaceChildren();
+  const policy=api.publicExportPolicy(ids);
+  if(!policy.allowed){
+   for(const id of ids){const section=e("section");for(const p of api.paragraphs(id,api.documentData(ids,id,data)))section.append(e(p.heading?"h3":"p",p.text));$("draftPreview").append(section);}
+   $("reviewStatus").textContent=policy.reason;return;
+  }
   for(const id of ids){const type=api.types.find(t=>t[0]===id);const name=type[1]+".docx";const documentData=api.documentData(ids,id,data);downloads[name]=api.docx(id,documentData);
    const section=e("section");section.append(e("h3",type[1]));for(const p of api.paragraphs(id,documentData))section.append(e(p.heading?"h4":"p",p.text));preview.append(section);
   }
@@ -87,7 +92,7 @@ $("generate").addEventListener("click",()=>{
   $("results").hidden=false;$("results").scrollIntoView({block:"start",behavior:"smooth"});
  }catch(err){$("reviewStatus").textContent=err.message;}
 });
-$("downloadAll").addEventListener("click",()=>{if(Object.keys(downloads).length)download("Комплект документов.zip",api.zip(downloads));});
+$("downloadAll").addEventListener("click",()=>{if(!$("results").hidden&&api.publicExportPolicy(ids).allowed&&Object.keys(downloads).length)download("Комплект документов.zip",api.zip(downloads));});
 $("downloadQA").addEventListener("click",()=>{if($("results").hidden)return;const audit={type:"internal-review",documents:ids,priceBasis:estimate?"Расчёт по введённым предложениям":"Введённая пользователем сумма, источник не проверен",estimate:estimate?{rows:estimate.rows,extra:estimate.extra,total:estimate.total}:null,norms:matchedNorms.map(({title,url,scope,status,reviewed,attestation})=>({title,url,scope,status,reviewed,attestation})),checks:{requiredFields:"filled",amount:"validated",technicalAttestation:"BLOCKED",normApplicability:"requires independent project-specific review",legalReview:"not performed",actualSignatures:"not verified"}};download("Проверка_документов.json",JSON.stringify(audit,null,2));});
 let light=false;try{light=localStorage.getItem("theme")==="light";}catch{}
 function theme(){document.documentElement.classList.toggle("estimate-light",light);document.documentElement.classList.toggle("estimate-dark",!light);document.documentElement.classList.toggle("theme-light",light);document.documentElement.classList.toggle("theme-dark",!light);$("theme").textContent=light?"☀":"☾";$("theme").setAttribute("aria-pressed",String(light));}
