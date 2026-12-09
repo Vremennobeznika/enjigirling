@@ -62,6 +62,11 @@ function validatePackage(ids,data,estimate){
  const errors=[];for(const id of ids){const d=documentData(ids,id,data);for(const issue of validate([id],d,estimate))errors.push(types.find(t=>t[0]===id)[1]+": "+issue);}
  return errors;
 }
+function publicExportPolicy(ids){
+ if(!Array.isArray(ids)||!ids.length||ids.some(id=>!types.some(t=>t[0]===id)))return {allowed:false,reason:"Неизвестный тип документа."};
+ if(ids.some(id=>id==="act"||id==="spec"))return {allowed:false,reason:"Выгрузка акта и технического задания временно заблокирована: необходима независимая техническая проверка. Доступен только неутверждённый предпросмотр."};
+ return {allowed:true,reason:"Только проект для согласования; не допуск к работам и не подтверждение безопасности."};
+}
 function workLines(value){return String(value??"").replace(/\r\n?/g,"\n").split("\n").map(line=>line.trim()).filter(Boolean);}
 function selected(task,works){const request=String(task??"").trim();return !request&&workLines(works).length?["offer"]:types.filter(t=>t[2].test(request)).map(t=>t[0]);}
 function applyWorks(data,works){
@@ -221,6 +226,6 @@ async function extractDocx(bytes){const b=new Uint8Array(bytes),v=new DataView(b
  }
  throw Error("Текст DOCX не найден");
 }
-const api={types,labels,selected,workLines,applyWorks,parse,mergeSources,missing,money,validDocumentDate,validate,fieldsFor,documentData,validatePackage,paragraphs,docx,zip,fromEstimate,extractDocx,MAX};
+const api={types,labels,selected,workLines,applyWorks,parse,mergeSources,missing,money,validDocumentDate,validate,fieldsFor,documentData,validatePackage,publicExportPolicy,paragraphs,docx,zip,fromEstimate,extractDocx,MAX};
 if(typeof module!=="undefined")module.exports=api;else root.documentBuilder=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
