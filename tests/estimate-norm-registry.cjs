@@ -14,3 +14,14 @@ assert.equal(calc([5],700,quotes,1,"",{},[condition,{...condition,type:"height",
 assert.equal(calc([5],700,quotes,1,"",{},[condition,{...condition,type:"height"}]).rate,null);
 assert.equal(calc([5],700,quotes,1,"",{},[{...condition,proof:{}}]).rate,null);
 console.log("PASS: "+registry.records.length+" records, "+cases.length+" matching cases and condition regression");
+
+for(const [name,yes,no] of [
+ ["Монтаж пожарной сигнализации",["fire-install"],["voice-install","extinguish-install"]],
+ ["Монтаж СОУЭ",["voice-install"],["fire-install"]],
+ ["Монтаж АУПТ",["extinguish-install"],["fire-install"]],
+ ["Испытания электроустановок",["electric-test"],["fire-install"]],
+ ["Рабочая документация",["design-docs"],[]],
+ ["Пусконаладка АСУ ТП",["as-tz","as-test","as-stages"],["fire-install"]],
+ ["Монтаж технологического трубопровода",["pipe-mount"],["gesn30"]]
+]){const result=ids({name});for(const id of yes)assert.ok(result.includes(id),name+": missing "+id);for(const id of no)assert.ok(!result.includes(id),name+": unexpected "+id);}
+console.log("PASS seven additional scope cases");
