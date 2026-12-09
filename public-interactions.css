@@ -99,3 +99,36 @@ body .site-page .atlas-card :is(.material-card-meta,.process-card-meta)>a{
 }
 
 @media print{body .public-masthead,body #context-nav,body .footer-donations--site{display:none!important}}
+
+/* A single outline shape for the public UI. Native toggles, instrument faces
+   and illustrated data marks keep their geometry; tables keep their cell edges. */
+body :is(main,.public-masthead,.site-topbar,.site-nav-wrap,.modal,footer) :is(
+ button,a[role=button],input:not([type=checkbox],[type=radio],[type=range],[type=color],[type=hidden]),
+ select,textarea,article,details,output,figure
+){
+ border-radius:var(--eng-tile-radius)!important;
+}
+body :is(
+ .site-topbar .theme-toggle,.site-nav-wrap .site-nav-toggle,.site-nav-wrap>nav#site-main-navigation a.eng-tab,
+ #context-nav summary,#context-nav .crumb-menu,#context-nav .crumb-menu a,#context-nav .crumb-menu button,
+ .crumbs,.record-route,.modal,.modal .info-item,.modal .salary-grid>div,.modal .region-row,.modal .day-row,.modal .career-row,
+ .footer-btn,.footer-donations--site a,.home-menu>summary,.learning-path-links a,.technology-links a,
+ .atlas-card a,.atlas-card summary,.eng-resource-link,.resource-chip-count,.prof-chip,.eng-tag,.age-badge,
+ .learning-total,.education-kind,.learning-chevron,.measurement-spec,.filter-status,.global-search,
+ .standards-note,.standards-note a,.ai-intro,.ai-hub-header,.ai-hub-actions a,.ai-transfer-links a,.ai-hub-note,
+ .atlas-ai-hub,.atlas-ai-pack,.atlas-filters,.calc-layout,.calc-controls,.calc-result,.calculator-group,
+ .calculator-group a,.calc-lab-sub,.field-guide,.coding-documents,.coding-library,.coding-topic,.comparison-controls,
+ .estimate-panel,.estimate-scroll,.lesson,.task,.public-reading .action,.public-reading .node,.public-reading .metric,
+ .public-reading .route,.standalone-table tr,.tablewrap,.formula,.learning-directory,.map-layout,.map-canvas,
+ .map-sidebar,.map-panel,.calc-section-inner,.benefits-note,.measurement-disclaimer,.instrument-card,
+ .instrument-svg-wrap,.technology-hub,.process-controls,.measurement-shortcut,.resource-controls,
+ .robotics-hero,.robotics-panel,.robotics-panel form,.learning-shortcuts a,.map-reset,
+ .measurement-quicklinks a,.measurement-external-card a,.resource-group-header span,.resource-topic-header span,
+ .calculator-workshop-heading span,.calc-lab-results>div,.ieee-bit-legend span,.public-reading .meta span,
+ .public-reading .graph-scroll,.public-reading .matrix-scroll,.public-reading .links a
+){
+ border-radius:var(--eng-tile-radius)!important;
+}
+body main input[type=file]::file-selector-button{
+ border-radius:var(--eng-tile-radius);
+}

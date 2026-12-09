@@ -47,3 +47,12 @@ body .home-menu:not([open]) .site-nav-wrap{display:none!important}
  .home-compact .home-menu[open]{grid-column:1/-1}
  body.home-compact #main-content .home-menu>summary{font-size:.8rem!important}
 }
+@media(max-width:550px){
+ .home-compact .home-utility{grid-template-columns:minmax(0,1fr) minmax(0,.82fr) minmax(0,1.18fr)}
+ .home-compact .home-utility:has(.home-menu[open]){grid-template-columns:repeat(2,minmax(0,1fr))}
+ .home-compact .home-utility>a.footer-btn,.home-compact .home-menu>summary{overflow-wrap:anywhere}
+}
+@media(max-width:550px){
+ body.home-compact #main-content .home-utility>a.footer-btn,
+ body.home-compact #main-content .home-menu>summary{line-height:1.2!important;padding-block:.3rem}
+}

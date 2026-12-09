@@ -8,6 +8,12 @@ for(const width of [320,390,1366])for(const theme of ['dark','light']){
   await expect(page.locator('html')).toHaveClass(new RegExp('theme-'+theme));
   await expect(page.locator('.home-utility').getByRole('link',{name:'Календарь праздников'})).toBeVisible();
   await expect(page.locator('#globalSearch')).toBeVisible();
+  const docs=page.locator('.home-utility').getByRole('link',{name:'Конструктор документов',exact:true});
+  await expect(docs).toBeVisible();
+  await expect(docs).toBeInViewport();
+  await expect(docs).toHaveAttribute('href','document-builder.html');
+  await expect(docs).toHaveCSS('border-radius','8px');
+
   await expect(page.locator('#context-nav')).toBeHidden();
   const cards=page.locator('.learning-path-card');
   expect(await cards.locator('h3').allTextContents()).toEqual(['Учиться и выбирать профессию','Найти процесс или материал','Посчитать','ИИ']);
@@ -56,4 +62,18 @@ test('existing Lineage help and estimate reference filters still work',async({pa
  await page.locator('#search').fill('кабель');
  await expect(page.getByRole('cell',{name:'Кабель',exact:true})).toBeVisible();
  await expect(page.getByRole('cell',{name:'Камеры наружные',exact:true})).toBeHidden();
+});
+
+for(const theme of ['dark','light'])test(`homepage opens the document builder directly in ${theme}`,async({page})=>{
+ await page.setViewportSize({width:390,height:820});
+ await page.addInitScript(t=>localStorage.setItem('theme',t),theme);
+ await page.route(u=>!['127.0.0.1','localhost'].includes(u.hostname),r=>r.abort());
+ await page.goto('/index.html');
+ const entry=page.getByRole('link',{name:'Конструктор документов',exact:true});
+ await expect(entry).toBeVisible();
+ await expect(page.locator('.home-menu')).not.toHaveAttribute('open');
+ await entry.focus();await page.keyboard.press('Enter');
+ await expect(page).toHaveURL(/document-builder\.html$/);
+ await expect(page.locator('h1')).toContainText('Конструктор документов');
+ await expect(page.locator('html')).toHaveClass(new RegExp('theme-'+theme));
 });
