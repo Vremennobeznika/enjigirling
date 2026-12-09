@@ -7,7 +7,8 @@ for(const name of pages){
   page.on('pageerror',e=>errors.push(e.message));
   await page.goto('/'+name);
   await expect(page.locator('main')).toHaveCount(1);
-  await expect(page.locator('nav.eng-tabs a')).toHaveCount(name==='index.html'?15:13);
+  await expect(page.locator('nav.eng-tabs a')).toHaveCount(name==='index.html'?15:14);
+  await expect(page.locator('nav.eng-tabs a[href$="document-builder.html"]')).toHaveCount(1);
   const skip=page.locator('.skip-link');
   await expect(skip).toHaveCount(1);
   await skip.focus();
