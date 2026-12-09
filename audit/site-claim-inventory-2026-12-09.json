@@ -6574,7 +6574,7 @@
     {
       "kind": "dictionary",
       "path": "dictionary-data.js",
-      "sourceBlob": "0d1dd5aa84c182e500a93cdd9eb3bf2a642b7600",
+      "sourceBlob": "f79fc3babc8cbe41698c35786001471d896ace7c",
       "global": "dictionary",
       "key": "term",
       "records": [
@@ -13315,5 +13315,61 @@
       ]
     }
   ],
-  "knownGaps": []
+  "knownGaps": [],
+  "sourceScopedCorrections": [
+    {
+      "term": "Сварка",
+      "source": "https://www.twi-global.com/what-we-do/research-and-technology/technologies/welding-joining-and-cutting/friction-welding",
+      "section": "Friction processes, first paragraph and Types of Friction Welding",
+      "finding": "Friction welding is an example of joining without melting; previous universal claim corrected.",
+      "approval": "BLOCKED for technical use"
+    },
+    {
+      "term": "Промышленная безопасность",
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_15234/6e6f05ccd3871ccf7c46d3e6c58825905360a67c/",
+      "section": "116-ФЗ, статья 1",
+      "finding": "Definition is a protected state, not just preventive measures; narrow definition read. Opened page revision older than search index; entire current law not verified.",
+      "approval": "BLOCKED for legal/technical use"
+    }
+  ],
+  "executedChecks": {
+    "referenceRecords": 998,
+    "uniqueIds": true,
+    "exportIdCoverage": "998/998",
+    "academyArithmetic": "104/104",
+    "roboticsCases": "10/10",
+    "environment": "V8 with actual source contents; native Node and browser not executed"
+  },
+  "technicalSources": [
+    {
+      "url": "https://protect.gost.ru/gost/details/f6662f13-f49d-4470-a0c9-8849ddaeedd1",
+      "title": "ГОСТ ISO 12100-2013",
+      "scope": "Risk identification and assessment over machine life cycle; official scope card read only."
+    },
+    {
+      "url": "https://protect.gost.ru/gost/details/12a43896-1878-475d-8064-8aa096846cff",
+      "title": "ГОСТ Р 60.1.2.2-2016",
+      "scope": "Industrial robot systems integration; card read, full text not verified."
+    },
+    {
+      "url": "https://protect.gost.ru/gost/details/c90be585-b4b5-4538-ac8f-4f87a9f97f36",
+      "title": "ГОСТ Р 60.1.2.3-2021",
+      "scope": "Collaborative industrial robot systems and work environment; card read, full text not verified."
+    },
+    {
+      "url": "https://eec.eaeunion.org/upload/medialibrary/203/P_823_1.pdf",
+      "title": "ТР ТС 010/2011",
+      "scope": "Article 4 parts 1–7 checked against displayed pages 9–10 of original text. Amendment chain and applicability not established; appendix screenshot unavailable."
+    },
+    {
+      "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4",
+      "title": "OSHA Technical Manual, robotics",
+      "scope": "Risk assessment and safeguarding, section IV.4; foreign guidance, not Russian requirement."
+    },
+    {
+      "url": "https://knowledge.ni.com/KnowledgeArticleDetails?id=kA00Z000000PASfSAO",
+      "title": "NI — 4–20 mA scaling",
+      "scope": "Linear scaling example; not a diagnostic or safety threshold."
+    }
+  ]
 }
