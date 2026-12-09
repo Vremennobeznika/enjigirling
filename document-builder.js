@@ -35,11 +35,11 @@ async function prepare(){
    if(sources.reduce((sum,src)=>sum+src.text.length,0)>200000)throw Error("Суммарный текст превышает 200 000 символов.");
   }
   if(token!==generation)return;
-  const parsed=api.mergeSources($("task").value,sources);data=api.applyWorks(parsed.data,workText);
+  const parsed=api.mergeSources($("task").value,sources);data=estimate?parsed.data:api.applyWorks(parsed.data,workText);
   if(estimate){
    const work=estimate.rows.map(r=>r.name+" — "+r.qty.map((q,i)=>estimate.objects[i]+": "+q+" "+r.unit).join("; ")+"; "+r.rate.toLocaleString("ru-RU")+" руб./"+r.unit+"; "+r.total.toLocaleString("ru-RU")+" руб.").join("\n");
    data.subject=(data.subject?data.subject+"\n":"")+work;
-   $("estimateInfo").textContent="Из сметы перенесены "+estimate.rows.length+" позиций; итог "+estimate.total.toLocaleString("ru-RU")+" руб. Укажите или проверьте сумму с учётом НДС.";
+   $("estimateInfo").textContent="Из сметы (основной перечень работ) перенесены "+estimate.rows.length+" позиций; итог "+estimate.total.toLocaleString("ru-RU")+" руб. Укажите или проверьте сумму с учётом НДС.";
    if(!data.amount)data.amount=estimate.total.toLocaleString("ru-RU",{maximumFractionDigits:2})+" руб.";
   }else $("estimateInfo").textContent="";
   const needed=[...new Set(api.types.filter(t=>ids.includes(t[0])).flatMap(t=>t[3]))],missing=api.missing(ids,data,parsed.conflicts);
