@@ -51,3 +51,5 @@
 .estimate .editor-section .quote{padding:10px 0}
 @media(max-width:600px){.estimate .position-fields,.estimate .condition-grid{grid-template-columns:minmax(0,1fr)}.estimate #matrix{max-height:48vh}.estimate .condition-choices button{flex:1 1 130px}}
 @media print{.estimate #positionEditor{display:none!important}.estimate #matrix table{min-width:0;font-size:9px}}
+
+.estimate .norm-document-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}.estimate .norm-document{min-width:0;border:1px solid var(--card-border);border-radius:10px;padding:12px;background:var(--card-bg)}.estimate .norm-document h3{margin:0 0 6px;font-size:15px;line-height:1.35}.estimate .norm-document p{margin:0 0 8px;line-height:1.5}.estimate .norm-document small{line-height:1.4}.estimate .norm-document a{display:inline;margin:0;text-decoration:underline}.estimate [hidden]{display:none!important}
