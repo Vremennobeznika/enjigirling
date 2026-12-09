@@ -24,6 +24,8 @@ on:
       - 'tests/practical-calculator*'
       - 'tests/engineering-lab*'
       - 'tests/engineering-safety-matrix.cjs'
+      - 'tests/technical-attestation-gate.cjs'
+      - 'audit/technical-model-inventory-2026-12-09.json'
       - '.github/workflows/calculator-checks.yml'
   pull_request:
     paths:
@@ -48,6 +50,8 @@ on:
       - 'tests/practical-calculator*'
       - 'tests/engineering-lab*'
       - 'tests/engineering-safety-matrix.cjs'
+      - 'tests/technical-attestation-gate.cjs'
+      - 'audit/technical-model-inventory-2026-12-09.json'
       - '.github/workflows/calculator-checks.yml'
 jobs:
   math:
@@ -67,6 +71,7 @@ jobs:
         run: |
           node tests/engineering-lab-unit.cjs
           node tests/engineering-safety-matrix.cjs
+          node tests/technical-attestation-gate.cjs
           node tests/practical-calculator-unit.cjs
           node --test tests/estimate-matrix-core.test.cjs
           node tests/document-builder.cjs
