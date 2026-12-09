@@ -290,17 +290,18 @@ const records=[
     "title": "ПУЭ",
     "group": "Правила",
     "pattern": "электромонтаж|электропитан|электропровод|заземлен|освещен|силов.*кабел",
-    "url": null,
-    "scope": "Правила устройства электроустановок; применимость конкретной главы определяется проектом.",
-    "status": "candidate",
-    "reviewed": null,
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_98464/",
+    "scope": "Справочный указатель отдельных глав 6-го и 7-го изданий; действительность и применимость каждой главы проверяются отдельно. Не универсальный обязательный документ.",
+    "status": "contents",
+    "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "secondary_reference_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -371,7 +372,7 @@ const records=[
     "reviewed": null,
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "no_direct_source_established",
       "fullText": false,
       "clause": null,
       "independentReview": false,
@@ -389,7 +390,7 @@ const records=[
     "reviewed": null,
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "source_access_failed",
       "fullText": false,
       "clause": null,
       "independentReview": false,
@@ -445,7 +446,7 @@ const records=[
     "reviewed": null,
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "source_access_failed",
       "fullText": false,
       "clause": null,
       "independentReview": false,
@@ -463,7 +464,7 @@ const records=[
     "reviewed": null,
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "no_direct_source_established",
       "fullText": false,
       "clause": null,
       "independentReview": false,
@@ -481,7 +482,7 @@ const records=[
     "reviewed": null,
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "no_direct_source_established",
       "fullText": false,
       "clause": null,
       "independentReview": false,
@@ -493,17 +494,18 @@ const records=[
     "title": "812/пр",
     "group": "Методика",
     "pattern": "накладн.*расход",
-    "url": null,
-    "scope": "Нормативы накладных расходов; отдельная база расчета.",
-    "status": "candidate",
-    "reviewed": null,
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_380545/",
+    "scope": "Заглавие подтверждено; поисковая выдача показывает редакцию 06.04.2026, открытая страница — 26.07.2022 и ограничение доступа. Актуальный текст не установлен.",
+    "status": "restricted",
+    "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "revision_conflict_access_restricted",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -511,17 +513,18 @@ const records=[
     "title": "774/пр",
     "group": "Методика",
     "pattern": "сметн.*прибыл",
-    "url": null,
-    "scope": "Нормативы сметной прибыли; отдельная база расчета.",
-    "status": "candidate",
-    "reviewed": null,
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_376851/",
+    "scope": "Заглавие подтверждено; поисковая выдача показывает редакцию 06.04.2026, открытая страница — 22.04.2022 и ограничение доступа. Актуальный текст не установлен.",
+    "status": "restricted",
+    "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "revision_conflict_access_restricted",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -649,7 +652,7 @@ const records=[
     "reviewed": null,
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "no_direct_source_established",
       "fullText": false,
       "clause": null,
       "independentReview": false,
