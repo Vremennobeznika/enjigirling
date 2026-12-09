@@ -6985,5 +6985,15 @@
       "status": "BLOCKED",
       "evidence": "Separate claim inventory and independent domain review required; no completion claim."
     }
-  ]
+  ],
+  "sourceBlobs": {
+    "atlas-tools.js": "7246ef58fb99731254b715b8ae729d6536fa4138",
+    "atlas-extended.js": "e292d54227ee3b1f2a2f2de74cef45811c6ebd27",
+    "calculator-atlas-data.js": "1fa0c9634b24a147354d7a2b9d8017a27ff9cb73",
+    "engineering-lab-core.js": "ebac9acf42f2aa25eb3b15937b6439dd8b52a8f2",
+    "calculator-practical-core.js": "818b39075ea69b5abdc257f21d70b76a306d979a",
+    "engineering-lab-ui.js": "49eee0fc0cf40ca9c43e602ac732c2ce227c51e7",
+    "calculator-practical.js": "cd6b35d6b63d7b8e430eb97f4b929fa79aea5271",
+    "calculator.html": "cba790a9553cf4f918eeb178905e5d49d45bf3c2"
+  }
 }
