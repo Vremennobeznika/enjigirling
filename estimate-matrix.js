@@ -1,6 +1,6 @@
 "use strict";
 const $=id=>document.getElementById(id);
-let state={objects:["Объект 1","Объект 2"],rows:[{name:"Монтаж оборудования (пример)",unit:"шт.",qty:[2,3],base:700,k:1,reason:"",quotes:[]}],extra:0,extraReason:""};
+let state={objects:["Объект 1"],rows:[{name:"",unit:"",qty:[""],base:"",k:1,reason:"",quotes:[]}],extra:0,extraReason:""};
 const el=(tag,txt)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;return e;};
 function field(value,change,type="text",label="Значение"){const e=el("input");e.type=type;e.value=value;e.setAttribute("aria-label",label);if(type==="number"){e.min="0";e.step="any";}e.addEventListener("input",()=>{change(e.value);recalc();});return e;}
 function proofFields(parent,proof){
@@ -36,11 +36,11 @@ $("rate"+i).textContent=fmt(z.rate);$("qa"+i).closest("td").dataset.status=z.sta
 if(z.baseTotal===null)bad++;else bases.push(z.baseTotal);if(z.total===null)missing++;else amounts.push(z.total);
 });const p=num(state.extra),valid=Number.isFinite(p)&&p>=0&&p<=1000&&(p===0||(state.extraReason.trim()&&estimateCalculate.evidence(state.extraProof)));
 const base=estimateCalculate.totals(bases,0),works=estimateCalculate.totals(amounts,0),total=valid?estimateCalculate.totals(amounts,state.extra):null;
-$("summary").textContent="Исходная сумма: "+fmt(base?.subtotal??null)+" ₽"+(bad?" (неполная)":"")+"\nОбоснованная расчётная часть: "+fmt(works?.subtotal??null)+" ₽\nБез расчёта: "+missing+" из "+state.rows.length+"\nИтого с надбавкой: "+(!missing&&!bad&&total&&base&&state.rows.length?fmt(total.total)+" ₽":"не рассчитано")+"\n"+(!valid?"Укажите допустимую надбавку и основание.":(!total||!base?"Сумма превышает допустимый диапазон.":""));
+$("summary").textContent="Исходная сумма: "+fmt(bases.length?base?.subtotal??null:null)+" ₽"+(bad?" (неполная)":"")+"\nОбоснованная расчётная часть: "+fmt(works?.subtotal??null)+" ₽\nБез расчёта: "+missing+" из "+state.rows.length+"\nИтого с надбавкой: "+(!missing&&!bad&&total&&base&&state.rows.length?fmt(total.total)+" ₽":"не рассчитано")+"\n"+(!valid?"Укажите допустимую надбавку и основание.":(!total||!base?"Сумма превышает допустимый диапазон.":""));
 }
 function download(name,data,type){const url=URL.createObjectURL(new Blob([data],{type})),a=el("a");a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
-$("addObject").onclick=()=>{state.objects.push("Объект "+(state.objects.length+1));state.rows.forEach(r=>r.qty.push(0));render();};
-$("addWork").onclick=()=>{state.rows.push({name:"",unit:"шт.",qty:state.objects.map(()=>0),base:0,k:1,reason:"",quotes:[]});render();};
+$("addObject").onclick=()=>{state.objects.push("Объект "+(state.objects.length+1));state.rows.forEach(r=>r.qty.push(""));render();};
+$("addWork").onclick=()=>{state.rows.push({name:"",unit:"",qty:state.objects.map(()=>""),base:"",k:1,reason:"",quotes:[]});render();};
 $("extra").oninput=e=>{state.extra=e.target.value;recalc();};$("extraReason").oninput=e=>{state.extraReason=e.target.value;recalc();};
 $("save").onclick=()=>download("estimate.json",JSON.stringify(state,null,2),"application/json");
 function csvCell(v){let s=String(v??"");if(typeof v==="string"&&/^[\s]*[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';}
