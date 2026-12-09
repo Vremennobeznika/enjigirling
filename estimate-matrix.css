@@ -2,3 +2,31 @@
 .estimate{box-sizing:border-box;width:100%;min-width:0;overflow-wrap:anywhere}.estimate-actions>*{min-width:0;max-width:100%}.estimate-actions input,.estimate>label input{max-width:100%;min-width:0}.estimate-scroll{width:100%;min-width:0}.estimate table{overflow-wrap:normal}@media(max-width:480px){.estimate{padding:12px}.estimate-actions{gap:8px}.estimate>label input{display:block;width:100%}}
 /* Keep the working matrix compact; details remain available on demand. */
 .estimate td.sources{min-width:170px}.estimate td.sources:has(details[open]){min-width:290px}.estimate td:has(details){min-width:165px}.estimate details>summary{cursor:pointer;padding:7px 0;font-weight:600}.estimate td button{margin:3px 0}.estimate td[data-status="Ошибка ввода"],.estimate td[data-status="Нет обоснования"]{border-left:3px solid #c45c45}.estimate td[data-status="Малая выборка"],.estimate td[data-status="Проверить отклонение"]{border-left:3px solid #b88a35}.estimate td[data-status="Расчёт по выборке"]{border-left:3px solid #398a65}.estimate th{position:sticky;top:0;background:Canvas;color:CanvasText;z-index:1}.estimate-scroll{max-height:70vh;overscroll-behavior:contain}.estimate output{padding:12px;border:1px solid #888;border-radius:6px}.estimate input:focus-visible,.estimate button:focus-visible,.estimate summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}@media print{.estimate-scroll{max-height:none}.estimate th{position:static}}
+.estimate.site-page{font-family:var(--font);color:var(--card-text);padding:clamp(12px,2.5vw,28px)}
+.estimate-hero{margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--card-border)}
+.estimate-kicker{font:700 11px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.16em;color:var(--card-muted)}
+.estimate-hero h1{font:700 clamp(28px,4vw,44px)/1.15 var(--font);margin:12px 0}
+.estimate-crumbs,.estimate p{color:var(--card-muted);font:400 var(--fs-sm)/1.65 var(--font)}
+.estimate-panel{box-sizing:border-box;min-width:0;border:1px solid var(--card-border);border-radius:14px;background:var(--card-bg);padding:clamp(12px,2.5vw,22px);margin:16px 0}
+.estimate-panel h2{font:700 clamp(18px,2vw,24px)/1.3 var(--font);margin:0 0 16px}
+.estimate :is(input,textarea,select,button){box-sizing:border-box;font:400 16px/1.4 var(--font);color:var(--card-text);background:var(--card-bg);border:1px solid var(--card-border);border-radius:9px;padding:9px 11px;max-width:100%;min-height:44px}
+.estimate button{font:600 var(--fs-sm)/1.4 var(--font);background:var(--soft-bg);cursor:pointer}
+.estimate button:hover{border-color:var(--text-primary)}
+.estimate :is(#addObject,#addWork,#customerXlsx){background:var(--btn-bg,var(--text-primary));color:var(--btn-text,var(--card-bg));font-weight:700}
+.estimate label{font:600 var(--fs-sm)/1.45 var(--font)}
+.estimate-scroll{border:1px solid var(--card-border);border-radius:10px}
+.estimate table{border-collapse:separate;border-spacing:0;max-width:none}
+.estimate :is(th,td){text-align:left;border:0;border-right:1px solid var(--card-border);border-bottom:1px solid var(--card-border);padding:10px}
+.estimate th{background:var(--soft-bg);color:var(--card-text)}
+.estimate td:first-child{min-width:210px}
+.estimate td input:not([type=checkbox]){margin-bottom:5px}
+.estimate .quote{border-color:var(--card-border)}
+.estimate .quote input[type=checkbox]{width:18px;height:18px;min-height:0;vertical-align:middle;accent-color:var(--text-primary)}
+.estimate-extra{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.estimate-extra input,.estimate #extraEvidence input:not([type=checkbox]){display:block;width:100%;margin-top:5px}
+.estimate output{font:600 clamp(15px,2vw,19px)/1.8 var(--font);background:var(--soft-bg);border:1px solid var(--card-border);border-left:4px solid var(--text-primary);border-radius:9px;padding:16px;margin:0;font-variant-numeric:tabular-nums}
+.estimate .norm-links{font-size:12px;max-width:260px;white-space:normal;overflow-wrap:anywhere}
+.estimate .norm-links a{display:block;margin:6px 0}
+.estimate .norm-links small{display:block;color:var(--card-muted)}
+@media(max-width:600px){.estimate-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.estimate-actions label{grid-column:1/-1}.estimate-panel{padding:12px}}
+@media print{.site-topbar,.site-nav-wrap,.skip-link{display:none!important}.estimate input{min-height:0;padding:0;border:0}}
