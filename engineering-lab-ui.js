@@ -156,19 +156,19 @@ function marineInit(){
  const status=(id,fn)=>{try{message(by(id),fn(),false);}catch(error){message(by(id),error.message,true);}};
  attach(['passageNm','passageKn'],()=>status('passageOutput',()=>{
   const x=math.marinePassage(math.number(val('passageNm')),math.number(val('passageKn')));
-  return 'В пути '+fmt(x.hours)+' ч ('+fmt(x.minutes)+' мин) · '+fmt(x.distanceKm)+' км · скорость '+fmt(x.speedKmh)+' км/ч';
+  return 'Учебная модель: В пути '+fmt(x.hours)+' ч ('+fmt(x.minutes)+' мин) · '+fmt(x.distanceKm)+' км · скорость '+fmt(x.speedKmh)+' км/ч';
  }));
  attach(['fuelNm','fuelKn','fuelRate','fuelMargin'],()=>status('fuelOutput',()=>{
   const x=math.marineFuel(...['fuelNm','fuelKn','fuelRate','fuelMargin'].map(id=>math.number(val(id))));
-  return 'На переход '+fmt(x.usedL)+' л · добавлено '+fmt(x.extraL)+' л · всего '+fmt(x.totalL)+' л';
+  return 'Учебная модель: На переход '+fmt(x.usedL)+' л · добавлено '+fmt(x.extraL)+' л · всего '+fmt(x.totalL)+' л';
  }));
  attach(['hullLwl'],()=>status('hullOutput',()=>{
   const x=math.hullSpeed(math.number(val('hullLwl')));
-  return 'Эмпирический ориентир '+fmt(x.knots)+' уз · '+fmt(x.kilometresHour)+' км/ч';
+  return 'Учебная модель: Эмпирический ориентир '+fmt(x.knots)+' уз · '+fmt(x.kilometresHour)+' км/ч';
  }));
  attach(['draftMass','draftArea','draftDensity'],()=>status('draftOutput',()=>{
   const x=math.draftByTPC(...['draftMass','draftArea','draftDensity'].map(id=>math.number(val(id))));
-  return 'TPC '+fmt(x.tpc)+' т/см · изменение средней осадки '+fmt(x.deltaCm)+' см ('+fmt(x.deltaM)+' м)';
+  return 'Учебная модель: TPC '+fmt(x.tpc)+' т/см · изменение средней осадки '+fmt(x.deltaCm)+' см ('+fmt(x.deltaM)+' м)';
  }));
 }
 
@@ -181,8 +181,8 @@ function moreSewingInit(){
 }
 function moreMarineInit(){
  const safe=(id,fn)=>{try{message(by(id),fn(),false);}catch(e){message(by(id),e.message,true);}};
- attach(['dispLength','dispBeam','dispDraft','dispCb','dispDensity'],()=>safe('dispOutput',()=>{const x=math.displacement(...['dispLength','dispBeam','dispDraft','dispCb','dispDensity'].map(id=>math.number(val(id))));return 'Объём '+fmt(x.volume)+' м³ · водоизмещение '+fmt(x.tonnes)+' т';}));
- attach(['currentShip','currentCourse','currentKnots','currentDir'],()=>safe('currentOutput',()=>{const x=math.currentVector(...['currentShip','currentCourse','currentKnots','currentDir'].map(id=>math.number(val(id))));return 'Скорость по грунту '+fmt(x.sog)+' уз · курс относительно грунта '+(x.cog===null?'не определяется (судно не перемещается)':fmt(x.cog)+'°');}));
+ attach(['dispLength','dispBeam','dispDraft','dispCb','dispDensity'],()=>safe('dispOutput',()=>{const x=math.displacement(...['dispLength','dispBeam','dispDraft','dispCb','dispDensity'].map(id=>math.number(val(id))));return 'Учебная модель: Объём '+fmt(x.volume)+' м³ · водоизмещение '+fmt(x.tonnes)+' т';}));
+ attach(['currentShip','currentCourse','currentKnots','currentDir'],()=>safe('currentOutput',()=>{const x=math.currentVector(...['currentShip','currentCourse','currentKnots','currentDir'].map(id=>math.number(val(id))));return 'Учебная модель: Скорость по грунту '+fmt(x.sog)+' уз · курс относительно грунта '+(x.cog===null?'не определяется (судно не перемещается)':fmt(x.cog)+'°');}));
 }
 const initialized=new Set();
 window.initEngineeringLab=function(which){
