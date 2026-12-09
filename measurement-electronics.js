@@ -44,7 +44,7 @@ function renderMeter(){
  s+=text(260,55,'R')+text(110,212,'Источник DC')+
  '<rect x="534" y="53" width="190" height="124" rx="13" class="instrument-fill"/>'+
  text(630,87,'МУЛЬТИМЕТР');
- if(u===null||r===null){
+ if(u===null||r===null||!['voltage','current','ohms'].includes(mode)){
   $('meterOutput').textContent='Проверьте числовые параметры цепи';
   $('meterDetails').textContent='Допустимый диапазон: 0–24 В и 1–10 000 Ом.';
   s+=text(630,145,'—','meter-center');
@@ -76,7 +76,7 @@ function renderScope(){
  for(let i=0;i<=10;i++)s+=line(40+72*i,25,40+72*i,281,'meter-minor');
  for(let i=0;i<=8;i++)s+=line(40,25+32*i,760,25+32*i,'meter-minor');
  s+=line(40,153,760,153,'meter-axis');
- if(f===null||amp===null||offset===null||!Number.isFinite(tb)){
+ if(f===null||amp===null||offset===null||![.1,.2,.5,1,2,5,10].includes(tb)||!['sine','square','triangle'].includes(kind)){
   $('oscOutput').textContent='Проверьте частоту, амплитуду и смещение';
   $('oscDetails').textContent='Частота 1–10 000 Гц, амплитуда 0,1–8 В, смещение от −6 до +6 В.';
  }else{
