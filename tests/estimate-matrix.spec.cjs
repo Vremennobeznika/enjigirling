@@ -27,8 +27,7 @@ async function condition(page,label,pct,detail){
 }
 test('estimate matrix computes independent adjustments and exports clean native XLSX',async({page})=>{
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
- await page.goto('/calculator.html');
- await page.getByRole('link',{name:/Сметная матрица/}).click();
+ await page.goto('/estimate-matrix.html');
  await expect(page.locator('#summary')).toContainText('не рассчитано');
  await expect(page.locator('#legacyExtra')).toBeHidden();
  await expect(page.getByLabel('Исходная расценка',{exact:true})).toHaveValue('');
