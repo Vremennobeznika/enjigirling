@@ -34,6 +34,34 @@ const aliases={
  executorSigner:/^(?:подписант исполнителя|должность и фио подписанта исполнителя)\s*[:=]\s*/i,
  measurement:/^(?:фактический объем|фактический объём|объём и единицы измерения|объем и единицы измерения)\s*[:=]\s*/i
 };
+// Document-specific identifiers and factual acceptance must not silently inherit
+// a proposed contract's number, date, scope or acceptance result.
+const specificKeys=new Set(["number","date","acceptance"]);
+const docNames={contract:"договора",act:"акта",offer:"КП",invoice:"счёта",letter:"письма",spec:"ТЗ"};
+const docKeys={number:"Номер",date:"Дата",acceptance:"Приёмка",amount:"Стоимость"};
+const namedDocPatterns={contract:"договора",act:"акта",offer:"кп|коммерческого предложения",invoice:"сч[её]та",letter:"письма",spec:"тз|технического задания"};
+const namedKeyPatterns={number:"номер|№",date:"дата",acceptance:"при[её]мка|порядок при[её]мки|результат при[её]мки|критерии при[её]мки",amount:"стоимость|сумма"};
+for(const [id,, ,keys] of types){
+ for(const key of keys.filter(k=>specificKeys.has(k)||k==="amount"&&id==="act")){
+  const name=id+"_"+key;labels[name]=docKeys[key]+" "+docNames[id];
+  aliases[name]=new RegExp("^(?:"+namedKeyPatterns[key]+")\\s+(?:"+namedDocPatterns[id]+")\\s*[:=]\\s*","i");
+ }
+}
+function fieldKey(ids,id,key){return ids.length>1&&(specificKeys.has(key)||id==="act"&&key==="amount")?id+"_"+key:key;}
+function fieldsFor(ids){return [...new Set(types.filter(t=>ids.includes(t[0])).flatMap(t=>t[3].map(key=>fieldKey(ids,t[0],key))))];}
+function documentData(ids,id,data){
+ const result={...data};const type=types.find(t=>t[0]===id);if(!type)throw Error("Неизвестный тип документа");
+ for(const key of type[3])result[key]=data[fieldKey(ids,id,key)]??"";
+ // A number is optional for some templates; never copy another document's number.
+ if(ids.length>1&&!type[3].includes("number"))result.number="";
+ return result;
+}
+function validatePackage(ids,data,estimate){
+ const absent=fieldsFor(ids).filter(k=>!String(data[k]??"").trim());
+ if(absent.length)return ["Заполните: "+absent.map(k=>labels[k]).join(", ")];
+ const errors=[];for(const id of ids){const d=documentData(ids,id,data);for(const issue of validate([id],d,estimate))errors.push(types.find(t=>t[0]===id)[1]+": "+issue);}
+ return errors;
+}
 function workLines(value){return String(value??"").replace(/\r\n?/g,"\n").split("\n").map(line=>line.trim()).filter(Boolean);}
 function selected(task,works){const request=String(task??"").trim();return !request&&workLines(works).length?["offer"]:types.filter(t=>t[2].test(request)).map(t=>t[0]);}
 function applyWorks(data,works){
@@ -54,7 +82,7 @@ function parse(task,source){
   const line=lines[i].trim();if(!line)continue;
   const key=Object.keys(aliases).find(k=>aliases[k].test(line));
   if(key){let value=line.replace(aliases[key],"");
-   if(["customer","executor","paymentDetails","body","requirements","completed","terms","acceptance","liability","termination","subject"].includes(key)){
+   if(["customer","executor","paymentDetails","body","requirements","completed","terms","acceptance","liability","termination","subject"].includes(key)||key.endsWith("_acceptance")){
     while(i+1<lines.length&&!Object.values(aliases).some(rx=>rx.test(lines[i+1].trim()))){const next=lines[++i].trim();if(next)value+=(value?"\n":"")+next;}
    }
    append(key,value.trim());continue;
@@ -107,7 +135,7 @@ function validate(ids,data,estimate){
  }
  return errors;
 }
-function missing(ids,data,conflicts=[]){const needed=new Set(types.filter(t=>ids.includes(t[0])).flatMap(t=>t[3]));return [...needed].filter(k=>!String(data[k]||"").trim()||conflicts.includes(k));}
+function missing(ids,data,conflicts=[]){return fieldsFor(ids).filter(k=>!String(data[k]??"").trim()||conflicts.includes(k));}
 const xml=s=>String(s??"").replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g,"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
 function crc(a){let c=-1;for(const b of a){c^=b;for(let i=0;i<8;i++)c=(c>>>1)^((c&1)?0xedb88320:0);}return (c^-1)>>>0;}
 function zip(files){const parts=[],central=[];let offset=0,size=0;function header(n){const a=new Uint8Array(n);return [a,new DataView(a.buffer)];}
@@ -186,6 +214,6 @@ async function extractDocx(bytes){const b=new Uint8Array(bytes),v=new DataView(b
  }
  throw Error("Текст DOCX не найден");
 }
-const api={types,labels,selected,workLines,applyWorks,parse,mergeSources,missing,money,validDocumentDate,validate,paragraphs,docx,zip,fromEstimate,extractDocx,MAX};
+const api={types,labels,selected,workLines,applyWorks,parse,mergeSources,missing,money,validDocumentDate,validate,fieldsFor,documentData,validatePackage,paragraphs,docx,zip,fromEstimate,extractDocx,MAX};
 if(typeof module!=="undefined")module.exports=api;else root.documentBuilder=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
