@@ -37,13 +37,14 @@ function totals(values,extra){
  const total=rub(subtotal+charge);
  return total===null?null:{subtotal:rub(subtotal),charge:rub(charge),total};
 }
-function evidence(e){return !!(e&&["commercial","calculation"].includes(e.kind)&&typeof e.reference==="string"&&e.reference.trim()&&typeof e.detail==="string"&&e.detail.trim()&&typeof e.date==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(e.date)&&e.checked===true&&e.excluded===true);}
+function validDate(v){if(typeof v!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(v))return false;const d=new Date(v+"T00:00:00Z");return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===v&&v<=new Date().toISOString().slice(0,10);}
+function evidence(e){return !!(e&&["commercial","calculation"].includes(e.kind)&&typeof e.reference==="string"&&e.reference.trim()&&typeof e.detail==="string"&&e.detail.trim()&&validDate(e.date)&&e.checked===true&&e.excluded===true);}
 function calculate(q,base,quotes,k,reason,proof){
  const host=url=>{try{const u=new URL(url);return /^https?:$/.test(u.protocol)&&!u.username&&!u.password?u.hostname.replace(/^www\./,""):"";}catch{return "";}};
  const bySource=new Map();
  for(const x of quotes){
   const price=decimal(x.price), site=host(x.url);
-  if(price?.n>0n&&site&&x.detail.trim()&&x.date&&x.confirmed)bySource.set(site,price);
+  if(price?.n>0n&&site&&x.detail.trim()&&validDate(x.date)&&x.confirmed===true&&["commercial","catalog"].includes(x.priceType))bySource.set(site,price);
  }
  const unique=[...bySource.values()].sort((a,b)=>{const s=Math.max(a.s,b.s), x=a.n*pow(s-a.s),y=b.n*pow(s-b.s);return x<y?-1:x>y?1:0;});
  const n=unique.length, middle=n?center(unique[(n-1)>>1],unique[n>>1]):null;
