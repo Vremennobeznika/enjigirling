@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
             card.className = 'eng-card';
             card.dataset.navigationRecord='term:'+item.term;
             const title=document.createElement('h2');title.className='eng-title';title.textContent=item.term;
-            const description=document.createElement('p');description.className='eng-desc';description.textContent=item.def;
+            const description=document.createElement('p');description.className='eng-desc';description.textContent=item.def;description.setAttribute('data-review-status','not-attested');
             card.append(title,description);
             const sources = (item.sources || []).filter(source => /^https:\/\//i.test(source.url || ''));
             if (sources.length) {
