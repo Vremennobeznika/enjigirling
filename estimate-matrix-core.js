@@ -37,26 +37,46 @@ function totals(values,extra){
  const total=rub(subtotal+charge);
  return total===null?null:{subtotal:rub(subtotal),charge:rub(charge),total};
 }
-function evidence(e){return !!(e&&["commercial","calculation"].includes(e.kind)&&typeof e.reference==="string"&&e.reference.trim()&&typeof e.detail==="string"&&e.detail.trim()&&typeof e.date==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(e.date)&&e.checked===true&&e.excluded===true);}
-function calculate(q,base,quotes,k,reason,proof){
+function validDate(v){if(typeof v!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(v))return false;const d=new Date(v+"T00:00:00Z");return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===v&&v<=new Date().toISOString().slice(0,10);}
+function evidence(e){return !!(e&&["commercial","calculation"].includes(e.kind)&&typeof e.reference==="string"&&e.reference.trim()&&typeof e.detail==="string"&&e.detail.trim()&&validDate(e.date)&&e.checked===true&&e.excluded===true);}
+const conditionTypes=["winter","height","bridge","restricted","night","other"];
+function adjustments(items){
+ if(!Array.isArray(items)||items.length>conditionTypes.length)return null;
+ let sum={n:0n,s:0};const seen=new Set(),refs=new Set();
+ for(const a of items){
+  if(!a||!conditionTypes.includes(a.type)||seen.has(a.type))return null;
+  seen.add(a.type);
+  const p=decimal(a.percent);
+  if(!p||asNumber(p)>1000)return null;
+  if(p.n===0n)continue;
+  if(typeof a.reason!=="string"||!a.reason.trim()||!evidence(a.proof))return null;
+  const key=(a.proof.reference.trim()+" "+a.proof.detail.trim()).toLowerCase().replace(/\s+/g," ");
+  if(refs.has(key))return null;refs.add(key);
+  sum=add(sum,p);
+ }
+ return {n:sum.n+100n*pow(sum.s),s:sum.s+2};
+}
+function calculate(q,base,quotes,k,reason,proof,conditions){
  const host=url=>{try{const u=new URL(url);return /^https?:$/.test(u.protocol)&&!u.username&&!u.password?u.hostname.replace(/^www\./,""):"";}catch{return "";}};
  const bySource=new Map();
  for(const x of quotes){
   const price=decimal(x.price), site=host(x.url);
-  if(price?.n>0n&&site&&x.detail.trim()&&x.date&&x.confirmed)bySource.set(site,price);
+  if(price?.n>0n&&site&&x.detail.trim()&&validDate(x.date)&&x.confirmed===true&&!["calculated","estimate","from","unknown"].includes(x.priceType))bySource.set(site,price);
  }
  const unique=[...bySource.values()].sort((a,b)=>{const s=Math.max(a.s,b.s), x=a.n*pow(s-a.s),y=b.n*pow(s-b.s);return x<y?-1:x>y?1:0;});
  const n=unique.length, middle=n?center(unique[(n-1)>>1],unique[n>>1]):null;
- const coefficient=decimal(k), qty=quantity(q), basePrice=decimal(base);
+ const legacy=decimal(k), hasConditions=Array.isArray(conditions)&&conditions.length>0, separate=hasConditions?adjustments(conditions):null;
+ const coefficient=hasConditions?(legacy&&legacy.n===pow(legacy.s)?separate:null):legacy, qty=quantity(q), basePrice=decimal(base);
  const ok=!!(qty&&basePrice&&coefficient?.n>0n);
  const baseTotal=ok?rub(roundedCents(multiply(qty,basePrice))):null;
- const rate=ok&&middle&&(coefficient.n===pow(coefficient.s)||(reason.trim()&&evidence(proof)))?rub(roundedCents(multiply(middle,coefficient))):null;
+ const rate=ok&&middle&&(hasConditions||coefficient.n===pow(coefficient.s)||(reason.trim()&&evidence(proof)))?rub(roundedCents(multiply(middle,coefficient))):null;
  const total=rate===null?null:line(q,rate)?.total??null;
  const baseValue=basePrice?asNumber(basePrice):NaN;
  const delta=rate!==null&&baseValue>0?Math.round((rate/baseValue-1)*10000)/100:null;
- return {n,min:n?asNumber(unique[0]):null,max:n?asNumber(unique[n-1]):null,median:middle?asNumber(middle):null,rate,baseTotal,total,delta,status:!ok||baseTotal===null||rate!==null&&total===null?"Ошибка ввода":rate===null?"Нет обоснования":n<3?"Малая выборка":(baseValue===0||Math.abs(rate/baseValue-1)>.5)?"Проверить отклонение":"Расчёт по выборке"};
+ return {coefficient:coefficient?asNumber(coefficient):null,n,min:n?asNumber(unique[0]):null,max:n?asNumber(unique[n-1]):null,median:middle?asNumber(middle):null,rate,baseTotal,total,delta,status:!ok||baseTotal===null||rate!==null&&total===null?"Ошибка ввода":rate===null?"Нет обоснования":n<3?"Малая выборка":(baseValue===0||Math.abs(rate/baseValue-1)>.5)?"Проверить отклонение":"Расчёт по выборке"};
 }
 calculate.evidence=evidence;
+calculate.conditionTypes=conditionTypes.slice();
 calculate.line=line;
 calculate.totals=totals;
 if(typeof module!=="undefined")module.exports=calculate;else root.estimateCalculate=calculate;
