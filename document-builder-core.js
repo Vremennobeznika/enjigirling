@@ -33,14 +33,14 @@ const aliases={
 };
 function selected(task){return types.filter(t=>t[2].test(String(task))).map(t=>t[0]);}
 function parse(task,source){
- const data=Object.create(null), conflicts=[], unassigned=[];let active=null;
+ const data=Object.create(null), conflicts=[], unassigned=[];
  const append=(key,value)=>{if(!value.trim())return;if(data[key]&&data[key]!==value){conflicts.push(key);return;}data[key]=value;};
  const lines=String(source||"").replace(/\r\n?/g,"\n").split("\n").map(line=>line.replace(/^(заказчик|исполнитель|покупатель|поставщик|подрядчик|получатель|отправитель)\s*$/i,"$1:").replace(/^(заказчик|исполнитель|стоимость|ндс|дата|предмет|срок|оплата|номер);/i,"$1: "));
  for(let i=0;i<lines.length;i++){
   const line=lines[i].trim();if(!line)continue;
   const key=Object.keys(aliases).find(k=>aliases[k].test(line));
-  if(key){let value=line.replace(aliases[key],"");active=null;
-   if(["customer","executor","paymentDetails","body","requirements","completed"].includes(key)){
+  if(key){let value=line.replace(aliases[key],"");
+   if(["customer","executor","paymentDetails","body","requirements","completed","terms","acceptance","liability","termination","subject"].includes(key)){
     while(i+1<lines.length&&!Object.values(aliases).some(rx=>rx.test(lines[i+1].trim()))){const next=lines[++i].trim();if(next)value+=(value?"\n":"")+next;}
    }
    append(key,value.trim());continue;
@@ -49,6 +49,20 @@ function parse(task,source){
  }
  if(!data.subject){const m=String(task).match(/(?:договор|контракт|кп|коммерческое предложение|сч[её]т|акт|тз|техническое задание)\s+(?:на|по|за)\s+([^,;\n]+)/i);if(m)data.subject=m[1].trim();}
  return {data,conflicts:[...new Set(conflicts)],unassigned};
+}
+function mergeSources(task,sources){
+ const data=Object.create(null),conflicts=new Set(),unassigned=[];
+ for(const src of sources){
+  const parsed=parse("",src.text);
+  for(const key of parsed.conflicts)conflicts.add(key);
+  for(const [key,value] of Object.entries(parsed.data)){
+   if(data[key]&&data[key]!==value){conflicts.add(key);unassigned.push({name:src.name+" — конфликт: "+labels[key],text:value});}
+   else data[key]=value;
+  }
+  if(parsed.unassigned.length)unassigned.push({name:src.name,text:parsed.unassigned.join("\n")});
+ }
+ if(!data.subject){const fromTask=parse(task,"");if(fromTask.data.subject)data.subject=fromTask.data.subject;}
+ return {data,conflicts:[...conflicts],unassigned};
 }
 function missing(ids,data,conflicts=[]){const needed=new Set(types.filter(t=>ids.includes(t[0])).flatMap(t=>t[3]));return [...needed].filter(k=>!String(data[k]||"").trim()||conflicts.includes(k));}
 const xml=s=>String(s??"").replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g,"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
@@ -122,6 +136,6 @@ async function extractDocx(bytes){const b=new Uint8Array(bytes),v=new DataView(b
  }
  throw Error("Текст DOCX не найден");
 }
-const api={types,labels,selected,parse,missing,paragraphs,docx,zip,fromEstimate,extractDocx,MAX};
+const api={types,labels,selected,parse,mergeSources,missing,paragraphs,docx,zip,fromEstimate,extractDocx,MAX};
 if(typeof module!=="undefined")module.exports=api;else root.documentBuilder=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
