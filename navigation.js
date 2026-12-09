@@ -7,7 +7,7 @@
     nav.dataset.enhanced='true';
     if(!nav.querySelector('a[href="document-builder.html"]')){
       const cluster=nav.querySelector('.nav-cluster[aria-label="Инструменты"]')||nav;
-      const link=document.createElement('a');link.href=new URL('document-builder.html',document.currentScript?.src||location.href).href;link.className='eng-tab';link.textContent='Документы';
+      const link=document.createElement('a');const destination=new URL('document-builder.html',document.currentScript?.src||location.href);link.setAttribute('href',new URL('.',location.href).pathname===new URL('.',destination).pathname?'document-builder.html':destination.href);link.className='eng-tab';link.textContent='Документы';
       if(location.pathname.endsWith('/document-builder.html'))link.classList.add('active');
       cluster.appendChild(link);
     }
