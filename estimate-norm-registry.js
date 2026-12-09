@@ -120,16 +120,17 @@ const records=[
     "group": "Методика",
     "pattern": ".+",
     "url": "https://www.consultant.ru/document/cons_doc_LAW_362957/",
-    "scope": "Методика сметной стоимости; редакция, указанная в открытом оглавлении: 30.01.2026. Коммерческие коэффициенты отдельно.",
+    "scope": "Оглавление редакции 30.01.2026: методика сметной стоимости строительства и других перечисленных работ. Не коэффициент коммерческой цены.",
     "status": "contents",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "contents_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -138,16 +139,17 @@ const records=[
     "group": "Методика",
     "pattern": "зимн|мороз|зима|отрицательн.*температур",
     "url": "https://www.consultant.ru/document/cons_doc_LAW_391837/6eaefe5dd2381c6144513da73cab01bb582005e5/",
-    "scope": "Раздел II, редакция 30.03.2026. Страница идентифицирована, полный текст ограничен расписанием доступа; коэффициент не извлечен.",
+    "scope": "Приказ 325/пр, редакция 30.03.2026 идентифицирована. Текст раздела II ограничен доступом; нормы и исключения не сверены.",
     "status": "restricted",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "access_restricted",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -156,16 +158,17 @@ const records=[
     "group": "Охрана труда",
     "pattern": "высот|мачт|канатн|над водой",
     "url": "https://www.consultant.ru/document/cons_doc_LAW_371453/57cf502ba1b1b7847e4b21a6014b65c4576cd503/",
-    "scope": "Раздел I, п. 3: классификация по риску падения; п. 7: наряд-допуск для работ с высоким риском и отдельных условий. Не коэффициент цены.",
+    "scope": "Правила охраны труда при работе на высоте, раздел I, пп. 1–4; оценка рисков работодателем зависит от условий объекта. Не основание универсального ценового коэффициента.",
     "status": "section",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "section_read",
       "fullText": false,
-      "clause": null,
+      "clause": "Раздел I, пп. 1–4",
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -174,16 +177,17 @@ const records=[
     "group": "Охрана труда",
     "pattern": "электроустанов|электромонтаж|заземлен|силов.*кабел",
     "url": "https://www.consultant.ru/document/cons_doc_LAW_372952/",
-    "scope": "Разделы II, IX–XVI, XXXVII, XLVII: допуск, подготовка места, кабельные линии и работы в действующих электроустановках; оглавление редакции 29.04.2025.",
+    "scope": "Оглавление редакции 29.04.2025: требования к персоналу, организация работ, допуск и технические меры. Полный текст не сверен.",
     "status": "contents",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "contents_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -192,16 +196,17 @@ const records=[
     "group": "Рекомендации",
     "pattern": "скуд|контрол.*доступ|считывател|турникет|электрозам",
     "url": "https://rags.ru/documents/prod/metodicheskie-rekomendacii/1/r.html",
-    "scope": "Рекомендации Росгвардии: разделы 2, 3, 5, 6, 7 — устройства, требования, проектирование, размещение и ввод СКУД в эксплуатацию. Оглавление сверено по копии.",
+    "scope": "Методические рекомендации по СКУД, оглавление вторичной копии (РАГС); первичная редакция и пункты не сверены.",
     "status": "contents",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "secondary_copy_contents_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -304,16 +309,17 @@ const records=[
     "group": "ГЭСНм",
     "pattern": "электромонтаж|силов.*кабел|электропровод|заземлен|освещен|электрооборуд",
     "url": "https://meganorm.ru/mega_doc/norm_update_01052026/sbornik/sbornik_0.html",
-    "scope": "Электротехнические установки. Конкретный шифр зависит от операции. Ссылка на указатель сборников; конкретная норма и редакция не аттестованы.",
+    "scope": "Сборник 8. Электротехнические установки. Заглавие сверено по вторичному указателю редакции 17.02.2026. Конкретная норма и её актуальность не установлены.",
     "status": "index",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "secondary_index_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -322,16 +328,17 @@ const records=[
     "group": "ГЭСНм",
     "pattern": "видеонаблюд|видеокамер|монтаж камер|скуд|считывател|турникет|связь|сигнализац|оповещен|соуэ|скс",
     "url": "https://meganorm.ru/mega_doc/norm_update_01052026/sbornik/sbornik_0.html",
-    "scope": "Оборудование связи. Состав и единицу нормы сверять по ФСНБ. Ссылка на указатель сборников; конкретная норма и редакция не аттестованы.",
+    "scope": "Сборник 10. Оборудование связи. Заглавие сверено по вторичному указателю редакции 17.02.2026. Конкретная норма и её актуальность не установлены.",
     "status": "index",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "secondary_index_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -340,16 +347,17 @@ const records=[
     "group": "ГЭСНм",
     "pattern": "кип|датчик|асу тп|автоматизац",
     "url": "https://meganorm.ru/mega_doc/norm_update_01052026/sbornik/sbornik_0.html",
-    "scope": "Приборы, средства автоматизации и вычислительной техники; кандидат для монтажа. Ссылка на указатель сборников; конкретная норма и редакция не аттестованы.",
+    "scope": "Сборник 11. Приборы, средства автоматизации и вычислительной техники. Заглавие сверено по вторичному указателю редакции 17.02.2026. Конкретная норма и её актуальность не установлены.",
     "status": "index",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "secondary_index_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -393,17 +401,18 @@ const records=[
     "title": "ГЭСН 81-02-30-2022",
     "group": "ГЭСН",
     "pattern": "строительств.*мост|ремонт.*мост|пролетн.*строен",
-    "url": "https://meganorm.ru/mega_doc/norm_update_01052026/sbornik/sbornik_0.html",
-    "scope": "Мосты и трубы. Не переносить на монтаж оборудования без сверки состава. Ссылка на указатель сборников; конкретная норма и редакция не аттестованы.",
-    "status": "index",
-    "reviewed": "2026-12-09",
+    "url": null,
+    "scope": "Кандидат: мосты и трубы. В открытом указателе точное совпадение не подтверждено; ссылка на конкретный сборник не установлена.",
+    "status": "candidate",
+    "reviewed": null,
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "index_match_not_established",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -411,17 +420,18 @@ const records=[
     "title": "ГЭСН 81-02-09-2022",
     "group": "ГЭСН",
     "pattern": "металлоконструкц|монтаж.*стальн.*конструкц",
-    "url": null,
-    "scope": "Строительные металлические конструкции.",
-    "status": "candidate",
-    "reviewed": null,
+    "url": "https://meganorm.ru/mega_doc/norm_update_01052026/sbornik/sbornik_0.html",
+    "scope": "Сборник 9. Строительные металлические конструкции. Заглавие сверено по вторичному указателю редакции 17.02.2026. Не подтверждает безопасность конструкции.",
+    "status": "index",
+    "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "secondary_index_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
