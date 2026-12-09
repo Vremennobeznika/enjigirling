@@ -1,0 +1,13 @@
+name: System anatomy acceptance
+on:
+  push:
+    branches: [draft/engineering-academy]
+  workflow_dispatch:
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    container: mcr.microsoft.com/playwright:v1.56.1-noble
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-audit --no-fund
+      - run: node tests/system-anatomy-acceptance.cjs
