@@ -49,15 +49,23 @@
 /* Contextual breadcrumbs: stable section hierarchy, sibling menus, tab-local history. */
 (function(){
  'use strict';
+ const assetBase=new URL('.',document.currentScript?.src||location.href);
  const groups=[
  ['Карьера','index.html',[['index.html','Профессии'],['compare.html','Сравнение'],['map.html','Обучение']]],
  ['Академия','academy-knowledge-map.html',[['academy-knowledge-map.html','Карта знаний'],['academy.html','Каталог задач'],['engineering-lessons.html','Вводный практикум'],['academy-preview.html','Об академии']]],
  ['Технологии','processes.html',[['processes.html','Процессы'],['materials.html','Материалы']]],
- ['Инструменты','calculator.html',[['calculator.html','Калькуляторы'],['calculator-atlas.html','Атлас расчётов'],['measurement-lab.html','Измерительная лаборатория']]],
+ ['Инструменты','calculator.html',[['calculator.html','Калькуляторы'],['calculator-atlas.html','Атлас расчётов'],['measurement-lab.html','Измерительная лаборатория'],['estimate-matrix.html','Сметная матрица'],['estimate-reference.html','Справочник расценок']]],
  ['База знаний','dictionary.html',[['dictionary.html','Словарь']]],
  ['Лаборатории','robotics.html',[['robotics.html','Робототехника'],['coding.html','Кодинг'],['ai.html','Для ИИ'],['ai-training.html','Обучение ИИ'],['iishnitsa.html','ИИШНИЦА']]],
  ['Сообщество','calendar.html',[['calendar.html','Календарь'],['lineage2.html','Lineage II'],['resources.html','Ресурсы']]]
  ];
+ // These routes still return 404 on the VM. Do not generate additional dead links there.
+ const unavailable=/^(?:www\.)?enjigirling\.ru$/i.test(location.hostname)
+  ?new Set(['academy.html','academy-knowledge-map.html','estimate-matrix.html','estimate-reference.html']):new Set();
+ for(const group of groups){
+  group[2]=group[2].filter(([url])=>!unavailable.has(url));
+  if(unavailable.has(group[1]))group[1]=group[2][0]?.[0];
+ }
  const pages=new Map(groups.flatMap(g=>g[2]));
  // Secondary memberships are editorial, not inferred similarity.
  const memberships=[["engineering-lessons.html","Инструменты"],["measurement-lab.html","Академия"],["dictionary.html","Академия"],["calculator.html","Технологии"],["materials.html","База знаний"],["processes.html","База знаний"],["robotics.html","Технологии"],["map.html","Академия"]];
@@ -66,7 +74,55 @@
  const primary=new Map();for(const [url] of pages){const secondary=new Set(memberships.filter(m=>m[0]===url).map(m=>m[1]));primary.set(url,groups.find(g=>g[2].some(p=>p[0]===url)&&!secondary.has(g[0])));}
  const related=(page)=>groups.filter(g=>g[2].some(p=>p[0]===page));
  const contextUrl=(url,g)=>url+'?navctx='+encodeURIComponent(groupIds[groups.indexOf(g)]);
- const current=()=>location.pathname.split('/').pop()||'index.html';
+ const current=()=>location.pathname.startsWith(assetBase.pathname)?(location.pathname.slice(assetBase.pathname.length)||'index.html'):'';
+ // Section-level shortcuts complement, not replace, the record-to-record links.
+ const pagePairs=[
+ ['index.html','processes.html'],['compare.html','dictionary.html'],['map.html','measurement-lab.html'],
+ ['map.html','coding.html'],['map.html','robotics.html'],['academy-knowledge-map.html','map.html'],
+ ['academy.html','engineering-lessons.html'],['engineering-lessons.html','calculator.html'],
+ ['materials.html','dictionary.html'],['processes.html','calculator.html'],['estimate-matrix.html','estimate-reference.html'],
+ ['calculator.html','estimate-matrix.html'],['measurement-lab.html','dictionary.html'],['resources.html','ai.html'],
+ ['resources.html','coding.html'],['iishnitsa.html','resources.html'],['ai-training.html','map.html'],
+ ['robotics.html','processes.html'],['calculator-atlas.html','processes.html']
+ ];
+ const kinds={
+  profession:['index.html#profession=','Профессия','Карьера','Профессии'],
+  process:['processes.html#','Процесс','Технологии','Процессы'],
+  material:['materials.html#','Материал','Технологии','Материалы'],
+  term:['dictionary.html?q=','Термин','База знаний','Словарь']
+ };
+ const has=(map,key)=>Object.prototype.hasOwnProperty.call(map,key);
+ const knownTermLinks=new Set(['Сварка','Неразрушающий контроль','Литьё','Контроль качества','Термообработка']);
+ const recordParts=key=>{
+  const split=key.indexOf(':'),kind=key.slice(0,split),id=key.slice(split+1);
+  if(!has(kinds,kind)||!id||id.length>256||(!/^[a-z0-9-]+$/.test(id)&&kind!=='term'))return null;
+  return {kind,id,href:kinds[kind][0]+encodeURIComponent(id)};
+ };
+ let pendingIndex;
+ function loadIndex(){
+  if(!pendingIndex)pendingIndex=fetch(new URL('knowledge/navigation-index.json',assetBase))
+   .then(r=>{if(!r.ok)throw Error('navigation index');return r.json()})
+   .then(x=>{if(x.version!==1||!x.records||typeof x.records!=='object')throw Error('navigation index version');return x.records})
+   .catch(err=>{pendingIndex=null;throw err});
+  return pendingIndex;
+ }
+ function activeAnchor(page){
+  let hash='';try{hash=decodeURIComponent(location.hash.slice(1));}catch{}
+  if((page==='processes.html'||page==='materials.html')&&hash){
+   const el=document.getElementById(hash);
+   return el?.dataset.navigationRecord?el:null;
+  }
+  if(page==='index.html'){
+   const el=document.querySelector('#modalOverlay.active #modalContent[data-navigation-record]');
+   if(el)return el;
+  }
+  if(page==='dictionary.html'){
+   const q=document.getElementById('searchInput')?.value.trim();
+   if(q)return [...document.querySelectorAll('#dictionaryGrid [data-navigation-record]')].find(el=>el.dataset.navigationRecord==='term:'+q)||null;
+  }
+  const el=hash&&document.getElementById(hash);
+  return el instanceof HTMLElement&&el.closest('main')?el:null;
+ }
  function init(){
  if(document.getElementById('context-nav'))return;
  const page=current(),contexts=related(page);
@@ -92,9 +148,14 @@
  const link=(href,label)=>{const a=document.createElement('a');a.href=href;a.textContent=label;return a};
  const sep=()=>{const s=document.createElement('span');s.textContent='›';s.setAttribute('aria-hidden','true');crumbs.append(s)};
  function menu(label,items,cls=''){const d=document.createElement('details');d.className=cls;const s=document.createElement('summary');s.textContent=label;const box=document.createElement('div');box.className='crumb-menu';for(const [href,name] of items){const a=link(href,name);if(href.split('?')[0]===page)a.setAttribute('aria-current','page');box.append(a)}d.append(s,box);crumbs.append(d);d.addEventListener('toggle',()=>{if(d.open)crumbs.querySelectorAll('details').forEach(other=>{if(other!==d)other.open=false})});d.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&!d.open)d.open=true});d.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&!d.contains(document.activeElement))d.open=false});return d}
- menu('ENJIGIRLING',groups.map(g=>[contextUrl(g[1],g),g[0]]));sep();menu(group[0],group[2].map(([url,name])=>[contextUrl(url,group),name]));sep();const label=document.createElement('span');label.className='crumb-current';label.setAttribute('aria-current','page');label.textContent=pages.get(page);crumbs.append(label);
+ menu('ENJIGIRLING',groups.filter(g=>g[1]).map(g=>[contextUrl(g[1],g),g[0]]));sep();menu(group[0],group[2].map(([url,name])=>[contextUrl(url,group),name]));sep();const label=document.createElement('span');label.className='crumb-current';label.setAttribute('aria-current','page');label.textContent=pages.get(page);crumbs.append(label);
  if(contexts.length>1)menu('Другие контексты',contexts.map(g=>[contextUrl(page,g)+location.hash,g[0]]));
- const neighbors=new Map();for(const g of contexts)for(const [url,name] of g[2])if(url!==page&&!neighbors.has(url))neighbors.set(url,[contextUrl(url,g),name+' · '+g[0]]);
+ const neighbors=new Map();
+ for(const pair of pagePairs)if(pair.includes(page)){
+  const url=pair.find(x=>x!==page),target=primary.get(url);
+  if(target)neighbors.set(url,[contextUrl(url,target),pages.get(url)+' · '+target[0]]);
+ }
+ for(const g of contexts)for(const [url,name] of g[2])if(url!==page&&!neighbors.has(url))neighbors.set(url,[contextUrl(url,g),name+' · '+g[0]]);
  if(neighbors.size){
  const map=menu('Карта связей',[...neighbors.values()]);
  const panel=map.querySelector('.crumb-menu');
@@ -102,6 +163,63 @@
  const toolbar=document.createElement('div');const switcher=document.createElement('button');switcher.type='button';switcher.textContent='Сетка / список';switcher.setAttribute('aria-pressed','false');toolbar.append(switcher);panel.prepend(toolbar);
  switcher.addEventListener('click',()=>{const grid=panel.classList.toggle('context-grid');switcher.setAttribute('aria-pressed',String(grid));});
  }
+
+ const panelCss='.record-route{margin:.65rem 0;padding:.6rem .75rem;border:1px solid var(--card-border,#777);border-radius:.5rem;overflow-wrap:anywhere;min-width:0}.record-route summary{cursor:pointer;min-height:44px;display:list-item;padding:.55rem 0}.record-route ul{margin:.45rem 0;padding-inline-start:1.35rem}.record-route li{margin:.3rem 0}.record-route a{overflow-wrap:anywhere}.record-route a:focus-visible,.record-route summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}.record-route .record-path{margin:.25rem 0}';
+ style.textContent+=panelCss;
+ function recordPanel(host){
+  const key=host.dataset.navigationRecord||'',parts=recordParts(key);
+  if(!parts||host.querySelector(':scope > .record-route')||(parts.kind==='term'&&!knownTermLinks.has(parts.id)&&host!==activeAnchor(page)))return;
+  const title=host.querySelector('h2,h3');
+  if(!title)return;
+  const details=document.createElement('details');details.className='record-route';
+  const summary=document.createElement('summary');summary.textContent='Путь и связи';
+  const trail=document.createElement('p');trail.className='record-path';
+  const section=parts.href.split(/[?#]/)[0],kind=kinds[parts.kind];
+  trail.append(kind[2]+' › ',link(section,kind[3]),' › ',title.textContent.trim());
+  const self=document.createElement('p');self.append(link(parts.href,'Постоянная ссылка на карточку'));
+  const relatedBlock=document.createElement('div');relatedBlock.setAttribute('aria-live','polite');
+  details.append(summary,trail,self,relatedBlock);
+  let loaded=false;
+  async function renderLinks(){
+   if(!details.open||loaded)return;
+   loaded=true;relatedBlock.textContent='Загружаем связи…';
+   try{
+    const index=await loadIndex(),refs=has(index,key)&&Array.isArray(index[key]?.[1])?index[key][1]:[];
+    const title=document.createElement('p');title.textContent='Пометки справочника о связях не подтверждают применимость материала или метода.';
+    const list=document.createElement('ul');
+    for(const ref of refs){
+     if(typeof ref!=='string'||!has(index,ref))continue;
+     const target=recordParts(ref),name=index[ref]?.[0];
+     if(!target||typeof name!=='string')continue;
+     const row=document.createElement('li');row.append(link(target.href,name),' · '+kinds[target.kind][1]);list.append(row);
+    }
+    relatedBlock.replaceChildren(list.childElementCount?title:'Прямых связей в справочнике ещё нет.');
+    if(list.childElementCount)relatedBlock.append(list);
+   }catch{
+    loaded=false;
+    const retry=document.createElement('button');retry.type='button';retry.textContent='Повторить';
+    retry.addEventListener('click',renderLinks,{once:true});
+    relatedBlock.replaceChildren('Связи не загрузились. ',retry);
+   }
+  }
+  details.addEventListener('toggle',renderLinks);
+  const modalHeader=host.id==='modalContent'?host.querySelector(':scope > .modal-header'):null;
+  (modalHeader||title).after(details);
+ }
+ function syncRecords(){
+  const target=activeAnchor(page);
+  const title=target?.querySelector('h1,h2,h3')||((target?.matches('h1,h2,h3'))?target:null);
+  const name=title?.textContent.trim();
+  label.textContent=name?pages.get(page)+' › '+name:pages.get(page);
+  headingLabel.textContent='Путь: '+(name||pages.get(page));
+  if(page==='processes.html'||page==='materials.html'){
+   const grid=document.getElementById(page==='processes.html'?'processGrid':'materialGrid');
+   grid?.querySelectorAll('[data-navigation-record]').forEach(recordPanel);
+  }else if(target?.dataset.navigationRecord)recordPanel(target);
+ }
+ window.addEventListener('hashchange',syncRecords);
+ document.addEventListener('enjigirling:records-rendered',syncRecords);
+ syncRecords();
 
  let history=[];try{const raw=JSON.parse(sessionStorage.getItem('enjigirling:nav-history:v1')||'[]');history=Array.isArray(raw)?raw.filter(x=>typeof x==='string'&&pages.has(x)).slice(-12):[];if(history.at(-1)!==page)history.push(page);history=history.slice(-12);sessionStorage.setItem('enjigirling:nav-history:v1',JSON.stringify(history))}catch{}
  if(history.length>1)menu('История',history.slice(0,-1).reverse().map(p=>[p,pages.get(p)]),'crumb-history');

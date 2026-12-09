@@ -267,7 +267,9 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   function renderModalWithTechnology(profession) {
     const token=++modalRequest;
+    modalContent.dataset.navigationRecord='profession:'+profession.id;
     modalContent.innerHTML=renderProfession(profession,getCategory(profession));
+    document.dispatchEvent(new Event('enjigirling:records-rendered'));
     // Keep heavy process/material datasets unloaded until their collapsed section is opened.
     if(Array.isArray(window.engineeringMaterials) && Array.isArray(window.engineeringProcesses))return;
     const technologyDetails=modalContent.querySelectorAll('details.profession-extra')[1];
@@ -278,7 +280,10 @@ document.addEventListener("DOMContentLoaded", () => {
         if(token!==modalRequest||!modalOverlay.classList.contains('active'))return;
         const modal=modalContent.closest('.modal'),scroll=modal?modal.scrollTop:0;
         const expanded=[...modalContent.querySelectorAll('details.profession-extra')].map(x=>x.open);
+        const route=modalContent.querySelector('.record-route');
         modalContent.innerHTML=renderProfession(profession,getCategory(profession));
+        if(route)modalContent.querySelector('.modal-header')?.after(route);
+        document.dispatchEvent(new Event('enjigirling:records-rendered'));
         modalContent.querySelectorAll('details.profession-extra').forEach((x,i)=>{x.open=!!expanded[i];});
         if(modal)modal.scrollTop=scroll;
       }).catch(()=>{
@@ -412,6 +417,8 @@ document.addEventListener("DOMContentLoaded", () => {
     if (/^#profession=[a-z0-9-]+$/.test(location.hash)) {
       history.replaceState(history.state, "", location.pathname + location.search);
     }
+    delete modalContent.dataset.navigationRecord;
+    document.dispatchEvent(new Event('enjigirling:records-rendered'));
     if (modalTrigger instanceof HTMLElement && modalTrigger.isConnected) modalTrigger.focus();
     modalTrigger = null;
   };

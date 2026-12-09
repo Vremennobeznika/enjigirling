@@ -61,7 +61,7 @@ function cardMarkup(x){
   :'<p class="data-quality-note">Источники не добавлены.</p>';
  const parent=x.parentId&&processNames[x.parentId]
   ?'<p class="process-parent">Семейство: <a href="#'+encodeURIComponent(x.parentId)+'">'+esc(processNames[x.parentId])+'</a></p>':'';
- return '<article class="atlas-card" id="'+esc(x.id)+'">'+
+ return '<article class="atlas-card" data-navigation-record="process:'+esc(x.id)+'" id="'+esc(x.id)+'">'+
   '<div class="process-card-meta"><span>'+esc(industries[x.industry]||'Отрасль не указана')+'</span>'+
   '<a href="#'+encodeURIComponent(x.id)+'" aria-label="Постоянная ссылка на процесс '+esc(x.name)+'"># Ссылка</a></div>'+
   '<h2>'+esc(x.name)+'</h2>'+parent+'<p>'+esc(x.description)+'</p>'+
@@ -92,6 +92,7 @@ function render(appendFrom=0){
  if(appendFrom)root.insertAdjacentHTML('beforeend',shown.slice(appendFrom).map(cardMarkup).join(''));
  else root.innerHTML=shown.map(cardMarkup).join('')||'<p class="eng-empty">Совпадений нет. Измените запрос или сбросьте фильтры.</p>';
  root.dataset.ready='true';
+document.dispatchEvent(new Event('enjigirling:records-rendered'));
 }
 
 

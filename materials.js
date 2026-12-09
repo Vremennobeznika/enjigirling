@@ -37,7 +37,7 @@ const roles=professions.slice(0,8).map(id=>'<a href="index.html#profession='+enc
 const evidence=x.evidence||{},isPartial=evidence.verificationStatus==='partial_claim';
 const sources=(x.sources||[]).filter(s=>/^https:\/\/[^\s]+$/i.test(s.url||'')&&s.title);
 const sourceHtml=sources.length?'<details class="material-references"><summary>Источники ('+sources.length+')</summary><ul>'+sources.map(s=>'<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.title)+'</a></li>').join('')+'</ul></details>':'<p>Источников пока нет.</p>';
-return '<article class="atlas-card" id="'+esc(x.id)+'">'+
+return '<article class="atlas-card" data-navigation-record="material:'+esc(x.id)+'" id="'+esc(x.id)+'">'+
 '<div class="material-card-meta"><span>'+esc(groupNames[x.group]||x.group)+'</span><a href="#'+encodeURIComponent(x.id)+'" aria-label="Ссылка на материал '+esc(x.name)+'"># Ссылка</a></div>'+
 '<h2>'+esc(x.name)+'</h2><p class="data-quality-note">'+esc(x.family)+'</p><p>'+esc(x.detail)+'</p>'+
 '<h3>Отрасли</h3><p>'+esc((x.industries||[]).map(k=>industries[k]||k).join(' · ')||'Не определены')+'</p>'+
@@ -65,6 +65,7 @@ if(!more.hidden)more.textContent='Показать ещё '+Math.min(PAGE,list.l
 if(appendFrom)root.insertAdjacentHTML('beforeend',shown.slice(appendFrom).map(card).join(''));
 else root.innerHTML=shown.map(card).join('')||'<p class="eng-empty">Совпадений нет. Измените параметры поиска.</p>';
 root.dataset.ready='true';
+document.dispatchEvent(new Event('enjigirling:records-rendered'));
 }
 function resetFilters(){search.value='';category.value='all';industry.value='all';sort.value='az';visibleLimit=PAGE;}
 function changeFilter(){visibleLimit=PAGE;render();}

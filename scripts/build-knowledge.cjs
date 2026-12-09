@@ -103,6 +103,29 @@ function aiContext(entries){
  }
  return lines.join('\n')+'\n';
 }
+// Only public record labels and reference IDs used by the browser's contextual navigation.
+const navRecords=Object.fromEntries(index.filter(x=>x.type!=='term').map(x=>[x.id,[x.title,[]]]));
+const terms=new Set(datasets.dictionary.map(term=>term.term));
+function navEdge(from,to) {
+ const refs=navRecords[from]?.[1];
+ assert.ok(refs,'unknown navigation origin '+from);
+ assert.ok(navRecords[to] || (to.startsWith('term:')&&terms.has(to.slice(5))),'unknown navigation target '+to);
+ if(!refs.includes(to))refs.push(to);
+}
+function connect(from,to){navEdge(from,to);navEdge(to,from);}
+// Explicit process materials first; broader inverse references follow.
+for(const edge of [...graph.filter(e=>e.relation!=='processed_by'),...graph.filter(e=>e.relation==='processed_by')])connect(edge.from,edge.to);
+for(const p of datasets.processes)if(p.parentId)connect('process:'+p.id,'process:'+p.parentId);
+for(const [id,title] of [
+ ['welding','Сварка'],['welding','Неразрушающий контроль'],
+ ['casting','Литьё'],['casting','Контроль качества'],['heat','Термообработка']
+]){
+ const key='term:'+title;
+ assert.ok(terms.has(title),'unknown editorial term '+title);
+ navRecords[key]??=[title,[]];
+ connect('process:'+id,key);
+}
+writes.set('knowledge/navigation-index.json',JSON.stringify({version:1,records:navRecords})+'\n');
 writes.set('knowledge/ai-context.md',aiContext(index));
 writes.set('knowledge/graph.json',serialize({schemaVersion:'1.0',language:'ru',status:'editorial_relationships',nodeCount:datasets.professions.length+datasets.materials.length+datasets.processes.length,edgeCount:graph.length,edges:graph}));
 // Preserve existing salary-source evidence separately from editorial profession descriptions.

@@ -23,6 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
         items.forEach(item => {
             const card = document.createElement('article');
             card.className = 'eng-card';
+            card.dataset.navigationRecord='term:'+item.term;
             const title=document.createElement('h2');title.className='eng-title';title.textContent=item.term;
             const description=document.createElement('p');description.className='eng-desc';description.textContent=item.def;
             card.append(title,description);
@@ -41,6 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
             grid.appendChild(card);
         });
         grid.dataset.ready = 'true';
+        document.dispatchEvent(new Event('enjigirling:records-rendered'));
     }
 
     searchInput.addEventListener('input', () => {
