@@ -30,3 +30,24 @@
 .estimate .norm-links small{display:block;color:var(--card-muted)}
 @media(max-width:600px){.estimate-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.estimate-actions label{grid-column:1/-1}.estimate-panel{padding:12px}}
 @media print{.site-topbar,.site-nav-wrap,.skip-link{display:none!important}.estimate input{min-height:0;padding:0;border:0}}
+
+/* Compact overview; detailed inputs never widen the matrix. */
+.estimate #matrix table{min-width:720px;width:100%;font-size:var(--fs-sm);font-variant-numeric:tabular-nums}
+.estimate #matrix td:first-child{min-width:145px;max-width:250px;white-space:normal;overflow-wrap:anywhere}
+.estimate #matrix td:first-child small{display:block;color:var(--card-muted);margin-top:5px}
+.estimate #matrix td{vertical-align:middle}
+.estimate #matrix th input{min-width:88px;width:100%;font-size:13px}
+.estimate #matrix th button,.estimate #matrix td button{font-size:12px;padding:5px 8px;min-height:36px;margin:2px}
+.estimate #matrix tr.selected-position td{background:var(--soft-bg)}
+.estimate #matrix tr.selected-position td:first-child{box-shadow:inset 3px 0 var(--text-primary)}
+.estimate .position-fields,.estimate .condition-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.estimate #positionEditor{scroll-margin-top:16px}
+.estimate #positionEditor input:not([type=checkbox]),.estimate #positionEditor select{display:block;width:100%;margin-top:6px;min-width:0}
+.estimate .editor-section{border:1px solid var(--card-border);border-radius:10px;padding:12px;margin-top:12px;min-width:0}
+.estimate .condition-item{border:1px solid var(--card-border);border-radius:10px;padding:12px;min-width:0}
+.estimate .condition-item h3{margin:0 0 8px;font-size:16px}
+.estimate .condition-choices{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.estimate .norm-links{max-width:none}
+.estimate .editor-section .quote{padding:10px 0}
+@media(max-width:600px){.estimate .position-fields,.estimate .condition-grid{grid-template-columns:minmax(0,1fr)}.estimate #matrix{max-height:48vh}.estimate .condition-choices button{flex:1 1 130px}}
+@media print{.estimate #positionEditor{display:none!important}.estimate #matrix table{min-width:0;font-size:9px}}
