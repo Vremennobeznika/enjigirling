@@ -42,7 +42,9 @@
 <nav class="estimate-crumbs" aria-label="Путь по сайту"><a href="index.html">ENJIGIRLING</a> / <a href="calculator.html">Инструменты</a> / Документы</nav>
 <header class="estimate-hero"><h1 class="calculator-title">Конструктор документов</h1><p>Опишите задачу, приложите реквизиты и получите редактируемые файлы. Все данные обрабатываются в браузере.</p></header>
 <section class="estimate-panel builder-input">
-<label for="task">Что подготовить?</label><input id="task" type="text" placeholder="Например: договор на монтаж, акт, КП" maxlength="500">
+<label for="works">Вид работ или перечень работ</label><textarea id="works" rows="4" maxlength="20000" placeholder="Монтаж СКУД — 10 точек&#10;Прокладка кабеля — 120 м&#10;Пусконаладка оборудования"></textarea>
+<p class="builder-muted">Укажите одну или несколько работ, объёмы и единицы измерения, если они известны. Перечень переносится в документы без выдуманных объёмов и расценок.</p>
+<label for="task">Какие документы подготовить?</label><input id="task" type="text" placeholder="Например: договор, акт, КП, ТЗ" maxlength="500" aria-describedby="taskHint"><p id="taskHint" class="builder-muted">Если оставить это поле пустым и указать работы, будет выбрано коммерческое предложение. Акт выбирайте только для фактически выполненных работ.</p>
 <label for="source">Реквизиты и условия</label><textarea id="source" rows="8" maxlength="200000" placeholder="Заказчик: ...&#10;Исполнитель: ...&#10;Стоимость: ...&#10;Срок: ..."></textarea>
 <label for="files">Прикрепить реквизиты или проект сметы</label><input id="files" type="file" accept=".txt,.csv,.json,.docx" multiple>
 <p class="builder-muted">TXT, CSV, DOCX и JSON (в том числе сметной матрицы). PDF, сканы и XLSX в этой версии не распознаются. До 8 МБ на файл. Данные не отправляются на сервер.</p>
