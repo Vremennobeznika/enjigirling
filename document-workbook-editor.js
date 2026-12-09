@@ -41,7 +41,7 @@ function edit(s,r,c,value,literal){
 }
 function grid(){
  const s=sheet(),t=e("table"),h=e("thead"),head=e("tr"),body=e("tbody"),end=Math.min(s.rows,offset+pageSize);
- t.setAttribute("aria-label",s.name);head.append(e("th","№"));
+ t.setAttribute("aria-label",s.name);t.style.setProperty("--book-columns",s.cols);head.append(e("th","№"));
  for(let c=0;c<s.cols;c++){const th=e("th",basic.column(c));th.scope="col";head.append(th);}
  h.append(head);
  for(let r=offset;r<end;r++){

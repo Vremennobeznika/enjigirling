@@ -16,6 +16,7 @@ for(const width of [320,390,1366])test("consistent Documents typography, contain
   expect(result.scroll).toBeLessThanOrEqual(result.width+2);
   expect(result.grid).toBeLessThan(result.pane);
   expect(result.cell-result.editor).toBeLessThanOrEqual(2);
+  if(width<600)expect(result.cell).toBeLessThanOrEqual(90);
   const title=page.locator("#bookMode"),button=page.locator("#bookAddRows");
   const current=await title.evaluate(el=>[getComputedStyle(el).backgroundColor,getComputedStyle(el).color]);
   await button.hover();
