@@ -41,7 +41,7 @@ return '<article class="atlas-card" data-navigation-record="material:'+esc(x.id)
 '<div class="material-card-meta"><span>'+esc(groupNames[x.group]||x.group)+'</span><a href="#'+encodeURIComponent(x.id)+'" aria-label="Ссылка на материал '+esc(x.name)+'"># Ссылка</a></div>'+
 '<h2>'+esc(x.name)+'</h2><p class="data-quality-note">'+esc(x.family)+'</p><p>'+esc(x.detail)+'</p>'+
 '<h3>Отрасли</h3><p>'+esc((x.industries||[]).map(k=>industries[k]||k).join(' · ')||'Не определены')+'</p>'+
-'<h3>Применение</h3><p>'+esc(x.uses)+'</p>'+
+'<p class="data-quality-note">Предметная аттестация не завершена. Не использовать описание как паспорт материала, обоснование выбора марки или подтверждение пригодности для ответственной конструкции.</p><h3>Области применения (справочно)</h3><p>'+esc(x.uses)+'</p>'+
 '<h3>Что уточнять перед применением</h3><p>'+esc(x.note)+'</p>'+
 '<h3>Связанные процессы ('+rel.length+')</h3><div class="material-process-links">'+(names||'Не установлены')+'</div>'+
 '<h3>Связанные профессии</h3><p>'+(roles||'Не указаны')+'</p>'+
