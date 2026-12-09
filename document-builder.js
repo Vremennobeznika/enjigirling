@@ -5,18 +5,22 @@ const e=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.t
 let ids=[],data={},estimate=null,downloads={},generation=0;
 function reset(){generation++;$("review").hidden=true;$("results").hidden=true;downloads={};}
 $("works").addEventListener("input",reset);$("source").addEventListener("input",reset);$("task").addEventListener("input",reset);$("files").addEventListener("change",reset);
+$("includeEstimate").addEventListener("change",reset);
+document.addEventListener("estimate:changed",()=>{if($("includeEstimate").checked)reset();});
+$("seedWorks").addEventListener("click",()=>{try{const n=window.estimateEditor.seed(api.workLines($("works").value));$("includeEstimate").checked=true;reset();$("matrixStatus").textContent=n?"Добавлено работ: "+n+". Уточните объёмы и цены.":"Новых работ нет."; }catch(e){$("matrixStatus").textContent=e.message;}});
 function download(name,bytes){const blob=new Blob([bytes],{type:name.endsWith(".zip")?"application/zip":name.endsWith(".xlsx")?"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet":"application/vnd.openxmlformats-officedocument.wordprocessingml.document"}),url=URL.createObjectURL(blob),a=e("a");a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);}
 function editor(parent,key,value,required){
  const box=e("div"),label=e("label",api.labels[key]),input=e("textarea");input.id="doc-"+key;label.htmlFor=input.id;input.rows=["customer","executor","body","requirements","completed","subject","paymentDetails"].includes(key)?3:2;
  input.value=value||"";input.maxLength=20000;input.required=required;input.addEventListener("input",()=>{$("results").hidden=true;data[key]=input.value;});box.append(label,input);parent.append(box);
 }
 async function prepare(){
- reset();const token=generation;$("fileStatus").textContent="";$("reviewStatus").textContent="";$("prepare").disabled=true;
+ reset();const token=generation;$("fileStatus").textContent="";$("prepareStatus").textContent="";$("reviewStatus").textContent="";$("prepare").disabled=true;
  try{
   const workText=$("works").value;
   ids=api.selected($("task").value,workText);
   if(!ids.length)throw Error("Введите вид работ или укажите документ: договор, акт, КП, счёт, письмо, ТЗ.");
-  const sources=[{name:"Введённый текст",text:$("source").value}];estimate=null;const files=[...$("files").files];
+  const sources=[{name:"Введённый текст",text:$("source").value}];estimate=null;
+  if($("includeEstimate").checked)estimate=api.fromEstimate(window.estimateEditor.snapshot(),window.estimateCalculate);const files=[...$("files").files];
   if(files.length>10||files.reduce((s,f)=>s+f.size,0)>24*1024*1024)throw Error("Не более 10 файлов и 24 МБ суммарно.");
   for(const f of files){if(f.size>api.MAX)throw Error("Файл превышает 8 МБ: "+f.name);
    const ext=f.name.split(".").pop().toLowerCase();
@@ -24,7 +28,7 @@ async function prepare(){
    else if(ext==="txt"||ext==="csv")sources.push({name:f.name,text:await f.text()});
    else if(ext==="json"){
     let j;try{j=JSON.parse(await f.text());}catch{throw Error("Некорректный JSON: "+f.name);}
-    if(j&&Array.isArray(j.rows)&&Array.isArray(j.objects)){if(estimate)throw Error("Загрузите только один проект сметы.");estimate=api.fromEstimate(j,window.estimateCalculate);}
+    if(j&&Array.isArray(j.rows)&&Array.isArray(j.objects)){if(estimate)throw Error("Выберите один источник сметы: встроенная матрица или файл.");estimate=api.fromEstimate(j,window.estimateCalculate);}
     else if(j&&typeof j==="object"&&!Array.isArray(j)){sources.push({name:f.name,text:Object.entries(j).filter(([,v])=>typeof v==="string"||typeof v==="number").map(([k,v])=>k+": "+v).join("\n")});}
     else throw Error("Неподдерживаемый JSON: "+f.name);
    }else throw Error("Неподдерживаемый формат: "+f.name);
@@ -52,7 +56,7 @@ async function prepare(){
   $("review").hidden=false;
   $("fileStatus").textContent=files.length?"Обработано файлов: "+files.length+".":"";
   $("review").scrollIntoView({block:"start",behavior:"smooth"});
- }catch(err){if(token===generation)$("fileStatus").textContent=err.message;}finally{$("prepare").disabled=false;}
+ }catch(err){if(token===generation)$("prepareStatus").textContent=err.message;}finally{$("prepare").disabled=false;}
 }
 $("prepare").addEventListener("click",prepare);
 $("generate").addEventListener("click",()=>{
