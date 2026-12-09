@@ -201,7 +201,8 @@ test('unified search links to professions, materials, processes and dictionary w
 
 test('material cards connect to existing engineer profiles', async ({page})=>{
  await page.goto(base+'materials.html');
- await expect(page.locator('nav.eng-tabs a')).toHaveCount(13);
+ await expect(page.locator('nav.eng-tabs a')).toHaveCount(14);
+ await expect(page.locator('nav.eng-tabs a[href$="document-builder.html"]')).toHaveCount(1);
  const links=page.locator('#materialGrid a[href^="index.html#profession="]');
  expect(await links.count()).toBeGreaterThan(0);
  await links.first().click();

@@ -75,6 +75,17 @@ function calculate(q,base,quotes,k,reason,proof,conditions){
  const delta=rate!==null&&baseValue>0?Math.round((rate/baseValue-1)*10000)/100:null;
  return {coefficient:coefficient?asNumber(coefficient):null,n,min:n?asNumber(unique[0]):null,max:n?asNumber(unique[n-1]):null,median:middle?asNumber(middle):null,rate,baseTotal,total,delta,status:!ok||baseTotal===null||rate!==null&&total===null?"Ошибка ввода":rate===null?"Нет обоснования":n<3?"Малая выборка":(baseValue===0||Math.abs(rate/baseValue-1)>.5)?"Проверить отклонение":"Расчёт по выборке"};
 }
+function calculateRow(r,project){
+ if(project?.pricingMode!=="entered")return calculate(r.qty,r.base,r.quotes,r.k,r.reason,r.proof,r.conditions);
+ const price=decimal(r.base),qty=quantity(r.qty);
+ const manual=price&&rub(roundedCents(price)),baseTotal=manual!==null&&price&&qty?line(r.qty,manual)?.total??null:null;
+ const clean=Number(r.k??1)===1&&!(r.conditions||[]).length&&Number(project.extra??0)===0;
+ const allowed=clean&&typeof project.enteredBasis==="string"&&project.enteredBasis.trim().length>0;
+ const rate=allowed&&baseTotal!==null?manual:null;
+ return {coefficient:1,n:0,min:null,max:null,median:null,rate,total:rate===null?null:baseTotal,baseTotal,delta:null,
+  status:!clean?"Уберите надбавки для введённой цены":baseTotal===null?"Введите объём и цену":!allowed?"Укажите источник цены":"По введённой цене"};
+}
+calculate.row=calculateRow;
 calculate.evidence=evidence;
 calculate.conditionTypes=conditionTypes.slice();
 calculate.line=line;
