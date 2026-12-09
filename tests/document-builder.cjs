@@ -9,3 +9,14 @@ const pack=api.zip({"КП.docx":bytes,"Письмо.docx":bytes});assert.equal(B
 const conflict=api.mergeSources("КП",[{name:"a",text:"Заказчик: А"},{name:"b",text:"Заказчик: Б"}]);assert.ok(conflict.conflicts.includes("customer"));assert.ok(api.missing(["offer"],conflict.data,conflict.conflicts).includes("customer"));
 const project={objects:["Объект"],rows:[{name:"Монтаж",unit:"шт.",qty:[2],base:100,k:1,reason:"",quotes:[0,1,2].map(i=>({price:100,url:"https://site"+i+".example",detail:"Synthetic",date:"2020-01-01",confirmed:true}))}],extra:0};
 assert.equal(api.fromEstimate(project,calc).total,200);assert.throws(()=>api.fromEstimate({...project,rows:[{...project.rows[0],quotes:[]}]},calc));console.log("PASS document-builder: selection, conflict handling, source attribution, ZIP and DOCX escaping, estimate transfer");
+
+assert.deepEqual(api.selected("", "Монтаж СКУД"),["offer"]);
+assert.deepEqual(api.selected("договор, акт","Монтаж СКУД"),["contract","act"]);
+assert.deepEqual(api.selected("неизвестный документ","Монтаж СКУД"),[]);
+assert.deepEqual(api.workLines("Монтаж СКУД — 10 точек\r\n\nПрокладка кабеля — 120 м"),["Монтаж СКУД — 10 точек","Прокладка кабеля — 120 м"]);
+const scope=api.applyWorks({subject:"Монтаж СКУД"},"монтаж СКУД\nПрокладка кабеля — 120 м\nПусконаладка");
+assert.equal(scope.subject,"Монтаж СКУД\nПрокладка кабеля — 120 м\nПусконаладка");
+const multi=api.docx("offer",{...parsed.data,subject:scope.subject});
+assert.ok(Buffer.from(multi).toString("utf8").includes("Прокладка кабеля — 120 м"));
+assert.ok(Buffer.from(multi).toString("utf8").includes("Пусконаладка"));
+console.log("PASS work-only request and multiline scope transfer");
