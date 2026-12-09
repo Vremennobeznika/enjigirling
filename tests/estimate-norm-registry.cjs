@@ -25,3 +25,7 @@ for(const [name,yes,no] of [
  ["Монтаж технологического трубопровода",["pipe-mount"],["gesn30"]]
 ]){const result=ids({name});for(const id of yes)assert.ok(result.includes(id),name+": missing "+id);for(const id of no)assert.ok(!result.includes(id),name+": unexpected "+id);}
 console.log("PASS seven additional scope cases");
+
+assert.equal(registry.releaseStatus,"BLOCKED");for(const d of registry.records){assert.equal(d.attestation.status,"BLOCKED");assert.equal(d.attestation.fullText,false);assert.equal(d.attestation.independentReview,false);assert.equal(d.attestation.projectApplicability,false);assert.ok(d.attestation.identity);}
+assert.ok(ids({name:"Монтаж СКУД"}).includes("law-fire"));assert.ok(ids({name:"Строительство здания"}).includes("law-building"));assert.equal(registry.records.find(d=>d.id==="gesn30").url,null);
+console.log("PASS all records fail closed, technical regulation candidates and unsupported reference removed");
