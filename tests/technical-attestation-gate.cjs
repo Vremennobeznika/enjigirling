@@ -4,6 +4,11 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('nod
 const path=require('node:path'),root=path.resolve(__dirname,'..');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
 const inventory=JSON.parse(read('audit/technical-model-inventory-2026-12-09.json'));
+for(const [file,expected] of Object.entries(inventory.sourceBlobs)){
+ const bytes=fs.readFileSync(path.join(root,file));
+ const actual=crypto.createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
+ assert.equal(actual,expected,'Changed implementation or UI: '+file+' requires renewed safety review');
+}
 const {definitions}=require('../atlas-tools.js');
 const hash=d=>crypto.createHash('sha256').update(JSON.stringify({topic:d.topic,formula:d.formula,fields:d.fields,note:d.note})).digest('hex');
 const atlas=new Map(inventory.atlas.map(x=>[x.id,x]));
