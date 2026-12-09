@@ -1,0 +1,14 @@
+/* Two existing ways to support the editorial site; no payment code or tracking. */
+.footer-donations--site{
+ box-sizing:border-box;display:flex;justify-content:center;align-items:center;
+ flex-wrap:wrap;gap:.45rem;margin:1rem auto 1.5rem;padding:0 .75rem;max-width:100%;
+}
+.footer-donations--site a{
+ box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;
+ min-height:44px;max-width:100%;padding:.55rem .85rem;
+ border:1px solid var(--card-border,currentColor);border-radius:8px;
+ background:var(--card-bg,transparent);color:var(--card-text,inherit);
+ font:inherit;font-weight:650;text-align:center;text-decoration:none;overflow-wrap:anywhere;
+}
+.footer-donations--site a:hover{text-decoration:underline}
+.footer-donations--site a:focus-visible{outline:2px solid currentColor;outline-offset:2px}

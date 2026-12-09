@@ -235,7 +235,7 @@ test('catalog layout placeholders are removed after rendering',async({page})=>{
 test('six grouped navigation sections retain every destination on mobile',async({page})=>{
  await page.setViewportSize({width:375,height:812});
  await page.goto('/index.html');
- const toggle=page.locator('.home-all-sections summary');
+ const toggle=page.locator('.site-nav-toggle');
  await toggle.click();
  const nav=page.locator('#site-main-navigation');
  await expect(nav.locator('.nav-cluster')).toHaveCount(6);
