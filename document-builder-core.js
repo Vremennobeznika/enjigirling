@@ -3,19 +3,20 @@
 const enc=new TextEncoder(),dec=new TextDecoder();
 const MAX=8*1024*1024;
 const types=[
- ["contract","Договор",/(?:договор|контракт)/i,["customer","executor","subject","amount","payment","period","number","date"]],
- ["act","Акт выполненных работ",/(?:^|[\s,;])акт(?:а|ы|ов)?(?=[\s,;.]|$)/i,["customer","executor","subject","amount","contractRef","date","number","completed"]],
- ["offer","Коммерческое предложение",/(?:коммерческ\w*\s+предложен|коммерческое предложение|(?:^|[\s,;])кп(?=[\s,;.]|$))/i,["customer","executor","subject","amount","period","payment","date"]],
- ["invoice","Счёт на оплату",/(?:сч[её]т\s+на\s+оплат|(?:^|[\s,;])сч[её]т(?=[\s,;.]|$))/i,["customer","executor","subject","amount","number","date","paymentDetails"]],
+ ["contract","Договор",/(?:договор|контракт)/i,["customer","executor","subject","amount","tax","payment","period","number","date","terms","acceptance","liability","termination"]],
+ ["act","Акт выполненных работ",/(?:^|[\s,;])акт(?:а|ы|ов)?(?=[\s,;.]|$)/i,["customer","executor","subject","amount","tax","contractRef","date","number","completed","acceptance"]],
+ ["offer","Коммерческое предложение",/(?:коммерческ\w*\s+предложен|коммерческое предложение|(?:^|[\s,;])кп(?=[\s,;.]|$))/i,["customer","executor","subject","amount","tax","period","payment","date"]],
+ ["invoice","Счёт на оплату",/(?:сч[её]т\s+на\s+оплат|(?:^|[\s,;])сч[её]т(?=[\s,;.]|$))/i,["customer","executor","subject","amount","tax","number","date","paymentDetails"]],
  ["letter","Письмо",/(?:письмо|запрос|уведомление)/i,["customer","executor","subject","body","date"]],
- ["spec","Техническое задание",/(?:техническое задание|(?:^|[\s,;])тз(?=[\s,;.]|$))/i,["customer","executor","subject","requirements","period","date"]]
+ ["spec","Техническое задание",/(?:техническое задание|(?:^|[\s,;])тз(?=[\s,;.]|$))/i,["customer","executor","subject","requirements","period","date","acceptance"]]
 ];
-const labels={customer:"Заказчик / получатель — реквизиты",executor:"Исполнитель / отправитель — реквизиты",subject:"Предмет / наименование работ",amount:"Стоимость и НДС",payment:"Условия оплаты",period:"Срок выполнения",number:"Номер документа",date:"Дата документа",contractRef:"Номер и дата договора",completed:"Фактически выполненные работы",paymentDetails:"Банковские реквизиты для оплаты",body:"Текст письма",requirements:"Технические требования"};
+const labels={customer:"Заказчик / получатель — реквизиты",executor:"Исполнитель / отправитель — реквизиты",subject:"Предмет / наименование работ",amount:"Стоимость",tax:"НДС / налоговый статус цены",payment:"Условия оплаты",period:"Срок выполнения",number:"Номер документа",date:"Дата документа",contractRef:"Номер и дата договора",completed:"Фактически выполненные работы",paymentDetails:"Банковские реквизиты для оплаты",body:"Текст письма",requirements:"Технические требования",terms:"Дополнительные условия (или «не согласованы»)",acceptance:"Порядок / результат приёмки",liability:"Условия ответственности",termination:"Условия прекращения договора"};
 const aliases={
  customer:/^(?:заказчик|покупатель|получатель|клиент)(?:\s+\/\s+получатель)?\s*[:=]\s*/i,
  executor:/^(?:исполнитель|подрядчик|поставщик|продавец|отправитель)\s*[:=]\s*/i,
  subject:/^(?:предмет|работы|услуги|наименование работ)\s*[:=]\s*/i,
  amount:/^(?:стоимость(?:\s+и\s+ндс)?|сумма|цена|итого)\s*[:=]\s*/i,
+ tax:/^(?:ндс|налоговый статус цены)\s*[:=]\s*/i,
  payment:/^(?:условия оплаты|оплата)\s*[:=]\s*/i,
  period:/^(?:срок(?:и)?(?: выполнения)?)\s*[:=]\s*/i,
  number:/^(?:номер документа|номер|№)\s*[:=]\s*/i,
@@ -24,13 +25,17 @@ const aliases={
  completed:/^(?:фактически выполненные работы|выполнено)\s*[:=]\s*/i,
  paymentDetails:/^(?:банковские реквизиты для оплаты|реквизиты для оплаты)\s*[:=]\s*/i,
  body:/^(?:текст письма|текст)\s*[:=]\s*/i,
- requirements:/^(?:технические требования|требования)\s*[:=]\s*/i
+ requirements:/^(?:технические требования|требования)\s*[:=]\s*/i,
+ terms:/^(?:дополнительные условия)\s*[:=]\s*/i,
+ acceptance:/^(?:приёмка|приемка|порядок приёмки|порядок приемки|результат приёмки|результат приемки|критерии приёмки)\s*[:=]\s*/i,
+ liability:/^(?:ответственность|условия ответственности)\s*[:=]\s*/i,
+ termination:/^(?:прекращение договора|расторжение|условия прекращения договора)\s*[:=]\s*/i
 };
 function selected(task){return types.filter(t=>t[2].test(String(task))).map(t=>t[0]);}
 function parse(task,source){
  const data=Object.create(null), conflicts=[], unassigned=[];let active=null;
  const append=(key,value)=>{if(!value.trim())return;if(data[key]&&data[key]!==value){conflicts.push(key);return;}data[key]=value;};
- const lines=String(source||"").replace(/\r\n?/g,"\n").split("\n");
+ const lines=String(source||"").replace(/\r\n?/g,"\n").split("\n").map(line=>line.replace(/^(заказчик|исполнитель|покупатель|поставщик|подрядчик|получатель|отправитель)\s*$/i,"$1:").replace(/^(заказчик|исполнитель|стоимость|ндс|дата|предмет|срок|оплата|номер);/i,"$1: "));
  for(let i=0;i<lines.length;i++){
   const line=lines[i].trim();if(!line)continue;
   const key=Object.keys(aliases).find(k=>aliases[k].test(line));
@@ -42,7 +47,7 @@ function parse(task,source){
   }
   unassigned.push(line);
  }
- if(!data.subject){const m=String(task).match(/(?:договор|контракт|кп|коммерческое предложение|сч[её]т|акт|тз|техническое задание)\s+(?:на|по)\s+([^,;\n]+)/i);if(m)data.subject=m[1].trim();}
+ if(!data.subject){const m=String(task).match(/(?:договор|контракт|кп|коммерческое предложение|сч[её]т|акт|тз|техническое задание)\s+(?:на|по|за)\s+([^,;\n]+)/i);if(m)data.subject=m[1].trim();}
  return {data,conflicts:[...new Set(conflicts)],unassigned};
 }
 function missing(ids,data,conflicts=[]){const needed=new Set(types.filter(t=>ids.includes(t[0])).flatMap(t=>t[3]));return [...needed].filter(k=>!String(data[k]||"").trim()||conflicts.includes(k));}
@@ -59,27 +64,27 @@ function paragraphs(id,d){const t=types.find(x=>x[0]===id);if(!t)throw Error("Н
  if(id==="contract"){
   section("1. Стороны", "Заказчик: "+d.customer+"\nИсполнитель: "+d.executor);
   section("2. Предмет",d.subject);
-  section("3. Стоимость и порядок расчётов",d.amount+"\n"+d.payment);
+  section("3. Стоимость и порядок расчётов",d.amount+"\n"+d.tax+"\n"+d.payment);
   section("4. Срок выполнения",d.period);
-  section("5. Согласованные дополнительные условия",d.body||"________________________________________");
-  section("6. Приёмка, ответственность и прекращение договора","________________________________________");
+  section("5. Согласованные дополнительные условия",d.terms);
+  section("6. Приёмка",d.acceptance);section("7. Ответственность",d.liability);section("8. Прекращение договора",d.termination);
  }else if(id==="act"){
   section("Стороны", "Заказчик: "+d.customer+"\nИсполнитель: "+d.executor);
   section("Основание",d.contractRef);
   section("Предмет",d.subject);
   section("Фактически выполненные работы",d.completed);
-  section("Стоимость",d.amount);
-  section("Результат приёмки и замечания","________________________________________");
+  section("Стоимость",d.amount+"\n"+d.tax);
+  section("Результат приёмки и замечания",d.acceptance);
  }else if(id==="offer"){
   section("Получатель",d.customer);section("Предложение",d.subject);
-  section("Стоимость",d.amount);section("Условия и срок",d.payment+"\n"+d.period);section("Исполнитель",d.executor);
+  section("Стоимость",d.amount+"\n"+d.tax);section("Условия и срок",d.payment+"\n"+d.period);section("Исполнитель",d.executor);
  }else if(id==="invoice"){
   section("Плательщик",d.customer);section("Получатель",d.executor);
-  section("Наименование",d.subject);section("К оплате",d.amount);section("Реквизиты для оплаты",d.paymentDetails);
+  section("Наименование",d.subject);section("К оплате",d.amount+"\n"+d.tax);section("Реквизиты для оплаты",d.paymentDetails);
  }else if(id==="letter"){
   section("Получатель",d.customer);section("Отправитель",d.executor);section("Тема",d.subject);section("Текст",d.body);
  }else if(id==="spec"){
-  section("Заказчик",d.customer);section("Исполнитель",d.executor);section("Цель и предмет",d.subject);section("Требования",d.requirements);section("Срок",d.period);section("Критерии приёмки","________________________________________");
+  section("Заказчик",d.customer);section("Исполнитель",d.executor);section("Цель и предмет",d.subject);section("Требования",d.requirements);section("Срок",d.period);section("Критерии приёмки",d.acceptance);
  }
  if(["contract","act","spec"].includes(id))p.push({text:"Заказчик: _____________________"},{text:"Исполнитель: _____________________"});else p.push({text:"Подпись: _____________________"});
  return p;
