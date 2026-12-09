@@ -4,7 +4,7 @@ const api=window.documentBuilder,$=id=>document.getElementById(id);
 const e=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
 let ids=[],data={},estimate=null,downloads={},generation=0;
 function reset(){generation++;$("review").hidden=true;$("results").hidden=true;downloads={};}
-$("source").addEventListener("input",reset);$("task").addEventListener("input",reset);$("files").addEventListener("change",reset);
+$("works").addEventListener("input",reset);$("source").addEventListener("input",reset);$("task").addEventListener("input",reset);$("files").addEventListener("change",reset);
 function download(name,bytes){const blob=new Blob([bytes],{type:name.endsWith(".zip")?"application/zip":name.endsWith(".xlsx")?"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet":"application/vnd.openxmlformats-officedocument.wordprocessingml.document"}),url=URL.createObjectURL(blob),a=e("a");a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);}
 function editor(parent,key,value,required){
  const box=e("div"),label=e("label",api.labels[key]),input=e("textarea");input.id="doc-"+key;label.htmlFor=input.id;input.rows=["customer","executor","body","requirements","completed","subject","paymentDetails"].includes(key)?3:2;
@@ -13,8 +13,9 @@ function editor(parent,key,value,required){
 async function prepare(){
  reset();const token=generation;$("fileStatus").textContent="";$("reviewStatus").textContent="";$("prepare").disabled=true;
  try{
-  ids=api.selected($("task").value);
-  if(!ids.length)throw Error("Укажите тип: договор, акт, КП, счёт, письмо или ТЗ.");
+  const workText=$("works").value;
+  ids=api.selected($("task").value,workText);
+  if(!ids.length)throw Error("Введите вид работ или укажите документ: договор, акт, КП, счёт, письмо, ТЗ.");
   const sources=[{name:"Введённый текст",text:$("source").value}];estimate=null;const files=[...$("files").files];
   if(files.length>10||files.reduce((s,f)=>s+f.size,0)>24*1024*1024)throw Error("Не более 10 файлов и 24 МБ суммарно.");
   for(const f of files){if(f.size>api.MAX)throw Error("Файл превышает 8 МБ: "+f.name);
@@ -30,7 +31,7 @@ async function prepare(){
    if(sources.reduce((sum,src)=>sum+src.text.length,0)>200000)throw Error("Суммарный текст превышает 200 000 символов.");
   }
   if(token!==generation)return;
-  const parsed=api.mergeSources($("task").value,sources);data=parsed.data;
+  const parsed=api.mergeSources($("task").value,sources);data=api.applyWorks(parsed.data,workText);
   if(estimate){
    const work=estimate.rows.map(r=>r.name+" — "+r.qty.map((q,i)=>estimate.objects[i]+": "+q+" "+r.unit).join("; ")+"; "+r.rate.toLocaleString("ru-RU")+" руб./"+r.unit+"; "+r.total.toLocaleString("ru-RU")+" руб.").join("\n");
    data.subject=(data.subject?data.subject+"\n":"")+work;
@@ -58,7 +59,7 @@ $("generate").addEventListener("click",()=>{
  $("reviewStatus").textContent="";$("results").hidden=true;downloads={};
  try{
   const missing=api.missing(ids,data);if(missing.length){$("reviewStatus").textContent="Заполните: "+missing.map(k=>api.labels[k]).join(", ");$("doc-"+missing[0])?.focus();return;}
-  if(estimate){const cleaned=String(data.amount).replace(/\s/g,"");const match=cleaned.match(/^\d+(?:[.,]\d{1,2})?/);if(match&&Math.abs(Number(match[0].replace(",","."))-estimate.total)>0.005)throw Error("Стоимость отличается от итога сметы. Исправьте сумму или загрузите другой проект.");}
+  if(estimate&&data.amount){const cleaned=String(data.amount).replace(/\s/g,"");const match=cleaned.match(/^\d+(?:[.,]\d{1,2})?/);if(match&&Math.abs(Number(match[0].replace(",","."))-estimate.total)>0.005)throw Error("Стоимость отличается от итога сметы. Исправьте сумму или загрузите другой проект.");}
   const out=$("downloads"),preview=$("preview");out.replaceChildren();preview.replaceChildren();
   for(const id of ids){const type=api.types.find(t=>t[0]===id);const name=type[1]+".docx";downloads[name]=api.docx(id,data);
    const section=e("section");section.append(e("h3",type[1]));for(const p of api.paragraphs(id,data))section.append(e(p.heading?"h4":"p",p.text));preview.append(section);
