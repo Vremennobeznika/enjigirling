@@ -15,7 +15,7 @@ const ns="http://schemas.openxmlformats.org/spreadsheetml/2006/main", rel="http:
 const qcol=3+objects.length,ratecol=qcol+1,sumcol=qcol+2,last=col(sumcol);
 let sheet="";
 function row(i,values,style=0){sheet+='<row r="'+i+'">'+values.map((x,j)=>{if(x===null)return "";const a=col(j)+i;const st=style||(j>=ratecol?3:0);if(typeof x==="object")return '<c r="'+a+'" s="'+st+'"><f>'+xml(x.f)+'</f><v>'+x.v+'</v></c>';if(typeof x==="number")return '<c r="'+a+'" s="'+st+'"><v>'+x+'</v></c>';return '<c r="'+a+'" s="'+st+'" t="inlineStr"><is><t xml:space="preserve">'+xml(x)+'</t></is></c>';}).join("")+'</row>';}
-row(1,["СМЕТА НА ВЫПОЛНЕНИЕ РАБОТ"],1);row(2,["№","Наименование работ","Ед. изм.",...objects,"Всего","Цена, руб.","Стоимость, руб."],2);
+row(1,["КОММЕРЧЕСКИЙ РАСЧЁТ — НЕ НОРМАТИВНАЯ СМЕТА"],1);row(2,["№","Наименование работ","Ед. изм.",...objects,"Всего","Цена, руб.","Стоимость, руб."],2);
 rows.forEach((r,j)=>{const i=j+3,{quantity:q,total:s}=lines[j];row(i,[j+1,r.name,r.unit,...r.qty.map(Number),{f:"SUM(D"+i+":"+col(qcol-1)+i+")",v:q},Number(r.rate),{f:"ROUND("+col(qcol)+i+"*"+col(ratecol)+i+",2)",v:s}]);});
 const end=rows.length+2,sub=end+1,fee=end+2,grand=end+3,fill=(label,value)=>[null,label,...Array(sumcol-2).fill(null),value];
 row(sub,fill("Итого работы",{f:"SUM("+last+"3:"+last+end+")",v:result.subtotal}),4);row(fee,fill("Дополнительные расходы ("+percent+"%)",{f:"ROUND("+last+sub+"*"+percent+"/100,2)",v:result.charge}),4);row(grand,fill("ВСЕГО",{f:"SUM("+last+sub+":"+last+fee+")",v:result.total}),5);
