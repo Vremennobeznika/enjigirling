@@ -1,5 +1,6 @@
 "use strict";
 const $=id=>document.getElementById(id);
+const embeddedEstimate=!!document.querySelector("[data-embedded-estimate]");
 let state={objects:["Объект 1"],rows:[{name:"",unit:"",qty:[""],base:"",k:1,reason:"",quotes:[]}],extra:0,extraReason:""};
 const el=(tag,txt)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;return e;};
 function field(value,change,type="text",label="Значение"){const e=el("input");e.type=type;e.value=value;e.setAttribute("aria-label",label);if(type==="number"){e.min="0";e.step="any";}e.addEventListener("input",()=>{change(e.value);recalc();});return e;}
@@ -92,6 +93,31 @@ if(z.baseTotal===null)bad++;else bases.push(z.baseTotal);if(z.total===null)missi
 });const p=num(state.extra),valid=Number.isFinite(p)&&p>=0&&p<=1000&&(p===0||(state.extraReason.trim()&&estimateCalculate.evidence(state.extraProof)));
 const base=estimateCalculate.totals(bases,0),works=estimateCalculate.totals(amounts,0),total=valid?estimateCalculate.totals(amounts,state.extra):null;
 $("summary").textContent="Исходная сумма: "+fmt(bases.length?base?.subtotal??null:null)+" ₽"+(bad?" (неполная)":"")+"\nОбоснованная расчётная часть: "+fmt(amounts.length?works?.subtotal??null:null)+" ₽\nБез расчёта: "+missing+" из "+state.rows.length+"\nИтого с надбавкой: "+(!missing&&!bad&&total&&base&&state.rows.length?fmt(total.total)+" ₽":"не рассчитано")+"\n"+(!valid?"Укажите допустимую надбавку и основание.":(!total||!base?"Сумма превышает допустимый диапазон.":""));
+if(embeddedEstimate)document.dispatchEvent(new Event("estimate:changed"));
+}
+if(embeddedEstimate){
+ window.estimateEditor={
+ snapshot:()=>JSON.parse(JSON.stringify(state)),
+ seed(lines){
+  if(!Array.isArray(lines)||lines.length>500)throw Error("Не более 500 работ");
+  const normalize=x=>String(x).trim().toLowerCase().replace(/\s+/g," ").replace(/ё/g,"е");
+  const fresh=[];
+  const names=new Set(state.rows.map(r=>normalize(r.name)).filter(Boolean));
+  for(const item of lines){
+   const text=String(item).trim();if(!text)continue;
+   const parts=text.match(/^(.+?)\s+[—–-]\s+(\d+(?:[.,]\d+)?)\s+([^\d\s].*)$/);
+   const name=parts?parts[1].trim():text, key=normalize(name);
+   if(names.has(key))continue;names.add(key);
+   const qty=state.objects.map(()=>""),unit=parts?parts[3].trim():"";
+   if(parts&&state.objects.length===1)qty[0]=parts[2].replace(",",".");
+   fresh.push({name,unit,qty,base:"",k:1,reason:"",quotes:[],conditions:[]});
+  }
+  const blank=state.rows.length===1&&!state.rows[0].name&&!state.rows[0].unit&&String(state.rows[0].base)===""&&state.rows[0].qty.every(q=>String(q)==="")&&!state.rows[0].quotes.length&&!(state.rows[0].conditions||[]).length;
+  if(state.rows.length+fresh.length-(blank?1:0)>500)throw Error("Не более 500 позиций сметы");
+  if(fresh.length){if(blank)state.rows=[];state.rows.push(...fresh);selected=state.rows.length-fresh.length;render();}
+  return fresh.length;
+ }
+ };
 }
 function download(name,data,type){const url=URL.createObjectURL(new Blob([data],{type})),a=el("a");a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 $("addObject").onclick=()=>{state.objects.push("Объект "+(state.objects.length+1));state.rows.forEach(r=>r.qty.push(""));render();};
@@ -101,5 +127,5 @@ $("save").onclick=()=>download("estimate.json",JSON.stringify(state,null,2),"app
 function csvCell(v){let s=String(v??"");if(typeof v==="string"&&/^[\s]*[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';}
 $("csv").onclick=()=>{const lines=[["Работа","Ед.",...state.objects,"Исходная цена","Количество источников","Мин","Медиана","Макс","Коэффициент","Основание","Новая цена","Исходная сумма","Новая сумма","Отклонение %","QA","Источники"],...state.rows.map(r=>{const z=rowCalc(r);return [r.name,r.unit,...r.qty.map(num),num(r.base),z.n,z.min,z.median,z.max,z.coefficient,r.reason,z.rate,z.baseTotal,z.total,z.delta,z.status,JSON.stringify({quotes:r.quotes,adjustment:r.proof,conditions:r.conditions||[],referenceNorms:matchingNorms(r).map(({title,url,scope,status,reviewed})=>({title,url,scope,status,reviewed}))})];})];lines.push(["Надбавка",state.extra,state.extraReason,JSON.stringify(state.extraProof)],[$("summary").textContent]);download("estimate.csv","\uFEFF"+lines.map(l=>l.map(csvCell).join(";")).join("\r\n"),"text/csv;charset=utf-8");};
 $("load").onchange=async e=>{try{const f=e.target.files[0];if(!f||f.size>2000000)throw Error();const v=JSON.parse(await f.text());const scalar=x=>typeof x==="string"||typeof x==="number";if(!Array.isArray(v.objects)||!v.objects.length||v.objects.length>50||!v.objects.every(x=>typeof x==="string")||!Array.isArray(v.rows)||v.rows.length>500||!scalar(v.extra)||typeof v.extraReason!=="string"||!v.rows.every(r=>typeof r.name==="string"&&typeof r.unit==="string"&&Array.isArray(r.qty)&&r.qty.length===v.objects.length&&r.qty.every(scalar)&&scalar(r.base)&&scalar(r.k)&&typeof r.reason==="string"&&Array.isArray(r.quotes)&&r.quotes.length<=100&&r.quotes.every(q=>scalar(q.price)&&["url","detail","date"].every(k=>typeof q[k]==="string")&&typeof q.confirmed==="boolean")))throw Error();const cleanProof=p=>p&&typeof p==="object"?{kind:typeof p.kind==="string"?p.kind:"",reference:typeof p.reference==="string"?p.reference:"",detail:typeof p.detail==="string"?p.detail:"",date:typeof p.date==="string"?p.date:"",checked:p.checked===true,excluded:p.excluded===true}:{};v.extraProof=cleanProof(v.extraProof);v.rows.forEach(r=>{r.proof=cleanProof(r.proof);if(r.conditions!==undefined){if(!Array.isArray(r.conditions)||r.conditions.length>6||!r.conditions.every(a=>a&&Object.hasOwn(conditionLabels,a.type)&&scalar(a.percent)&&typeof a.reason==="string")||new Set(r.conditions.map(a=>a.type)).size!==r.conditions.length)throw Error();r.conditions=r.conditions.map(a=>({type:a.type,percent:a.percent,reason:a.reason,proof:cleanProof(a.proof)}));}r.quotes.forEach(q=>{if(!["commercial","catalog","calculated","estimate","from","unknown"].includes(q.priceType))q.priceType="";});});state=v;selected=0;render();}catch{alert("Некорректный формат или размер проекта.");}e.target.value="";};
-$("print").onclick=()=>window.print();let light=false;try{light=localStorage.getItem("theme")==="light";}catch{}function theme(){$("theme").textContent=light?"☀":"☾";$("theme").setAttribute("aria-pressed",String(light));document.documentElement.classList.toggle("estimate-light",light);document.documentElement.classList.toggle("estimate-dark",!light);document.documentElement.classList.toggle("theme-light",light);document.documentElement.classList.toggle("theme-dark",!light);}$("theme").onclick=()=>{light=!light;theme();try{localStorage.setItem("theme",light?"light":"dark");}catch{}};theme();render();
+if($("print"))$("print").onclick=()=>window.print();let light=false;try{light=localStorage.getItem("theme")==="light";}catch{}function theme(){$("theme").textContent=light?"☀":"☾";$("theme").setAttribute("aria-pressed",String(light));document.documentElement.classList.toggle("estimate-light",light);document.documentElement.classList.toggle("estimate-dark",!light);document.documentElement.classList.toggle("theme-light",light);document.documentElement.classList.toggle("theme-dark",!light);}if(!embeddedEstimate){$("theme").onclick=()=>{light=!light;theme();try{localStorage.setItem("theme",light?"light":"dark");}catch{}};theme();}render();
 $("customerXlsx").onclick=()=>{try{const p=num(state.extra);if(!state.rows.length||!Number.isFinite(p)||p<0||p>1000||(p!==0&&(!state.extraReason.trim()||!estimateCalculate.evidence(state.extraProof))))throw Error("Проверьте надбавку и её основание.");if(state.objects.some(n=>!n.trim()))throw Error("Заполните названия объектов.");const rows=state.rows.map((r,i)=>{const z=rowCalc(r);if(z.rate===null||!Number.isFinite(z.rate)||!Number.isFinite(z.total))throw Error("Не рассчитана позиция "+(i+1)+": "+r.name);return {name:r.name,unit:r.unit,qty:r.qty.slice(),rate:z.rate};});const warnings=state.rows.filter(r=>rowCalc(r).status!=="Расчёт по выборке").length;if(warnings&&!confirm("Позиций с предупреждениями QA: "+warnings+". Подтверждаете расчётные цены для заказчика?"))return;download("Смета_для_заказчика.xlsx",buildCustomerEstimate(state.objects,rows,state.extra),"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");}catch(e){alert(e.message);}};
