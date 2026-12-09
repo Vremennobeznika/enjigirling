@@ -15,6 +15,7 @@ function cableDrop(system,voltageV,currentA,lengthM,sectionMM2,resistivity,power
  if(!['dc','single','three'].includes(system))throw Error('Неизвестная система.');
  positive(voltageV,'Номинальное напряжение');nonnegative(currentA,'Ток нагрузки');nonnegative(lengthM,'Длина линии');positive(sectionMM2,'Сечение');
  positive(resistivity,'Удельное сопротивление');factor(powerFactor);
+ if(system!=='dc'&&currentA>0&&lengthM>0&&powerFactor===0)throw Error('Резистивная модель неприменима при cos φ = 0: реактивная составляющая отсутствует в расчёте.');
  const multiplier=system==='three'?Math.sqrt(3):2;
  const resistanceOhm=resistivity*lengthM/sectionMM2;
  const dropV=multiplier*currentA*resistanceOhm*(system==='dc'?1:powerFactor);
