@@ -15,7 +15,8 @@ const records=[
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -24,16 +25,17 @@ const records=[
     "group": "ГОСТ",
     "pattern": "видеонаблюд|видеокамер|камер.*охран|охран.*камер|монтаж камер",
     "url": "https://protect.gost.ru/gost/details/7aa15ac5-0bcc-49e3-b9c3-0a9f25447a8e",
-    "scope": "Охранные телевизионные системы; изменение № 1.",
+    "scope": "Охранные телевизионные системы для противокриминальной защиты, вновь разрабатываемые и модернизируемые. Не универсальный стандарт промышленного видеонаблюдения.",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "card_and_scope_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -42,16 +44,17 @@ const records=[
     "group": "СП",
     "pattern": "силов.*кабел|электромонтаж|электропровод|заземлен|освещен|электрооборуд|электр.*налад",
     "url": "https://protect.gost.ru/sp/details/e7468d76-0b61-4d89-b386-c3b2682caee5",
-    "scope": "Монтаж и наладка электротехнических устройств в пределах области применения.",
+    "scope": "Монтаж и наладка электротехнических устройств при новом строительстве, реконструкции и капитальном ремонте действующих предприятий в пределах области применения СП.",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "card_and_scope_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -60,16 +63,17 @@ const records=[
     "group": "ГОСТ",
     "pattern": "заземлен|защитн.*проводник|уравниван.*потенциал",
     "url": "https://protect.gost.ru/gost/details/45fc74f0-6fce-4163-8982-f2a89c8d1792",
-    "scope": "Низковольтные электроустановки: заземление и защитные проводники.",
+    "scope": "Заземляющие устройства и защитные проводники низковольтных электроустановок; также заземление и выравнивание потенциалов ИКТ. Не устанавливает универсального сопротивления для любого объекта.",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "card_and_scope_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -87,7 +91,8 @@ const records=[
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -105,7 +110,8 @@ const records=[
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -204,16 +210,17 @@ const records=[
     "group": "СП",
     "pattern": "скуд|электрозам|турникет|эвакуац|соуэ",
     "url": "https://protect.gost.ru/sp/details/9fdcb635-708c-4c67-81a7-83e6baad9ab3",
-    "scope": "Требования к эвакуационным путям и выходам, в том числе при размещении устройств контроля доступа на этих путях. Изменения № 1–3.",
+    "scope": "Эвакуационные пути и выходы при проектировании и изменении назначения, реконструкции, капремонте и техническом перевооружении; имеются исключения по типу и высоте здания, подвальным этажам.",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "card_and_scope_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -231,7 +238,8 @@ const records=[
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -240,16 +248,17 @@ const records=[
     "group": "СП",
     "pattern": "пожарн.*сигнализац|соуэ|электропитан.*пожар",
     "url": "https://protect.gost.ru/sp/details/40528e45-0061-4e4f-816d-8789a254389f",
-    "scope": "Пожарная безопасность низковольтных электроустановок, питание, кабели и связь противопожарных систем; дата введения в карточке 29.06.2026.",
+    "scope": "Электроприёмники, электропроводки, линии связи и электрооборудование противопожарных систем, пожарная безопасность низковольтных электроустановок. Действует с 29.06.2026 по карточке.",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "source_access_failed",
+      "identity": "card_and_scope_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -258,16 +267,17 @@ const records=[
     "group": "ГОСТ",
     "pattern": "кабел|проводк",
     "url": "https://protect.gost.ru/gost/details/1ec12685-51c3-482f-aa46-84d87e03a378",
-    "scope": "Пожарная безопасность кабельной продукции; поправка ИУС 12-2025.",
+    "scope": "Кабельная продукция с требованиями пожарной безопасности для зданий и сооружений; классификация и области применения. Не подтверждает пригодность конкретного кабеля.",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "card_and_scope_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -510,16 +520,17 @@ const records=[
     "group": "СП",
     "pattern": "скс|структурированн.*кабел|систем.*электросвяз|телекоммуникац",
     "url": "https://protect.gost.ru/sp/details/b8acbe38-84cc-4813-8b47-5807ef276d6c",
-    "scope": "Проектирование систем электросвязи зданий и сооружений; изменение № 1.",
+    "scope": "Проектирование систем электросвязи инженерно-технического обеспечения новых, реконструируемых и капитально ремонтируемых зданий и сооружений РФ.",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "card_and_scope_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -537,7 +548,8 @@ const records=[
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -546,16 +558,17 @@ const records=[
     "group": "ГОСТ",
     "pattern": "соуэ|оповещен.*пожар|речев.*оповещ",
     "url": "https://protect.gost.ru/gost/details/25e6e9dc-31c2-4660-8db7-45f530b36be0",
-    "scope": "Монтаж, обслуживание и испытания СОУЭ. Изменение №1.",
+    "scope": "Проектирование, монтаж, эксплуатация, обслуживание, ремонт и методы испытаний СОУЭ объектов защиты РФ.",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "card_and_scope_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -564,16 +577,17 @@ const records=[
     "group": "ГОСТ",
     "pattern": "пожаротуш|аупт|спринклер|дренчер",
     "url": "https://protect.gost.ru/gost/details/8b969bb8-fec5-4d77-947f-7427d59cf179",
-    "scope": "Автоматическое пожаротушение: монтаж новых или реконструируемых установок, обслуживание и испытания. Изменение №1.",
+    "scope": "Проектирование, монтаж новых и капитально ремонтируемых, реконструируемых или технически перевооружённых АУПТ; обслуживание и ремонт эксплуатируемых установок.",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "card_and_scope_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -582,16 +596,17 @@ const records=[
     "group": "ГОСТ",
     "pattern": "электроизмерен|испытан.*электр|сопротивлен.*изоляц|заземлен|электромонтаж",
     "url": "https://protect.gost.ru/gost/details/92a6e7ce-18d4-4a2c-9e69-fdf1a34dc98e",
-    "scope": "Приёмо-сдаточные и периодические испытания низковольтных электроустановок. Проверить состав испытаний по проекту.",
+    "scope": "Приёмо-сдаточные (п. 6.4) и периодические (п. 6.5) испытания низковольтной электроустановки и оформление отчёта. Испытания и критерии по полному тексту не аттестованы.",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "card_and_scope_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -609,7 +624,8 @@ const records=[
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
@@ -634,54 +650,57 @@ const records=[
     "id": "as-tz",
     "title": "ГОСТ 34.602-2020",
     "url": "https://protect.gost.ru/gost/details/5876f733-ee91-431a-8cb6-9e02ea2436ac",
-    "scope": "Содержание ТЗ на создание, развитие и модернизацию автоматизированной системы; поправки 2022 и 2023.",
+    "scope": "Состав, содержание и оформление ТЗ на создание, развитие и модернизацию автоматизированных систем. Не подтверждает функциональную безопасность АСУ ТП.",
     "group": "ГОСТ",
     "pattern": "асу тп|автоматизированн.*систем|автоматизац.*управлен|систем.*автоматизац",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "card_and_scope_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
     "id": "as-test",
     "title": "ГОСТ Р 59792-2021",
     "url": "https://protect.gost.ru/gost/details/60279c95-21dc-430c-bf2c-f626c588576e",
-    "scope": "Виды и общие требования к испытаниям АС; конкретную программу испытаний согласовать по проекту.",
+    "scope": "Виды испытаний автоматизированных систем и общие требования к ним. Не подтверждает функциональную безопасность конкретной системы.",
     "group": "ГОСТ",
     "pattern": "асу тп|автоматизированн.*систем|автоматизац.*управлен|систем.*автоматизац",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "card_and_scope_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
     "id": "as-stages",
     "title": "ГОСТ Р 59793-2021",
     "url": "https://protect.gost.ru/gost/details/2899faee-25e2-4cd1-9f30-e7e01a4b9b8d",
-    "scope": "Стадии и этапы создания АС; не основание универсальной монтажной расценки.",
+    "scope": "Стадии и этапы создания автоматизированных систем; содержание работ по этапам в приложении А. Не доказывает безопасность или соответствие проекта.",
     "group": "ГОСТ",
     "pattern": "асу тп|автоматизированн.*систем|автоматизац.*управлен|систем.*автоматизац",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "not_rechecked_in_safety_audit",
+      "identity": "card_and_scope_read",
       "fullText": false,
       "clause": null,
       "independentReview": false,
-      "projectApplicability": false
+      "projectApplicability": false,
+      "scopeReadDate": "2026-12-09"
     }
   },
   {
