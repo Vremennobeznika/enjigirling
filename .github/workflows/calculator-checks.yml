@@ -1,7 +1,7 @@
 name: Calculator regression checks
 on:
   push:
-    branches: [main]
+    branches: [main, fix/documents-batch-qa-20261209]
     paths:
       - 'calculator.html'
       - 'estimate-*.js'
@@ -26,6 +26,20 @@ on:
       - 'tests/engineering-safety-matrix.cjs'
       - 'tests/technical-attestation-gate.cjs'
       - 'audit/technical-model-inventory-2026-12-09.json'
+      - 'audit/site-claim-inventory-2026-12-09.json'
+      - 'tests/site-claim-inventory.cjs'
+      - 'tests/academy-independent-answers.cjs'
+      - 'atlas-tools.js'
+      - 'atlas-extended.js'
+      - 'calculator-atlas-data.js'
+      - 'engineering-lab-ui.js'
+      - 'academy.html'
+      - 'engineering-lessons*'
+      - 'dictionary-data.js'
+      - 'materials-data.js'
+      - 'processes-data.js'
+      - 'robotics.js'
+      - 'data.js'
       - '.github/workflows/calculator-checks.yml'
   pull_request:
     paths:
@@ -52,6 +66,20 @@ on:
       - 'tests/engineering-safety-matrix.cjs'
       - 'tests/technical-attestation-gate.cjs'
       - 'audit/technical-model-inventory-2026-12-09.json'
+      - 'audit/site-claim-inventory-2026-12-09.json'
+      - 'tests/site-claim-inventory.cjs'
+      - 'tests/academy-independent-answers.cjs'
+      - 'atlas-tools.js'
+      - 'atlas-extended.js'
+      - 'calculator-atlas-data.js'
+      - 'engineering-lab-ui.js'
+      - 'academy.html'
+      - 'engineering-lessons*'
+      - 'dictionary-data.js'
+      - 'materials-data.js'
+      - 'processes-data.js'
+      - 'robotics.js'
+      - 'data.js'
       - '.github/workflows/calculator-checks.yml'
 jobs:
   math:
@@ -72,6 +100,11 @@ jobs:
           node tests/engineering-lab-unit.cjs
           node tests/engineering-safety-matrix.cjs
           node tests/technical-attestation-gate.cjs
+          node tests/site-claim-inventory.cjs
+          node tests/academy-independent-answers.cjs
+          node tests/calculator-domain-reference.cjs
+          python3 tests/atlas-independent-si.py
+          node scripts/build-knowledge.cjs --check
           node tests/practical-calculator-unit.cjs
           node --test tests/estimate-matrix-core.test.cjs
           node tests/document-builder.cjs
