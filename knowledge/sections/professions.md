@@ -33,22 +33,27 @@
 [ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
 СПРАВОЧНИК ИНЖЕНЕРНЫХ ПРОФЕССИЙ / 2026
 ## Инженерия: профессии, материалы и технологии.
+[Календарь праздников](https://vremennobeznika.github.io/enjigirling/calendar.html)
 Изучайте инженерные профессии, производственные процессы и материалы. Разделы объединены по задачам: карьера, технологии, лаборатории, инструменты, база знаний и сообщество.
 54 профессии 18 направлений 9 разделов
 ### С чего начать
-Три маршрута по связанным разделам
+Четыре маршрута по связанным разделам
 01 / КАРЬЕРА
-#### Выбрать инженерную профессию
-Изучите задачи, сравните направления и найдите варианты подготовки. Требования к квалификации сверяйте с актуальными программами и документами.
-[54 профессии](https://vremennobeznika.github.io/enjigirling/index.html#categories)[Сравнить](https://vremennobeznika.github.io/enjigirling/compare.html)[Академия (бета)](https://vremennobeznika.github.io/enjigirling/academy-knowledge-map.html)
+#### Учиться и выбирать профессию
+Задачи, направления подготовки и практикумы.
+[Обучение](https://vremennobeznika.github.io/enjigirling/map.html)[Профессии](#profession-catalog)
 02 / ТЕХНОЛОГИИ
-#### Разобраться с производством
-Посмотрите процесс, связанные материалы и профессии. Описания обзорные: параметры и безопасность определяет документация конкретного производства.
-[210 процессов](https://vremennobeznika.github.io/enjigirling/processes.html)[172 материала](https://vremennobeznika.github.io/enjigirling/materials.html)[Термины](https://vremennobeznika.github.io/enjigirling/dictionary.html)
+#### Найти процесс или материал
+Производственные процессы и свойства материалов.
+[210 процессов](https://vremennobeznika.github.io/enjigirling/processes.html)[172 материала](https://vremennobeznika.github.io/enjigirling/materials.html)
 03 / ИНСТРУМЕНТЫ
-#### Рассчитать и проверить
-Переводите единицы и разбирайте инженерные сигналы. Результат калькулятора проверяйте по исходным данным, допущениям и применяемым стандартам.
-[Калькуляторы](https://vremennobeznika.github.io/enjigirling/calculator.html)[Источники](https://vremennobeznika.github.io/enjigirling/resources.html)
+#### Посчитать
+Инженерные калькуляторы и практика измерений.
+[Калькуляторы](https://vremennobeznika.github.io/enjigirling/calculator.html)[Измерения](https://vremennobeznika.github.io/enjigirling/measurement-lab.html)
+04 / ИИ
+#### ИИ
+Инструменты, обучение и база знаний для работы с ИИ.
+[Раздел ИИ](https://vremennobeznika.github.io/enjigirling/ai.html)[ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
 ### Поиск по инженерному справочнику
 Профессии, материалы, производственные процессы и термины словаря. Остальные разделы доступны в меню.
 Поиск по всему справочнику
