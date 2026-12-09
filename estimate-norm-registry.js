@@ -253,17 +253,31 @@ const records=[
     "group": "СП",
     "pattern": "пожарн.*сигнализац|соуэ|электропитан.*пожар",
     "url": "https://protect.gost.ru/sp/details/40528e45-0061-4e4f-816d-8789a254389f",
-    "scope": "Электроприёмники, электропроводки, линии связи и электрооборудование противопожарных систем, пожарная безопасность низковольтных электроустановок. Действует с 29.06.2026 по карточке.",
+    "scope": "Требования к пожарной безопасности низковольтных электроустановок и электроснабжению СПЗ. Ввод по карточке 29.06.2026 и приказу МЧС №1263. Карточка в полученной копии всё ещё имеет статус «Принят». Поправка от 05.06.2026 к п. 6.4 существенно меняет условие применения; обнаружена дополнительная поправка, текст которой не удалось открыть. Консолидированный текст не проверен.",
     "status": "card",
     "reviewed": "2026-12-09",
     "attestation": {
       "status": "BLOCKED",
-      "identity": "card_and_scope_read",
+      "identity": "edition_and_amendment_chain_incomplete",
       "fullText": false,
       "clause": null,
       "independentReview": false,
       "projectApplicability": false,
-      "scopeReadDate": "2026-12-09"
+      "scopeReadDate": "2026-12-09",
+      "references": [
+        {
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_524326/2ff7a8c72de3994f30496a0ccbb1ddafdaddf518/",
+          "evidence": "Текст приказа, пп. 1–3"
+        },
+        {
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_539113/",
+          "evidence": "Поправка от 05.06.2026, п. 6.4"
+        },
+        {
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_550958/",
+          "evidence": "Поисковый результат, страница недоступна; содержание не подтверждено"
+        }
+      ]
     }
   },
   {
