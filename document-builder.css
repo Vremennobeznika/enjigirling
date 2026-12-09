@@ -198,7 +198,7 @@
 }
 .document-builder .book-export {
   display: grid;
-  grid-template-columns: minmax(0,1fr) max-content;
+  grid-template-columns: minmax(0,1fr) repeat(2,max-content);
   align-items: end;
   gap: .5rem;
   margin: var(--builder-gap) 0;
@@ -212,8 +212,10 @@
   .document-builder .book-tool-bar { row-gap: .35rem; }
   .document-builder #bookGrid { max-height: 15rem; }
 }
+@media (max-width: 600px) {
+  .document-builder .book-export { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .document-builder .book-export > div { grid-column: 1 / -1; }
+}
 @media (max-width: 355px) {
-  .document-builder .book-export { grid-template-columns: minmax(0,1fr); }
-  .document-builder .book-export .builder-primary { width: 100%; }
   .document-builder .book-pages { margin-inline-start: 0; }
 }

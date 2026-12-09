@@ -12,11 +12,16 @@ const functionNames={SUM:[1,64],AVERAGE:[1,64],MIN:[1,64],MAX:[1,64],COUNT:[1,64
 const aliases={"СУММ":"SUM","СРЗНАЧ":"AVERAGE","МИН":"MIN","МАКС":"MAX","СЧЁТ":"COUNT","СЧЕТ":"COUNT","СЧЁТЗ":"COUNTA","СЧЕТЗ":"COUNTA","ОКРУГЛ":"ROUND","ЕСЛИ":"IF","КОРЕНЬ":"SQRT","И":"AND","ИЛИ":"OR","НЕ":"NOT"};
 function formula(src,names){
  if(src.length>725)throw Error("Формула слишком длинная.");
+ const bare=src.slice(1).replace(/"(?:[^"]|"")*"|'(?:[^']|'')+'!/gu,"");
+ const local=bare.includes(";")||/[А-ЯЁ]+\s*\(/iu.test(bare)||!/[\p{L}_]+\s*\(/u.test(bare);
+ const token=local
+  ? /^\s*(?:(\d+(?:[.,]\d+)?|[.,]\d+)|("(?:[^"]|"")*")|('(?:[^']|'')+'!)|([\p{L}_$][\p{L}\p{N}_.$]*!?|\$[A-Z]{1,3}\$?[1-9]\d*)|(<=|>=|<>|[=<>+*/^();:%-]))/iu
+  : /^\s*(?:(\d+(?:\.\d+)?|\.\d+)|("(?:[^"]|"")*")|('(?:[^']|'')+'!)|([\p{L}_$][\p{L}\p{N}_.$]*!?|\$[A-Z]{1,3}\$?[1-9]\d*)|(<=|>=|<>|[=<>+*/^(),:%-]))/iu;
  let tail=src.slice(1),ts=[];
  while(tail.length){
-  const m=tail.match(/^\s*(?:(\d+(?:\.\d+)?|\.\d+)|('(?:[^']|'')+'!)|([\p{L}_$][\p{L}\p{N}_.$]*!?|\$[A-Z]{1,3}\$?[1-9]\d*)|(<=|>=|<>|[=<>+*/^(),;:%-]))/iu);
-  if(!m){if(!tail.trim())break;throw Error("Недопустимый символ в формуле.");}
-  ts.push(m.slice(1).find(x=>x!==undefined));tail=tail.slice(m[0].length);
+  const m=tail.match(token);
+  if(!m){if(!tail.trim())break;throw Error("В русских формулах разделяйте аргументы точкой с запятой (;).");}
+  ts.push(m[1]!==undefined?m[1].replace(",","."):m.slice(2).find(x=>x!==undefined));tail=tail.slice(m[0].length);
   if(ts.length>140)throw Error("Формула слишком длинная.");
  }
  const out=[];let i=0;
@@ -47,6 +52,7 @@ function formula(src,names){
    const [min,max]=functionNames[fname];if(n<min||n>max)throw Error("Проверьте число аргументов функции "+fname+".");
    add();
   }else if(v?.endsWith("!")||isRef(v)){ref();if(ts[i]===":"){add();ref();}}
+  else if(v?.startsWith('"'))add();
   else if(/^(?:\d+(?:\.\d+)?|\.\d+|TRUE|FALSE)$/i.test(v||""))out.push(ts[i++].toUpperCase());
   else throw Error("Поддерживаются ссылки на ячейки, арифметика, СУММ, ЕСЛИ, ОКРУГЛ и другие функции из подсказки.");
   if(ts[i]==="%")add();
@@ -102,6 +108,7 @@ function build(sheets){
      if(!quoted&&v.format==="percent"&&value.endsWith("%")){
       const percent=basic.number(value.slice(0,-1));if(percent!==null)n=String(Number(percent)/100);
      }
+     if(v.percentNumber===value&&v.format==="percent"&&/^-?\d(?:\.\d+)?e-\d{1,2}$/.test(value))n=value;
      cells.push(n===null?tag+' t="inlineStr"><is><t xml:space="preserve">'+basic.xtext(value)+'</t></is></c>':tag+'><v>'+n+'</v></c>');
     }
    }
@@ -122,6 +129,93 @@ function build(sheets){
  worksheets.forEach((v,i)=>{files["xl/worksheets/sheet"+(i+1)+".xml"]=v;});
  return zip(files);
 }
-const api={address,max,emptyCell,makeSheet,formula,dateSerial,build,formats};
+const reopenLimit=24*1024*1024;
+const invalidBook=()=>Error("Не удалось открыть книгу. Нужен .xlsx, скачанный из редактора и не пересохранённый в другой программе.");
+function entries(bytes){
+ const files=new Map(),d=new DataView(bytes),u16=n=>d.getUint16(n,true),u32=n=>d.getUint32(n,true);
+ const decoder=new TextDecoder("utf-8",{fatal:true}),end=d.byteLength-22;
+ if(end<0||d.byteLength>reopenLimit||u32(end)!==0x06054b50||u32(end+4)!==0||u16(end+20)!==0)throw invalidBook();
+ const count=u16(end+10),start=u32(end+16);
+ if(count<6||count>5+max.sheets||u16(end+8)!==count||start+u32(end+12)!==end)throw invalidBook();
+ let central=start,local=0;
+ for(let i=0;i<count;i++){
+  if(central+46>end||local+30>start||u32(central)!==0x02014b50||u32(local)!==0x04034b50)throw invalidBook();
+  const len=u16(central+28),size=u32(central+20),data=local+30+len;
+  if(u32(central+42)!==local||u16(central+8)!==0x800||u16(local+6)!==0x800||u16(central+10)||u16(local+8)
+     ||u32(central+16)!==u32(local+14)||u32(central+24)!==size||u32(local+18)!==size||u32(local+22)!==size
+     ||u16(central+30)||u16(central+32)||u16(local+28)||u16(local+26)!==len
+     ||central+46+len>end||data+size>start)throw invalidBook();
+  const name=decoder.decode(new Uint8Array(bytes,local+30,len));
+  if(name!==decoder.decode(new Uint8Array(bytes,central+46,len))||files.has(name))throw invalidBook();
+  if(!/^(?:\[Content_Types\]\.xml|_rels\/\.rels|xl\/(?:workbook\.xml|styles\.xml|_rels\/workbook\.xml\.rels|worksheets\/sheet(?:[1-9]|1[0-2])\.xml))$/.test(name))throw invalidBook();
+  files.set(name,decoder.decode(new Uint8Array(bytes,data,size)));
+  local=data+size;central+=46+len;
+ }
+ if(local!==start||central!==end)throw invalidBook();
+ return files;
+}
+function reopen(bytes){
+ try{
+  const files=entries(bytes);
+  const parse=(name,rootName)=>{
+   const raw=files.get(name);
+   if(!raw||/<!(?:DOCTYPE|ENTITY)/i.test(raw))throw invalidBook();
+   const doc=new DOMParser().parseFromString(raw,"application/xml"),element=doc.documentElement;
+   if(element.localName!==rootName||element.namespaceURI!==ns)throw invalidBook();
+   return element;
+  };
+  const decoded=text=>text.replace(/_x005F_x([\da-f]{4})_/gi,(_,code)=>"_x"+code+"_");
+  const first=(n,k)=>Array.from(n.children).find(e=>e.localName===k);
+  const coord=(value)=>{
+   const m=/^([A-Z]{1,2})([1-9]\d{0,3})$/.exec(value);
+   if(!m)throw invalidBook();
+   return [+m[2]-1,[...m[1]].reduce((n,c)=>n*26+c.charCodeAt(0)-64,0)-1];
+  };
+  const book=parse("xl/workbook.xml","workbook"),list=Array.from(first(book,"sheets").children);
+  const names=list.map(n=>decoded(n.getAttribute("name")));
+  if(!names.length||names.length>max.sheets||files.size!==5+names.length)throw invalidBook();
+  const sheets=names.map((name,i)=>{
+   const xml=parse("xl/worksheets/sheet"+(i+1)+".xml","worksheet");
+   const dim=first(xml,"dimension").getAttribute("ref");
+   if(!dim.startsWith("A1:"))throw invalidBook();
+   const [r,c]=coord(dim.slice(3)),s=makeSheet(name,r+1,c+1);
+   if(s.rows>max.rows||s.cols>max.cols)throw invalidBook();
+   const view=first(first(xml,"sheetViews"),"sheetView");
+   s.freeze=!!first(view,"pane");s.grid=view.getAttribute("showGridLines")==="1";
+   const merges=first(xml,"mergeCells");
+   if(merges)for(const m of merges.children){
+    const [a,b]=m.getAttribute("ref").split(":");s.merges.push([...coord(a),...coord(b)]);
+   }
+   for(const row of first(xml,"sheetData").children)for(const cell of row.children){
+    const [y,x]=coord(cell.getAttribute("r")),k=y+":"+x,styleId=Number(cell.getAttribute("s"));
+    if(y>=s.rows||x>=s.cols||s.cells[k]||!Number.isInteger(styleId)||styleId<0||styleId>=formats.length*8)throw invalidBook();
+    const format=formats[styleId>>3],v={...emptyCell(),format,bold:!!(styleId&1),shade:!!(styleId&2),center:!!(styleId&4)};
+    const f=first(cell,"f"),n=first(cell,"v"),st=first(cell,"is");
+    if(f)v.value="="+decoded(f.textContent);
+    else if(st){v.value=decoded(first(st,"t").textContent);v.literal=true;
+     if(format!=="text"&&(basic.number(v.value)!==null||format==="date"||format==="percent"&&v.value.endsWith("%"))) {
+      // The writer uses a leading apostrophe for an explicitly textual number/date.
+      v.value="'"+v.value;v.literal=false;
+     }
+    }else if(n){
+     v.value=n.textContent;
+     if(format==="percent"&&/^-?\d(?:\.\d+)?e-\d{1,2}$/.test(v.value))v.percentNumber=v.value;
+     if(format==="date"){
+      const serial=Number(v.value);if(!Number.isInteger(serial)||serial<1||serial===60)throw invalidBook();
+      v.value=new Date(Date.UTC(1899,11,31)+(serial-(serial>=61?1:0))*86400000).toISOString().slice(0,10);
+     }
+    }
+    s.cells[k]=v;
+   }
+   return s;
+  });
+  // Reject unsupported formatting or content instead of silently dropping it.
+  const norm=s=>s.replace(/\r\n?/g,"\n");
+  const check=entries(build(sheets).buffer);
+  for(const [name,xml] of check)if(!files.has(name)||norm(files.get(name))!==norm(xml))throw invalidBook();
+  return sheets;
+ }catch{throw invalidBook();}
+}
+const api={address,max,emptyCell,makeSheet,formula,dateSerial,build,reopen,reopenLimit,formats};
 if(node)module.exports=api;else root.documentWorkbook=api;
 })(typeof globalThis!=="undefined"?globalThis:this);

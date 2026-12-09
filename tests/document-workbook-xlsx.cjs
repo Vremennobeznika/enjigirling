@@ -17,3 +17,9 @@ assert.throws(()=>a.build([s,a.makeSheet("смета")]),/различаться
 assert.doesNotThrow(()=>a.build([a.makeSheet("Пустой лист")]));
 s.cells["7:3"]={value:"=WEBSERVICE(A1)"};assert.throws(()=>a.build([s,q]),/Смета!D8:/);
 console.log("PASS multi-sheet workbook, formulas, validation, styles, merge and inert pasted text");
+assert.equal(a.formula('=ОКРУГЛ(1,005;2)',names),'ROUND(1.005,2)');
+assert.equal(a.formula('=ЕСЛИ(A1>0;"Готово";"Проверить ""дважды""")',names),'IF(A1>0,"Готово","Проверить ""дважды""")');
+assert.equal(a.formula('=SUM(1,2)',names),'SUM(1,2)');
+assert.equal(a.formula('=1,5+2',names),'1.5+2');
+assert.equal(a.formula('=IF(A1>1, "Тут; запятая, и ;", "Нет")',names),'IF(A1>1,"Тут; запятая, и ;","Нет")');
+assert.throws(()=>a.formula('=ЕСЛИ(TRUE;WEBSERVICE(A1);"ОК")',names));
