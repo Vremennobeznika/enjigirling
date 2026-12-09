@@ -31,7 +31,18 @@ const aliases={
  liability:/^(?:ответственность|условия ответственности)\s*[:=]\s*/i,
  termination:/^(?:прекращение договора|расторжение|условия прекращения договора)\s*[:=]\s*/i
 };
-function selected(task){return types.filter(t=>t[2].test(String(task))).map(t=>t[0]);}
+function workLines(value){return String(value??"").replace(/\r\n?/g,"\n").split("\n").map(line=>line.trim()).filter(Boolean);}
+function selected(task,works){const request=String(task??"").trim();return !request&&workLines(works).length?["offer"]:types.filter(t=>t[2].test(request)).map(t=>t[0]);}
+function applyWorks(data,works){
+ const lines=workLines(works);
+ if(!lines.length)return data;
+ const prior=String(data.subject??"").trim();
+ const norm=v=>v.trim().toLowerCase().replace(/\s+/g," ").replace(/ё/g,"е");
+ const seen=new Set(prior.split("\n").map(norm).filter(Boolean));
+ const added=lines.filter(line=>{const key=norm(line);if(seen.has(key))return false;seen.add(key);return true;});
+ data.subject=[prior,...added].filter(Boolean).join("\n");
+ return data;
+}
 function parse(task,source){
  const data=Object.create(null), conflicts=[], unassigned=[];
  const append=(key,value)=>{if(!value.trim())return;if(data[key]&&data[key]!==value){conflicts.push(key);return;}data[key]=value;};
@@ -136,6 +147,6 @@ async function extractDocx(bytes){const b=new Uint8Array(bytes),v=new DataView(b
  }
  throw Error("Текст DOCX не найден");
 }
-const api={types,labels,selected,parse,mergeSources,missing,paragraphs,docx,zip,fromEstimate,extractDocx,MAX};
+const api={types,labels,selected,workLines,applyWorks,parse,mergeSources,missing,paragraphs,docx,zip,fromEstimate,extractDocx,MAX};
 if(typeof module!=="undefined")module.exports=api;else root.documentBuilder=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
