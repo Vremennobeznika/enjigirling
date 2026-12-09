@@ -20,7 +20,7 @@ function normLinks(r,box){
  for(const d of matches){
  const item=el("article");item.className="norm-document";const h=el("h3");
  if(d.url){const a=el("a",d.title);a.href=d.url;a.target="_blank";a.rel="noopener noreferrer";h.append(a);}else h.textContent=d.title;
- item.append(h,el("p",d.scope),el("small",d.status==="card"?"Карточка источника открыта; применимость конкретного пункта не установлена.":d.status==="contents"?"Оглавление открыто; полный текст не сверен.":"Кандидат на проверку; редакция и ссылка не подтверждены."));list.append(item);
+ item.append(h,el("p",d.scope),el("small",({card:"Карточка источника сверена",contents:"Оглавление сверено",section:"Раздел сверён",restricted:"Доступ к полному тексту ограничен",index:"Обозначение сверено по указателю сборников",candidate:"Документ требует проверки"})[d.status]));list.append(item);
  }
 }
 function disclosure(title){const d=el("details");d.append(el("summary",title));return d;}
@@ -72,8 +72,8 @@ function render(){
  state.rows.forEach((r,i)=>{
  const tr=el("tr");if(i===selected)tr.className="selected-position";
  const c=cell(tr,el("div"));const name=el("strong",r.name||"Новая работа");name.id="name"+i;const unit=el("small",r.unit||"—");unit.id="unit"+i;c.append(name,unit);
- r.qty.forEach((q,j)=>{const v=el("span",String(q||"—"));v.id="qty"+i+"_"+j;cell(tr,v);});
- const base=el("span",String(r.base||"—"));base.id="base"+i;cell(tr,base);
+ r.qty.forEach((q,j)=>{const v=el("span",String(q===""?"—":q));v.id="qty"+i+"_"+j;cell(tr,v);});
+ const base=el("span",String(r.base===""?"—":r.base));base.id="base"+i;cell(tr,base);
  for(const key of ["stats","factor","rate","sum","qa"]){const out=el("span");out.id=key+i;cell(tr,out);}
  const actions=cell(tr,button("Открыть",()=>{selected=i;render();$("positionEditor").scrollIntoView({block:"start"});}));
  actions.append(button("Копия",()=>{state.rows.splice(i+1,0,JSON.parse(JSON.stringify(r)));selected=i+1;render();}),button("Удалить",()=>{if(confirm("Удалить позицию?")){state.rows.splice(i,1);render();}}));
