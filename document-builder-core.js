@@ -1,0 +1,122 @@
+(function(root){
+"use strict";
+const enc=new TextEncoder(),dec=new TextDecoder();
+const MAX=8*1024*1024;
+const types=[
+ ["contract","Договор",/(?:договор|контракт)/i,["customer","executor","subject","amount","payment","period","number","date"]],
+ ["act","Акт выполненных работ",/(?:^|[\s,;])акт(?:а|ы|ов)?(?=[\s,;.]|$)/i,["customer","executor","subject","amount","contractRef","date","number","completed"]],
+ ["offer","Коммерческое предложение",/(?:коммерческ\w*\s+предложен|коммерческое предложение|(?:^|[\s,;])кп(?=[\s,;.]|$))/i,["customer","executor","subject","amount","period","payment","date"]],
+ ["invoice","Счёт на оплату",/(?:сч[её]т\s+на\s+оплат|(?:^|[\s,;])сч[её]т(?=[\s,;.]|$))/i,["customer","executor","subject","amount","number","date","paymentDetails"]],
+ ["letter","Письмо",/(?:письмо|запрос|уведомление)/i,["customer","executor","subject","body","date"]],
+ ["spec","Техническое задание",/(?:техническое задание|(?:^|[\s,;])тз(?=[\s,;.]|$))/i,["customer","executor","subject","requirements","period","date"]]
+];
+const labels={customer:"Заказчик / получатель — реквизиты",executor:"Исполнитель / отправитель — реквизиты",subject:"Предмет / наименование работ",amount:"Стоимость и НДС",payment:"Условия оплаты",period:"Срок выполнения",number:"Номер документа",date:"Дата документа",contractRef:"Номер и дата договора",completed:"Фактически выполненные работы",paymentDetails:"Банковские реквизиты для оплаты",body:"Текст письма",requirements:"Технические требования"};
+const aliases={
+ customer:/^(?:заказчик|покупатель|получатель|клиент)(?:\s+\/\s+получатель)?\s*[:=]\s*/i,
+ executor:/^(?:исполнитель|подрядчик|поставщик|продавец|отправитель)\s*[:=]\s*/i,
+ subject:/^(?:предмет|работы|услуги|наименование работ)\s*[:=]\s*/i,
+ amount:/^(?:стоимость(?:\s+и\s+ндс)?|сумма|цена|итого)\s*[:=]\s*/i,
+ payment:/^(?:условия оплаты|оплата)\s*[:=]\s*/i,
+ period:/^(?:срок(?:и)?(?: выполнения)?)\s*[:=]\s*/i,
+ number:/^(?:номер документа|номер|№)\s*[:=]\s*/i,
+ date:/^(?:дата документа|дата)\s*[:=]\s*/i,
+ contractRef:/^(?:договор(?:\s+основание)?|номер и дата договора)\s*[:=]\s*/i,
+ completed:/^(?:фактически выполненные работы|выполнено)\s*[:=]\s*/i,
+ paymentDetails:/^(?:банковские реквизиты для оплаты|реквизиты для оплаты)\s*[:=]\s*/i,
+ body:/^(?:текст письма|текст)\s*[:=]\s*/i,
+ requirements:/^(?:технические требования|требования)\s*[:=]\s*/i
+};
+function selected(task){return types.filter(t=>t[2].test(String(task))).map(t=>t[0]);}
+function parse(task,source){
+ const data=Object.create(null), conflicts=[], unassigned=[];let active=null;
+ const append=(key,value)=>{if(!value.trim())return;if(data[key]&&data[key]!==value){conflicts.push(key);return;}data[key]=value;};
+ const lines=String(source||"").replace(/\r\n?/g,"\n").split("\n");
+ for(let i=0;i<lines.length;i++){
+  const line=lines[i].trim();if(!line)continue;
+  const key=Object.keys(aliases).find(k=>aliases[k].test(line));
+  if(key){let value=line.replace(aliases[key],"");active=null;
+   if(["customer","executor","paymentDetails","body","requirements","completed"].includes(key)){
+    while(i+1<lines.length&&!Object.values(aliases).some(rx=>rx.test(lines[i+1].trim()))){const next=lines[++i].trim();if(next)value+=(value?"\n":"")+next;}
+   }
+   append(key,value.trim());continue;
+  }
+  unassigned.push(line);
+ }
+ if(!data.subject){const m=String(task).match(/(?:договор|контракт|кп|коммерческое предложение|сч[её]т|акт|тз|техническое задание)\s+(?:на|по)\s+([^,;\n]+)/i);if(m)data.subject=m[1].trim();}
+ return {data,conflicts:[...new Set(conflicts)],unassigned};
+}
+function missing(ids,data,conflicts=[]){const needed=new Set(types.filter(t=>ids.includes(t[0])).flatMap(t=>t[3]));return [...needed].filter(k=>!String(data[k]||"").trim()||conflicts.includes(k));}
+const xml=s=>String(s??"").replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g,"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
+function crc(a){let c=-1;for(const b of a){c^=b;for(let i=0;i<8;i++)c=(c>>>1)^((c&1)?0xedb88320:0);}return (c^-1)>>>0;}
+function zip(files){const parts=[],central=[];let offset=0,size=0;function header(n){const a=new Uint8Array(n);return [a,new DataView(a.buffer)];}
+ for(const [name,value] of Object.entries(files)){const n=enc.encode(name),data=typeof value==="string"?enc.encode(value):value,c=crc(data);let [h,v]=header(30);v.setUint32(0,0x04034b50,true);v.setUint16(4,20,true);v.setUint16(6,0x800,true);v.setUint32(14,c,true);v.setUint32(18,data.length,true);v.setUint32(22,data.length,true);v.setUint16(26,n.length,true);parts.push(h,n,data);let [d,w]=header(46);w.setUint32(0,0x02014b50,true);w.setUint16(4,20,true);w.setUint16(6,20,true);w.setUint16(8,0x800,true);w.setUint32(16,c,true);w.setUint32(20,data.length,true);w.setUint32(24,data.length,true);w.setUint16(28,n.length,true);w.setUint32(42,offset,true);central.push(d,n);offset+=h.length+n.length+data.length;size+=d.length+n.length;}
+ let [e,v]=header(22);v.setUint32(0,0x06054b50,true);v.setUint16(8,Object.keys(files).length,true);v.setUint16(10,Object.keys(files).length,true);v.setUint32(12,size,true);v.setUint32(16,offset,true);const out=new Uint8Array(offset+size+22);let p=0;for(const a of [...parts,...central,e]){out.set(a,p);p+=a.length;}return out;
+}
+function paragraphs(id,d){const t=types.find(x=>x[0]===id);if(!t)throw Error("Неизвестный тип документа");
+ const absent=missing([id],d);if(absent.length)throw Error("Заполните: "+absent.map(k=>labels[k]).join(", "));
+ const p=[{text:t[1]+(d.number?" № "+d.number:""),heading:true},{text:"Дата: "+d.date}];
+ function section(name,value){p.push({text:name,bold:true});for(const line of String(value).split("\n"))p.push({text:line});}
+ if(id==="contract"){
+  section("1. Стороны", "Заказчик: "+d.customer+"\nИсполнитель: "+d.executor);
+  section("2. Предмет",d.subject);
+  section("3. Стоимость и порядок расчётов",d.amount+"\n"+d.payment);
+  section("4. Срок выполнения",d.period);
+  section("5. Согласованные дополнительные условия",d.body||"________________________________________");
+  section("6. Приёмка, ответственность и прекращение договора","________________________________________");
+ }else if(id==="act"){
+  section("Стороны", "Заказчик: "+d.customer+"\nИсполнитель: "+d.executor);
+  section("Основание",d.contractRef);
+  section("Предмет",d.subject);
+  section("Фактически выполненные работы",d.completed);
+  section("Стоимость",d.amount);
+  section("Результат приёмки и замечания","________________________________________");
+ }else if(id==="offer"){
+  section("Получатель",d.customer);section("Предложение",d.subject);
+  section("Стоимость",d.amount);section("Условия и срок",d.payment+"\n"+d.period);section("Исполнитель",d.executor);
+ }else if(id==="invoice"){
+  section("Плательщик",d.customer);section("Получатель",d.executor);
+  section("Наименование",d.subject);section("К оплате",d.amount);section("Реквизиты для оплаты",d.paymentDetails);
+ }else if(id==="letter"){
+  section("Получатель",d.customer);section("Отправитель",d.executor);section("Тема",d.subject);section("Текст",d.body);
+ }else if(id==="spec"){
+  section("Заказчик",d.customer);section("Исполнитель",d.executor);section("Цель и предмет",d.subject);section("Требования",d.requirements);section("Срок",d.period);section("Критерии приёмки","________________________________________");
+ }
+ if(["contract","act","spec"].includes(id))p.push({text:"Заказчик: _____________________"},{text:"Исполнитель: _____________________"});else p.push({text:"Подпись: _____________________"});
+ return p;
+}
+function docx(id,data){
+ const pre='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>',ns="http://schemas.openxmlformats.org/wordprocessingml/2006/main";
+ const ps=paragraphs(id,data).map(p=>'<w:p>'+(p.heading?'<w:pPr><w:jc w:val="center"/></w:pPr>':'')+'<w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>'+(p.heading||p.bold?'<w:b/>':'')+'<w:sz w:val="'+(p.heading?30:24)+'"/></w:rPr><w:t xml:space="preserve">'+xml(p.text)+'</w:t></w:r></w:p>').join("");
+ return zip({"[Content_Types].xml":pre+'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>',"_rels/.rels":pre+'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>',"word/document.xml":pre+'<w:document xmlns:w="'+ns+'"><w:body>'+ps+'<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1417"/></w:sectPr></w:body></w:document>'});
+}
+function fromEstimate(project,calc){if(!project||!Array.isArray(project.objects)||!project.objects.length||!Array.isArray(project.rows)||!project.rows.length||project.rows.length>500||project.objects.length>50)throw Error("Некорректный проект сметы");
+ if(project.objects.some(x=>typeof x!=="string"||!x.trim()))throw Error("Заполните объекты сметы");
+ const rows=project.rows.map(r=>{if(!r||typeof r.name!=="string"||!r.name.trim()||typeof r.unit!=="string"||!r.unit.trim()||!Array.isArray(r.qty)||r.qty.length!==project.objects.length||!Array.isArray(r.quotes)||r.quotes.length>100)throw Error("Неполная позиция сметы");const z=calc(r.qty,r.base,r.quotes,r.k,r.reason,r.proof,r.conditions);if(z.rate===null||z.total===null||!Number.isFinite(z.rate)||!Number.isFinite(z.total))throw Error("Смета не рассчитана: "+r.name);return {name:r.name,unit:r.unit,qty:r.qty.slice(),rate:z.rate,total:z.total};});
+ const extra=project.extra??0;if(Number(extra)!==0&&(!String(project.extraReason||"").trim()||!calc.evidence(project.extraProof)))throw Error("Надбавка сметы не подтверждена");
+ const total=calc.totals(rows.map(r=>r.total),extra);if(!total)throw Error("Некорректный итог сметы");
+ return {objects:project.objects.slice(),rows,extra,total:total.total};
+}
+async function extractDocx(bytes){const b=new Uint8Array(bytes),v=new DataView(b.buffer,b.byteOffset,b.byteLength);if(b.length<22||b.length>MAX)throw Error("Некорректный размер DOCX");
+ let end=-1;for(let i=b.length-22;i>=Math.max(0,b.length-65557);i--)if(v.getUint32(i,true)===0x06054b50&&i+22+v.getUint16(i+20,true)===b.length){end=i;break;}
+ if(end<0||v.getUint16(end+4,true)!==0||v.getUint16(end+6,true)!==0)throw Error("Некорректный DOCX");
+ const n=v.getUint16(end+10,true);let off=v.getUint32(end+16,true);if(n>1000||off>end)throw Error("Некорректный архив");
+ for(let i=0;i<n;i++){
+  if(off+46>end||v.getUint32(off,true)!==0x02014b50)throw Error("Некорректный каталог DOCX");
+  const flags=v.getUint16(off+8,true),method=v.getUint16(off+10,true),expected=v.getUint32(off+16,true),size=v.getUint32(off+20,true),raw=v.getUint32(off+24,true),nl=v.getUint16(off+28,true),xl=v.getUint16(off+30,true),cl=v.getUint16(off+32,true),pos=v.getUint32(off+42,true);
+  if(off+46+nl+xl+cl>end)throw Error("Некорректный каталог DOCX");const name=dec.decode(b.slice(off+46,off+46+nl));off+=46+nl+xl+cl;
+  if(name!=="word/document.xml")continue;
+  if(flags&1||raw>MAX||size>MAX||pos+30>b.length||v.getUint32(pos,true)!==0x04034b50)throw Error("Неподдерживаемый DOCX");
+  const start=pos+30+v.getUint16(pos+26,true)+v.getUint16(pos+28,true);if(start+size>b.length)throw Error("Некорректный DOCX");
+  let out=b.slice(start,start+size);
+  if(method===8){if(typeof DecompressionStream==="undefined")throw Error("Сохраните файл как TXT в этой версии браузера");const reader=new Blob([out]).stream().pipeThrough(new DecompressionStream("deflate-raw")).getReader();const chunks=[];let length=0;try{for(;;){const item=await reader.read();if(item.done)break;length+=item.value.length;if(length>MAX||length>raw)throw Error("Слишком большой DOCX");chunks.push(item.value);}}finally{await reader.cancel();}out=new Uint8Array(length);let p=0;for(const chunk of chunks){out.set(chunk,p);p+=chunk.length;}}else if(method!==0)throw Error("Неподдерживаемое сжатие DOCX");
+  if(out.length!==raw||crc(out)!==expected)throw Error("Повреждённый DOCX");
+  const text=dec.decode(out);if(/<!DOCTYPE|<!ENTITY/i.test(text))throw Error("Недопустимый XML");
+  const doc=new DOMParser().parseFromString(text,"application/xml");if(doc.getElementsByTagName("parsererror").length)throw Error("Повреждённый XML");
+  const ns="http://schemas.openxmlformats.org/wordprocessingml/2006/main";
+  return Array.from(doc.getElementsByTagNameNS(ns,"p"),p=>Array.from(p.getElementsByTagNameNS(ns,"t"),t=>t.textContent).join("")).join("\n");
+ }
+ throw Error("Текст DOCX не найден");
+}
+const api={types,labels,selected,parse,missing,paragraphs,docx,zip,fromEstimate,extractDocx,MAX};
+if(typeof module!=="undefined")module.exports=api;else root.documentBuilder=api;
+})(typeof globalThis!=="undefined"?globalThis:this);
