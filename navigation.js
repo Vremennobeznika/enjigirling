@@ -60,8 +60,8 @@
  ['Карьера','index.html',[['index.html','Профессии'],['compare.html','Сравнение'],['map.html','Обучение']]],
  ['Академия','academy-knowledge-map.html',[['academy-knowledge-map.html','Карта знаний'],['academy.html','Каталог задач'],['engineering-lessons.html','Вводный практикум'],['academy-preview.html','Об академии']]],
  ['Технологии','processes.html',[['processes.html','Процессы'],['materials.html','Материалы']]],
- ['Инструменты','calculator.html',[['calculator.html','Калькуляторы'],['calculator-atlas.html','Атлас расчётов'],['measurement-lab.html','Измерительная лаборатория'],['estimate-matrix.html','Сметная матрица (архивный вход)'],['estimate-reference.html','Справочник расценок']]],
- ['Документы','document-builder.html',[['document-builder.html','Конструктор документов']]],
+ ['Инструменты','calculator.html',[['calculator.html','Калькуляторы'],['calculator-atlas.html','Атлас расчётов'],['measurement-lab.html','Измерительная лаборатория']]],
+ ['Документы','document-builder.html',[['document-builder.html','Конструктор документов'],['estimate-reference.html','Справочник расценок'],['estimate-matrix.html','Сметная матрица (прежний вход)']]],
  ['База знаний','dictionary.html',[['dictionary.html','Словарь']]],
  ['Лаборатории','robotics.html',[['robotics.html','Робототехника'],['coding.html','Кодинг'],['ai.html','Для ИИ'],['ai-training.html','Обучение ИИ'],['iishnitsa.html','ИИШНИЦА']]],
  ['Сообщество','calendar.html',[['calendar.html','Календарь'],['lineage2.html','Lineage II'],['resources.html','Ресурсы']]]
