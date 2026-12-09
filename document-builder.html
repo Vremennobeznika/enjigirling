@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru"><head><style data-theme-bootstrap>html{background:#101010;color-scheme:dark}html.theme-light{background:#fff;color-scheme:light}html.theme-dark{background:#101010;color-scheme:dark}</style>
+<script data-theme-bootstrap>(function(){var light=false;try{light=localStorage.getItem('theme')==='light'}catch(e){}document.documentElement.classList.add(light?'theme-light':'theme-dark')})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Конструктор документов — ENJIGIRLING</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.min.css"><link rel="stylesheet" href="section-ui.css?v=20261125-3"><link rel="stylesheet" href="calculator-lab.css"><link rel="stylesheet" href="header-stable.css?v=3"><link rel="stylesheet" href="estimate-matrix.css?v=8"><script src="navigation.js" defer></script><script src="estimate-matrix-core.js?v=7" defer></script><script src="estimate-xlsx.js" defer></script><link rel="stylesheet" href="document-builder.css"><script src="document-builder-core.js" defer></script><script src="document-builder.js" defer></script></head>
+<body><a class="skip-link" href="#documentBuilder">Перейти к содержимому</a>
+    <div class="eng-calendar-root">
+<div class="site-topbar site-topbar--shared"><a class="site-brand" href="index.html">ENJIGIRLING <span>/ ENGINEERING INDEX</span></a><button class="theme-toggle" id="theme" aria-label="Переключить тему">☾</button></div>
+        <div class="site-nav-wrap"><button type="button" class="site-nav-toggle" aria-controls="site-main-navigation" aria-expanded="false" aria-label="Открыть разделы сайта">Разделы сайта</button><nav id="site-main-navigation" class="eng-tabs" aria-label="Основная навигация">
+<div class="nav-cluster" role="group" aria-label="Карьера">
+<span class="nav-cluster-title" aria-hidden="true">Карьера</span>
+<a href="index.html" class="eng-tab">Профессии</a>
+<a href="compare.html" class="eng-tab">Сравнение</a>
+<a href="map.html" class="eng-tab">Обучение</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Технологии">
+<span class="nav-cluster-title" aria-hidden="true">Технологии</span>
+<a href="processes.html" class="eng-tab">Процессы</a>
+<a href="materials.html" class="eng-tab">Материалы</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Инструменты">
+<span class="nav-cluster-title" aria-hidden="true">Инструменты</span>
+<a href="calculator.html" class="eng-tab active" >Калькуляторы инженера</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="База знаний">
+<span class="nav-cluster-title" aria-hidden="true">База знаний</span>
+<a href="dictionary.html" class="eng-tab">Словарь инженера</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Сообщество">
+<span class="nav-cluster-title" aria-hidden="true">Сообщество</span>
+<a href="calendar.html" class="eng-tab">Календарь праздников</a>
+<a href="resources.html" class="eng-tab">Ресурсы сообщества<span class="age-badge">18+</span></a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Лаборатории">
+<span class="nav-cluster-title" aria-hidden="true">Лаборатории</span>
+<a href="robotics.html" class="eng-tab">Робототехника</a>
+<a href="coding.html" class="eng-tab">Кодинг</a>
+<a href="ai.html" class="eng-tab">Для ИИ</a>
+<a href="iishnitsa.html" class="eng-tab">ИИШНИЦА</a>
+</div>
+</nav><noscript><style>@media(max-width:860px){.site-nav-wrap>.eng-tabs{display:flex!important}.site-nav-wrap>.site-nav-toggle{display:none!important}}</style></noscript></div>
+
+        <main id="documentBuilder" class="site-page estimate document-builder">
+<nav class="estimate-crumbs" aria-label="Путь по сайту"><a href="index.html">ENJIGIRLING</a> / <a href="calculator.html">Инструменты</a> / Документы</nav>
+<header class="estimate-hero"><h1 class="calculator-title">Конструктор документов</h1><p>Опишите задачу, приложите реквизиты и получите редактируемые файлы. Все данные обрабатываются в браузере.</p></header>
+<section class="estimate-panel builder-input">
+<label for="task">Что подготовить?</label><input id="task" type="text" placeholder="Например: договор на монтаж, акт, КП" maxlength="500">
+<label for="source">Реквизиты и условия</label><textarea id="source" rows="8" maxlength="200000" placeholder="Заказчик: ...&#10;Исполнитель: ...&#10;Стоимость: ...&#10;Срок: ..."></textarea>
+<label for="files">Прикрепить реквизиты или проект сметы</label><input id="files" type="file" accept=".txt,.csv,.json,.docx" multiple>
+<p class="builder-muted">TXT, CSV, DOCX и JSON сметной матрицы. PDF, сканы и XLSX в этой версии не распознаются. До 8 МБ на файл. Данные не отправляются на сервер.</p>
+<output id="fileStatus" aria-live="polite"></output>
+<button id="prepare" type="button" class="builder-primary">Сформировать документы</button>
+</section>
+<section id="review" class="estimate-panel" hidden><h2>Проверка данных</h2><p id="chosen"></p><p id="estimateInfo"></p><div id="fields" class="builder-fields"></div><details id="found" hidden><summary>Распознанные реквизиты — проверить и исправить</summary><div id="knownFields" class="builder-fields"></div></details><div id="unassigned" hidden><h3>Нераспределённый текст</h3><p>Уточните, к какой стороне или условию относятся эти сведения.</p><pre id="unassignedText"></pre></div><p class="builder-muted">Это шаблонные проекты, не юридическая экспертиза. Сверьте полномочия сторон, условия и налоговые сведения до подписания.</p><button id="generate" type="button" class="builder-primary">Подготовить файлы</button><output id="reviewStatus" aria-live="polite"></output></section>
+<section id="results" class="estimate-panel" hidden><h2>Скачать документы</h2><div id="downloads"></div><button id="downloadAll" type="button" class="builder-primary">Скачать комплект ZIP</button><details><summary>Предпросмотр текста</summary><div id="preview"></div></details></section>
+<noscript>Для формирования файлов необходим JavaScript.</noscript>
+</main></div></body></html>
