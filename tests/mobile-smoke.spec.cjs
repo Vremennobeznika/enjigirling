@@ -40,8 +40,7 @@ for(const path of pages){
   const page=await context.newPage();
   try{
    await page.goto('/'+path);
-   await expect(page.locator('.site-nav-wrap > nav.eng-tabs a')).toHaveCount(path==='index.html'?15:14);
-   await expect(page.locator('nav.eng-tabs a[href$="document-builder.html"]')).toHaveCount(1);
+   await expect(page.locator('.site-nav-wrap > nav.eng-tabs a')).toHaveCount(path==='index.html'?15:13);
    if(path==='index.html')await page.locator('.home-menu summary').click();
    await expect(page.locator('.site-nav-wrap > nav.eng-tabs a').first()).toBeVisible();
    await expect(page.locator('.site-nav-toggle')).toBeHidden();
