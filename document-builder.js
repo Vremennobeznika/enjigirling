@@ -50,7 +50,7 @@ async function prepare(){
   const map=new Map();for(const scope of scopes)for(const d of window.estimateNorms.match(scope))map.set(d.id,d);
   matchedNorms=[...map.values()];
   $("docNormsList").replaceChildren();
-  for(const d of matchedNorms){const li=e("li");if(d.url){const a=e("a",d.title);a.href=d.url;a.target="_blank";a.rel="noopener noreferrer";li.append(a);}else li.append(e("strong",d.title));li.append(e("p",d.scope+" "+(d.status==="candidate"?"Требует сверки.":"Источник идентифицирован; применимость конкретного пункта не подтверждена.")));$("docNormsList").append(li);}
+  for(const d of matchedNorms){const li=e("li");if(d.url){const a=e("a",d.title);a.href=d.url;a.target="_blank";a.rel="noopener noreferrer";li.append(a);}else li.append(e("strong",d.title));li.append(e("p",d.scope+" "+window.estimateNorms.attestationLabel));$("docNormsList").append(li);}
   $("docNorms").hidden=!matchedNorms.length;
   const qa=$("estimateQA");qa.replaceChildren();
   if(estimate){const warnings=estimate.rows.filter(r=>r.qa!=="Расчёт по выборке");qa.append(e("p","Основание цены: расчёт по введённым сопоставимым предложениям; не подтверждённое КП поставщика."));for(const row of warnings)qa.append(e("p",row.name+" — "+row.qa+"; источников: "+row.sourceCount));$("qaConfirm").hidden=!warnings.length;$("qaConfirmed").checked=false;}
@@ -88,7 +88,7 @@ $("generate").addEventListener("click",()=>{
  }catch(err){$("reviewStatus").textContent=err.message;}
 });
 $("downloadAll").addEventListener("click",()=>{if(Object.keys(downloads).length)download("Комплект документов.zip",api.zip(downloads));});
-$("downloadQA").addEventListener("click",()=>{if($("results").hidden)return;const audit={type:"internal-review",documents:ids,priceBasis:estimate?"Расчёт по введённым предложениям":"Введённая пользователем сумма, источник не проверен",estimate:estimate?{rows:estimate.rows,extra:estimate.extra,total:estimate.total}:null,norms:matchedNorms.map(({title,url,scope,status,reviewed})=>({title,url,scope,status,reviewed})),checks:{requiredFields:"filled",amount:"validated",normApplicability:"requires human review",legalReview:"not performed",actualSignatures:"not verified"}};download("Проверка_документов.json",JSON.stringify(audit,null,2));});
+$("downloadQA").addEventListener("click",()=>{if($("results").hidden)return;const audit={type:"internal-review",documents:ids,priceBasis:estimate?"Расчёт по введённым предложениям":"Введённая пользователем сумма, источник не проверен",estimate:estimate?{rows:estimate.rows,extra:estimate.extra,total:estimate.total}:null,norms:matchedNorms.map(({title,url,scope,status,reviewed,attestation})=>({title,url,scope,status,reviewed,attestation})),checks:{requiredFields:"filled",amount:"validated",technicalAttestation:"BLOCKED",normApplicability:"requires independent project-specific review",legalReview:"not performed",actualSignatures:"not verified"}};download("Проверка_документов.json",JSON.stringify(audit,null,2));});
 let light=false;try{light=localStorage.getItem("theme")==="light";}catch{}
 function theme(){document.documentElement.classList.toggle("estimate-light",light);document.documentElement.classList.toggle("estimate-dark",!light);document.documentElement.classList.toggle("theme-light",light);document.documentElement.classList.toggle("theme-dark",!light);$("theme").textContent=light?"☀":"☾";$("theme").setAttribute("aria-pressed",String(light));}
 $("theme").addEventListener("click",()=>{light=!light;theme();try{localStorage.setItem("theme",light?"light":"dark");}catch{}});theme();
