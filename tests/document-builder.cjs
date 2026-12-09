@@ -44,3 +44,7 @@ assert.throws(()=>api.fromEstimate({...project,rows:[{...project.rows[0],conditi
 assert.throws(()=>api.fromEstimate({...project,rows:[{...project.rows[0],quotes:[null]}]},calc));
 assert.throws(()=>api.fromEstimate({...project,rows:[{...project.rows[0],qty:[{}]}]},calc));
 console.log("PASS money/date validation, separate document identifiers, act requisites and untrusted estimate schema");
+
+assert.equal(api.publicExportPolicy(["offer"]).allowed,true);assert.equal(api.publicExportPolicy(["contract","act"]).allowed,false);assert.equal(api.publicExportPolicy(["spec"]).allowed,false);assert.equal(api.publicExportPolicy([]).allowed,false);assert.equal(api.publicExportPolicy(["unknown"]).allowed,false);
+assert.ok(api.paragraphs("act",act).some(p=>p.text==="ПРОЕКТ — НЕ УТВЕРЖДЕНО"));assert.ok(api.paragraphs("offer",base).some(p=>p.text.includes("Не является проектной или рабочей документацией")));
+console.log("PASS public technical export restriction and persistent draft warning");
