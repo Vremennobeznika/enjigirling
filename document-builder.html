@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru"><head><style data-theme-bootstrap>html{background:#101010;color-scheme:dark}html.theme-light{background:#fff;color-scheme:light}html.theme-dark{background:#101010;color-scheme:dark}</style>
-<script data-theme-bootstrap>(function(){var light=false;try{light=localStorage.getItem('theme')==='light'}catch(e){}document.documentElement.classList.add(light?'theme-light':'theme-dark')})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Конструктор документов — ENJIGIRLING</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.min.css"><link rel="stylesheet" href="section-ui.css?v=20261125-3"><link rel="stylesheet" href="calculator-lab.css"><link rel="stylesheet" href="header-stable.css?v=3"><link rel="stylesheet" href="estimate-matrix.css?v=8"><script src="navigation.js?v=layout-1" defer></script><script src="estimate-matrix-core.js?v=8" defer></script><script src="estimate-xlsx.js" defer></script><link rel="stylesheet" href="document-builder.css?v=7"><script src="estimate-norm-registry.js?v=11" defer></script><script src="estimate-matrix.js?v=14" defer></script><script src="document-builder-weather.js?v=2" defer></script><script src="document-builder-core.js?v=9" defer></script><script src="document-builder-pdf.js?v=3" defer></script><script src="document-table-xlsx.js?v=1" defer></script><script src="document-builder.js?v=12" defer></script><link rel="stylesheet" href="support-links.css">
+<script data-theme-bootstrap>(function(){var light=false;try{light=localStorage.getItem('theme')==='light'}catch(e){}document.documentElement.classList.add(light?'theme-light':'theme-dark')})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Конструктор документов — ENJIGIRLING</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.min.css"><link rel="stylesheet" href="section-ui.css?v=20261125-3"><link rel="stylesheet" href="calculator-lab.css"><link rel="stylesheet" href="header-stable.css?v=3"><link rel="stylesheet" href="estimate-matrix.css?v=8"><script src="navigation.js?v=layout-1" defer></script><script src="estimate-matrix-core.js?v=8" defer></script><script src="estimate-xlsx.js" defer></script><link rel="stylesheet" href="document-builder.css?v=8"><script src="estimate-norm-registry.js?v=11" defer></script><script src="estimate-matrix.js?v=14" defer></script><script src="document-builder-weather.js?v=2" defer></script><script src="document-builder-core.js?v=9" defer></script><script src="document-builder-pdf.js?v=3" defer></script><script src="document-table-xlsx.js?v=2" defer></script><script src="document-workbook-xlsx.js?v=1" defer></script><script src="document-builder.js?v=13" defer></script><script src="document-workbook-editor.js?v=2" defer></script><link rel="stylesheet" href="support-links.css">
 <link rel="stylesheet" href="public-interactions.css">
 </head>
 <body><a class="skip-link" href="#documentBuilder">Перейти к содержимому</a>
@@ -52,6 +52,31 @@
 <button type="button" id="allDocTypes" aria-expanded="false" aria-controls="docTypeChoices">Все виды</button>
 <p id="docChoiceStatus" aria-live="polite"></p>
 <details id="tableEditor" class="builder-table-editor"><summary>Таблица Excel (.xlsx)</summary>
+<div class="estimate-actions workbook-modes" role="group" aria-label="Способ создания таблицы">
+<button id="bookMode" type="button" aria-pressed="true" aria-controls="bookEditor">Редактор книги</button>
+<button id="quickTableMode" type="button" aria-pressed="false" aria-controls="quickTable">Быстрая вставка</button>
+</div>
+<section id="bookEditor" aria-label="Редактор книги Excel">
+<div class="estimate-actions"><div id="bookTabs" role="group" aria-label="Листы книги"></div><button id="bookAddSheet" type="button">+ Лист</button></div>
+<div class="estimate-actions"><button id="bookAddRows" type="button">+ 5 строк</button><button id="bookAddCols" type="button">+ Столбец</button><button id="bookBack" type="button" aria-label="Предыдущие строки">←</button><button id="bookNext" type="button" aria-label="Следующие строки">→</button><span id="bookWindow"></span></div>
+<div id="bookGrid" class="estimate-scroll" role="region" aria-label="Ячейки листа" tabindex="0"></div>
+<p class="builder-muted">Вводите значения прямо в ячейках. Вставка блока из Excel начинается с выбранной ячейки.</p>
+<details id="bookPastePanel"><summary>Вставить блок в выбранную ячейку</summary><label for="bookPasteText">Ячейки из Excel</label><textarea id="bookPasteText" rows="3"></textarea><button type="button" class="builder-primary" id="bookPasteApply">Вставить в лист</button></details>
+<details id="bookFormat"><summary>Формат и настройки листа</summary>
+<div class="book-fields"><div><label for="bookRange">Ячейка или диапазон</label><input id="bookRange" value="A1" placeholder="Например, A1:C3" maxlength="24"></div>
+<div><label for="bookNumber">Формат значения</label><select id="bookNumber"><option value="general">Как введено</option><option value="text">Текст</option><option value="integer">Целое</option><option value="decimal">Два знака</option><option value="percent">Проценты</option><option value="currency">Рубли</option><option value="date">Дата (ДД.ММ.ГГГГ)</option></select></div></div>
+<div class="estimate-actions"><button type="button" id="bookBold" aria-pressed="false">Жирный</button><button type="button" id="bookShade" aria-pressed="false">Заливка</button><button type="button" id="bookCenter" aria-pressed="false">По центру</button><button type="button" id="bookApply">Применить формат</button></div>
+<div class="estimate-actions"><button type="button" id="bookMerge">Объединить ячейки</button><button type="button" id="bookUnmerge">Разъединить</button><button type="button" id="bookClear">Очистить значения</button></div>
+<div class="book-fields"><div><label for="bookSheetName">Название листа</label><input id="bookSheetName" maxlength="31"></div>
+<div class="estimate-actions"><button type="button" id="bookRename">Переименовать</button><button type="button" id="bookRemove">Удалить лист</button></div></div>
+<label class="builder-check"><input id="bookFreeze" type="checkbox"> Закрепить первую строку</label>
+<label class="builder-check"><input id="bookGridLines" type="checkbox" checked> Показывать сетку в Excel</label>
+</details>
+<details><summary>Как вводить формулы</summary><p class="builder-muted"><code>=A1*B1</code>, <code>=СУММ(A1:A5)</code>, <code>=ЕСЛИ(A1&gt;0;1;0)</code>, <code>='Лист 2'!A1</code>. Также: СРЗНАЧ, МИН, МАКС, СЧЁТ, СЧЁТЗ, ОКРУГЛ, КОРЕНЬ, И, ИЛИ, НЕ, ABS. Дроби в формулах через точку. Excel пересчитает книгу при открытии. Вставленный текст не запускается как формула. Для ввода формулы напишите её в ячейке; для буквального текста начните с апострофа.</p></details>
+<div class="estimate-actions book-export"><div><label for="bookName">Имя файла</label><input id="bookName" value="Книга" maxlength="100"></div><button id="bookDownload" type="button" class="builder-primary">Скачать книгу .xlsx</button></div>
+<output id="bookStatus" aria-live="polite"></output>
+</section>
+<div id="quickTable" hidden>
 <label for="tableSource">Заголовки и строки</label>
 <textarea id="tableSource" rows="4" placeholder="Работа;Количество;Ед.&#10;Монтаж;3;шт." aria-describedby="tableHelp"></textarea>
 <p id="tableHelp" class="builder-muted">Вставьте ячейки из Excel или напишите строки через «;». Первая строка — заголовки.</p>
@@ -60,7 +85,7 @@
 <output id="tableStatus" aria-live="polite"></output>
 <div id="tablePreview" class="estimate-scroll" role="region" aria-label="Предпросмотр таблицы Excel" tabindex="0" hidden></div>
 <button id="tableDownload" type="button" class="builder-primary" disabled>Скачать .xlsx</button>
-</details>
+</div></details>
 <label for="works">Вид работ или перечень работ</label><textarea id="works" rows="2" maxlength="20000" placeholder="Монтаж СКУД — 10 точек&#10;Прокладка кабеля — 120 м&#10;Пусконаладка оборудования"></textarea>
 
 <label for="source">Реквизиты и условия</label><textarea id="source" rows="2" maxlength="200000" placeholder="Заказчик: ...&#10;Исполнитель: ...&#10;Стоимость: ...&#10;Срок: ..."></textarea>
