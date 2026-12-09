@@ -9,6 +9,8 @@ test("builds a standalone Excel table inside Documents in light and dark",async(
  await page.locator("#task").fill("экс");
  await expect(page.locator("#docTypeChoices")).toContainText("Таблица Excel");
  await page.locator("#task").press("Enter");
+ await expect(page.locator("#bookGrid input").first()).toBeFocused();
+ await page.locator("#quickTableMode").click();
  await expect(page.locator("#tableSource")).toBeFocused();
  const source=page.locator("#tableSource"),save=page.locator("#tableDownload");
  await expect(save).toBeDisabled();

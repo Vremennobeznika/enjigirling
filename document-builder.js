@@ -34,7 +34,8 @@ $("weatherCheck").addEventListener("click",()=>{
 const picked=new Set(),task=$("task");let allChoices=false;
 const excelQuery=q=>/^(?:excel|xlsx|экс(?:ель)?|таблиц[а-яё]*(?: excel)?)$/iu.test(q.trim());
 function openTable(){
- $("tableEditor").open=true;task.value="";reset();renderChoices();$("tableSource").focus();
+ $("tableEditor").open=true;task.value="";reset();renderChoices();
+ ($("quickTable").hidden?$("bookGrid").querySelector("input"):$("tableSource"))?.focus();
 }
 $("allDocTypes").addEventListener("click",()=>{allChoices=!allChoices;renderChoices();});
 function searchMatches(){

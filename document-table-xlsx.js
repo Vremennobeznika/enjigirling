@@ -9,7 +9,7 @@ const types="http://schemas.openxmlformats.org/package/2006/content-types";
 const xml=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
 const xtext=s=>xml(String(s).replace(/_x[\da-f]{4}_/gi,m=>"_x005F_"+m.slice(1)));
 const invalid=/[\x00-\x08\x0B\x0C\x0E-\x1F\uFFFE\uFFFF]/u;
-function parse(raw){
+function parse(raw,{headers=true,clipboard=false}={}){
  const s=String(raw).replace(/^\uFEFF/,"").replace(/\r\n?/g,"\n");
  if(s.length>250000)throw Error("Таблица больше 250 000 символов. Разделите её на части.");
  if(invalid.test(s))throw Error("Во вставленном тексте есть недопустимый управляющий символ.");
@@ -20,7 +20,7 @@ function parse(raw){
   else if(!quoted&&c==="\t")tab=true;
   else if(!quoted&&c==="\n")break;
  }
- const delimiter=tab?"\t":";",rows=[];
+ const delimiter=tab||clipboard?"\t":";",rows=[];
  let row=[],value="",state="start";
  function nextCell(){
   if(value.length>32767)throw Error("Ячейка длиннее 32 767 символов.");
@@ -29,7 +29,7 @@ function parse(raw){
  }
  function nextRow(){
   nextCell();
-  if(rows.length||row.some(c=>c.trim()))rows.push(row);
+  if(!headers||rows.length||row.some(c=>c.trim()))rows.push(row);
   if(rows.length>1001)throw Error("Больше 1 000 строк данных.");
   row=[];
  }
@@ -47,6 +47,7 @@ function parse(raw){
  if(state==="quoted")throw Error("Проверьте кавычки: одна ячейка не закрыта.");
  if(row.length||value||state==="closed")nextRow();
  while(rows.length&&!rows.at(-1).some(c=>c.trim()))rows.pop();
+ if(!headers)return rows;
  if(rows.length<2||!rows.slice(1).some(r=>r.some(c=>c.trim())))throw Error("Добавьте строку заголовков и хотя бы одну строку данных.");
  if(rows.length>1001)throw Error("Больше 1 000 строк данных.");
  const width=Math.max(...rows.map(r=>r.length));
@@ -87,6 +88,6 @@ function build({rows,name,textOnly=false}){
   "xl/styles.xml":pre+'<styleSheet xmlns="'+ns+'"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><color rgb="FFFFFFFF"/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF242424"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="3"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFont="1" applyFill="1" applyAlignment="1"><alignment wrapText="1"/></xf><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0" applyAlignment="1"><alignment wrapText="1" vertical="top"/></xf></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>'
  });
 }
-const api={parse,number,sheetName,build};
+const api={parse,number,sheetName,column,xtext,build};
 if(typeof module!=="undefined")module.exports=api;else root.documentTableXlsx=api;
 })(typeof globalThis!=="undefined"?globalThis:this);

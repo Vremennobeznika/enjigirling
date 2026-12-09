@@ -10,6 +10,7 @@ const files=[...new Set([...rootJs,...scripts,...tests,'playwright.config.cjs'])
 const steps=[
  ['DOCUMENT builder source attribution, DOCX and work list',()=>[['node',['tests/document-builder.cjs']]]],
  ['DOCUMENT table parser and native XLSX export',()=>[['node',['tests/document-table-xlsx.cjs']]]],
+ ['DOCUMENT workbook formulas and XLSX export',()=>[['node',['tests/document-workbook-xlsx.cjs']]]],
  ['ESTIMATE normative registry and commercial adjustment rules',()=>[['node',['tests/estimate-norm-registry.cjs']]]],
  ['ATLAS working tools, matrix and catalogue links',()=>[['node',['tests/atlas-tools.cjs']],['node',['tests/atlas-matrix.cjs']],['node',['tests/atlas-special-models.cjs']],['python3',['tests/atlas-independent-si.py']],['node',['tests/calculator-domain-reference.cjs']],['node',['tests/calculator-domain-boundaries.cjs']],['node',['scripts/build-atlas-matrix.cjs','--check']],['node',['scripts/build-calculator-review.cjs','--check']]]],
  ['MANUFACTURING batch cost and metal stock mass',()=>[['node',['tests/manufacturing-cost.cjs']],['node',['tests/mc-prices.cjs']]]],
