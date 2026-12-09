@@ -75,3 +75,37 @@ test("integrated estimate takes works and exports the same amount into DOCX and 
  await expect(page.locator("#results")).toBeHidden();
  expect(errors).toEqual([]);
 });
+
+test("money/date and damaged files are blocked; output works with network disabled",async({page,context})=>{
+ const requests=[];await page.route(url=>url.hostname!=="127.0.0.1",route=>{requests.push(route.request().url());return route.abort();});
+ await page.goto("/document-builder.html");
+ await page.getByLabel("Вид работ или перечень работ").fill("Монтаж пожарной сигнализации");
+ await page.getByLabel("Реквизиты и условия").fill("Заказчик: ООО Тест\nИсполнитель: ООО Монтаж\nСтоимость: от 1000 руб.\nНДС: без НДС\nСрок: 5 дней\nОплата: после согласования\nДата: 31.02.2020");
+ await page.locator("#files").setInputFiles({name:"broken.docx",mimeType:"application/vnd.openxmlformats-officedocument.wordprocessingml.document",buffer:Buffer.from("not a zip")});
+ await page.locator("#prepare").click();await expect(page.locator("#prepareStatus")).toContainText("DOCX");
+ await page.locator("#files").setInputFiles([]);
+ await page.locator("#prepare").click();
+ await expect(page.locator("#docNormsList")).toContainText("ГОСТ Р 59638-2021");
+ await page.locator("#generate").click();
+ await expect(page.locator("#reviewStatus")).toContainText("стоимость");await expect(page.locator("#results")).toBeHidden();
+ await page.locator("#found > summary").click();
+ await page.locator("#doc-amount").fill("1000 руб.");
+ await page.locator("#doc-date").fill("29.02.2025");
+ await page.locator("#generate").click();await expect(page.locator("#reviewStatus")).toContainText("существующую дату");
+ await page.locator("#doc-date").fill("29.02.2024");
+ await context.setOffline(true);
+ await page.locator("#generate").click();await expect(page.locator("#results")).toBeVisible();
+ const doc=page.waitForEvent("download");await page.getByRole("button",{name:"Скачать Коммерческое предложение.docx",exact:true}).click();
+ expect((await doc).suggestedFilename()).toMatch(/\.docx$/);
+ await context.setOffline(false);
+});
+test("multi-document package uses distinct numbers, dates and factual acceptance",async({page})=>{
+ await page.goto("/document-builder.html");
+ await page.getByLabel("Вид работ или перечень работ").fill("Монтаж СКУД");
+ await page.getByLabel("Какие документы подготовить?").fill("договор, акт");
+ await page.getByLabel("Реквизиты и условия").fill("Заказчик: ООО Тест\nИсполнитель: ООО Монтаж\nСтоимость: 1000 руб.\nНДС: без НДС\nСрок: 5 дней\nОплата: по договору\nНомер договора: Д-1\nДата договора: 01.01.2020\nПриёмка договора: в течение 3 дней\nДополнительные условия: нет\nОтветственность: по согласованным условиям\nРасторжение: по соглашению сторон\nНомер акта: А-2\nДата акта: 06.01.2020\nСтоимость акта: 1000 руб.\nПриёмка акта: без замечаний\nДоговор: Д-1 от 01.01.2020\nВыполнено: монтаж\nФактический объём: 1 шт.\nПодписант заказчика: Директор А. А. Тестов\nПодписант исполнителя: Директор Б. Б. Тестов");
+ await page.locator("#prepare").click();await expect(page.locator("#fields textarea")).toHaveCount(0);
+ await page.locator("#generate").click();await expect(page.locator("#results")).toBeVisible();
+ const a=page.waitForEvent("download");await page.getByRole("button",{name:"Скачать Акт выполненных работ.docx",exact:true}).click();
+ const b=await fs.readFile(await (await a).path(),"utf8");expect(b).toContain("Акт выполненных работ № А-2");expect(b).toContain("06.01.2020");expect(b).toContain("без замечаний");expect(b).not.toContain("в течение 3 дней");
+});
