@@ -8,6 +8,7 @@ const scripts=fs.readdirSync(path.join(root,'scripts')).filter(name=>name.endsWi
 const tests=fs.readdirSync(path.join(root,'tests')).filter(name=>name.endsWith('.js')||name.endsWith('.cjs')).map(name=>'tests/'+name);
 const files=[...new Set([...rootJs,...scripts,...tests,'playwright.config.cjs'])];
 const steps=[
+ ['TECHNICAL model safety inventory and export boundaries',()=>[['node',['tests/technical-attestation-gate.cjs']]]],
  ['DOCUMENT builder source attribution, DOCX and work list',()=>[['node',['tests/document-builder.cjs']],['python3',['tests/document-builder-ooxml.py']]]],
  ['ESTIMATE normative registry and commercial adjustment rules',()=>[['node',['tests/estimate-norm-registry.cjs']]]],
  ['ATLAS working tools, matrix and catalogue links',()=>[['node',['tests/atlas-tools.cjs']],['node',['tests/atlas-matrix.cjs']],['node',['tests/atlas-special-models.cjs']],['python3',['tests/atlas-independent-si.py']],['node',['tests/calculator-domain-reference.cjs']],['node',['tests/calculator-domain-boundaries.cjs']],['node',['scripts/build-atlas-matrix.cjs','--check']],['node',['scripts/build-calculator-review.cjs','--check']]]],
