@@ -17,7 +17,7 @@ test("work-only request, uploaded requisites and multiple works export",async({p
  const doc=page.waitForEvent("download");await page.getByRole("button",{name:"Скачать Коммерческое предложение.docx",exact:true}).click();
  const file=await doc;const bytes=await fs.readFile(await file.path());expect(bytes.readUInt32LE(0)).toBe(0x04034b50);
  const roundtrip=await page.evaluate(async list=>window.documentBuilder.extractDocx(new Uint8Array(list)),Array.from(bytes));
- for(const item of ["ООО Исполнитель","Монтаж СКУД — 10 точек","Прокладка кабеля — 120 м","Пусконаладка"])expect(roundtrip).toContain(item);
+ for(const item of ["ПРОЕКТ — НЕ УТВЕРЖДЕНО","Не является проектной или рабочей документацией","ООО Исполнитель","Монтаж СКУД — 10 точек","Прокладка кабеля — 120 м","Пусконаладка"])expect(roundtrip).toContain(item);
  const pack=page.waitForEvent("download");await page.locator("#downloadAll").click();expect((await pack).suggestedFilename()).toMatch(/\.zip$/);
  expect(errors).toEqual([]);
 });
@@ -105,7 +105,9 @@ test("multi-document package uses distinct numbers, dates and factual acceptance
  await page.getByLabel("Какие документы подготовить?").fill("договор, акт");
  await page.getByLabel("Реквизиты и условия").fill("Заказчик: ООО Тест\nИсполнитель: ООО Монтаж\nСтоимость: 1000 руб.\nНДС: без НДС\nСрок: 5 дней\nОплата: по договору\nНомер договора: Д-1\nДата договора: 01.01.2020\nПриёмка договора: в течение 3 дней\nДополнительные условия: нет\nОтветственность: по согласованным условиям\nРасторжение: по соглашению сторон\nНомер акта: А-2\nДата акта: 06.01.2020\nСтоимость акта: 1000 руб.\nПриёмка акта: без замечаний\nДоговор: Д-1 от 01.01.2020\nВыполнено: монтаж\nФактический объём: 1 шт.\nПодписант заказчика: Директор А. А. Тестов\nПодписант исполнителя: Директор Б. Б. Тестов");
  await page.locator("#prepare").click();await expect(page.locator("#fields textarea")).toHaveCount(0);
- await page.locator("#generate").click();await expect(page.locator("#results")).toBeVisible();
- const a=page.waitForEvent("download");await page.getByRole("button",{name:"Скачать Акт выполненных работ.docx",exact:true}).click();
- const b=await fs.readFile(await (await a).path(),"utf8");expect(b).toContain("Акт выполненных работ № А-2");expect(b).toContain("06.01.2020");expect(b).toContain("без замечаний");expect(b).not.toContain("в течение 3 дней");
+ await page.locator("#generate").click();await expect(page.locator("#results")).toBeHidden();
+ await expect(page.locator("#reviewStatus")).toContainText("выгрузка".replace("в","В"));
+ const actPreview=page.locator("#draftPreview section").filter({has:page.getByRole("heading",{name:"Акт выполненных работ № А-2",exact:true})});
+ await expect(actPreview).toContainText("06.01.2020");await expect(actPreview).toContainText("без замечаний");await expect(actPreview).not.toContainText("в течение 3 дней");await expect(actPreview).toContainText("ПРОЕКТ — НЕ УТВЕРЖДЕНО");
+ await expect(page.locator("#downloads button")).toHaveCount(0);
 });
