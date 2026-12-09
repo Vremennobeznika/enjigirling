@@ -1,14 +1,16 @@
 const {test,expect}=require('@playwright/test');
 const base='http://127.0.0.1:8765/';
 
-test('every profession card opens with provenance and can close with Escape', async ({page})=>{
+for(let start=0; start<54; start+=9){
+const end=Math.min(start+9,54);
+test(`profession cards ${start+1}–${end} open with provenance and close with Escape`, async ({page})=>{
   const errors=[];
   page.on('pageerror',err=>errors.push(err.message));
   await page.goto(base+'index.html');
   const cards=page.locator('#professionsGrid .eng-card');
   await expect(cards).toHaveCount(54);
   await expect(page.locator('#professionCount')).toHaveText('54 из 54');
-  for(let i=0;i<54;i++){
+  for(let i=start;i<end;i++){
     await cards.nth(i).click();
     await expect(page.locator('#modalOverlay')).toHaveAttribute('aria-hidden','false');
     await expect(page.locator('#modalTitle')).not.toBeEmpty();
@@ -20,6 +22,7 @@ test('every profession card opens with provenance and can close with Escape', as
   }
   expect(errors).toEqual([]);
 });
+}
 
 test('profession search, sort and category filters really change results',async({page})=>{
   await page.goto(base+'index.html');
