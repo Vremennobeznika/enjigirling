@@ -4,13 +4,13 @@ const enc=new TextEncoder(),dec=new TextDecoder();
 const MAX=8*1024*1024;
 const types=[
  ["contract","Договор",/(?:договор|контракт)/i,["customer","executor","subject","amount","tax","payment","period","number","date","terms","acceptance","liability","termination"]],
- ["act","Акт выполненных работ",/(?:^|[\s,;])акт(?:а|ы|ов)?(?=[\s,;.]|$)/i,["customer","executor","subject","amount","tax","contractRef","date","number","completed","acceptance"]],
+ ["act","Акт выполненных работ",/(?:^|[\s,;])акт(?:а|ы|ов)?(?=[\s,;.]|$)/i,["customer","executor","subject","amount","tax","contractRef","date","number","completed","acceptance","customerSigner","executorSigner","measurement"]],
  ["offer","Коммерческое предложение",/(?:коммерческ\w*\s+предложен|коммерческое предложение|(?:^|[\s,;])кп(?=[\s,;.]|$))/i,["customer","executor","subject","amount","tax","period","payment","date"]],
  ["invoice","Счёт на оплату",/(?:сч[её]т\s+на\s+оплат|(?:^|[\s,;])сч[её]т(?=[\s,;.]|$))/i,["customer","executor","subject","amount","tax","number","date","paymentDetails"]],
  ["letter","Письмо",/(?:письмо|запрос|уведомление)/i,["customer","executor","subject","body","date"]],
  ["spec","Техническое задание",/(?:техническое задание|(?:^|[\s,;])тз(?=[\s,;.]|$))/i,["customer","executor","subject","requirements","period","date","acceptance"]]
 ];
-const labels={customer:"Заказчик / получатель — реквизиты",executor:"Исполнитель / отправитель — реквизиты",subject:"Предмет / наименование работ",amount:"Стоимость",tax:"НДС / налоговый статус цены",payment:"Условия оплаты",period:"Срок выполнения",number:"Номер документа",date:"Дата документа",contractRef:"Номер и дата договора",completed:"Фактически выполненные работы",paymentDetails:"Банковские реквизиты для оплаты",body:"Текст письма",requirements:"Технические требования",terms:"Дополнительные условия (или «не согласованы»)",acceptance:"Порядок / результат приёмки",liability:"Условия ответственности",termination:"Условия прекращения договора"};
+const labels={customer:"Заказчик / получатель — реквизиты",executor:"Исполнитель / отправитель — реквизиты",subject:"Предмет / наименование работ",amount:"Стоимость",tax:"НДС / налоговый статус цены",payment:"Условия оплаты",period:"Срок выполнения",number:"Номер документа",date:"Дата документа",contractRef:"Номер и дата договора",completed:"Фактически выполненные работы",paymentDetails:"Банковские реквизиты для оплаты",body:"Текст письма",requirements:"Технические требования",terms:"Дополнительные условия (или «не согласованы»)",acceptance:"Порядок / результат приёмки",liability:"Условия ответственности",termination:"Условия прекращения договора",customerSigner:"Должность и ФИО подписанта заказчика",executorSigner:"Должность и ФИО подписанта исполнителя",measurement:"Объём и единицы измерения (фактические)"};
 const aliases={
  customer:/^(?:заказчик|покупатель|получатель|клиент)(?:\s+\/\s+получатель)?\s*[:=]\s*/i,
  executor:/^(?:исполнитель|подрядчик|поставщик|продавец|отправитель)\s*[:=]\s*/i,
@@ -29,7 +29,10 @@ const aliases={
  terms:/^(?:дополнительные условия)\s*[:=]\s*/i,
  acceptance:/^(?:приёмка|приемка|порядок приёмки|порядок приемки|результат приёмки|результат приемки|критерии приёмки)\s*[:=]\s*/i,
  liability:/^(?:ответственность|условия ответственности)\s*[:=]\s*/i,
- termination:/^(?:прекращение договора|расторжение|условия прекращения договора)\s*[:=]\s*/i
+ termination:/^(?:прекращение договора|расторжение|условия прекращения договора)\s*[:=]\s*/i,
+ customerSigner:/^(?:подписант заказчика|должность и фио подписанта заказчика)\s*[:=]\s*/i,
+ executorSigner:/^(?:подписант исполнителя|должность и фио подписанта исполнителя)\s*[:=]\s*/i,
+ measurement:/^(?:фактический объем|фактический объём|объём и единицы измерения|объем и единицы измерения)\s*[:=]\s*/i
 };
 function workLines(value){return String(value??"").replace(/\r\n?/g,"\n").split("\n").map(line=>line.trim()).filter(Boolean);}
 function selected(task,works){const request=String(task??"").trim();return !request&&workLines(works).length?["offer"]:types.filter(t=>t[2].test(request)).map(t=>t[0]);}
@@ -75,6 +78,35 @@ function mergeSources(task,sources){
  if(!data.subject){const fromTask=parse(task,"");if(fromTask.data.subject)data.subject=fromTask.data.subject;}
  return {data,conflicts:[...conflicts],unassigned};
 }
+function money(value){
+ const normalized=String(value??"").trim().replace(/[\u00A0\u202F]/g," ");
+ const m=normalized.match(/^(\d{1,3}(?: \d{3})+|\d+)(?:[.,](\d{1,2}))?\s*(?:руб(?:\.|лей)?|₽|RUB)?$/i);
+ if(!m)return null;
+ const n=BigInt(m[1].replace(/ /g,""))*100n+BigInt((m[2]||"").padEnd(2,"0"));
+ return n>99999999999999n?null:n;
+}
+function validDocumentDate(v){
+ const text=String(v??"").trim();
+ const m=text.match(/^(\d{2})\.(\d{2})\.(\d{4})$/), iso=m?m[3]+"-"+m[2]+"-"+m[1]:text;
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(iso))return false;
+ const d=new Date(iso+"T00:00:00Z");
+ return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===iso;
+}
+function validate(ids,data,estimate){
+ const absent=missing(ids,data);
+ if(absent.length)return ["Заполните: "+absent.map(k=>labels[k]).join(", ")];
+ const errors=[],needsAmount=types.some(t=>ids.includes(t[0])&&t[3].includes("amount"));
+ if(needsAmount){
+  const n=money(data.amount);
+  if(n===null||n<=0n)errors.push("Укажите положительную итоговую стоимость в рублях числом, не диапазоном и не ценой «от».");
+  else if(estimate&&n!==money(String(estimate.total)))errors.push("Стоимость отличается от итога сметы.");
+ }
+ if(!validDocumentDate(data.date))errors.push("Введите существующую дату в формате ДД.ММ.ГГГГ или ГГГГ-ММ-ДД.");
+ if(ids.includes("act")){
+  const t=String(data.tax||"").trim();if(!t||/не указан|неизвест|уточн/i.test(t))errors.push("Уточните налоговый статус цены для акта.");
+ }
+ return errors;
+}
 function missing(ids,data,conflicts=[]){const needed=new Set(types.filter(t=>ids.includes(t[0])).flatMap(t=>t[3]));return [...needed].filter(k=>!String(data[k]||"").trim()||conflicts.includes(k));}
 const xml=s=>String(s??"").replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g,"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
 function crc(a){let c=-1;for(const b of a){c^=b;for(let i=0;i<8;i++)c=(c>>>1)^((c&1)?0xedb88320:0);}return (c^-1)>>>0;}
@@ -83,7 +115,7 @@ function zip(files){const parts=[],central=[];let offset=0,size=0;function heade
  let [e,v]=header(22);v.setUint32(0,0x06054b50,true);v.setUint16(8,Object.keys(files).length,true);v.setUint16(10,Object.keys(files).length,true);v.setUint32(12,size,true);v.setUint32(16,offset,true);const out=new Uint8Array(offset+size+22);let p=0;for(const a of [...parts,...central,e]){out.set(a,p);p+=a.length;}return out;
 }
 function paragraphs(id,d){const t=types.find(x=>x[0]===id);if(!t)throw Error("Неизвестный тип документа");
- const absent=missing([id],d);if(absent.length)throw Error("Заполните: "+absent.map(k=>labels[k]).join(", "));
+ const issues=validate([id],d);if(issues.length)throw Error(issues.join(" "));
  const p=[{text:t[1]+(d.number?" № "+d.number:""),heading:true},{text:"Дата: "+d.date}];
  function section(name,value){p.push({text:name,bold:true});for(const line of String(value).split("\n"))p.push({text:line});}
  if(id==="contract"){
@@ -97,7 +129,7 @@ function paragraphs(id,d){const t=types.find(x=>x[0]===id);if(!t)throw Error("Н
   section("Стороны", "Заказчик: "+d.customer+"\nИсполнитель: "+d.executor);
   section("Основание",d.contractRef);
   section("Предмет",d.subject);
-  section("Фактически выполненные работы",d.completed);
+  section("Фактически выполненные работы",d.completed);section("Фактические объёмы и единицы измерения",d.measurement);
   section("Стоимость",d.amount+"\n"+d.tax);
   section("Результат приёмки и замечания",d.acceptance);
  }else if(id==="offer"){
@@ -111,7 +143,7 @@ function paragraphs(id,d){const t=types.find(x=>x[0]===id);if(!t)throw Error("Н
  }else if(id==="spec"){
   section("Заказчик",d.customer);section("Исполнитель",d.executor);section("Цель и предмет",d.subject);section("Требования",d.requirements);section("Срок",d.period);section("Критерии приёмки",d.acceptance);
  }
- if(["contract","act","spec"].includes(id))p.push({text:"Заказчик: _____________________"},{text:"Исполнитель: _____________________"});else p.push({text:"Подпись: _____________________"});
+ if(["contract","act","spec"].includes(id))p.push({text:"Заказчик: "+(d.customerSigner||"")+" _____________________"},{text:"Исполнитель: "+(d.executorSigner||"")+" _____________________"});else p.push({text:"Подпись: _____________________"});
  return p;
 }
 function docx(id,data){
@@ -147,6 +179,6 @@ async function extractDocx(bytes){const b=new Uint8Array(bytes),v=new DataView(b
  }
  throw Error("Текст DOCX не найден");
 }
-const api={types,labels,selected,workLines,applyWorks,parse,mergeSources,missing,paragraphs,docx,zip,fromEstimate,extractDocx,MAX};
+const api={types,labels,selected,workLines,applyWorks,parse,mergeSources,missing,money,validDocumentDate,validate,paragraphs,docx,zip,fromEstimate,extractDocx,MAX};
 if(typeof module!=="undefined")module.exports=api;else root.documentBuilder=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
