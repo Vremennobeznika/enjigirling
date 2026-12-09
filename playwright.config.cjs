@@ -15,6 +15,7 @@ module.exports = defineConfig({
  projects: [
    {name:'chromium-desktop',testIgnore:/mobile-smoke\.spec\.cjs$/,use:{...devices['Desktop Chrome']}},
    {name:'chromium-mobile',testMatch:/mobile-smoke\.spec\.cjs$/,use:{...devices['Desktop Chrome'],viewport:{width:375,height:812},isMobile:true,hasTouch:true}},
+   {name:'firefox-estimate',testMatch:/estimate-matrix\.spec\.cjs$/,use:{...devices['Desktop Firefox']}},
    {name:'webkit-iphone',testMatch:/life-layout\.spec\.cjs$/,use:{...devices['iPhone 13'],viewport:{width:390,height:844}}}
  ],
  webServer: {
