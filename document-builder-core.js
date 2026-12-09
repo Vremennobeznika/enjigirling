@@ -130,6 +130,7 @@ function validate(ids,data,estimate){
   else if(estimate&&n!==money(String(estimate.total)))errors.push("Стоимость отличается от итога сметы.");
  }
  if(!validDocumentDate(data.date))errors.push("Введите существующую дату в формате ДД.ММ.ГГГГ или ГГГГ-ММ-ДД.");
+ else if(ids.includes("act")){const d=String(data.date).trim(),m=d.match(/^(\d{2})\.(\d{2})\.(\d{4})$/),iso=m?m[3]+"-"+m[2]+"-"+m[1]:d;if(iso>new Date().toISOString().slice(0,10))errors.push("Дата акта фактически выполненных работ не может быть будущей.");}
  if(ids.some(id=>["act","contract","invoice"].includes(id))){
   const t=String(data.tax||"").trim();if(!t||/не указан|неизвест|уточн/i.test(t))errors.push("Уточните налоговый статус цены перед оформлением договора, акта или счёта.");
  }
@@ -193,7 +194,7 @@ function fromEstimate(project,calc){if(!project||!Array.isArray(project.objects)
   if(r.conditions!==undefined&&(!Array.isArray(r.conditions)||r.conditions.length>6||!r.conditions.every(a=>a&&calc.conditionTypes.includes(a.type)&&scalar(a.percent)&&typeof a.reason==="string")||new Set(r.conditions.map(a=>a.type)).size!==r.conditions.length))throw Error("Некорректные условия сметы: "+r.name);
   const z=calc(r.qty,r.base,r.quotes,r.k,r.reason,r.proof,r.conditions);
   if(z.rate===null||z.total===null||!Number.isFinite(z.rate)||!Number.isFinite(z.total))throw Error("Смета не рассчитана: "+r.name);
-  return {name:r.name,unit:r.unit,qty:r.qty.slice(),rate:z.rate,total:z.total,qa:z.status,sourceCount:z.n,priceBasis:"Расчёт по сопоставимым предложениям; не подтверждённое КП"};
+  return {name:r.name,unit:r.unit,qty:r.qty.slice(),rate:z.rate,total:z.total,qa:z.status,sourceCount:z.n,priceBasis:"Расчёт по сопоставимым предложениям; не подтверждённое КП",sources:r.quotes.map(q=>({price:q.price,url:q.url,detail:q.detail,date:q.date,userConfirmed:q.confirmed,type:({commercial:"Коммерческая (по классификации пользователя)",catalog:"Каталожная",calculated:"Расчётная",estimate:"Ориентировочная",from:"Рекламная «от»",unknown:"Неизвестная"})[q.priceType]||"Тип не установлен"})),adjustments:r.conditions||[]};
  });
  const extra=project.extra??0;if(!scalar(extra))throw Error("Некорректная надбавка");if(Number(extra)!==0&&(!String(project.extraReason||"").trim()||!calc.evidence(project.extraProof)))throw Error("Надбавка сметы не подтверждена");
  const total=calc.totals(rows.map(r=>r.total),extra);if(!total)throw Error("Некорректный итог сметы");
