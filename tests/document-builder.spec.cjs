@@ -417,3 +417,28 @@ test("one-line document request, optional files and reusable requisites without 
  await expect(page.locator("#doc-executor")).toHaveValue("");
  await expect(page.locator("#results")).toBeHidden();
 });
+
+
+test('quick estimate uses inline requested work, does not duplicate or overwrite rows',async({page})=>{
+ await page.route(url=>url.hostname!=="127.0.0.1",r=>r.abort());
+ await page.goto("/document-builder.html");
+ await page.locator("#task").fill("кп монтаж СКУД");
+ await page.locator("#quickEstimate").click();
+ await expect(page.locator("#includeEstimate")).toBeChecked();
+ await expect(page.getByLabel("Наименование работы",{exact:true})).toHaveValue("монтаж СКУД");
+ await page.getByLabel("Исходная расценка",{exact:true}).fill("123.45");
+ await page.locator("#quickEstimate").click();
+ await expect(page.locator("#matrix tbody tr")).toHaveCount(1);
+ await expect(page.getByLabel("Исходная расценка",{exact:true})).toHaveValue("123.45");
+ await expect(page.locator("#matrixStatus")).toContainText("Введённые данные сохранены");
+});
+
+test('quick estimate with no work gives a useful message without including a blank estimate',async({page})=>{
+ await page.route(url=>url.hostname!=="127.0.0.1",r=>r.abort());
+ await page.goto("/document-builder.html");
+ await page.locator("#task").fill("кп");
+ await page.locator("#quickEstimate").click();
+ await expect(page.locator("#includeEstimate")).not.toBeChecked();
+ await expect(page.locator("#works")).toBeFocused();
+ await expect(page.locator("#prepareStatus")).toContainText("Сначала впишите виды работ");
+});

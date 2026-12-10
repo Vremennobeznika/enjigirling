@@ -88,10 +88,39 @@ for(const id of ["workSite","workConditions","workRisks","riskReference"])$(id).
 $("works").addEventListener("input",()=>{if(cardReview)delete cardReview.subject;reset();});$("source").addEventListener("input",()=>{cardReview=null;cardSource=null;reset();});$("task").addEventListener("input",reset);$("files").addEventListener("change",reset);
 $("includeEstimate").addEventListener("change",reset);
 document.addEventListener("estimate:changed",()=>{if($("includeEstimate").checked)reset();});
+function openEstimateAnchor(){
+ if(location.hash!=="#estimateSection")return;
+ const section=$("estimateSection");section.open=true;
+ requestAnimationFrame(()=>section.scrollIntoView({block:"start"}));
+}
+window.addEventListener("hashchange",openEstimateAnchor);
+openEstimateAnchor();
+function seedEstimate(){
+ const works=$("works"),status=$("matrixStatus"),editor=window.estimateEditor;
+ $("prepareStatus").textContent="";
+ try{
+  const fallback=api.quickRequest(task.value)?.work||"";
+  const lines=api.workLines(works.value.trim()?works.value:fallback);
+  if(!lines.length){
+   const message="Сначала впишите виды работ. Например: «Монтаж СКУД — 3 шт.»";
+   status.textContent=message;$("prepareStatus").textContent=message;works.focus();
+   return false;
+  }
+  const added=editor.seed(lines);
+  if(!works.value.trim()&&fallback)works.value=fallback;
+  $("includeEstimate").checked=true;reset();
+  status.textContent=added?"Добавлено работ: "+added+". Уточните объёмы и цены.":"Эти работы уже в смете. Введённые данные сохранены.";
+  return true;
+ }catch(err){
+  status.textContent=err.message;
+  return false;
+ }
+}
 $("quickEstimate").addEventListener("click",()=>{
- $("estimateSection").open=true;$("seedWorks").click();$("pricingMode").focus();
+ $("estimateSection").open=true;
+ if(seedEstimate())$("pricingMode").focus();
 });
-$("seedWorks").addEventListener("click",()=>{try{const n=window.estimateEditor.seed(api.workLines($("works").value));$("includeEstimate").checked=true;reset();$("matrixStatus").textContent=n?"Добавлено работ: "+n+". Уточните объёмы и цены.":"Новых работ нет."; }catch(e){$("matrixStatus").textContent=e.message;}});
+$("seedWorks").addEventListener("click",seedEstimate);
 function download(name,bytes){const blob=new Blob([bytes],{type:name.endsWith(".zip")?"application/zip":name.endsWith(".pdf")?"application/pdf":name.endsWith(".json")?"application/json":name.endsWith(".txt")?"text/plain;charset=utf-8":name.endsWith(".xlsx")?"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet":"application/vnd.openxmlformats-officedocument.wordprocessingml.document"}),url=URL.createObjectURL(blob),a=e("a");a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);}
 function editor(parent,key,value,required){
  const box=e("div"),label=e("label",api.labels[key]),input=e("textarea");input.id="doc-"+key;label.htmlFor=input.id;input.rows=["customer","executor","body","requirements","completed","subject","paymentDetails"].includes(key)?3:2;

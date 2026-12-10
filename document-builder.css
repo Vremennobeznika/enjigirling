@@ -219,3 +219,14 @@
 @media (max-width: 355px) {
   .document-builder .book-pages { margin-inline-start: 0; }
 }
+
+.document-builder #estimateSection { scroll-margin-top: 1rem; }
+@media print {
+  body.print-estimate-only #documentBuilder > :not(#estimateSection),
+  body.print-estimate-only #estimateSection > :not(summary, [data-embedded-estimate]),
+  body.print-estimate-only [data-embedded-estimate] > details,
+  body.print-estimate-only #pricingMode,
+  body.print-estimate-only label[for="pricingMode"],
+  body.print-estimate-only #enteredBasisBox,
+  body.print-estimate-only .site-footer { display: none !important; }
+}

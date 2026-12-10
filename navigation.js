@@ -63,7 +63,7 @@
  ['Академия','academy-knowledge-map.html',[['academy-knowledge-map.html','Карта знаний'],['academy.html','Каталог задач'],['engineering-lessons.html','Вводный практикум'],['academy-preview.html','Об академии']]],
  ['Технологии','processes.html',[['processes.html','Процессы'],['materials.html','Материалы']]],
  ['Инструменты','calculator.html',[['calculator.html','Калькуляторы'],['calculator-atlas.html','Атлас расчётов'],['measurement-lab.html','Измерительная лаборатория']]],
- ['Документы','document-builder.html',[['document-builder.html','Конструктор документов'],['estimate-reference.html','Справочник расценок'],['estimate-matrix.html','Сметная матрица (прежний вход)']]],
+ ['Документы','document-builder.html',[['document-builder.html','Конструктор документов'],['estimate-reference.html','Методика расчёта']]],
  ['База знаний','dictionary.html',[['dictionary.html','Словарь']]],
  ['Лаборатории','robotics.html',[['robotics.html','Робототехника'],['coding.html','Кодинг'],['ai.html','Для ИИ'],['ai-training.html','Обучение ИИ'],['iishnitsa.html','ИИШНИЦА']]],
  ['Сообщество','calendar.html',[['calendar.html','Календарь'],['lineage2.html','Lineage II'],['resources.html','Ресурсы']]]
@@ -89,7 +89,7 @@
  ['index.html','processes.html'],['compare.html','dictionary.html'],['map.html','measurement-lab.html'],
  ['map.html','coding.html'],['map.html','robotics.html'],['academy-knowledge-map.html','map.html'],
  ['academy.html','engineering-lessons.html'],['engineering-lessons.html','calculator.html'],
- ['materials.html','dictionary.html'],['processes.html','calculator.html'],['estimate-matrix.html','estimate-reference.html'],
+ ['materials.html','dictionary.html'],['processes.html','calculator.html'],['document-builder.html','estimate-reference.html'],
  ['measurement-lab.html','dictionary.html'],['resources.html','ai.html'],
  ['resources.html','coding.html'],['iishnitsa.html','resources.html'],['ai-training.html','map.html'],
  ['robotics.html','processes.html'],['calculator-atlas.html','processes.html']
