@@ -15,6 +15,8 @@ on:
   pull_request:
     paths:
       - scripts/prepare_ru_site.py
+      - scripts/pto-release.py
+      - scripts/pto-release-paths.txt
       - .github/workflows/ru-release.yml
       - scripts/build-knowledge.cjs
       - scripts/build-ai-packs.cjs
@@ -70,6 +72,18 @@ jobs:
           if-no-files-found: ignore
       - name: Build Russian public distribution
         run: python3 scripts/prepare_ru_site.py --url https://enjigirling.ru/
+      - name: Check and build the Documents release bundle
+        run: |
+          python3 scripts/pto-release-test.py
+          npx playwright test tests/document-workbook-reopen.spec.cjs --project=chromium-desktop
+          python3 scripts/pto-release.py pack --dist dist-ru --commit "$GITHUB_SHA" --out pto-release-dist
+      - name: Upload the exact Documents release bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: enjigirling-pto-release
+          path: pto-release-dist/
+          if-no-files-found: error
+          retention-days: 14
       - name: Print deploy audit
         if: always()
         run: cat ru-deploy-audit.json || true
@@ -105,6 +119,11 @@ jobs:
         with:
           name: enjigirling-ru-public
           path: dist-ru
+      - name: Download verified Documents release bundle
+        uses: actions/download-artifact@v4
+        with:
+          name: enjigirling-pto-release
+          path: pto-release-dist
       - name: Verify distribution before upload
         shell: bash
         run: |
@@ -158,5 +177,23 @@ jobs:
             cmp "dist-ru/$asset" "/tmp/enjigirling-${asset}"
           done
           echo "Published to Yandex and verified index.html matches the build."
+          # Do not let a rerun of an older commit advance the VM release pointer.
+          head_sha=$(git ls-remote origin refs/heads/main | cut -f1)
+          if [[ "$head_sha" != "$GITHUB_SHA" ]]; then
+            echo "Skipping Documents release pointer: this run is no longer main."
+            exit 0
+          fi
+          # Publish the immutable bundle first; only then advance the install pointer.
+          (cd pto-release-dist && python3 -c 'import json; d=json.load(open("latest.json")); print(d["sha256"]+"  "+d["commit"]+".zip")' | sha256sum --check)
+          aws --endpoint-url=https://storage.yandexcloud.net s3 cp "pto-release-dist/$GITHUB_SHA.zip" \
+            "s3://enjigirling.ru/pto-release/$GITHUB_SHA.zip" --only-show-errors --content-type application/zip
+          aws --endpoint-url=https://storage.yandexcloud.net s3 cp "s3://enjigirling.ru/pto-release/$GITHUB_SHA.zip" \
+            /tmp/enjigirling-pto-release.zip --only-show-errors
+          cmp "pto-release-dist/$GITHUB_SHA.zip" /tmp/enjigirling-pto-release.zip
+          # Never publish a pointer unless readers can actually fetch this archive anonymously.
+          curl -fsS --max-time 25 "https://storage.yandexcloud.net/enjigirling.ru/pto-release/$GITHUB_SHA.zip" -o /tmp/enjigirling-pto-public.zip
+          cmp "pto-release-dist/$GITHUB_SHA.zip" /tmp/enjigirling-pto-public.zip
+          aws --endpoint-url=https://storage.yandexcloud.net s3 cp pto-release-dist/latest.json \
+            s3://enjigirling.ru/pto-release/latest.json --only-show-errors --content-type application/json --cache-control 'no-cache'
       - name: Verify anonymous visitor access after publishing
         run: python3 scripts/check-public-access.py '' index.html calculator.html mc-prices.json iishnitsa.html

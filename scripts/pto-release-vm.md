@@ -1,0 +1,9 @@
+# Documents release on the VM
+
+GitHub Actions publishes one immutable ZIP under `pto-release/<commit>.zip`, then updates `pto-release/latest.json` only after verifying that the same ZIP is readable anonymously. The same ZIP is attached to the workflow run. No VM credentials go into GitHub.
+
+On the authorized VM, first identify the active Nginx root for these exact paths without changing configuration. Do not select a root if the requests are proxied elsewhere or the root is ambiguous. Check existing site timers and cron; do not install a second deployer if there is already one. Use the existing restricted site deployment identity, with write access only to the scoped paths. Keep the script and its path list in a trusted directory outside the web root, and backups in a private directory outside the web root.
+
+Run `python3 /opt/enjigirling-pto/pto-release.py apply --root /CONFIRMED_ROOT --state /PRIVATE_STATE --latest --dry-run` before an initial installation. Run the same command without `--dry-run` for one complete manual validation. For the offline archive use `--bundle /path/to/COMMIT.zip --sha256 VERIFIED_DIGEST` in place of `--latest`. Check the digest from the workflow's `latest.json` for that exact commit, not a later release. The installer will check HTTPS content and restore the old files if the check fails. Confirm the Word/PDF and Excel flows separately with fictional inputs.
+
+Only after the first real installation passes, use that same `--latest` command as an existing or scoped systemd oneshot service. A timer can use `OnBootSec=5min` and `OnUnitActiveSec=15min`. Use a restricted identity, no Nginx/DNS permissions, and stop the timer before a manual rollback. Never change app, payment, private planner, DNS or Nginx files from this release. The snapshot of material prices is separate.
