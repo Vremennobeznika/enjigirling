@@ -5,7 +5,7 @@ const pages=[
  ['compare.html','Сравнение'],['processes.html','Атлас'],['materials.html','материалов'],
  ['robotics.html','Робототехника'],['coding.html','Кодинг'],['ai.html','Для ИИ'],
  ['engineering-lessons.html','практикум'],['measurement-lab.html','Измерительные'],
- ['estimate-matrix.html','Сметная матрица'],['estimate-reference.html','Справочник'],
+ ['document-builder.html','Конструктор документов'],['estimate-reference.html','Методика расчёта'],
  ['academy.html','академия'],['academy-preview.html','академия'],
  ['iishnitsa.html','ИИШНИЦА'],['lineage2.html','Lineage II'],
  ['tochka-vitrina/','Точка отказа'],['tochka-vitrina/oferta/','оферта'],

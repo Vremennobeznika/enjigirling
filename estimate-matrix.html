@@ -1,49 +1,19 @@
 <!doctype html>
-<html lang="ru"><head><style data-theme-bootstrap>html{background:#101010;color-scheme:dark}html.theme-light{background:#fff;color-scheme:light}html.theme-dark{background:#101010;color-scheme:dark}</style>
-<script data-theme-bootstrap>(function(){var light=false;try{light=localStorage.getItem('theme')==='light'}catch(e){}document.documentElement.classList.add(light?'theme-light':'theme-dark')})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Сметная матрица — ENJIGIRLING</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.min.css"><link rel="stylesheet" href="section-ui.css?v=20261125-3"><link rel="stylesheet" href="calculator-lab.css"><link rel="stylesheet" href="header-stable.css?v=3"><link rel="stylesheet" href="estimate-matrix.css?v=8"><script src="navigation.js?v=layout-1" defer></script><script src="estimate-matrix-core.js?v=8" defer></script><script src="estimate-xlsx.js" defer></script><script src="estimate-norm-registry.js?v=11" defer></script><script src="estimate-matrix.js?v=14" defer></script><link rel="stylesheet" href="support-links.css">
-<link rel="stylesheet" href="public-interactions.css">
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta http-equiv="refresh" content="0;url=document-builder.html#estimateSection">
+  <title>Сметная матрица переехала в «Документы» — ENJIGIRLING</title>
+  <link rel="stylesheet" href="style.min.css">
+  <link rel="canonical" href="document-builder.html">
 </head>
-<body><a class="skip-link" href="#estimate">Перейти к содержимому</a>
-    <div class="eng-calendar-root">
-<div class="site-topbar site-topbar--shared"><a class="site-brand" href="index.html">ENJIGIRLING <span>/ ENGINEERING INDEX</span></a><button class="theme-toggle" id="theme" aria-label="Переключить тему">☾</button></div>
-        <div class="site-nav-wrap"><button type="button" class="site-nav-toggle" aria-controls="site-main-navigation" aria-expanded="false" aria-label="Открыть разделы сайта">Разделы сайта</button><nav id="site-main-navigation" class="eng-tabs" aria-label="Основная навигация">
-<div class="nav-cluster" role="group" aria-label="Карьера">
-<span class="nav-cluster-title" aria-hidden="true">Карьера</span>
-<a href="index.html" class="eng-tab">Профессии</a>
-<a href="compare.html" class="eng-tab">Сравнение</a>
-<a href="map.html" class="eng-tab">Обучение</a>
-</div>
-<div class="nav-cluster" role="group" aria-label="Технологии">
-<span class="nav-cluster-title" aria-hidden="true">Технологии</span>
-<a href="processes.html" class="eng-tab">Процессы</a>
-<a href="materials.html" class="eng-tab">Материалы</a>
-</div>
-<div class="nav-cluster" role="group" aria-label="Инструменты">
-<span class="nav-cluster-title" aria-hidden="true">Инструменты</span>
-<a href="calculator.html" class="eng-tab active" >Калькуляторы инженера</a>
-</div>
-<div class="nav-cluster" role="group" aria-label="База знаний">
-<span class="nav-cluster-title" aria-hidden="true">База знаний</span>
-<a href="dictionary.html" class="eng-tab">Словарь инженера</a>
-</div>
-<div class="nav-cluster" role="group" aria-label="Сообщество">
-<span class="nav-cluster-title" aria-hidden="true">Сообщество</span>
-<a href="calendar.html" class="eng-tab">Календарь праздников</a>
-<a href="resources.html" class="eng-tab">Ресурсы сообщества<span class="age-badge">18+</span></a>
-</div>
-<div class="nav-cluster" role="group" aria-label="Лаборатории">
-<span class="nav-cluster-title" aria-hidden="true">Лаборатории</span>
-<a href="robotics.html" class="eng-tab">Робототехника</a>
-<a href="coding.html" class="eng-tab">Кодинг</a>
-<a href="ai.html" class="eng-tab">Для ИИ</a>
-<a href="iishnitsa.html" class="eng-tab">ИИШНИЦА</a>
-</div>
-</nav><noscript><style>@media(max-width:860px){.site-nav-wrap>.eng-tabs{display:flex!important}.site-nav-wrap>.site-nav-toggle{display:none!important}}</style></noscript></div>
-
-        <main id="estimate" class="site-page estimate"><nav class="estimate-crumbs" aria-label="Путь по сайту"><a href="index.html">ENJIGIRLING</a> / <a href="calculator.html">Калькуляторы</a> / Сметная матрица</nav><header class="estimate-hero"><span class="estimate-kicker">ENGINEERING / WORKBENCH</span><h1 class="calculator-title">Сметная матрица</h1><p><a href="estimate-reference.html">Справочник монтажных расценок</a> · <a href="document-builder.html">Документы по смете</a></p><p>Коммерческие расценки, сравнение предложений и проверка обоснования. Не нормативная смета. Все данные остаются в браузере.</p></header>
-<section class="estimate-panel"><h2>Рабочая матрица</h2><label for="pricingMode">Откуда брать цену</label><select id="pricingMode"><option value="market">Из проверенных рыночных предложений</option><option value="entered">По введённой цене</option></select>
-<div id="enteredBasisBox" hidden><label for="enteredBasis">Источник введённых цен</label><input id="enteredBasis" maxlength="500" placeholder="Например, договор или свой прайс"></div>
-<div class="estimate-actions"><button id="addObject">+ Объект</button><button id="addWork">+ Работа</button><button id="save">Скачать проект JSON</button><label>Открыть проект <input id="load" type="file" accept=".json,application/json"></label><button id="csv">Рабочая матрица (CSV)</button><button id="customerXlsx">Excel для заказчика (.xlsx)</button><button id="print">Печать</button></div>
-<p>Введите работы, объёмы и исходные расценки. Добавьте сопоставимые рыночные предложения. Матрица рассчитает рыночную расценку и итог с обоснованным коэффициентом; нормативы появятся в строке работы. </p>
-<div id="matrix" class="estimate-scroll" tabindex="0" role="region" aria-label="Таблица сметы"></div></section><section id="positionEditor" class="estimate-panel" aria-label="Редактор позиции"></section><details class="estimate-panel" id="legacyExtra" hidden><summary>Общая надбавка из сохранённого проекта</summary><div class="estimate-extra"><label>Дополнительная надбавка, % <input id="extra" type="number" min="0" max="1000" step="0.1" value="0"></label><label>Основание надбавки <input id="extraReason" placeholder="Например, накладные расходы"></label></div><div id="extraEvidence"></div></details><section class="estimate-panel"><h2>Итоги расчёта</h2><output id="summary" aria-live="polite"></output></section><details class="estimate-panel"><summary>Откуда берутся надбавки: методика и ограничения</summary><p><a href="https://www.consultant.ru/document/cons_doc_LAW_391837/6eaefe5dd2381c6144513da73cab01bb582005e5/" target="_blank" rel="noopener noreferrer">325/пр — зимние затраты (доступ по расписанию)</a>: норматив выбирается по объекту, виду работ и температурной зоне; не переносится на коммерческую цену автоматически.</p><p><a href="https://www.consultant.ru/document/cons_doc_LAW_362957/" target="_blank" rel="noopener noreferrer">421/пр — сметная стоимость, приложение 10</a>: коэффициенты условий производства применяются к установленным составляющим нормы. Для коммерческой цены требуются прайс или калькуляция.</p><p>812/пр и 774/пр: нормативные накладные расходы и прибыль требуют отдельной базы ФОТ. Данный калькулятор не рассчитывает нормативную смету. Для коммерческой надбавки укажите документ, конкретную позицию, дату и расчёт. Для спецтехники и логистики добавьте отдельную строку работ с подтверждённой стоимостью.</p></details><p>Расценка = медиана сопоставимых предложений × (1 + сумма отдельных надбавок / 100). Каждая надбавка относится только к выбранной позиции. Коэффициент допускается только с проверенным коммерческим основанием или калькуляцией и подтверждением отсутствия двойного учёта. Нормативные проценты не применяются автоматически. Повторные предложения с одного домена считаются одним источником. Менее трёх источников — малая выборка, не средняя цена рынка. Отклонение более 50% требует проверки. Не складывайте повторно уже включённые расходы.</p><noscript>Для расчёта необходим JavaScript.</noscript></main></div><footer class="site-footer"><div class="footer-donations footer-donations--site" aria-label="Поддержать проект"><a href="https://web.tribute.tg/d/Mue" class="footer-btn footer-btn--donate" target="_blank" rel="noopener noreferrer">Поддержать (Tribute)</a><a href="https://pay.cloudtips.ru/p/72472d16" class="footer-btn footer-btn--donate" target="_blank" rel="noopener noreferrer">Поддержать (CloudTips)</a></div></footer>
-</body></html>
+<body>
+  <main class="site-page">
+    <h1>Смета теперь в «Документах»</h1>
+    <p><a href="document-builder.html#estimateSection">Открыть сметную матрицу</a></p>
+    <p>Если у вас сохранён проект JSON, откройте его в сметной матрице.</p>
+  </main>
+</body>
+</html>
