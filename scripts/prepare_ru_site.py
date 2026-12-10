@@ -91,6 +91,18 @@ def main():
                 sys.exit("ERROR: build knowledge exports first")
             continue
         shutil.copytree(src, out / name, ignore=shutil.ignore_patterns(".*"))
+    # Stage only the reviewed browser PDF dependencies for the document builder.
+    for filename in (
+        "DejaVu-LICENSE.txt", "DejaVuSans-pto.ttf", "README.md",
+        "fontkit-1.1.1.min.js", "fontkit-LICENSE.txt",
+        "pdf-lib-1.17.1.min.js", "pdf-lib-LICENSE.md",
+    ):
+        source = ROOT / "vendor" / "pto-pdf" / filename
+        if not source.is_file() or source.is_symlink():
+            sys.exit("ERROR: missing reviewed document PDF asset: " + filename)
+        target = out / "vendor" / "pto-pdf" / filename
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target)
     # Explicitly stage only the reviewed public toolkit files, never the entire directory.
     for filename in (
         "iishnitsa-public-starter.zip",
