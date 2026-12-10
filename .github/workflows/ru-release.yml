@@ -177,6 +177,12 @@ jobs:
             cmp "dist-ru/$asset" "/tmp/enjigirling-${asset}"
           done
           echo "Published to Yandex and verified index.html matches the build."
+          # Do not let a rerun of an older commit advance the VM release pointer.
+          head_sha=$(git ls-remote origin refs/heads/main | cut -f1)
+          if [[ "$head_sha" != "$GITHUB_SHA" ]]; then
+            echo "Skipping Documents release pointer: this run is no longer main."
+            exit 0
+          fi
           # Publish the immutable bundle first; only then advance the install pointer.
           (cd pto-release-dist && python3 -c 'import json; d=json.load(open("latest.json")); print(d["sha256"]+"  "+d["commit"]+".zip")' | sha256sum --check)
           aws --endpoint-url=https://storage.yandexcloud.net s3 cp "pto-release-dist/$GITHUB_SHA.zip" \
