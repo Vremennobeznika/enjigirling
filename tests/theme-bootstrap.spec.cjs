@@ -45,7 +45,12 @@ test('user theme toggle persists after navigation',async({page})=>{
  await expect(toggle).toBeVisible();
  await toggle.click();
  const selected=await page.evaluate(()=>localStorage.getItem('theme'));
- await page.locator('nav.eng-tabs a[href="coding.html"]').click();
+ const menu=page.locator('.home-menu');
+ await menu.locator('summary').click();
+ await expect(menu).toHaveAttribute('open','');
+ const coding=menu.getByRole('link',{name:'Кодинг',exact:true});
+ await expect(coding).toBeVisible();
+ await coding.click();
  await expect(page).toHaveURL(/coding\.html$/);
  expect(await page.evaluate(()=>localStorage.getItem('theme'))).toBe(selected);
  const result=await page.evaluate(()=>({

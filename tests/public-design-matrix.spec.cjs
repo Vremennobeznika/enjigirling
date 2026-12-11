@@ -16,6 +16,10 @@ for(const width of [320,390,768,860,861,1440])for(const theme of ['dark','light'
    const response=await page.goto('/'+name,{waitUntil:'load'});
    const message=name+' / '+theme+' / '+width;
    expect.soft(response?.status(),message+' HTTP').toBe(200);
+   if(name==='estimate-matrix.html'){
+    await expect(page).toHaveURL(/document-builder\.html#estimateSection$/);
+    await expect(page.locator('#estimateSection')).toHaveAttribute('open','');
+   }
    expect.soft(await page.locator('h1:visible').count(),message+' visible heading').toBe(1);
    const layout=await page.evaluate(()=>{
     const header=document.querySelector('.site-topbar'),btn=header?.querySelector('.theme-toggle');
@@ -95,7 +99,11 @@ for(const theme of ['dark','light']){
   await next.hover();await expectInverse(next,theme);await next.click();
   await expect(page).toHaveURL(/calendar\.html$/);
   await expect(page.locator('html')).toHaveClass(new RegExp('theme-'+theme));
-  await page.goBack();await expect(page.locator('.home-utility>a')).toBeVisible();
+  await page.goBack();
+  await expect(page).toHaveURL(/index\.html$/);
+  const shortcuts=page.locator('.home-utility');
+  await expect(shortcuts.getByRole('link',{name:'Календарь праздников',exact:true})).toBeVisible();
+  await expect(shortcuts.getByRole('link',{name:'Конструктор документов',exact:true})).toBeVisible();
  });
 }
 test('hover opens a breadcrumb; clicking it pins it; Escape returns focus',async({page})=>{
