@@ -6,10 +6,16 @@
 :root[data-theme=light]{color-scheme:light;--bg:#fafafa;--fg:#151515;--panel:#fff;--line:#c8c8c8;--accent:#151515;--on:#fff}
 :root[data-theme=dark]{color-scheme:dark;--bg:#121212;--fg:#f2f2f2;--panel:#191919;--line:#5b5b5b;--accent:#f2f2f2;--on:#151515}
 *{box-sizing:border-box}body{margin:auto;max-width:980px;padding:20px;font:1rem/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg)}h1{font-size:clamp(2rem,7vw,3rem);margin:.5rem 0}.box{border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:16px;margin-block:16px}label{display:block;font-weight:600}button,select,input{font:inherit}button,select{border:1px solid var(--line);border-radius:8px;padding:8px 12px;color:var(--fg);background:var(--panel)}button:hover:not(:disabled),button[type=submit]{background:var(--accent);color:var(--on)}button:disabled,select:disabled{opacity:.55}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:3px}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-block:10px}pre{white-space:pre-wrap;overflow-wrap:anywhere}iframe{width:100%;height:65vh;min-height:320px;border:1px solid var(--line);border-radius:8px;background:white}input[type=file]{max-width:100%;margin:8px 0}[hidden]{display:none!important}.hint{margin:.5em 0;overflow-wrap:anywhere}
-</style><script src="./review.js" defer></script></head>
+#linked-evidence{display:grid;gap:8px;margin:12px 0}
+#linked-evidence details{border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+#linked-evidence summary{cursor:pointer;font-weight:600;min-height:32px}
+#linked-evidence ul{padding:0;list-style:none}#linked-evidence li{border-top:1px solid var(--line);margin:8px 0;padding-top:8px;overflow-wrap:anywhere}
+#linked-evidence button{margin:4px 0}#linked-evidence pre{max-height:14rem;overflow:auto}
+@media print{#linked-evidence{display:none!important}}
+</style><script src="./review-linked.js" defer></script></head>
 <body><header><div class="actions"><button type="button" id="ui-lang" aria-label="English interface">English</button><button type="button" id="theme">Тема</button></div><h1>Точка отказа</h1><p id="subtitle">Архив обрабатывается в этой вкладке и не отправляется на сайт.</p></header>
 <form class="box" id="upload">
-<label id="label-file" for="file">Выберите архив Telegram Desktop</label><input id="file" type="file" accept=".tar.gz,.tgz" required>
+<label id="label-file" for="file">Выберите архив Telegram Desktop</label><input id="file" type="file" accept=".html,.tar.gz,.tgz" multiple required>
 <p class="hint" id="file-hint">Один .tar.gz или .tgz, до 20 МиБ. Архив распаковывать не нужно. До 20 000 сообщений.</p>
 <div class="actions"><button id="analyze" type="submit">Разобрать</button><button id="clear" type="button">Очистить</button></div>
 <p id="status" role="status" aria-live="polite"></p></form>
@@ -17,6 +23,7 @@
 <div class="actions"><label id="lang-label" for="lang">Язык отчёта</label><select id="lang"><option value="ru">Русский</option><option value="en">English</option></select></div>
 <div class="actions"><button type="button" data-export="html">HTML</button><button type="button" data-export="json">JSON</button></div>
 <p class="hint" id="report-hint">Здесь короткий просмотр. Полная выдача в HTML и JSON. Для PDF откройте скачанный HTML и выберите «Печать → Сохранить как PDF».</p>
+<div id="linked-evidence" aria-label="Реплики в отчёте"></div>
 <iframe id="preview" title="Предпросмотр отчёта" sandbox></iframe>
 <details id="sources"><summary id="source-title">Сверить реплики</summary><label id="source-label" for="ids">Введите номера из отчёта через запятую</label><input id="ids" autocomplete="off" placeholder="Например: 12, 19" inputmode="text"><div class="actions"><button type="button" id="show-sources">Показать выбранные реплики</button><button type="button" id="hide-sources">Скрыть текст</button></div><div id="source-text" aria-live="polite"></div></details>
 </section></body></html>
