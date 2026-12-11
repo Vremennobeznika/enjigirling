@@ -11,6 +11,12 @@ on:
       - tests/mc-prices.cjs
       - tests/fixtures/mc-synthetic.zip
   workflow_dispatch:
+    inputs:
+      publish_legacy:
+        description: Also publish this price snapshot to the legacy Yandex bucket
+        required: true
+        default: false
+        type: boolean
 permissions:
   contents: read
 concurrency:
@@ -53,7 +59,7 @@ jobs:
             git push origin HEAD:main
           fi
       - name: Publish current prices to the Russian site
-        if: github.ref == 'refs/heads/main'
+        if: github.event_name == 'workflow_dispatch' && inputs.publish_legacy == true && github.ref == 'refs/heads/main'
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.YC_S3_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.YC_S3_SECRET_KEY }}
@@ -68,7 +74,7 @@ jobs:
           aws --endpoint-url=https://storage.yandexcloud.net s3 cp s3://enjigirling.ru/mc-prices.json /tmp/mc-prices-published.json --only-show-errors
           cmp mc-prices.json /tmp/mc-prices-published.json
       - name: Verify anonymous access to the current price snapshot
-        if: github.ref == 'refs/heads/main'
+        if: github.event_name == 'workflow_dispatch' && inputs.publish_legacy == true && github.ref == 'refs/heads/main'
         run: python3 scripts/check-public-access.py mc-prices.json
       - uses: actions/upload-artifact@v4
         if: always()

@@ -93,7 +93,7 @@ function render(){
  const t=el("table"),head=el("tr");
  cell(head,el("span","Работа / ед."),"th");
  state.objects.forEach((name,i)=>{const c=cell(head,field(name,v=>state.objects[i]=v,"text","Название объекта"),"th");c.append(button("×",()=>{if(state.objects.length===1||!confirm("Удалить объект и его объёмы?"))return;state.objects.splice(i,1);state.rows.forEach(r=>r.qty.splice(i,1));render();}));});
- ["Исходная, ₽","Рыночная, ₽","Коэфф.","Расчётная, ₽","Сумма, ₽","QA",""].forEach(x=>cell(head,el("span",x),"th"));
+ ["Исходная, ₽","Рыночная, ₽","Коэфф.","Расчётная, ₽","Сумма, ₽","Проверка",""].forEach(x=>cell(head,el("span",x),"th"));
  const thead=el("thead");thead.append(head);t.append(thead);const body=el("tbody");
  state.rows.forEach((r,i)=>{
  const tr=el("tr");if(i===selected)tr.className="selected-position";
@@ -112,13 +112,27 @@ function render(){
 const fmt=x=>x===null?"—":x.toLocaleString("ru-RU",{maximumFractionDigits:2});
 function num(x){return String(x).trim()===""?NaN:Number(x);}
 function rowCalc(r){return estimateCalculate.row(r,state);}
-function recalc(){const bases=[],amounts=[];let missing=0,bad=0;state.rows.forEach((r,i)=>{
+function recalc(){const bases=[],amounts=[];let missing=0,bad=0,unnamed=0;state.rows.forEach((r,i)=>{
+const incomplete=!r.name.trim()||!r.unit.trim();if(incomplete)unnamed++;
 const z=rowCalc(r);const normBox=$("norms"+i);const signature=JSON.stringify(matchingNorms(r));if(normBox&&normBox.dataset.signature!==signature){normLinks(r,normBox);normBox.dataset.signature=signature;} $("stats"+i).textContent=fmt(z.median)+" · источников: "+z.n; $("stats"+i).title="Мин / макс: "+[z.min,z.max].map(fmt).join(" / ");
-$("factor"+i).textContent=fmt(z.coefficient);$("rate"+i).textContent=fmt(z.rate);$("qa"+i).closest("td").dataset.status=z.status;$("sum"+i).textContent=fmt(z.total);$("qa"+i).textContent=z.status+(z.delta===null?"":"; "+fmt(z.delta)+"%");
+$("factor"+i).textContent=fmt(z.coefficient);$("rate"+i).textContent=fmt(z.rate);$("qa"+i).closest("td").dataset.status=incomplete?"Ошибка ввода":z.status;$("sum"+i).textContent=fmt(z.total);$("qa"+i).textContent=incomplete?"Укажите название работы и единицу":z.status+(z.delta===null?"":"; "+fmt(z.delta)+"%");
 if(z.baseTotal===null)bad++;else bases.push(z.baseTotal);if(z.total===null)missing++;else amounts.push(z.total);
 });const p=num(state.extra),valid=Number.isFinite(p)&&p>=0&&p<=1000&&(p===0||(state.extraReason.trim()&&estimateCalculate.evidence(state.extraProof)));
 const base=estimateCalculate.totals(bases,0),works=estimateCalculate.totals(amounts,0),total=valid?estimateCalculate.totals(amounts,state.extra):null;
-$("summary").textContent="Исходная сумма: "+fmt(bases.length?base?.subtotal??null:null)+" ₽"+(bad?" (неполная)":"")+"\nОбоснованная расчётная часть: "+fmt(amounts.length?works?.subtotal??null:null)+" ₽\nБез расчёта: "+missing+" из "+state.rows.length+"\nИтого с надбавкой: "+(!missing&&!bad&&total&&base&&state.rows.length?fmt(total.total)+" ₽":"не рассчитано")+"\n"+(!valid?"Укажите допустимую надбавку и основание.":(!total||!base?"Сумма превышает допустимый диапазон.":""));
+const money=value=>value===null?"—":fmt(value)+" ₽";
+const finalReady=!missing&&!bad&&!unnamed&&total&&base&&state.rows.length&&state.objects.every(name=>name.trim());
+const notes=[];
+if(unnamed)notes.push("Без названия или единицы: "+unnamed);
+if(state.objects.some(name=>!name.trim()))notes.push("Укажите название каждого объекта.");
+if(!valid)notes.push("Укажите допустимую надбавку и основание.");
+else if(!total||!base)notes.push("Сумма превышает допустимый диапазон.");
+$("summary").textContent=[
+ "Исходная сумма: "+money(bases.length?base?.subtotal??null:null)+(bad&&bases.length?" (неполная)":""),
+ "Сумма рассчитанных позиций: "+money(amounts.length?works?.subtotal??null:null),
+ "Без расчёта: "+missing+" из "+state.rows.length,
+ (Number(state.extra)?"Итого с надбавкой: ":"Итого: ")+(finalReady?money(total.total):"не рассчитано"),
+ ...notes
+].join("\n");
 if(embeddedEstimate)document.dispatchEvent(new Event("estimate:changed"));
 }
 if($("pricingMode")){
@@ -135,16 +149,25 @@ if(embeddedEstimate){
  seed(lines){
   if(!Array.isArray(lines)||lines.length>500)throw Error("Не более 500 работ");
   const normalize=x=>String(x).trim().toLowerCase().replace(/\s+/g," ").replace(/ё/g,"е");
-  const fresh=[];
-  const names=new Set(state.rows.map(r=>normalize(r.name)).filter(Boolean));
+  const fresh=[], matched=new Set();
+  // Match only rows present before this transfer, once per source line.
+  const sourceKey=r=>typeof r.sourceLine==="string"&&r.sourceLine?normalize(r.sourceLine):"";
+  const legacyMatch=(r,name,qty,unit)=>{
+   if(normalize(r.name)!==normalize(name))return false;
+   if(qty===null)return true;
+   return state.objects.length===1&&String(r.qty[0]).replace(",",".")===qty&&normalize(r.unit)===normalize(unit);
+  };
   for(const item of lines){
    const text=String(item).trim();if(!text)continue;
    const parts=text.match(/^(.+?)\s+[—–-]\s+(\d+(?:[.,]\d+)?)\s+([^\d\s].*)$/);
-   const name=parts?parts[1].trim():text, key=normalize(name);
-   if(names.has(key))continue;names.add(key);
-   const qty=state.objects.map(()=>""),unit=parts?parts[3].trim():"";
-   if(parts&&state.objects.length===1)qty[0]=parts[2].replace(",",".");
-   fresh.push({name,unit,qty,base:"",k:1,reason:"",quotes:[],conditions:[]});
+   const name=parts?parts[1].trim():text, key=normalize(text);
+   const quantity=parts?parts[2].replace(",","."):null, unit=parts?parts[3].trim():"";
+   let prior=state.rows.find(r=>!matched.has(r)&&sourceKey(r)===key);
+   if(!prior)prior=state.rows.find(r=>!matched.has(r)&&!sourceKey(r)&&legacyMatch(r,name,quantity,unit));
+   if(prior){matched.add(prior);continue;}
+   const qty=state.objects.map(()=> "");
+   if(parts&&state.objects.length===1)qty[0]=quantity;
+   fresh.push({name,unit,qty,base:"",k:1,reason:"",quotes:[],conditions:[],sourceLine:text});
   }
   const blank=state.rows.length===1&&!state.rows[0].name&&!state.rows[0].unit&&String(state.rows[0].base)===""&&state.rows[0].qty.every(q=>String(q)==="")&&!state.rows[0].quotes.length&&!(state.rows[0].conditions||[]).length;
   if(state.rows.length+fresh.length-(blank?1:0)>500)throw Error("Не более 500 позиций сметы");
@@ -159,7 +182,7 @@ $("addWork").onclick=()=>{state.rows.push({name:"",unit:"",qty:state.objects.map
 $("extra").oninput=e=>{state.extra=e.target.value;recalc();};$("extraReason").oninput=e=>{state.extraReason=e.target.value;recalc();};
 $("save").onclick=()=>download("estimate.json",JSON.stringify(state,null,2),"application/json");
 function csvCell(v){let s=String(v??"");if(typeof v==="string"&&/^[\s]*[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';}
-$("csv").onclick=()=>{const lines=[["Работа","Ед.",...state.objects,"Исходная цена","Количество источников","Мин","Медиана","Макс","Коэффициент","Основание","Новая цена","Исходная сумма","Новая сумма","Отклонение %","QA","Источники"],...state.rows.map(r=>{const z=rowCalc(r);return [r.name,r.unit,...r.qty.map(num),num(r.base),z.n,z.min,z.median,z.max,z.coefficient,r.reason,z.rate,z.baseTotal,z.total,z.delta,z.status,JSON.stringify({quotes:r.quotes,adjustment:r.proof,conditions:r.conditions||[],referenceNorms:matchingNorms(r).map(({title,url,scope,status,reviewed})=>({title,url,scope,status,reviewed}))})];})];lines.push(["Надбавка",state.extra,state.extraReason,JSON.stringify(state.extraProof)],[$("summary").textContent]);download("estimate.csv","\uFEFF"+lines.map(l=>l.map(csvCell).join(";")).join("\r\n"),"text/csv;charset=utf-8");};
+$("csv").onclick=()=>{const lines=[["Работа","Ед.",...state.objects,"Исходная цена","Количество источников","Мин","Медиана","Макс","Коэффициент","Основание","Новая цена","Исходная сумма","Новая сумма","Отклонение %","QA","Источники"],...state.rows.map(r=>{const z=rowCalc(r);return [r.name,r.unit,...r.qty.map(x=>Number.isFinite(num(x))?num(x):null),Number.isFinite(num(r.base))?num(r.base):null,z.n,z.min,z.median,z.max,z.coefficient,r.reason,z.rate,z.baseTotal,z.total,z.delta,z.status,JSON.stringify({enteredBasis:state.pricingMode==="entered"?state.enteredBasis:undefined,quotes:r.quotes,adjustment:r.proof,conditions:r.conditions||[],referenceNorms:matchingNorms(r).map(({title,url,scope,status,reviewed})=>({title,url,scope,status,reviewed}))})];})];lines.push(["Надбавка",state.extra,state.extraReason,JSON.stringify(state.extraProof)],[$("summary").textContent]);download("estimate.csv","\uFEFF"+lines.map(l=>l.map(csvCell).join(";")).join("\r\n"),"text/csv;charset=utf-8");};
 $("load").onchange=async e=>{try{const f=e.target.files[0];if(!f||f.size>2000000)throw Error();const v=JSON.parse(await f.text());const scalar=x=>typeof x==="string"||typeof x==="number";if(!Array.isArray(v.objects)||!v.objects.length||v.objects.length>50||!v.objects.every(x=>typeof x==="string")||!Array.isArray(v.rows)||v.rows.length>500||!scalar(v.extra)||typeof v.extraReason!=="string"||!v.rows.every(r=>typeof r.name==="string"&&typeof r.unit==="string"&&Array.isArray(r.qty)&&r.qty.length===v.objects.length&&r.qty.every(scalar)&&scalar(r.base)&&scalar(r.k)&&typeof r.reason==="string"&&Array.isArray(r.quotes)&&r.quotes.length<=100&&r.quotes.every(q=>scalar(q.price)&&["url","detail","date"].every(k=>typeof q[k]==="string")&&typeof q.confirmed==="boolean")))throw Error();const cleanProof=p=>p&&typeof p==="object"?{kind:typeof p.kind==="string"?p.kind:"",reference:typeof p.reference==="string"?p.reference:"",detail:typeof p.detail==="string"?p.detail:"",date:typeof p.date==="string"?p.date:"",checked:p.checked===true,excluded:p.excluded===true}:{};v.extraProof=cleanProof(v.extraProof);v.rows.forEach(r=>{r.proof=cleanProof(r.proof);if(r.conditions!==undefined){if(!Array.isArray(r.conditions)||r.conditions.length>6||!r.conditions.every(a=>a&&Object.hasOwn(conditionLabels,a.type)&&scalar(a.percent)&&typeof a.reason==="string")||new Set(r.conditions.map(a=>a.type)).size!==r.conditions.length)throw Error();r.conditions=r.conditions.map(a=>({type:a.type,percent:a.percent,reason:a.reason,proof:cleanProof(a.proof)}));}r.quotes.forEach(q=>{if(!["commercial","catalog","calculated","estimate","from","unknown"].includes(q.priceType))q.priceType="";});});v.pricingMode=v.pricingMode==="entered"?"entered":"market";if(typeof v.enteredBasis!=="string"||v.enteredBasis.length>500)v.enteredBasis="";state=v;selected=0;render();}catch{alert("Некорректный формат или размер проекта.");}e.target.value="";};
 if($("print"))$("print").onclick=()=>{
  if(!embeddedEstimate){window.print();return;}

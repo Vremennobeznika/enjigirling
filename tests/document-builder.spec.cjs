@@ -442,3 +442,54 @@ test('quick estimate with no work gives a useful message without including a bla
  await expect(page.locator("#works")).toBeFocused();
  await expect(page.locator("#prepareStatus")).toContainText("Сначала впишите виды работ");
 });
+
+test('смета сохраняет одноимённые строки, объёмы и цены при повторном переносе',async({page})=>{
+ await page.route(url=>url.hostname!=="127.0.0.1",r=>r.abort());
+ await page.goto("/document-builder.html");
+ await page.locator("#works").fill("Прокладка кабеля — 3 м\nПрокладка кабеля — 4,5 м\nПрокладка кабеля — 3 м");
+ await page.locator("#quickEstimate").click();
+ const rows=page.locator("#matrix tbody tr");
+ await expect(rows).toHaveCount(3);
+ await expect(page.locator("#qty0_0")).toHaveText("3");
+ await expect(page.locator("#qty1_0")).toHaveText("4.5");
+ await expect(page.locator("#qty2_0")).toHaveText("3");
+ await page.locator("#pricingMode").selectOption("entered");
+ await page.locator("#enteredBasis").fill("Прайс подрядчика");
+ await page.getByLabel("Исходная расценка",{exact:true}).fill("10.50");
+ await expect(page.locator("#sum0")).toHaveText("31,5");
+ await page.locator("#quickEstimate").click();
+ await expect(rows).toHaveCount(3);
+ await expect(page.getByLabel("Исходная расценка",{exact:true})).toHaveValue("10.50");
+ for(const i of [1,2]){
+  await rows.nth(i).getByRole("button",{name:"Открыть",exact:true}).click();
+  await page.getByLabel("Исходная расценка",{exact:true}).fill("10.50");
+ }
+ await expect(page.locator("#summary")).toContainText("Итого: 110,25 ₽");
+ const saving=page.waitForEvent("download");
+ await page.locator("#save").click();
+ const saved=await fs.readFile(await (await saving).path());
+ await page.reload();
+ await page.locator("#load").setInputFiles({name:"estimate.json",mimeType:"application/json",buffer:saved});
+ await expect(rows).toHaveCount(3);
+ await page.locator("#works").fill("Прокладка кабеля — 3 м\nПрокладка кабеля — 4,5 м\nПрокладка кабеля — 3 м");
+ await page.locator("#quickEstimate").click();
+ await expect(rows).toHaveCount(3);
+ await expect(page.locator("#summary")).toContainText("Итого: 110,25 ₽");
+ const exporting=page.waitForEvent("download");
+ await page.locator("#customerXlsx").click();
+ expect(await fs.readFile(await (await exporting).path(),"utf8")).toContain("<v>110.25</v>");
+});
+
+test('смета без единицы измерения не показывает сумму как готовый итог',async({page})=>{
+ await page.route(url=>url.hostname!=="127.0.0.1",r=>r.abort());
+ await page.goto("/document-builder.html#estimateSection");
+ await page.locator("#pricingMode").selectOption("entered");
+ await page.locator("#enteredBasis").fill("Прайс подрядчика");
+ await page.getByLabel("Наименование работы",{exact:true}).fill("Монтаж");
+ await page.getByLabel("Объём Объект 1",{exact:true}).fill("2");
+ await page.getByLabel("Исходная расценка",{exact:true}).fill("12.34");
+ await expect(page.locator("#summary")).toContainText("Без названия или единицы: 1");
+ await expect(page.locator("#summary")).toContainText("Итого: не рассчитано");
+ await page.getByLabel("Единица измерения",{exact:true}).fill("шт.");
+ await expect(page.locator("#summary")).toContainText("Итого: 24,68 ₽");
+});
