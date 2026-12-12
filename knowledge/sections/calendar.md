@@ -458,7 +458,7 @@
 - **ids:** ["data-engineer","devops-engineer","ml-engineer","security-engineer","cloud-engineer","embedded-engineer","frontend-engineer","backend-engineer","qa-engineer","mobile-engineer"]
 - **note:** Дата связана с историей отечественной вычислительной техники и информатики.
 - **kind:** editorial
-- **source:** https://www.ras.ru/news/shownews.aspx?id=bd6ba907-7d76-4985-a0d2-7f6d593a8721
+- **source:** https://www.benran.ru/resources/virtualnye-vystavki/onlayn_vystavka_den_informatiki/
 
 ### День работника органов безопасности — инженеры информационной безопасности
 - **rule:** 20 декабря

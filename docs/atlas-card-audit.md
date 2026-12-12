@@ -4,7 +4,7 @@
 
 ## Сводка
 
-Всего: 382; процессы: 210; материалы: 172. Приоритеты P0: 0, P1: 133, P2: 249.
+Всего: 382; процессы: 210; материалы: 172. Приоритеты P0: 0, P1: 137, P2: 245.
 
 P0 — битый ID или обязательные поля; P1 — недостаточная доказательная база/спорная полнота; P2 — уточнения. P1 НЕ значит, что запись обязательно неверна.
 
@@ -18,8 +18,8 @@ P0 — битый ID или обязательные поля; P1 — недос
 | T03 | 108 | Описание поверхностное; нужны инженерные различия и ограничения |
 | L02 | 74 | Нет конкретных материалов: не добавлять неподтверждённых связей |
 | L03 | 7 | Нет достоверно связанного процесса; не подставлять неподходящий |
+| S04 | 5 | Зарегистрировано дополнительных ссылок, не показанных в карточке: 1 |
 | E01 | 2 | Частный проверенный тезис в реестре отсутствует; нужна предметная проверка первоисточника |
-| S04 | 1 | Зарегистрировано дополнительных ссылок, не показанных в карточке: 1 |
 
 ## Процессы — каждая карточка
 
@@ -346,11 +346,11 @@ P0 — битый ID или обязательные поля; P1 — недос
 | [Древесные защитные составы (wood-impregnant)](../materials.html#wood-impregnant) | wood, chemicals | частный тезис | P2 | E02, T03 |
 | [Препрег для печатных плат (pcb-prepreg)](../materials.html#pcb-prepreg) | electronics, composites | частный тезис | P2 | E02, L03, T03 |
 | [Ламинат для жёстких печатных плат (pcb-laminate)](../materials.html#pcb-laminate) | electronics | частный тезис | P2 | E02, T03 |
-| [Медная фольга для печатных плат (pcb-copper-foil)](../materials.html#pcb-copper-foil) | electronics, metals | частный тезис | P2 | E02, T03 |
-| [Паяльная паста (solder-paste)](../materials.html#solder-paste) | electronics, chemicals | частный тезис | P2 | E02, T03 |
-| [Флюс для электронного монтажа (solder-flux)](../materials.html#solder-flux) | electronics, chemicals | частный тезис | P2 | E02 |
+| [Медная фольга для печатных плат (pcb-copper-foil)](../materials.html#pcb-copper-foil) | electronics, metals | частный тезис | P1 | S04, E02, T03 |
+| [Паяльная паста (solder-paste)](../materials.html#solder-paste) | electronics, chemicals | частный тезис | P1 | S04, E02, T03 |
+| [Флюс для электронного монтажа (solder-flux)](../materials.html#solder-flux) | electronics, chemicals | частный тезис | P1 | S04, E02 |
 | [Компаунд для заливки электронных узлов (electronic-encapsulant)](../materials.html#electronic-encapsulant) | electronics, polymers | частный тезис | P1 | S07, E02 |
-| [Лак для защитного покрытия плат (conformal-coating-material)](../materials.html#conformal-coating-material) | electronics, polymers | частный тезис | P2 | E02, T03 |
+| [Лак для защитного покрытия плат (conformal-coating-material)](../materials.html#conformal-coating-material) | electronics, polymers | частный тезис | P1 | S04, E02, T03 |
 | [Известняк промышленный (lime-stone)](../materials.html#lime-stone) | chemicals, construction, mining | частный тезис | P2 | E02, T03 |
 | [Кальцинированная сода (soda-ash)](../materials.html#soda-ash) | chemicals, ceramics | частный тезис | P2 | E02 |
 | [Сера промышленная (industrial-sulfur)](../materials.html#industrial-sulfur) | chemicals, mining | частный тезис | P2 | E02, T03 |

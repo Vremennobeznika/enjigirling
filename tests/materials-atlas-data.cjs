@@ -52,6 +52,20 @@ for(const m of materials){
 }
 const evidence=registry.recordEvidence.filter(x=>x.recordType==='materials');
 assert.equal(new Set(evidence.map(x=>x.recordId)).size,materials.length,'Some materials lack evidence links');
+const ipcByMaterial={
+ 'pcb-prepreg':'material-evidence-13',
+ 'pcb-laminate':'material-evidence-13',
+ 'pcb-copper-foil':'ipc-metal-foil-4562b',
+ 'solder-paste':'ipc-solder-paste-005b',
+ 'solder-flux':'ipc-flux-004d',
+ 'conformal-coating-material':'ipc-coating-830c'
+};
+for(const [id,sourceId] of Object.entries(ipcByMaterial)){
+ const matched=evidence.filter(x=>x.recordId===id&&x.claimPath==='family'&&x.sourceId===sourceId);
+ assert.equal(matched.length,1,id+' lacks its scope-matched source');
+ assert.equal(matched[0].verificationStatus,'source_located','A scope reference does not certify material');
+ if(sourceId.startsWith('ipc-'))assert.ok(!evidence.some(x=>x.recordId===id&&x.sourceId==='material-evidence-13'),id+' has obsolete laminate link');
+}
 assert.equal(quality.byDataset.materials.records,materials.length,'Quality metadata stale');
 assert.equal(quality.byDataset.materials.recordsWithEvidenceLinks,materials.length,'Evidence coverage metadata stale');
 assert.ok(read('ai-transfer.css').includes('@media(max-width:650px)'), 'Missing responsive material controls');
