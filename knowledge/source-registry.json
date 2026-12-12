@@ -5998,6 +5998,193 @@
       "appliesTo": "Область применения охватывает квалификацию и соответствие защитных электроизоляционных покрытий печатных узлов, а не пригодность покрытия для конкретной среды. Соответствие конкретной марки или партии не проверялось.",
       "access": "public_abstract_or_overview",
       "notes": "Открытая область применения указанной редакции; полнота текста, последняя редакция и применение к конкретному изделию здесь не устанавливаются."
+    },
+    {
+      "sourceId": "glossary-energy-gost19431",
+      "title": "ГОСТ 19431-2023 · текст стандарта",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_19431-2023_mezhgosudarstvennyy_standart_energetika_i.html",
+      "publisher": "Росстандарт (текст стандарта в открытой правовой базе)",
+      "documentDate": "2023-10-24",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-gost19431card",
+      "title": "ГОСТ 19431-2023 · официальная карточка",
+      "url": "https://protect.gost.ru/gost/details/a53e20f1-e659-4a6e-915c-ca0933232e99",
+      "publisher": "Росстандарт",
+      "documentDate": "2023-10-24",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-pue23",
+      "title": "ПУЭ, 6-е изд., глава 2.3 · кабельные линии",
+      "url": "https://base.garant.ru/3923095/9b4beb5583a0da68549c480ddd5b0837/",
+      "publisher": "Минэнерго СССР (текст в ГАРАНТе)",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-pue24",
+      "title": "ПУЭ, 7-е изд., глава 2.4 · ВЛ до 1 кВ",
+      "url": "https://base.garant.ru/3923916/14422fcdc85612a80b1cc50581816329/",
+      "publisher": "Минэнерго России (текст в ГАРАНТе)",
+      "documentDate": "2003-05-20",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-pue25",
+      "title": "ПУЭ, 7-е изд., глава 2.5 · ВЛ выше 1 кВ",
+      "url": "https://base.garant.ru/3923916/655e76370c2d1c7b34cd7953b60761c0/",
+      "publisher": "Минэнерго России (текст в ГАРАНТе)",
+      "documentDate": "2003-05-20",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-federal35",
+      "title": "35-ФЗ об электроэнергетике · статья 3",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_41502/71625ffeb7a7e19aab8cf4cc4632d3769a124d32/",
+      "publisher": "Российская Федерация (текст в КонсультантПлюс)",
+      "documentDate": "2003-03-26",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-gost33115",
+      "title": "ГОСТ 33115-2014 · установки с дизельными и газовыми двигателями",
+      "url": "https://protect.gost.ru/gost/details/2583f4fb-8c43-4c4d-882b-86daba684652",
+      "publisher": "Росстандарт",
+      "documentDate": "2014",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-federal190",
+      "title": "190-ФЗ о теплоснабжении · статья 2",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_102975/b819c620a8c698de35861ad4c9d9696ee0c3ee7a/",
+      "publisher": "Российская Федерация (текст в КонсультантПлюс)",
+      "documentDate": "2010-07-27",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-eiapgu",
+      "title": "EIA · Combined cycle",
+      "url": "https://www.eia.gov/tools/glossary/index.php?id=Combined+Cycle",
+      "publisher": "U.S. Energy Information Administration",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-eianeft",
+      "title": "EIA · отличия нефти и нефтепродуктов",
+      "url": "https://www.eia.gov/tools/faqs/faq.php?id=40&t=9",
+      "publisher": "U.S. Energy Information Administration",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-eiagas",
+      "title": "EIA · Natural gas explained",
+      "url": "https://www.eia.gov/energyexplained/natural-gas/",
+      "publisher": "U.S. Energy Information Administration",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-eiarefinery",
+      "title": "EIA · Petroleum refinery",
+      "url": "https://www.eia.gov/tools/glossary/?id=p",
+      "publisher": "U.S. Energy Information Administration",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-eiawell",
+      "title": "EIA · словарь нефтегазовых скважин",
+      "url": "https://www.eia.gov/tools/glossary/index.php?id=finance",
+      "publisher": "U.S. Energy Information Administration",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-gost15845",
+      "title": "ГОСТ 15845-2024 · раздел 3, термины 1–3",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_15845-2024_mezhgosudarstvennyy_standart_izdeliya.html",
+      "publisher": "Росстандарт (текст в открытой правовой базе)",
+      "documentDate": "2024-05-29",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Раздел 3, термин 2; электрический кабель, без выбора марки или условий прокладки.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка или доступный нормативный текст; применение к объекту отдельно не устанавливается."
+    },
+    {
+      "sourceId": "glossary-energy-gost15845card",
+      "title": "ГОСТ 15845-2024 · официальная карточка",
+      "url": "https://protect.gost.ru/gost/details/abd89432-3daa-4ed9-9da6-de223241a788",
+      "publisher": "Росстандарт",
+      "documentDate": "2024-05-29",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Раздел 3, термин 2; электрический кабель, без выбора марки или условий прокладки.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка или доступный нормативный текст; применение к объекту отдельно не устанавливается."
+    },
+    {
+      "sourceId": "glossary-energy-pp937def",
+      "title": "ПП РФ № 937 · раздел I: основные понятия",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_304807/8bfe0a654b5a9576772805139258a1d81e489e1c/",
+      "publisher": "Правительство РФ (текст в КонсультантПлюс)",
+      "documentDate": "2018-08-13",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Разделы I и VII; назначение группы систем в электроэнергетике, без уставок, настройки или требований к конкретной установке.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка или доступный нормативный текст; применение к объекту отдельно не устанавливается."
+    },
+    {
+      "sourceId": "glossary-energy-pp937rza",
+      "title": "ПП РФ № 937 · раздел VII: РЗА в энергосистеме",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_304807/72c8290dbef57dfbbee7ec41efa1e4fb2048bd9c/",
+      "publisher": "Правительство РФ (текст в КонсультантПлюс)",
+      "documentDate": "2018-08-13",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Разделы I и VII; назначение группы систем в электроэнергетике, без уставок, настройки или требований к конкретной установке.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка или доступный нормативный текст; применение к объекту отдельно не устанавливается."
     }
   ],
   "recordEvidence": [
@@ -16904,6 +17091,276 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "П. 7.1 и раздел 7: сокращение и область; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Электрическая сеть",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 40; состав сети. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 40; состав сети. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Электрическая сеть",
+      "sourceId": "glossary-energy-gost19431card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 40; состав сети. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 40; состав сети. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Теплоэлектростанция (ТЭС)",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 29; электрическая и совместная выработка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 29; электрическая и совместная выработка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Теплоэлектростанция (ТЭС)",
+      "sourceId": "glossary-energy-gost19431card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 29; электрическая и совместная выработка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 29; электрическая и совместная выработка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Гидроэлектростанция (ГЭС)",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 32; механическая энергия воды. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 32; механическая энергия воды. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Гидроэлектростанция (ГЭС)",
+      "sourceId": "glossary-energy-gost19431card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 32; механическая энергия воды. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 32; механическая энергия воды. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Атомная электростанция (АЭС)",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 30; преобразование энергии деления на электростанции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 30; преобразование энергии деления на электростанции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Атомная электростанция (АЭС)",
+      "sourceId": "glossary-energy-gost19431card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 30; преобразование энергии деления на электростанции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 30; преобразование энергии деления на электростанции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "АЭС",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 30; сокращение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 30; сокращение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "АЭС",
+      "sourceId": "glossary-energy-gost19431card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 30; сокращение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 30; сокращение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПС",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 39; только электроэнергетический контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 39; только электроэнергетический контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПС",
+      "sourceId": "glossary-energy-gost19431card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 39; только электроэнергетический контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 39; только электроэнергетический контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ЛЭП",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термины 37–40 и ПУЭ, п. 2.3.2; линия, не только провода на опорах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термины 37–40 и ПУЭ, п. 2.3.2; линия, не только провода на опорах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ЛЭП",
+      "sourceId": "glossary-energy-pue23",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термины 37–40 и ПУЭ, п. 2.3.2; линия, не только провода на опорах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термины 37–40 и ПУЭ, п. 2.3.2; линия, не только провода на опорах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ВЛ",
+      "sourceId": "glossary-energy-pue24",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ПУЭ 2.4.2 и 2.5.2; разные главы для разных классов напряжения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ПУЭ 2.4.2 и 2.5.2; разные главы для разных классов напряжения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ВЛ",
+      "sourceId": "glossary-energy-pue25",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ПУЭ 2.4.2 и 2.5.2; разные главы для разных классов напряжения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ПУЭ 2.4.2 и 2.5.2; разные главы для разных классов напряжения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "КЛ",
+      "sourceId": "glossary-energy-pue23",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ПУЭ 2.3.2; состав кабельной линии, а не требования к выбору трассы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ПУЭ 2.3.2; состав кабельной линии, а не требования к выбору трассы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Диспетчеризация",
+      "sourceId": "glossary-energy-federal35",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "35-ФЗ, статья 3; специальное определение для электроэнергетики. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "35-ФЗ, статья 3; специальное определение для электроэнергетики. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ДЭС",
+      "sourceId": "glossary-energy-gost33115",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Карточка ГОСТ 33115-2014; дизельные электрогенераторные установки, а не выбор режима конкретной ДЭС. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Карточка ГОСТ 33115-2014; дизельные электрогенераторные установки, а не выбор режима конкретной ДЭС. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ТЭЦ",
+      "sourceId": "glossary-energy-federal190",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "190-ФЗ, статья 2, п. 25; комбинированная выработка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "190-ФЗ, статья 2, п. 25; комбинированная выработка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПГУ",
+      "sourceId": "glossary-energy-eiapgu",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "EIA, Combined cycle; связь газового и парового циклов без гарантии конкретного КПД. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "EIA, Combined cycle; связь газового и парового циклов без гарантии конкретного КПД. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Нефть",
+      "sourceId": "glossary-energy-eianeft",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "EIA; различие между сырой нефтью и нефтепродуктами. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "EIA; различие между сырой нефтью и нефтепродуктами. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Газ природный",
+      "sourceId": "glossary-energy-eiagas",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "EIA; сырой и подготовленный природный газ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "EIA; сырой и подготовленный природный газ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "НПЗ",
+      "sourceId": "glossary-energy-eiarefinery",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "EIA, Petroleum refinery; назначение предприятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "EIA, Petroleum refinery; назначение предприятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "НПЗ",
+      "sourceId": "glossary-energy-eianeft",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "EIA, Petroleum refinery; назначение предприятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "EIA, Petroleum refinery; назначение предприятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Скважина",
+      "sourceId": "glossary-energy-eiawell",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "EIA, Well; нефтегазовый контекст, не исчерпывающий все виды скважин. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "EIA, Well; нефтегазовый контекст, не исчерпывающий все виды скважин. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кабель",
+      "sourceId": "glossary-energy-gost15845",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Раздел 3, термин 2; электрический кабель, без выбора марки или условий прокладки.",
+      "reviewScope": "Раздел 3, термин 2; электрический кабель, без выбора марки или условий прокладки."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кабель",
+      "sourceId": "glossary-energy-gost15845card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Раздел 3, термин 2; электрический кабель, без выбора марки или условий прокладки.",
+      "reviewScope": "Раздел 3, термин 2; электрический кабель, без выбора марки или условий прокладки."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "РЗА",
+      "sourceId": "glossary-energy-pp937def",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разделы I и VII; назначение группы систем в электроэнергетике, без уставок, настройки или требований к конкретной установке.",
+      "reviewScope": "Разделы I и VII; назначение группы систем в электроэнергетике, без уставок, настройки или требований к конкретной установке."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "РЗА",
+      "sourceId": "glossary-energy-pp937rza",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разделы I и VII; назначение группы систем в электроэнергетике, без уставок, настройки или требований к конкретной установке.",
+      "reviewScope": "Разделы I и VII; назначение группы систем в электроэнергетике, без уставок, настройки или требований к конкретной установке."
     }
   ],
   "policy": {
