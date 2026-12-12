@@ -10,7 +10,7 @@ async function chooseDate(page,prefix,key){
 
 test('Personal pages: tasks, pantry and shopping persist after navigation without cloud token',async({page})=>{
   const cloudRequests=[];
-  page.on('request',req=>{if(req.url().includes('functions.yandexcloud.net'))cloudRequests.push(req.url())});
+  page.on('request',req=>{if(/functions\.yandexcloud\.net|\.supabase\.co\/functions\//.test(req.url()))cloudRequests.push(req.url())});
   await page.goto('/life/');
   await page.locator('#taskName').fill('Проверить тестовую запись');
   await page.locator('#taskForm button[type=submit]').click();

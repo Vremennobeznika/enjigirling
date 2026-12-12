@@ -1,7 +1,7 @@
 const {test,expect}=require('@playwright/test');
 test('Full personal planner keeps tablet marks, adds one-off task and finance, and restores from backup',async({page})=>{
  const cloud=[];
- page.on('request',request=>{if(request.url().includes('functions.yandexcloud.net'))cloud.push(request.url())});
+ page.on('request',request=>{if(/functions\.yandexcloud\.net|\.supabase\.co\/functions\//.test(request.url()))cloud.push(request.url())});
  await page.goto('/life/');
  await page.evaluate(()=>localStorage.setItem('week-check-v2',JSON.stringify({'2026-10-22-0':true,'2026-10-22-home-plant-1-18':true})));
  await page.goto('/life/planner/');
