@@ -206,7 +206,7 @@ async function prepare(){
   $("rememberParties").hidden=!needed.some(k=>k==="customer"||k==="executor");
   prepared=token;$("review").hidden=false;
   $("fileStatus").textContent=files.length?"Обработано файлов: "+files.length+".":"";
-  $("review").scrollIntoView({block:"start",behavior:"smooth"});
+  $("review").scrollIntoView({block:"start",behavior:"auto"});
  }catch(err){if(token===generation)$("prepareStatus").textContent=err.message;}finally{$("prepare").disabled=false;}
 }
 $("prepare").addEventListener("click",()=>excelQuery(task.value)?openTable():prepare());
@@ -287,7 +287,7 @@ $("generate").addEventListener("click",async()=>{
   downloads=files;
   const ordered=Object.entries(downloads).sort(([a],[b])=>Number(b.endsWith(".pdf"))-Number(a.endsWith(".pdf")));
   for(const [name,bytes] of ordered){const btn=e("button","Скачать "+name);btn.type="button";btn.addEventListener("click",()=>{if(!$("results").hidden&&downloads[name]===bytes)download(name,bytes);});out.append(btn);}
-  $("reviewStatus").textContent=pdfErrors.length?"Не удалось собрать часть PDF. DOCX доступен. "+pdfErrors.join(" "):"";$("results").hidden=false;$("results").scrollIntoView({block:"start",behavior:"smooth"});
+  $("reviewStatus").textContent=pdfErrors.length?"Не удалось собрать часть PDF. DOCX доступен. "+pdfErrors.join(" "):"";$("results").hidden=false;$("results").scrollIntoView({block:"start",behavior:"auto"});
  }catch(err){if(token===fileEpoch){invalidateFiles();$("reviewStatus").textContent=err.message;}}
  finally{$("generate").disabled=false;}
 });
@@ -417,6 +417,6 @@ $("screenNorms").addEventListener("click",()=>{
  }
 });
 let light=false;try{light=localStorage.getItem("theme")==="light";}catch{}
-function theme(){document.documentElement.classList.toggle("estimate-light",light);document.documentElement.classList.toggle("estimate-dark",!light);document.documentElement.classList.toggle("theme-light",light);document.documentElement.classList.toggle("theme-dark",!light);$("theme").textContent=light?"☀":"☾";$("theme").setAttribute("aria-pressed",String(light));}
+function theme(){document.documentElement.classList.toggle("estimate-light",light);document.documentElement.classList.toggle("estimate-dark",!light);document.documentElement.classList.toggle("theme-light",light);document.documentElement.classList.toggle("theme-dark",!light);$("theme").textContent=light?"☾":"☀";$("theme").setAttribute("aria-label",light?"Включить тёмную тему":"Включить светлую тему");$("theme").setAttribute("aria-pressed",String(!light));}
 $("theme").addEventListener("click",()=>{light=!light;theme();try{localStorage.setItem("theme",light?"light":"dark");}catch{}});theme();
 })();

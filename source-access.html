@@ -11,21 +11,24 @@
 <script data-theme-bootstrap>(function(){var light=false;try{light=localStorage.getItem('theme')==='light'}catch(e){}document.documentElement.classList.add(light?'theme-light':'theme-dark')})();</script>
 <link rel="stylesheet" href="style-reference.min.css">
 <link rel="stylesheet" href="header-stable.css?v=3">
-<link rel="stylesheet" href="public-interactions.css">
+<link rel="stylesheet" href="public-interactions.css?v=layout-20261213">
 <style>
 .source-access-page{max-width:76rem;margin:auto;padding:1.5rem 1rem 2rem}
 .source-access-page p{overflow-wrap:anywhere}
 .source-access-table{width:100%;border-collapse:collapse;font:inherit}
-.source-access-table th,.source-access-table td{padding:.75rem;border-bottom:1px solid;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.source-access-table th,.source-access-table td{padding:.75rem;border-bottom:1px solid var(--card-border);text-align:left;vertical-align:top;overflow-wrap:anywhere}
 .source-access-table small{display:block;margin-top:.2rem}
 .source-access-table p{margin:.25rem 0 0}
 .source-access-table th:first-child{width:26%}
 .source-access-table th:last-child{width:23%}
+.source-access-table thead th{background:var(--soft-bg)}
+.source-access-actions{margin-top:-.6rem;margin-bottom:1rem}
+.source-access-actions>a{display:inline-flex;min-height:44px;align-items:center;padding:0 .7rem;border:1px solid var(--card-border);background:var(--card-bg);color:var(--card-text);text-decoration:none}
 @media(max-width:680px){
 .source-access-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .source-access-table,.source-access-table tbody,.source-access-table tr,.source-access-table td,.source-access-table th{display:block;width:auto}
 .source-access-table th:first-child,.source-access-table th:last-child{width:auto}
-.source-access-table tr{border-bottom:1px solid;margin-bottom:.75rem;padding-bottom:.5rem}
+.source-access-table tbody tr{border:1px solid var(--card-border);border-radius:8px;margin-bottom:.75rem;padding:.65rem .8rem;background:var(--card-bg)}
 .source-access-table tbody td,.source-access-table tbody th{border-bottom:0;padding:.25rem 0}
 }
 </style>
@@ -70,10 +73,12 @@
 </nav><noscript><style>@media(max-width:860px){.site-nav-wrap>.eng-tabs{display:flex!important}.site-nav-wrap>.site-nav-toggle{display:none!important}}</style></noscript></div>
 
         <main class="site-page source-access-page" id="main-content">
-<p><a href="resources.html">← Ресурсы</a> · <a href="index.html">Главная</a></p>
+<header class="page-header">
 <h1>Статус внешних источников</h1>
 <p>Повторная проверка от 12 декабря 2026 года. В списке <span data-source-access-count>44</span> адреса, для которых нужно учитывать ограничения доступа или архивный статус.</p>
 <p>«Доступ не подтверждён» не означает, что страницу удалили: сайт мог ограничить проверку, не ответить или показать только защитный экран. Дополнительная ссылка подтверждает только то, что указано рядом. Доступность нормативного текста не подтверждает его применимость к конкретным работам.</p>
+</header>
+<nav class="source-access-actions" aria-label="Связанный раздел"><a href="resources.html">← К ресурсам</a></nav>
 <table class="source-access-table" aria-label="Статус проверенных внешних адресов">
 <thead><tr><th scope="col">Источник</th><th scope="col">Результат проверки</th><th scope="col">Адреса</th></tr></thead>
 <tbody data-source-access-directory><tr><td colspan="3">Данные загружаются. Если список не появился, обновите страницу.</td></tr></tbody>

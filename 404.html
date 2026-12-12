@@ -24,14 +24,14 @@
   </script>
   <style>
     :root{color-scheme:light dark;--bg:#fff;--fg:#111;--edge:#aaa}
-    @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111;--fg:#fff;--edge:#777}}
-    :root[data-theme=dark]{--bg:#111;--fg:#fff;--edge:#777}
+    @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101010;--fg:#f4f4f4;--edge:#565656}}
+    :root[data-theme=dark]{--bg:#101010;--fg:#f4f4f4;--edge:#565656}
     *{box-sizing:border-box}
-    body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,sans-serif}
+    body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.55 Arial,sans-serif}
     main{max-width:42rem;margin:auto;padding:clamp(2rem,8vw,5rem) 1.25rem}
-    h1{line-height:1.15;font-size:clamp(1.7rem,5vw,2.5rem)}
+    h1{line-height:1.2;font-size:clamp(1.625rem,2.5vw,2rem)}
     .site-topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:42rem;margin:auto;padding:1rem 1.25rem 0}
-    .site-topbar .site-brand{border-color:transparent;padding-inline:0;font-weight:700}
+    .site-topbar .site-brand{border-color:transparent;padding-inline:0;font:700 14px/20px Arial,sans-serif;letter-spacing:.07em}
     .theme-toggle{flex:0 0 44px;height:44px;background:var(--bg);color:var(--fg);border:1px solid var(--edge);border-radius:8px;font:inherit;cursor:pointer}
     .theme-toggle:hover,.theme-toggle:focus-visible{background:var(--fg);color:var(--bg)}
     footer{display:flex;flex-wrap:wrap;gap:.65rem;max-width:42rem;margin:auto;padding:0 1.25rem 1.25rem}

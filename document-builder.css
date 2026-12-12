@@ -230,3 +230,9 @@
   body.print-estimate-only #enteredBasisBox,
   body.print-estimate-only .site-footer { display: none !important; }
 }
+
+/* Match the shared page hierarchy without stretching worksheet rows. */
+#documentBuilder{--font:var(--eng-type-font,Arial,sans-serif);font-family:var(--font);font-size:var(--eng-type-body,1rem)}
+#documentBuilder .estimate-hero h1{font:700 var(--eng-type-h1,2rem)/1.2 var(--font);letter-spacing:normal}
+#documentBuilder .estimate-hero p{font:400 var(--eng-type-body,1rem)/1.55 var(--font);max-width:660px}
+#documentBuilder :is(.estimate-panel h2,#review h2,#results h2){font:700 var(--eng-type-h2,1.5rem)/1.3 var(--font)}
