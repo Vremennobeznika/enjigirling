@@ -5305,7 +5305,7 @@
       "id": "term:48",
       "type": "term",
       "title": "Износ",
-      "description": "Постепенное разрушение поверхностей деталей при их взаимном трении или воздействии среды.",
+      "description": "Результат изнашивания: например, уменьшение размера детали из-за потери материала на трущейся поверхности. Изнашивание — процесс, износ — его измеряемый результат.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D0%B7%D0%BD%D0%BE%D1%81",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5313,7 +5313,7 @@
       "id": "term:49",
       "type": "term",
       "title": "Смазка",
-      "description": "Материал, снижающий трение и износ в подвижных соединениях механизмов.",
+      "description": "Действие смазочного материала между поверхностями трения либо, в обычной речи, сам материал. Она снижает трение, изнашивание или оба эффекта.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%BC%D0%B0%D0%B7%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6065,7 +6065,7 @@
       "id": "term:143",
       "type": "term",
       "title": "Строительство",
-      "description": "Отрасль, занимающаяся возведением зданий, сооружений и инженерных объектов.",
+      "description": "В Градостроительном кодексе РФ — создание зданий, строений и сооружений, в том числе вместо снесённых. Не синоним любой работы на стройплощадке.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6073,7 +6073,7 @@
       "id": "term:144",
       "type": "term",
       "title": "Проект",
-      "description": "Комплект документации и технических решений для строительства или производства объекта.",
+      "description": "В контексте строительной документации обычно имеют в виду комплект проектных решений по объекту. Не путать с рабочей документацией, по которой ведут работы, и с проектом в смысле управленческой задачи.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6249,7 +6249,7 @@
       "id": "term:166",
       "type": "term",
       "title": "Технадзор",
-      "description": "Технический надзор — контроль соответствия выполняемых работ проекту и нормам.",
+      "description": "Разговорное название надзора или контроля на стройке. В договоре уточняют полномочия: строительный контроль по ст. 53 ГрК РФ не следует смешивать с государственным строительным надзором.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6377,7 +6377,7 @@
       "id": "term:182",
       "type": "term",
       "title": "Водоснабжение",
-      "description": "Система подачи воды потребителям из природных источников через очистные сооружения и сети.",
+      "description": "Подготовка, транспортировка и подача воды потребителям. Закон различает холодное и горячее водоснабжение.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%92%D0%BE%D0%B4%D0%BE%D1%81%D0%BD%D0%B0%D0%B1%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6385,7 +6385,7 @@
       "id": "term:183",
       "type": "term",
       "title": "Водоотведение",
-      "description": "Комплекс инженерных сооружений для сбора и отвода сточных вод.",
+      "description": "В терминологии 416-ФЗ — приём, транспортировка и очистка сточных вод через централизованную систему. Это не подача воды потребителю.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%92%D0%BE%D0%B4%D0%BE%D0%BE%D1%82%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6393,7 +6393,7 @@
       "id": "term:184",
       "type": "term",
       "title": "Канализация",
-      "description": "Система труб и сооружений для сбора и удаления сточных вод.",
+      "description": "Сеть и сооружения для отвода сточных вод. В 416-ФЗ термин «канализационная сеть» относится к сооружениям для транспортировки, а «централизованная система водоотведения» шире.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6873,7 +6873,7 @@
       "id": "term:244",
       "type": "term",
       "title": "Оборудование",
-      "description": "Совокупность машин, механизмов и устройств для выполнения производственных процессов.",
+      "description": "В производстве — средства, в которых выполняют операции с материалами или заготовками, например станок. В технологическом оснащении оборудование отличают от оснастки.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7033,7 +7033,7 @@
       "id": "term:264",
       "type": "term",
       "title": "Пусконаладка",
-      "description": "Комплекс работ по подготовке и вводу оборудования в эксплуатацию.",
+      "description": "Проверки, настройка и испытания смонтированного оборудования и систем перед эксплуатацией. В электромонтаже часть действий может идти одновременно с монтажом; состав определяют по объекту.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D1%83%D1%81%D0%BA%D0%BE%D0%BD%D0%B0%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7201,7 +7201,7 @@
       "id": "term:285",
       "type": "term",
       "title": "ГИП",
-      "description": "Главный инженер проекта — руководитель, отвечающий за техническую часть проекта.",
+      "description": "Главный инженер проекта. В архитектурно-строительном проектировании это одна из должностей специалиста, организующего подготовку проектной документации. Не синоним начальника ПТО.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%98%D0%9F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7209,7 +7209,7 @@
       "id": "term:286",
       "type": "term",
       "title": "ГАП",
-      "description": "Главный архитектор проекта — руководитель архитектурной части проектной документации.",
+      "description": "Главный архитектор проекта. В ГрК РФ названа как должность специалиста по организации архитектурно-строительного проектирования, наряду с ГИП.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%90%D0%9F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7217,7 +7217,7 @@
       "id": "term:287",
       "type": "term",
       "title": "ГИП (архит.)",
-      "description": "Главный инженер проекта в строительстве, координирующий все разделы проектной документации.",
+      "description": "В проектной организации ГИП означает «главный инженер проекта», а не «главный архитектор проекта». Главного архитектора проекта обозначают ГАП.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%98%D0%9F%20(%D0%B0%D1%80%D1%85%D0%B8%D1%82.)",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7249,7 +7249,7 @@
       "id": "term:291",
       "type": "term",
       "title": "ТП",
-      "description": "Технологический процесс или технический проект — последовательность операций изготовления.",
+      "description": "Аббревиатуру читают по контексту. В документах ЕСКД это может быть техническое предложение (ГОСТ 2.118) или технический проект (ГОСТ 2.120); в производственной речи также сокращают «технологический процесс».",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%9F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7257,7 +7257,7 @@
       "id": "term:292",
       "type": "term",
       "title": "КМД",
-      "description": "Конструкторско-монтажная документация — рабочие чертежи металлоконструкций для изготовления.",
+      "description": "Деталировочные чертежи металлических конструкций. Их разрабатывают на основе рабочих чертежей КМ; ГОСТ 21.502 регулирует КМ и прямо не распространяется на выполнение самих КМД.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%9C%D0%94",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7497,7 +7497,7 @@
       "id": "term:322",
       "type": "term",
       "title": "ППР (ремонт)",
-      "description": "Планово-предупредительный ремонт — система планового обслуживания и ремонта оборудования.",
+      "description": "Планово-предупредительный ремонт техники, не проект производства работ. Постановку оборудования на плановый ремонт предусматривают в документации.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%9F%D0%A0%20(%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82)",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7729,7 +7729,7 @@
       "id": "term:351",
       "type": "term",
       "title": "Техническое задание (ТЗ)",
-      "description": "Документ, определяющий требования и условия для разработки изделия или проекта.",
+      "description": "Документ, который фиксирует исходные требования к результату работы. Для разработки промышленного изделия служит основанием для ОКР; состав зависит от вида работ.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20(%D0%A2%D0%97)",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7745,7 +7745,7 @@
       "id": "term:353",
       "type": "term",
       "title": "Экспертиза",
-      "description": "Исследование и оценка технического решения или документации специалистами.",
+      "description": "В строительстве — предусмотренная законом оценка проектной документации или результатов инженерных изысканий. Когда она нужна и кто её проводит, зависит от объекта и основания.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%AD%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7817,7 +7817,7 @@
       "id": "term:362",
       "type": "term",
       "title": "Техническое предложение",
-      "description": "Документ с предварительными техническими решениями и обоснованием выбранного варианта.",
+      "description": "Стадия разработки конструкторской документации по ЕСКД. По техническому заданию сравнивают возможные решения и обосновывают целесообразность разработки; это не коммерческое предложение.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7825,7 +7825,7 @@
       "id": "term:363",
       "type": "term",
       "title": "Технический проект",
-      "description": "Стадия проектирования, на которой уточняются основные конструктивные и технические решения.",
+      "description": "В ЕСКД — стадия, на которой уточняют окончательные технические решения по изделию и получают исходные данные для рабочей конструкторской документации. Не то же самое, что строительная проектная документация.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7833,7 +7833,7 @@
       "id": "term:364",
       "type": "term",
       "title": "Рабочая документация",
-      "description": "Комплект документов, содержащий данные, необходимые для изготовления, монтажа, эксплуатации или ремонта изделия.",
+      "description": "В строительстве — текстовые, графические материалы или информационная модель, по которым выполняют строительство или реконструкцию. Проектная документация определяет решения, рабочая описывает их выполнение.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7841,7 +7841,7 @@
       "id": "term:365",
       "type": "term",
       "title": "Конструкторская документация",
-      "description": "Комплект графических и текстовых документов, определяющих состав, устройство и характеристики изделия.",
+      "description": "В ЕСКД — документы с данными, необходимыми для разработки, изготовления, контроля и поддержания изделия. Не сводится к одному чертежу.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7913,7 +7913,7 @@
       "id": "term:374",
       "type": "term",
       "title": "Производственная мощность",
-      "description": "Максимально возможный выпуск продукции за период при заданных ресурсах и режиме работы.",
+      "description": "Расчётный предел выпуска продукции за единицу времени при оговорённых условиях. Не равен фактическому выпуску или плану продаж.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BC%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7945,7 +7945,7 @@
       "id": "term:378",
       "type": "term",
       "title": "Поток производства",
-      "description": "Организованное последовательное движение материалов, заготовок и изделий между операциями.",
+      "description": "Движение изделия через операции в технологической последовательности. При организации потока согласуют темп соседних операций, чтобы изделие не ждало следующего участка.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%BE%D1%82%D0%BE%D0%BA%20%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7953,7 +7953,7 @@
       "id": "term:379",
       "type": "term",
       "title": "WIP",
-      "description": "Work in Process — незавершённое производство, находящееся между этапами производственного процесса.",
+      "description": "Work in Process: запас незавершённого производства. Это уже запущенные в процесс изделия, которые ещё не перешли в готовую продукцию.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=WIP",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7969,7 +7969,7 @@
       "id": "term:381",
       "type": "term",
       "title": "TPM",
-      "description": "Total Productive Maintenance — система всеобщего обслуживания оборудования с участием персонала производства.",
+      "description": "Total Productive Maintenance: организация обслуживания оборудования с участием подразделений и работников производства, чтобы уменьшать потери от простоев, отказов и других причин.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=TPM",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7977,7 +7977,7 @@
       "id": "term:382",
       "type": "term",
       "title": "Lean Manufacturing",
-      "description": "Бережливое производство, направленное на устранение потерь и повышение ценности процесса для потребителя.",
+      "description": "Бережливое производство: организация работы вокруг ценности для потребителя с сокращением потерь. Не сводится к сокращению персонала или затрат любой ценой.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=Lean%20Manufacturing",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8257,7 +8257,7 @@
       "id": "term:417",
       "type": "term",
       "title": "Износ инструмента",
-      "description": "Постепенное изменение геометрии и состояния режущего инструмента в процессе эксплуатации.",
+      "description": "Изменение режущей части инструмента по мере обработки. Например, при точении различают износ по задней поверхности и лунку на передней; это разные признаки, а не только потеря остроты.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D0%B7%D0%BD%D0%BE%D1%81%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8601,7 +8601,7 @@
       "id": "term:460",
       "type": "term",
       "title": "KPI",
-      "description": "Key Performance Indicator — ключевой показатель, используемый для оценки результата или эффективности процесса.",
+      "description": "Ключевой показатель результативности. Его выбирают под задачу и определяют, что и за какой период измерять; не всякая доступная метрика является ключевой.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=KPI",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8673,7 +8673,7 @@
       "id": "term:469",
       "type": "term",
       "title": "Извещение об изменении",
-      "description": "Документ, формализующий внесение изменений в конструкторскую или технологическую документацию.",
+      "description": "Документ, которым оформляют изменение конструкторского или технологического документа. Он фиксирует содержание изменения и сведения, необходимые для его внесения.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D0%B7%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D0%B1%20%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8697,7 +8697,7 @@
       "id": "term:472",
       "type": "term",
       "title": "Планово-предупредительный ремонт",
-      "description": "Система обслуживания и ремонта оборудования по установленному графику до возникновения отказа.",
+      "description": "Подход, при котором ремонт оборудования предусматривают заранее и назначают по установленному плану. Не путать с ремонтом после внезапного отказа.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%BB%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE-%D0%BF%D1%80%D0%B5%D0%B4%D1%83%D0%BF%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8737,7 +8737,7 @@
       "id": "term:477",
       "type": "term",
       "title": "Диагностика",
-      "description": "Определение технического состояния объекта, причин неисправностей и признаков отказа.",
+      "description": "В технике — методы и средства определения состояния объекта. Само определение текущего состояния или поиск причин неисправности называется техническим диагностированием.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8761,7 +8761,7 @@
       "id": "term:480",
       "type": "term",
       "title": "Приёмочные испытания",
-      "description": "Испытания для принятия решения о соответствии изделия установленным требованиям и возможности его передачи заказчику или в эксплуатацию.",
+      "description": "Проверка опытных образцов, партии или единичного изделия, чтобы решить вопрос о постановке продукции в производство или передаче в эксплуатацию. Не то же самое, что приёмосдаточные испытания каждой партии.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D1%80%D0%B8%D1%91%D0%BC%D0%BE%D1%87%D0%BD%D1%8B%D0%B5%20%D0%B8%D1%81%D0%BF%D1%8B%D1%82%D0%B0%D0%BD%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8769,7 +8769,7 @@
       "id": "term:481",
       "type": "term",
       "title": "Квалификационные испытания",
-      "description": "Испытания для оценки соответствия образца установленным требованиям перед серийным выпуском или изменением условий производства.",
+      "description": "Проверка установочной серии или первой промышленной партии, чтобы оценить готовность предприятия выпускать изделия заданного типа в нужном объёме.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%B2%D0%B0%D0%BB%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%B8%D1%81%D0%BF%D1%8B%D1%82%D0%B0%D0%BD%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8825,7 +8825,7 @@
       "id": "term:488",
       "type": "term",
       "title": "Нормативная документация",
-      "description": "Совокупность стандартов, правил, норм и иных документов, устанавливающих требования к деятельности или объекту.",
+      "description": "Собирательное название документов с нормами, правилами или требованиями. Например, стандарты СПДС описывают оформление строительной документации; применимость конкретного документа проверяют отдельно.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8849,7 +8849,7 @@
       "id": "term:491",
       "type": "term",
       "title": "ПНР",
-      "description": "Пусконаладочные работы — комплекс работ по проверке, настройке и вводу оборудования и систем в эксплуатацию.",
+      "description": "Пусконаладочные работы: проверки и настройка оборудования для подготовки к эксплуатации. Конкретный состав и этапы зависят от системы; для электротехнических устройств пример приведён в СП 76.13330.2016.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%9D%D0%A0",
       "dataset": "knowledge/dictionary.json"
     },

@@ -5701,6 +5701,259 @@
       "appliesTo": "Classification of defects: critical и необходимость критериев для изделия",
       "access": "public_text",
       "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-grk-build",
+      "title": "ГрК РФ, статья 1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_51040/cdec16ec747f11f3a7a39c7303d03373e0ef91c4/",
+      "publisher": "Градостроительный кодекс РФ",
+      "documentDate": "ред. 04.08.2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 13: строительство",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-grk-exp",
+      "title": "ГрК РФ, статья 49",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_51040/4ca003dd6b793db91e6027babe790a482edd9b7e/",
+      "publisher": "Градостроительный кодекс РФ",
+      "documentDate": "ред. 04.08.2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Ч. 1–3 и 5: объект и предмет экспертизы",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-grk-role",
+      "title": "ГрК РФ, статья 55.5-1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_51040/6da623a7da211d885c1eaccefb2ef34b26fc141a/",
+      "publisher": "Градостроительный кодекс РФ",
+      "documentDate": "ред. 04.08.2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Ч. 1 и 3: должность и обязанности; Ч. 1: отдельные наименования должностей; Ч. 1: главный архитектор проекта",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-grk-monitor",
+      "title": "ГрК РФ, статья 53",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_51040/5cbb8e792a7a0d3653cf7ccce0de76f92e1d08d8/",
+      "publisher": "Градостроительный кодекс РФ",
+      "documentDate": "ред. 04.08.2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Ч. 1 и 2: строительный контроль и его участники",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-water416",
+      "title": "416-ФЗ «О водоснабжении и водоотведении», статья 2",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_122867/b819c620a8c698de35861ad4c9d9696ee0c3ee7a/",
+      "publisher": "Федеральный закон РФ; опубликованный текст",
+      "documentDate": "ред. 23.03.2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 4 ст. 2: холодное и горячее водоснабжение; П. 2 ст. 2: водоотведение; П. 9 и 28 ст. 2: сеть и централизованная система",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-cm502",
+      "title": "ГОСТ 21.502-2016 · Рабочая документация металлических конструкций",
+      "url": "https://xn--c1ad2agd.xn--p1ai/documents/prod/vedomost_forma/0/gost_73466.html",
+      "publisher": "Росстандарт; опубликованный текст",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Область применения и п. 5.3",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost2005",
+      "title": "ГОСТ Р 2.005-2023 · Термины ЕСКД",
+      "url": "https://xn--c1ad2agd.xn--p1ai/documents/prod/gost-r_gosudarstvennyj-standart/1/gost_97263.html",
+      "publisher": "Росстандарт; опубликованный текст",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 70–72: комплект документов и отличие проектной КД от рабочей",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost2503",
+      "title": "ГОСТ Р 2.503-2023 · Внесение изменений",
+      "url": "https://xn--c1ad2agd.xn--p1ai/documents/prod/gost-r_gosudarstvennyj-standart/1/gost_50426.html",
+      "publisher": "Росстандарт; опубликованный текст",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 6.2: содержание извещения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost2118",
+      "title": "ГОСТ 2.118-2013 · Техническое предложение",
+      "url": "https://base.garant.ru/71139514/",
+      "publisher": "Росстандарт; опубликованный текст",
+      "documentDate": "2013",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 4.1: назначение стадии; Разд. 3: сокращение ТП в стандарте на техническое предложение",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost2120",
+      "title": "ГОСТ 2.120-2013 · Технический проект",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/2/gost_2_120-2013_mezhgosudarstvennyy_standart_edinaya_sistema.html",
+      "publisher": "Росстандарт; опубликованный текст",
+      "documentDate": "2013; поправки",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 4.1: назначение стадии",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost15301",
+      "title": "ГОСТ Р 15.301-2016 · Разработка промышленной продукции",
+      "url": "https://xn--c1ad2agd.xn--p1ai/documents/prod/gost-r_gosudarstvennyj-standart/7/gost_26629.html",
+      "publisher": "Росстандарт; опубликованный текст",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Разд. 5: техническое задание на ОКР",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-sp76-pnr",
+      "title": "СП 76.13330.2016 · Электротехнические устройства",
+      "url": "https://files.stroyinf.ru/Data2/1/4293747/4293747637.htm",
+      "publisher": "Минстрой; опубликованный текст",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Разд. 7: состав и этапы пусконаладочных работ; П. 7.1 и раздел 7: сокращение и область",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-iso22400-1",
+      "title": "ISO 22400-1:2014 · KPI управления производством",
+      "url": "https://www.iso.org/standard/56847.html",
+      "publisher": "ISO",
+      "documentDate": "2014",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Аннотация: показатели управления производственными операциями",
+      "access": "public_abstract_or_overview",
+      "notes": "Проверена официальная аннотация; полный стандарт не проверялся."
+    },
+    {
+      "sourceId": "dict-20261212-lean-stock",
+      "title": "Lean Enterprise Institute: Inventory",
+      "url": "https://www.lean.org/lexicon-terms/inventory/",
+      "publisher": "Lean Enterprise Institute",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Work-in-Process: границы между сырьём, НЗП и готовой продукцией",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-lean-flow",
+      "title": "Lean Enterprise Institute: Flow Production",
+      "url": "https://www.lean.org/lexicon-terms/flow-production/",
+      "publisher": "Lean Enterprise Institute",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Flow Production: последовательность и согласование темпа",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-lean-prod",
+      "title": "Lean Enterprise Institute: Lean Production",
+      "url": "https://www.lean.org/lexicon-terms/lean-production/",
+      "publisher": "Lean Enterprise Institute",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Определение Lean Production",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-jipm-tpm",
+      "title": "JIPM: Total Productive Maintenance",
+      "url": "https://www.jipm.or.jp/business/tpm/",
+      "publisher": "Japan Institute of Plant Maintenance",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Вводное определение TPM и цели уменьшения потерь",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost44002",
+      "title": "ГОСТ Р 44.002-2025 · Термины технологической подготовки",
+      "url": "https://meganorm.ru/mega_doc/norm_update_02082025/gost-r_gosudarstvennyj-standart/0/gost_r_44_002-2025_natsionalnyy_standart_rossiyskoy.html",
+      "publisher": "Росстандарт; опубликованный текст",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 36: производственная мощность организации; П. 37–38: технологическое оснащение и оборудование",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost16504",
+      "title": "ГОСТ 16504-81 · Испытания и контроль качества продукции",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/4/gost_16504-81_mezhgosudarstvennyy_standart_sistema.html",
+      "publisher": "Госстандарт СССР; опубликованный текст",
+      "documentDate": "ред. 10.10.2003",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 44 и 47; пояснение к п. 44; П. 45: квалификационные испытания",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost20911",
+      "title": "ГОСТ 20911-89 · Техническая диагностика",
+      "url": "https://base.garant.ru/6179056/",
+      "publisher": "Госстандарт СССР; опубликованный текст",
+      "documentDate": "1989",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 1–2: диагностика и диагностирование",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost27674",
+      "title": "ГОСТ 27674-88 · Трение, изнашивание и смазка",
+      "url": "https://normadocs.ru/gost_27674-88",
+      "publisher": "Госстандарт СССР; опубликованный текст",
+      "documentDate": "1988",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Пп. 2–3: изнашивание и износ; Пп. 5–7: материал, его действие и подведение",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-spds21",
+      "title": "ГОСТ Р 21.101-2026 · СПДС, состав и оформление документации",
+      "url": "https://protect.gost.ru/gost/details/17bc12e8-6579-4145-b141-56855e772e7f",
+      "publisher": "Росстандарт",
+      "documentDate": "2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Область применения карточки: один из видов нормативных документов",
+      "access": "public_abstract_or_overview",
+      "notes": "Проверена официальная аннотация; полный стандарт не проверялся."
+    },
+    {
+      "sourceId": "dict-20261212-sandvik-wear",
+      "title": "Sandvik Coromant: How to improve tool life in turning",
+      "url": "https://www.sandvik.coromant.com/en-us/knowledge/general-turning/how-to-improve-tool-life-in-turning",
+      "publisher": "Sandvik Coromant",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Cutting data: типы износа режущей пластины",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
     }
   ],
   "recordEvidence": [
@@ -16319,6 +16572,294 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "П. 139 и пояснение А.32; предел наработки — п. 28; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Износ",
+      "sourceId": "dict-20261212-gost27674",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пп. 2–3: изнашивание и износ; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Смазка",
+      "sourceId": "dict-20261212-gost27674",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пп. 5–7: материал, его действие и подведение; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Строительство",
+      "sourceId": "dict-20261212-grk-build",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 13: строительство; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Проект",
+      "sourceId": "dict-20261212-grk-48",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Ч. 2 и 2.1: проектная и рабочая документация; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технадзор",
+      "sourceId": "dict-20261212-grk-monitor",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Ч. 1 и 2: строительный контроль и его участники; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Водоснабжение",
+      "sourceId": "dict-20261212-water416",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 4 ст. 2: холодное и горячее водоснабжение; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Водоотведение",
+      "sourceId": "dict-20261212-water416",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 2 ст. 2: водоотведение; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Канализация",
+      "sourceId": "dict-20261212-water416",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 9 и 28 ст. 2: сеть и централизованная система; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Оборудование",
+      "sourceId": "dict-20261212-gost44002",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 37–38: технологическое оснащение и оборудование; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Пусконаладка",
+      "sourceId": "dict-20261212-sp76-pnr",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разд. 7: состав и этапы пусконаладочных работ; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ГИП",
+      "sourceId": "dict-20261212-grk-role",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Ч. 1 и 3: должность и обязанности; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ГАП",
+      "sourceId": "dict-20261212-grk-role",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Ч. 1: главный архитектор проекта; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ГИП (архит.)",
+      "sourceId": "dict-20261212-grk-role",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Ч. 1: отдельные наименования должностей; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ТП",
+      "sourceId": "dict-20261212-gost2118",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разд. 3: сокращение ТП в стандарте на техническое предложение; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "КМД",
+      "sourceId": "dict-20261212-cm502",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Область применения и п. 5.3; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ППР (ремонт)",
+      "sourceId": "dict-20261212-maintenance",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 2.3.6: плановый ремонт; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Техническое задание (ТЗ)",
+      "sourceId": "dict-20261212-gost15301",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разд. 5: техническое задание на ОКР; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Экспертиза",
+      "sourceId": "dict-20261212-grk-exp",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Ч. 1–3 и 5: объект и предмет экспертизы; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Техническое предложение",
+      "sourceId": "dict-20261212-gost2118",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 4.1: назначение стадии; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технический проект",
+      "sourceId": "dict-20261212-gost2120",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 4.1: назначение стадии; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Рабочая документация",
+      "sourceId": "dict-20261212-grk-48",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Ч. 2 и 2.1: отличие двух видов документации; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Конструкторская документация",
+      "sourceId": "dict-20261212-gost2005",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 70–72: комплект документов и отличие проектной КД от рабочей; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Производственная мощность",
+      "sourceId": "dict-20261212-gost44002",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 36: производственная мощность организации; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Поток производства",
+      "sourceId": "dict-20261212-lean-flow",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Flow Production: последовательность и согласование темпа; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "WIP",
+      "sourceId": "dict-20261212-lean-stock",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Work-in-Process: границы между сырьём, НЗП и готовой продукцией; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "TPM",
+      "sourceId": "dict-20261212-jipm-tpm",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Вводное определение TPM и цели уменьшения потерь; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Lean Manufacturing",
+      "sourceId": "dict-20261212-lean-prod",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Определение Lean Production; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Износ инструмента",
+      "sourceId": "dict-20261212-sandvik-wear",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Cutting data: типы износа режущей пластины; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "KPI",
+      "sourceId": "dict-20261212-iso22400-1",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Аннотация: показатели управления производственными операциями; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Извещение об изменении",
+      "sourceId": "dict-20261212-gost2503",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 6.2: содержание извещения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Планово-предупредительный ремонт",
+      "sourceId": "dict-20261212-maintenance",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 2.3.6 и 2.3.12: плановый и неплановый ремонт; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Диагностика",
+      "sourceId": "dict-20261212-gost20911",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 1–2: диагностика и диагностирование; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Приёмочные испытания",
+      "sourceId": "dict-20261212-gost16504",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 44 и 47; пояснение к п. 44; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Квалификационные испытания",
+      "sourceId": "dict-20261212-gost16504",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 45: квалификационные испытания; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Нормативная документация",
+      "sourceId": "dict-20261212-spds21",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Область применения карточки: один из видов нормативных документов; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПНР",
+      "sourceId": "dict-20261212-sp76-pnr",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 7.1 и раздел 7: сокращение и область; редакционное определение, без расширения на другие нормы или области."
     }
   ],
   "policy": {

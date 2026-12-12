@@ -522,3 +522,24 @@ test("cost-estimate sources distinguish the November FSNB update from applicabil
  await page.locator("#screenNorms").click();
  await expect(list.getByRole("link",{name:"Приказ № 727/пр",exact:true})).toHaveCount(0);
 });
+
+test("SPDS lookup preserves edition and correction dates without auto-classification",async({page})=>{
+ await page.goto("/document-builder.html");
+ await page.locator("#works").fill("Проверка рабочей документации");
+ await page.locator("summary").getByText("ГОСТ, СП и правила по списку работ").click();
+ const list=page.locator("#builderNorms");
+ await page.locator("#normWorkDate").fill("2026-03-31");
+ await page.locator("#screenNorms").click();
+ await expect(list.getByRole("link",{name:/ГОСТ Р 21\.101-2026/})).toHaveAttribute("href","https://protect.gost.ru/gost/details/17bc12e8-6579-4145-b141-56855e772e7f");
+ await expect(list).toContainText("Дата работ раньше введения этого документа");
+ await page.locator("#normWorkDate").fill("2026-04-01");
+ await page.locator("#screenNorms").click();
+ await expect(list).toContainText("изменений и поправок — 0, более поздних — 1");
+ await page.locator("#normWorkDate").fill("2026-08-27");
+ await page.locator("#screenNorms").click();
+ await expect(list).toContainText("изменений и поправок — 1");
+ await expect(list).toContainText("ГОСТ Р 21.101-2020");
+ await page.locator("#works").fill("Монтаж видеокамер");
+ await page.locator("#screenNorms").click();
+ await expect(list.getByRole("link",{name:/ГОСТ Р 21\.101-2026/})).toHaveCount(0);
+});
