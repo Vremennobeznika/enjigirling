@@ -424,7 +424,13 @@
     },
     {
       "term": "Кинематическая схема",
-      "def": "Схема, показывающая последовательность передачи движения между звеньями механизма.",
+      "def": "Документ, который условными знаками показывает механические части изделия и связи между ними. По такой схеме видно, как движение передаётся от одной части к другой.",
+      "sources": [
+        {
+          "title": "ГОСТ 2.703-2011 · П. 3.1: механические части и связи",
+          "url": "https://www.zavodsz.ru/files/gost/gost_2_703-2011.pdf#page=3"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -433,7 +439,13 @@
     },
     {
       "term": "Принципиальная схема",
-      "def": "Схема, раскрывающая полный состав элементов устройства и логику их соединения.",
+      "def": "Схема, показывающая состав элементов изделия, их связи и, как правило, принцип работы. Бывает не только электрической: например, гидравлической. Места монтажа показывают другими типами схем.",
+      "sources": [
+        {
+          "title": "ГОСТ 2.701-2008 · П. 4.3, таблица 2: схема типа 3",
+          "url": "https://rosgosts.ru/file/gost/01/100/gost_2.701-2008.pdf#page=5"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -514,7 +526,13 @@
     },
     {
       "term": "Жёсткость",
-      "def": "Способность конструкции сопротивляться деформации под нагрузкой.",
+      "def": "Способность детали или конструкции сопротивляться деформации. Для линейного растяжения или сжатия жёсткость равна отношению приложенной силы к вызванному ею перемещению и зависит не только от материала, но и от геометрии.",
+      "sources": [
+        {
+          "title": "OpenStax University Physics, §12.3 · Линейная область: сила, деформация, площадь и длина образца",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -577,7 +595,13 @@
     },
     {
       "term": "Нагрузка",
-      "def": "Внешнее воздействие (сила, давление, момент), приложенное к конструкции.",
+      "def": "В механике это внешнее силовое воздействие на объект, например вес, тяга или давление. Нагрузка может быть сосредоточена в одной области или распределена по поверхности.",
+      "sources": [
+        {
+          "title": "OpenStax University Physics, §12.3 · Внешние силы в примерах растяжения, сжатия и сдвига",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -988,7 +1012,13 @@
     },
     {
       "term": "Короткое замыкание",
-      "def": "Аварийный режим, при котором сопротивление цепи резко падает и ток возрастает.",
+      "def": "Нежелательное соединение точек цепи через очень малое сопротивление. Например, повреждённая изоляция позволяет проводникам с разными потенциалами соприкоснуться; ток при этом может резко возрасти.",
+      "sources": [
+        {
+          "title": "OpenStax University Physics, §10.6 · Short circuit, рис. 10.41",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/10-6-household-wiring-and-electrical-safety"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -997,7 +1027,13 @@
     },
     {
       "term": "Заземление",
-      "def": "Преднамеренное электрическое соединение оборудования с землёй для защиты от поражения током.",
+      "def": "Электрическое соединение точки системы или части оборудования с землёй. Защитное заземление применяют, в частности, чтобы снизить риск поражения током при повреждении изоляции.",
+      "sources": [
+        {
+          "title": "OpenStax University Physics, §10.6 · Grounding: защитное соединение с землёй",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/10-6-household-wiring-and-electrical-safety"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1051,7 +1087,13 @@
     },
     {
       "term": "Полупроводник",
-      "def": "Материал, проводимость которого занимает промежуточное положение между проводником и диэлектриком.",
+      "def": "Материал, электропроводность которого при обычных условиях занимает промежуточное положение между проводниками и изоляторами и сильно зависит от состояния материала, например от температуры. Типичный пример — кремний.",
+      "sources": [
+        {
+          "title": "OpenStax University Physics, §9.3 · Таблица 9.1 и зависимость удельного сопротивления от температуры",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1111,7 +1153,13 @@
     },
     {
       "term": "Автоматический выключатель",
-      "def": "Устройство, отключающее цепь при перегрузке или коротком замыкании.",
+      "def": "Коммутационный аппарат, который автоматически размыкает цепь при условиях срабатывания защиты, например при перегрузке или коротком замыкании. В отличие от плавкого предохранителя, после устранения причины его обычно можно включить снова.",
+      "sources": [
+        {
+          "title": "OpenStax University Physics, §10.6 · Fuses and circuit breakers: отключение при чрезмерном токе",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/10-6-household-wiring-and-electrical-safety"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1165,7 +1213,13 @@
     },
     {
       "term": "Коэффициент полезного действия (КПД)",
-      "def": "Отношение полезной работы к затраченной энергии, показатель эффективности машины.",
+      "def": "Доля подведённой энергии, преобразованная в полезную работу или полезную выходную энергию. Например, КПД теплового двигателя равен отношению работы за цикл к теплоте, которую двигатель получил за цикл. Часто выражается в процентах.",
+      "sources": [
+        {
+          "title": "OpenStax University Physics, §4.2 · Heat engine efficiency: полезная работа / подведённая теплота",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1246,7 +1300,13 @@
     },
     {
       "term": "Термометр",
-      "def": "Прибор для измерения температуры.",
+      "def": "Прибор для измерения температуры. В зависимости от типа он определяет её, например, по сопротивлению датчика, расширению жидкости или по тепловому излучению.",
+      "sources": [
+        {
+          "title": "OpenStax University Physics, §1.1 · Температура и измеряемое свойство термометра",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/1-1-temperature-and-thermal-equilibrium"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1597,8 +1657,8 @@
       "def": "Предоставление по сети доступа к общему пулу настраиваемых вычислительных ресурсов по требованию, например к серверам, приложениям или хранилищам.",
       "sources": [
         {
-          "title": "NIST SP 800-145: The NIST Definition of Cloud Computing · Abstract: сетевой доступ к общему пулу ресурсов по требованию",
-          "url": "https://csrc.nist.gov/pubs/sp/800/145/final"
+          "title": "NIST SP 800-145: The NIST Definition of Cloud Computing · Раздел 2, с. 2: сетевой доступ к общему пулу ресурсов по требованию",
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf#page=6"
         }
       ],
       "knowledgeMeta": {
@@ -1939,7 +1999,13 @@
     },
     {
       "term": "Гидравлика",
-      "def": "Наука о законах движения и равновесия жидкостей и способах их применения в технике.",
+      "def": "Раздел прикладной механики о равновесии и движении жидкостей и использовании давления и потока, например в гидроприводе.",
+      "sources": [
+        {
+          "title": "OpenStax University Physics, гл. 14 · §§ 14.1–14.7: статика, течение и гидравлические системы",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-summary"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
