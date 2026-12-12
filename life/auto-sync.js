@@ -7,7 +7,14 @@
 const DATA_KEYS={calendar:"week-check-v2",shopping:"supermarket-shopping-list-v1",tasks:"life-inbox-v1",pantry:"life-pantry-v1",plants:"life-plants-v1"};
 const SECTIONS=Object.keys(DATA_KEYS);
 const SECRET_KEY="life-sync-secret-saved-v1",URL_KEY="life-sync-endpoint-v1",AUTO_KEY="life-sync-auto-v1",BASE_KEY="life-sync-state-v2",BACKUPS_KEY="life-sync-recovery-v1";
-const DEFAULT_ENDPOINT="https://functions.yandexcloud.net/d4ed26vrlmb1uk22m3b7";
+const DEFAULT_ENDPOINT="https://zjdkuntjulbrijecvkqs.supabase.co/functions/v1/life-sync";
+if (localStorage.getItem("life-sync-endpoint-v1") === "https://functions.yandexcloud.net/d4ed26vrlmb1uk22m3b7") {
+  // A restored server may have an older snapshot. Keep local data until the owner opts in again.
+  localStorage.setItem("life-sync-auto-v1", "off");
+  localStorage.removeItem("life-sync-state-v2");
+  sessionStorage.removeItem("life-sync-revision-v1");
+  localStorage.setItem("life-sync-endpoint-v1", DEFAULT_ENDPOINT);
+}
 const EMPTY={calendar:{},shopping:[],tasks:[],pantry:[],plants:[]};
 let processing=false,again=false,applying=false,timer=null,conflict=false,lastMessage="";
 const RETRY_KEY="life-sync-retry-v1";
