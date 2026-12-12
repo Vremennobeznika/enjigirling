@@ -19,7 +19,7 @@
 Показать ещё
 Для поиска по каталогу нужен JavaScript. [Список ресурсов в Markdown](https://vremennobeznika.github.io/enjigirling/knowledge/sections/resources.md).
 
-## Полные записи справочника (188 записей/групп)
+## Полные записи справочника (190 записей/групп)
 
 ### CADmaster
 - **id:** mag-cadmaster
@@ -257,6 +257,20 @@
 - **name:** SOLIDWORKS API: макросы и автоматизация
 - **desc:** Официальное описание курса по автоматизации и настройке SOLIDWORKS через API. Это программа курса, не открытый учебник.
 - **link:** https://www.solidworks.com/support/training/api-fundamentals
+
+### НейроИнженер
+- **id:** dev-neuroengineer
+- **type:** САПР и конструирование
+- **name:** НейроИнженер
+- **desc:** Страница внешнего ИИ-сервиса для 3D-моделей, чертежей и работы с КОМПАС-3D. Не является источником требований ЕСКД; перед загрузкой рабочих файлов проверьте условия сервиса.
+- **link:** https://neuroengineer.tech/
+
+### Palatine Spectra
+- **id:** tool-palatine-spectra
+- **type:** Инструменты и симуляторы
+- **name:** Palatine Spectra
+- **desc:** Описание промышленной системы машинного зрения для поиска дефектов на линии. Это коммерческий продукт, не бесплатный симулятор и не методика приёмки.
+- **link:** https://spectra.palatine.ru/
 
 ### FreeCAD
 - **id:** dev-freecad
