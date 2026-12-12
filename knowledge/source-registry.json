@@ -5283,6 +5283,94 @@
       "appliesTo": "What is BIM?: структурированные данные и стадии жизненного цикла",
       "access": "public_text",
       "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-maintenance",
+      "title": "ГОСТ 18322-2016",
+      "url": "https://xn--c1ad2agd.xn--p1ai/documents/dop_documents/0/gost_32855/0/gost.html",
+      "publisher": "Росстандарт; опубликованный текст стандарта",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 2.1.1: что поддерживают и на каких стадиях; Пп. 2.1.1–2.1.2: техническое обслуживание и ремонт; П. 2.3.9: текущий ремонт технического объекта; П. 2.3.7: капитальный ремонт технического объекта",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-reliability",
+      "title": "ГОСТ Р 27.102-2021",
+      "url": "https://xn--c1ad2agd.xn--p1ai/documents/prod/gost-r_gosudarstvennyj-standart/3/gost_39679.html",
+      "publisher": "Росстандарт; опубликованный текст стандарта",
+      "documentDate": "2021",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Пп. 24, 27, 29 и приложение А.18",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-usgsTotal",
+      "title": "USGS: Trigonometric Leveling",
+      "url": "https://pubs.usgs.gov/tm/11d3/tm11d3.pdf",
+      "publisher": "U.S. Geological Survey",
+      "documentDate": "2020",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Trigonometric-Leveling Equipment: Total Stations",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-usgsLevel",
+      "title": "USGS: Levels at Gaging Stations",
+      "url": "https://pubs.usgs.gov/tm/tm3A19/tm3A19.pdf#page=12",
+      "publisher": "U.S. Geological Survey",
+      "documentDate": "2010",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Differential Leveling: рисунок с известной и определяемой отметкой",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-noaa",
+      "title": "NOAA NGS: What is geodesy?",
+      "url": "https://www.ngs.noaa.gov/INFO/facts/geodesy.shtml",
+      "publisher": "NOAA National Geodetic Survey",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Вводные абзацы: координаты точек и согласованная система отсчёта",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-aero",
+      "title": "NASA Glenn: Guide to Aerodynamics",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/learn-about-aerodynamics/",
+      "publisher": "NASA Glenn Research Center",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение: движение воздуха и силы его взаимодействия с телами",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-drag",
+      "title": "NASA Glenn: Four Forces on an Airplane",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "publisher": "NASA Glenn Research Center",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Раздел Drag: форма, свойства воздуха и скорость влияют на сопротивление",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-thrust",
+      "title": "NASA Glenn: What is Thrust?",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-thrust/",
+      "publisher": "NASA Glenn Research Center",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение: движитель, тяга и сопротивление",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
     }
   ],
   "recordEvidence": [
@@ -15381,6 +15469,94 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "Введение: управленческая дисциплина и поддерживающие технологии; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Тахеометр",
+      "sourceId": "dict-20261212-usgsTotal",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Trigonometric-Leveling Equipment: Total Stations; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Нивелир",
+      "sourceId": "dict-20261212-usgsLevel",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Differential Leveling: рисунок с известной и определяемой отметкой; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Координаты",
+      "sourceId": "dict-20261212-noaa",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Вводные абзацы: координаты точек и согласованная система отсчёта; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Тяга",
+      "sourceId": "dict-20261212-thrust",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение: движитель, тяга и сопротивление; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Аэродинамика",
+      "sourceId": "dict-20261212-aero",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение: движение воздуха и силы его взаимодействия с телами; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Обтекаемость",
+      "sourceId": "dict-20261212-drag",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Раздел Drag: форма, свойства воздуха и скорость влияют на сопротивление; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Ресурс",
+      "sourceId": "dict-20261212-reliability",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пп. 24, 27, 29 и приложение А.18; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Ремонт",
+      "sourceId": "dict-20261212-maintenance",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пп. 2.1.1–2.1.2: техническое обслуживание и ремонт; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Техническое обслуживание",
+      "sourceId": "dict-20261212-maintenance",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 2.1.1: что поддерживают и на каких стадиях; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ТР",
+      "sourceId": "dict-20261212-maintenance",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 2.3.9: текущий ремонт технического объекта; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "КР",
+      "sourceId": "dict-20261212-maintenance",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 2.3.7: капитальный ремонт технического объекта; редакционное определение, без расширения на другие нормы или области."
     }
   ],
   "policy": {
