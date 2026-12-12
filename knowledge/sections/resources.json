@@ -225,7 +225,7 @@
       "topic": "Машиностроение и САПР",
       "name": "САПР и графика",
       "desc": "Ежемесячный журнал об автоматизации проектирования, компьютерном анализе, технологической подготовке производства и техническом документообороте.",
-      "link": "https://www.sapr.ru/"
+      "link": "https://sapr.ru/"
     },
     {
       "id": "mag-problemy-mashinostroeniya-avtomatizacii",
@@ -962,7 +962,7 @@
       "topic": "Энергетика, строительство и транспорт",
       "name": "Судостроение",
       "desc": "Кораблестроение, корпусные конструкции, морские технологии и судоремонт.",
-      "link": "https://www.sstc.spb.ru/publications/sudostroy/"
+      "link": "https://sstc.spb.ru/publications/sudostroy/"
     },
     {
       "id": "mag-photonics",

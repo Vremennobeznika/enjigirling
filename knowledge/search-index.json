@@ -4953,7 +4953,7 @@
       "id": "term:4",
       "type": "term",
       "title": "Бакалавриат",
-      "description": "Первая ступень высшего образования в России, срок обучения обычно 4 года.",
+      "description": "Уровень высшего образования в России. Срок обучения зависит от программы и формы обучения.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%91%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%80%D0%B8%D0%B0%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -4961,7 +4961,7 @@
       "id": "term:5",
       "type": "term",
       "title": "Специалитет",
-      "description": "Ступень высшего образования (5–5.5 лет), дающая право на инженерную квалификацию.",
+      "description": "Уровень высшего образования в России; закон относит специалитет и магистратуру к одному уровню. Квалификация и срок обучения зависят от конкретной программы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%82%D0%B5%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -4969,7 +4969,7 @@
       "id": "term:6",
       "type": "term",
       "title": "Магистратура",
-      "description": "Вторая ступень высшего образования (2 года) после бакалавриата, для углубления специализации.",
+      "description": "Программа высшего образования. Для поступления требуется уже полученное высшее образование, не обязательно бакалавриат.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -4977,7 +4977,7 @@
       "id": "term:7",
       "type": "term",
       "title": "ДПО",
-      "description": "Дополнительное профессиональное образование — курсы повышения квалификации и переподготовки для работающих специалистов.",
+      "description": "Дополнительное профессиональное образование: повышение квалификации или профессиональная переподготовка. На программы допускают имеющих или получающих среднее профессиональное либо высшее образование.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%9F%D0%9E",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5137,7 +5137,7 @@
       "id": "term:27",
       "type": "term",
       "title": "Шероховатость",
-      "description": "Совокупность неровностей поверхности с относительно малыми шагами, выделяемых на установленной длине или площади оценки. Шероховатость описывают параметрами профиля или поверхности; её следует отличать от волнистости и отклонения формы.",
+      "description": "Шероховатость — наиболее мелкие неровности поверхности, которые учитывают отдельно от волнистости и отклонения формы. Её описывают измеряемыми параметрами профиля или поверхности.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A8%D0%B5%D1%80%D0%BE%D1%85%D0%BE%D0%B2%D0%B0%D1%82%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5281,7 +5281,7 @@
       "id": "term:45",
       "type": "term",
       "title": "Напряжение",
-      "description": "Величина внутренних сил в сечении конструкции, отнесённая к площади сечения.",
+      "description": "Механическое напряжение — мера интенсивности внутренних сил. Среднее нормальное напряжение на сечении равно нормальной силе, делённой на площадь сечения.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%B0%D0%BF%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5297,7 +5297,7 @@
       "id": "term:47",
       "type": "term",
       "title": "Трение",
-      "description": "Сила сопротивления при относительном движении соприкасающихся тел.",
+      "description": "Сила, препятствующая относительному скольжению соприкасающихся поверхностей или его началу. Трение действует и тогда, когда поверхности ещё не скользят.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D1%80%D0%B5%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5505,7 +5505,7 @@
       "id": "term:73",
       "type": "term",
       "title": "Электрический ток",
-      "description": "Упорядоченное направленное движение электрических зарядов в проводнике.",
+      "description": "Направленный перенос электрического заряда. Сила тока показывает, какой заряд проходит через сечение за единицу времени.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%82%D0%BE%D0%BA",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5529,7 +5529,7 @@
       "id": "term:76",
       "type": "term",
       "title": "Мощность",
-      "description": "Скорость потребления или выработки энергии, измеряемая в ваттах.",
+      "description": "Скорость передачи или преобразования энергии. Единица СИ — ватт (Вт), равный одному джоулю в секунду.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%BE%D1%89%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5537,7 +5537,7 @@
       "id": "term:77",
       "type": "term",
       "title": "Частота",
-      "description": "Число полных колебаний переменного тока за секунду, измеряется в герцах.",
+      "description": "Число циклов периодического процесса в единицу времени. Единица СИ — герц (Гц): один цикл в секунду.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A7%D0%B0%D1%81%D1%82%D0%BE%D1%82%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5769,7 +5769,7 @@
       "id": "term:106",
       "type": "term",
       "title": "Датчик",
-      "description": "Устройство, преобразующее физическую величину в сигнал, удобный для измерения и обработки.",
+      "description": "Элемент измерительной системы, на который непосредственно воздействует объект, явление или вещество, несущее измеряемую величину.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%B0%D1%82%D1%87%D0%B8%D0%BA",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5777,7 +5777,7 @@
       "id": "term:107",
       "type": "term",
       "title": "Измерительный прибор",
-      "description": "Устройство для определения численного значения физической величины.",
+      "description": "Устройство для выполнения измерений самостоятельно либо вместе со вспомогательными устройствами.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D0%B7%D0%BC%D0%B5%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5825,7 +5825,7 @@
       "id": "term:113",
       "type": "term",
       "title": "ПЛК",
-      "description": "Программируемый логический контроллер — промышленный компьютер для автоматизации.",
+      "description": "Программируемый логический контроллер: промышленное устройство, выполняющее загруженную программу для обработки сигналов, логических операций и управления выходами.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%9B%D0%9A",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5841,7 +5841,7 @@
       "id": "term:115",
       "type": "term",
       "title": "SCADA",
-      "description": "Система диспетчерского управления и сбора данных для контроля технологического процесса.",
+      "description": "Компьютерная система диспетчерского управления и сбора данных, позволяющая наблюдать и управлять технологическими объектами на расстоянии.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=SCADA",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5849,7 +5849,7 @@
       "id": "term:116",
       "type": "term",
       "title": "Регулятор",
-      "description": "Устройство, поддерживающее заданное значение параметра системы.",
+      "description": "Устройство или программа, автоматически управляющие регулируемой величиной.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B5%D0%B3%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5873,7 +5873,7 @@
       "id": "term:119",
       "type": "term",
       "title": "Исполнительный механизм",
-      "description": "Устройство, преобразующее управляющий сигнал в механическое действие.",
+      "description": "Устройство, через которое система управления физически воздействует на объект, например преобразуя энергию в движение.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5897,7 +5897,7 @@
       "id": "term:122",
       "type": "term",
       "title": "Калибровка",
-      "description": "Проверка и настройка прибора для приведения его показаний к эталону.",
+      "description": "Калибровка устанавливает связь между показаниями прибора и значениями, воспроизводимыми эталонами, с учётом их неопределённостей. Эта связь позволяет получить результат измерения по показанию. Калибровка не означает настройку прибора.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%B0%D0%BB%D0%B8%D0%B1%D1%80%D0%BE%D0%B2%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6017,7 +6017,7 @@
       "id": "term:137",
       "type": "term",
       "title": "Облачные вычисления",
-      "description": "Предоставление вычислительных ресурсов и хранения через интернет по требованию.",
+      "description": "Предоставление по сети доступа к общему пулу настраиваемых вычислительных ресурсов по требованию, например к серверам, приложениям или хранилищам.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D1%8B%D0%B5%20%D0%B2%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7401,7 +7401,7 @@
       "id": "term:310",
       "type": "term",
       "title": "СПО",
-      "description": "Среднее профессиональное образование — обучение в техникумах и колледжах.",
+      "description": "Среднее профессиональное образование: подготовка квалифицированных рабочих, служащих и специалистов среднего звена.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%9F%D0%9E",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7409,7 +7409,7 @@
       "id": "term:311",
       "type": "term",
       "title": "ВПО",
-      "description": "Высшее профессиональное образование — обучение в вузах (бакалавриат, специалитет, магистратура).",
+      "description": "Высшее профессиональное образование — термин прежней системы. Сейчас закон использует «высшее образование» и перечисляет его уровни в статье 10.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%92%D0%9F%D0%9E",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7417,7 +7417,7 @@
       "id": "term:312",
       "type": "term",
       "title": "ФГОС",
-      "description": "Федеральный государственный образовательный стандарт — стандарт требований к программам образования.",
+      "description": "Федеральный государственный образовательный стандарт устанавливает требования к структуре основных образовательных программ, условиям их реализации и результатам освоения.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A4%D0%93%D0%9E%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7937,7 +7937,7 @@
       "id": "term:377",
       "type": "term",
       "title": "Такт производства",
-      "description": "Интервал времени между последовательным выпуском изделий, необходимый для выполнения плана при заданном спросе.",
+      "description": "Доступное время производства за период, делённое на спрос за тот же период. Показывает, как часто нужно выпускать одну единицу, чтобы успевать за спросом.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B0%D0%BA%D1%82%20%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7993,7 +7993,7 @@
       "id": "term:384",
       "type": "term",
       "title": "5S",
-      "description": "Метод организации рабочего места: сортировка, самоорганизация, содержание в чистоте, стандартизация и совершенствование.",
+      "description": "Организация рабочего места в пять шагов: сортировка, упорядочивание, уборка, стандартизация и поддержание установленного порядка.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=5S",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8033,7 +8033,7 @@
       "id": "term:389",
       "type": "term",
       "title": "Входной контроль",
-      "description": "Контроль материалов, комплектующих и заготовок до их передачи в производство.",
+      "description": "Контроль поступившей от поставщика продукции, предназначенной для изготовления, ремонта или эксплуатации.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%92%D1%85%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8041,7 +8041,7 @@
       "id": "term:390",
       "type": "term",
       "title": "Операционный контроль",
-      "description": "Контроль продукции и параметров процесса непосредственно в ходе производства.",
+      "description": "Контроль продукции или процесса во время либо после технологической операции.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8049,7 +8049,7 @@
       "id": "term:391",
       "type": "term",
       "title": "Приёмочный контроль",
-      "description": "Контроль готовой продукции перед её передачей заказчику или в эксплуатацию.",
+      "description": "Контроль продукции, по результатам которого решают, пригодна ли она к поставке или использованию.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D1%80%D0%B8%D1%91%D0%BC%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8097,7 +8097,7 @@
       "id": "term:397",
       "type": "term",
       "title": "Метрология",
-      "description": "Наука об измерениях, методах обеспечения их единства и требуемой точности.",
+      "description": "Наука об измерениях и их применении, охватывающая теоретические и практические аспекты измерений.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%B5%D1%82%D1%80%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8113,7 +8113,7 @@
       "id": "term:399",
       "type": "term",
       "title": "Поверка",
-      "description": "Совокупность операций, выполняемых для подтверждения соответствия средства измерений метрологическим требованиям. В российской регулируемой сфере выполняется в установленном порядке уполномоченными организациями; поверка и калибровка имеют разные цели и правовой статус.",
+      "description": "Операции, которыми подтверждают соответствие средства измерений метрологическим требованиям. В российской сфере госрегулирования поверку проводят в установленном порядке аккредитованные юридические лица и ИП.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8129,7 +8129,7 @@
       "id": "term:401",
       "type": "term",
       "title": "Неопределённость измерения",
-      "description": "Параметр, характеризующий разброс значений, которые могут быть обоснованно приписаны измеряемой величине.",
+      "description": "Неотрицательный параметр, характеризующий разброс значений, которые можно приписать измеряемой величине на основании использованной информации.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%B5%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D1%91%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8465,7 +8465,7 @@
       "id": "term:443",
       "type": "term",
       "title": "Модуль Юнга",
-      "description": "Мера упругой жёсткости материала, равная отношению нормального напряжения к соответствующей относительной деформации в области упругости.",
+      "description": "Отношение нормального напряжения к относительной продольной деформации в линейно-упругой области при одноосном нагружении.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D1%8C%20%D0%AE%D0%BD%D0%B3%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8481,7 +8481,7 @@
       "id": "term:445",
       "type": "term",
       "title": "Теплопроводность",
-      "description": "Способность материала передавать теплоту за счёт теплопроводности.",
+      "description": "Перенос теплоты внутри вещества или между соприкасающимися телами без переноса вещества в целом. Тем же словом называют коэффициент, характеризующий этот перенос; единица СИ — Вт/(м·К).",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D0%BF%D0%BB%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8537,7 +8537,7 @@
       "id": "term:452",
       "type": "term",
       "title": "HMI",
-      "description": "Human-Machine Interface — интерфейс взаимодействия оператора с машиной или автоматизированной системой.",
+      "description": "Аппаратный или программный интерфейс, через который оператор взаимодействует с контроллером автоматизированной системы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=HMI",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8545,7 +8545,7 @@
       "id": "term:453",
       "type": "term",
       "title": "ПИД-регулятор",
-      "description": "Регулятор, формирующий управляющее воздействие на основе пропорциональной, интегральной и дифференциальной составляющих ошибки.",
+      "description": "Регулятор с пропорциональной, интегральной и дифференциальной составляющими управляющего воздействия.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%98%D0%94-%D1%80%D0%B5%D0%B3%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8641,7 +8641,7 @@
       "id": "term:465",
       "type": "term",
       "title": "Контрольная карта",
-      "description": "График статистического контроля процесса с центральной линией и контрольными границами.",
+      "description": "График статистического наблюдения за процессом во времени или по номерам выборок, обычно с центральной линией и контрольными границами.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9089,7 +9089,7 @@
       "id": "term:521",
       "type": "term",
       "title": "Embeddings",
-      "description": "Числовые векторные представления объектов, позволяющие сравнивать их по семантической близости.",
+      "description": "Числовые векторные представления объектов. Подходящая модель позволяет использовать расстояние между такими векторами для сравнения объектов.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=Embeddings",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9105,7 +9105,7 @@
       "id": "term:523",
       "type": "term",
       "title": "Prompt",
-      "description": "Текстовая или структурированная инструкция, задающая модели задачу, контекст, ограничения и ожидаемый формат результата.",
+      "description": "Вход для языковой модели, который направляет её ответ. Может содержать задачу, контекст, примеры, ограничения и желаемый формат.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=Prompt",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9121,7 +9121,7 @@
       "id": "term:525",
       "type": "term",
       "title": "Галлюцинация модели",
-      "description": "Правдоподобно сформулированный, но фактически неверный или неподтверждённый результат генеративной модели.",
+      "description": "Правдоподобно звучащий вывод генеративной модели, который содержит фактическую ошибку. Не всякое неподтверждённое утверждение уже доказано как ошибочное.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%B0%D0%BB%D0%BB%D1%8E%D1%86%D0%B8%D0%BD%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9185,7 +9185,7 @@
       "id": "term:533",
       "type": "term",
       "title": "CSV",
-      "description": "Табличный текстовый формат хранения данных, где значения разделяются специальными символами, например запятыми или точками с запятой.",
+      "description": "Текстовый формат табличных данных. В описании RFC 4180 поля разделяются запятыми. Варианты с точкой с запятой существуют, но ожидаемый разделитель при обмене лучше указать явно.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=CSV",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9305,7 +9305,7 @@
       "id": "term:548",
       "type": "term",
       "title": "Авторизация",
-      "description": "Определение разрешённых действий и ресурсов для уже аутентифицированного пользователя или системы.",
+      "description": "Определение того, какие действия разрешены субъекту и к каким ресурсам он может получить доступ. Аутентификация, в отличие от авторизации, подтверждает заявленную идентичность.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D0%B2%D1%82%D0%BE%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9353,7 +9353,7 @@
       "id": "term:554",
       "type": "term",
       "title": "DFT — проектирование с учётом тестирования",
-      "description": "Design for Test / Testing: включение в конструкцию средств и условий для проверки изделия и выявления дефектов, например тестовых точек, доступа к сигналам и встроенного самотестирования. DFT облегчает испытания, но не заменяет их проведение.",
+      "description": "Design for Test / Testing: заранее предусмотренные средства и условия для проверки изделия и выявления дефектов. В электронике это, например, доступ к сигналам посредством тестовых точек. DFT облегчает испытания, но не заменяет их.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=DFT%20%E2%80%94%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%81%20%D1%83%D1%87%D1%91%D1%82%D0%BE%D0%BC%20%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9377,7 +9377,7 @@
       "id": "term:557",
       "type": "term",
       "title": "FDM/FFF — печать методом экструзии нити",
-      "description": "Послойное изготовление детали путём подачи термопластичной нити через нагретое сопло и укладки расплавленного материала по заданной траектории. FFF (Fused Filament Fabrication) и FDM (Fused Deposition Modeling) обозначают близкую технологию; FDM — товарное обозначение Stratasys. Свойства детали зависят от материала, ориентации слоёв и режима печати.",
+      "description": "Послойное изготовление детали из термопластичной нити: материал плавится, проходит через нагретое сопло и укладывается по заданной траектории. FFF (Fused Filament Fabrication) — общее название подхода; FDM (Fused Deposition Modeling) — зарегистрированный товарный знак Stratasys.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=FDM%2FFFF%20%E2%80%94%20%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D1%8C%20%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BC%20%D1%8D%D0%BA%D1%81%D1%82%D1%80%D1%83%D0%B7%D0%B8%D0%B8%20%D0%BD%D0%B8%D1%82%D0%B8",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9385,7 +9385,7 @@
       "id": "term:558",
       "type": "term",
       "title": "Чистое помещение",
-      "description": "Помещение с контролируемой концентрацией взвешенных в воздухе частиц, спроектированное и эксплуатируемое для ограничения их поступления, образования и накопления. При необходимости контролируются и другие параметры. Класс чистоты по частицам не означает автоматически стерильность помещения.",
+      "description": "Помещение, где контролируют концентрацию взвешенных частиц. В ISO 14644-1 классы чистоты воздуха определяются по числу частиц заданных размеров; такой класс сам по себе не подтверждает стерильность.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A7%D0%B8%D1%81%D1%82%D0%BE%D0%B5%20%D0%BF%D0%BE%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },

@@ -35,6 +35,21 @@ for (const evidence of registry.recordEvidence) {
   assert.ok(!seen.has(key), 'duplicate evidence link: ' + key);
   seen.add(key);
 }
+// A dictionary link is useful only if it is both visible on the exact term
+// and registered as an evidence link for that same definition.
+const sourceById = new Map(registry.sources.map(s => [s.sourceId, s]));
+const dictionaryEvidence = new Map();
+for (const link of registry.recordEvidence.filter(e => e.recordType === 'dictionary')) {
+  const match = sourceById.get(link.sourceId);
+  const item = records.dictionary.get(link.recordId);
+  assert.equal(link.claimPath, 'def', 'dictionary evidence must support a definition');
+  assert.ok(item.sources?.some(s => s.url === match.url), 'dictionary source not visible: ' + item.term);
+  const urls = dictionaryEvidence.get(item.term) || new Set();
+  urls.add(match.url); dictionaryEvidence.set(item.term, urls);
+}
+for (const item of records.dictionary.values())
+  for (const source of item.sources || [])
+    assert.ok(dictionaryEvidence.get(item.term)?.has(source.url), 'unregistered dictionary source on ' + item.term);
 const uniqueLinkedRecords = new Set(registry.recordEvidence.map(e => e.recordType + '/' + e.recordId));
 const total = types.reduce((n, type) => n + records[type].size, 0);
 console.log('Source metadata valid: ' + sourceIds.size + ' sources, ' + seen.size + ' evidence links.');

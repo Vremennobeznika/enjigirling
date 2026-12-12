@@ -4,7 +4,7 @@
   "sourceHashes": {
     "atlas-extended.js": "167b555d704192cad9b14645392838ea7016b7a4e3ceabc1255b8ead4e2b8dd3",
     "atlas-tools.js": "fd832eb2fecc4406c33fd865a14adfd4f8c7db97ee8232a615e34de3c652db10",
-    "calculator-atlas-data.js": "95cedcdcfd266d88cf7757db28302d192a4d437de9a923e5cbcde76a23662d38"
+    "calculator-atlas-data.js": "8bca70fac360d95ede9336a165d87d42bf0154fc6fad801815cb3633638f2043"
   },
   "reviewedIds": [
     "gsm",
@@ -741,5 +741,12 @@
     "g24-17",
     "g24-18",
     "g33-15"
-  ]
+  ],
+  "linkMaintenance": {
+    "date": "2026-12-12",
+    "file": "calculator-atlas-data.js",
+    "scope": "Application of byte-for-byte comparison allowing only the old PVWatts URL to change. Numerical formula review not redated.",
+    "previousSHA256": "95cedcdcfd266d88cf7757db28302d192a4d437de9a923e5cbcde76a23662d38",
+    "replacement": "https://pvwatts.nlr.gov/"
+  }
 }

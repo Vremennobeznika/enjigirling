@@ -321,3 +321,12 @@ test('expanded process references work in reverse from materials without floodin
  await moreProcesses.locator(':scope > summary').click();
  await expect(moreProcesses.locator('a[href^="processes.html#"]').first()).toBeVisible();
 });
+
+test('dictionary: calibration distinguishes adjustment and links the exact VIM definition',async({page})=>{
+  await page.goto(base+'dictionary.html?q='+encodeURIComponent('Калибровка'));
+  const term=page.locator('article').filter({has:page.getByRole('heading',{name:'Калибровка',exact:true})});
+  await expect(term).toHaveCount(1);
+  await expect(term.locator('.eng-desc')).toContainText('Калибровка не означает настройку прибора.');
+  await term.getByText('Источники',{exact:true}).click();
+  await expect(term.getByRole('link',{name:/2\.39/})).toHaveAttribute('href','https://jcgm.bipm.org/vim/en/2.39.html');
+});
