@@ -3020,7 +3020,7 @@ window.engineeringProcesses = [
     "sources": [
       {
         "title": "US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция",
-        "url": "https://research.fs.usda.gov/treesearch/37419"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo11821"
       },
       {
         "title": "USDA — Knife Planing Across the Grain Can be Applied to Hardwoods",
@@ -3051,7 +3051,7 @@ window.engineeringProcesses = [
     "sources": [
       {
         "title": "US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция",
-        "url": "https://research.fs.usda.gov/treesearch/37419"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo11821"
       },
       {
         "title": "A guide to manufacturing rotary veneer and products from small logs",
@@ -3082,7 +3082,7 @@ window.engineeringProcesses = [
     "sources": [
       {
         "title": "US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция",
-        "url": "https://research.fs.usda.gov/treesearch/37419"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo11821"
       },
       {
         "title": "USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials",
@@ -3113,7 +3113,7 @@ window.engineeringProcesses = [
     "sources": [
       {
         "title": "US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция",
-        "url": "https://research.fs.usda.gov/treesearch/37419"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo11821"
       },
       {
         "title": "Wood Handbook 2021 — Chapter 15: Wood Preservatives",
@@ -3144,7 +3144,7 @@ window.engineeringProcesses = [
     "sources": [
       {
         "title": "US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция",
-        "url": "https://research.fs.usda.gov/treesearch/37419"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo11821"
       },
       {
         "title": "USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials",

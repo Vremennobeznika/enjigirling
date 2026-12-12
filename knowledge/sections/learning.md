@@ -827,7 +827,7 @@
 - **city:** Краснодар
 - **focus:** Монтаж оборудования, инженерно-технические специальности
 - **profile:** Техникум
-- **site:** https://крмт.рф/
+- **site:** https://krmt-rf.gosuslugi.ru/
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://krmt-rf.gosuslugi.ru/novosti-i-sobytiya/priemnaya-kampaniya-v-kmt.html
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
@@ -943,7 +943,7 @@
 - **city:** Грозный
 - **focus:** Строительство, технические строительные специальности
 - **profile:** Техникум
-- **site:** https://chgsk.edu95.ru/
+- **site:** https://chgsk.prof95.ru/
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://www.mon95.ru/subordinate-organizations
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
@@ -1298,7 +1298,7 @@
 - **city:** Курган
 - **focus:** Машиностроение
 - **profile:** Классический
-- **site:** https://ksu.edu.ru/
+- **site:** https://kgsu.ru/
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://monitoring.miccedu.ru/iam/2025/_vpo/inst.php?id=112
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
