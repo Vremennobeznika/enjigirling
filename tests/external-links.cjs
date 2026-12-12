@@ -28,6 +28,7 @@ for(const file of sources){
    if(file==='estimate-norm-registry.js'){
      if(!Array.isArray(sandbox.estimateNorms?.records))throw Error('Document Builder normative inventory not loaded');
      walk(sandbox.estimateNorms.records);
+     for(const record of sandbox.estimateNorms.records)walk(sandbox.estimateNorms.fsnbEvidence(record));
    }
    if(file==='resources-data.js')walk(vm.runInNewContext(code+'\nresources',{}, {timeout:3000}));
    if(file==='coding-data.js')walk(vm.runInNewContext(code+'\ncodingResources',{}, {timeout:3000}));
