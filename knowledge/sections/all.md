@@ -617,9 +617,9 @@
 - **month:** Февраль
 - **name:** День робототехники
 - **ids:** ["robotics-engineer","embedded-engineer","electrical-engineer"]
-- **note:** Профильная дата для специалистов по робототехнике, автоматике и встраиваемым системам.
+- **note:** Неофициальная отраслевая дата для специалистов по робототехнике, автоматике и встраиваемым системам.
 - **kind:** editorial
-- **source:** https://92.mchs.gov.ru/deyatelnost/press-centr/novosti/4675643
+- **source:** https://roboticsrus.ru/?p=1450
 
 ### День работника гражданской авиации — авиационные инженеры
 - **rule:** 9 февраля
@@ -646,7 +646,7 @@
 - **ids:** ["civil-defense-engineer"]
 - **note:** Дата посвящена гражданской защите и системам реагирования на чрезвычайные ситуации.
 - **kind:** editorial
-- **source:** https://mchs.gov.ru/deyatelnost/press-centr/novosti/1441858
+- **source:** https://icdo.org/newslist/news.html?idd=74
 
 ### День геодезии и картографии — геодезические инженеры
 - **rule:** 2@0
@@ -664,7 +664,7 @@
 - **ids:** ["water-engineer"]
 - **note:** Инженерные задачи водного хозяйства, гидротехнических сооружений и управления ресурсами.
 - **kind:** editorial
-- **source:** https://www.meteorf.gov.ru/special/press/news/16150/
+- **source:** https://www.un.org/en/observances/water-day/background
 
 ### День рождения Рунета — инженеры связи и IT
 - **rule:** 7 апреля
@@ -727,7 +727,7 @@
 - **ids:** ["telecom-engineer","data-engineer"]
 - **note:** Дата отрасли электросвязи и информационного общества.
 - **kind:** editorial
-- **source:** https://www.itu.int/en/history/Pages/WTISDEventsCollection.aspx
+- **source:** https://wtisd.itu.int/2026/about/history-of-wtisd/
 
 ### Всемирный день метрологии — инженеры КИПиА и метрологи
 - **rule:** 20 мая
@@ -9693,7 +9693,7 @@ SMV на изделие, мин
 - **checks:** Толщина, пропуски, пузыри
 - **materials:** ["pcb","solder"]
 - **profession:** electrical-engineer
-- **sources:** [{"title":"IPC — стандарты сборки электроники (обзор) — общий контекст; не техкарта","url":"https://www.ipc.org/news-release/ipc-releases-j-revisions-two-leading-standards-electronics-assembly"},{"title":"Conformal Coating Automation: The Final Step to Coating Success","url":"https://www.nordson.com/en/about-us/nordson-blog/electronics-solutions-blogs/conformal-coating-automation-the-final-step-to-coating-success"}]
+- **sources:** [{"title":"IPC-HDBK-830A — справочник по защитным покрытиям (оглавление; не техкарта)","url":"https://www.ipc.org/TOC/IPC-HDBK-830A.pdf#page=1"},{"title":"Conformal Coating Automation: The Final Step to Coating Success","url":"https://www.nordson.com/en/about-us/nordson-blog/electronics-solutions-blogs/conformal-coating-automation-the-final-step-to-coating-success"}]
 - **evidence:** {"verificationStatus":"source_located","verifiedClaim":"Защитное покрытие наносится на платы; подходящий процесс сушки/отверждения предотвращает миграцию и дефекты покрытия. Состав и численный режим не подтверждены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 - **reviewStatus:** source_located
 
@@ -13028,7 +13028,7 @@ SMV на изделие, мин
 - **process:** ["conformal-coating"]
 - **note:** Состав рецептуры, техническая спецификация, совместимость, условия хранения и переработки, методы контроля и риски применения.
 - **industries:** ["electronics","polymers"]
-- **sources:** [{"title":"IPC — IPC-4101 Base Materials","url":"https://www.ipc.org/ipc-validation-services-qualified-products-list-qpl-ipc-4101"},{"title":"Conformal Coating Automation: The Final Step to Coating Success","url":"https://www.nordson.com/en/about-us/nordson-blog/electronics-solutions-blogs/conformal-coating-automation-the-final-step-to-coating-success"}]
+- **sources:** [{"title":"IPC-CC-830C — защитные изоляционные покрытия печатных узлов (оглавление и область применения)","url":"https://www.ipc.org/TOC/IPC-CC-830C-toc.pdf#page=1"},{"title":"Conformal Coating Automation: The Final Step to Coating Success","url":"https://www.nordson.com/en/about-us/nordson-blog/electronics-solutions-blogs/conformal-coating-automation-the-final-step-to-coating-success"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Материалы conformal coating предназначены для защитного покрытия плат; их подготовка и отверждение требуют согласованного процесса.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Известняк промышленный

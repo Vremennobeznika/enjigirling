@@ -4,7 +4,7 @@
 
 ## Сводка
 
-Всего: 382; процессы: 210; материалы: 172. Приоритеты P0: 0, P1: 137, P2: 245.
+Всего: 382; процессы: 210; материалы: 172. Приоритеты P0: 0, P1: 135, P2: 247.
 
 P0 — битый ID или обязательные поля; P1 — недостаточная доказательная база/спорная полнота; P2 — уточнения. P1 НЕ значит, что запись обязательно неверна.
 
@@ -14,11 +14,11 @@ P0 — битый ID или обязательные поля; P1 — недос
 |---|---:|---|
 | E02 | 380 | Проверка отдельных тезисов не подтверждает всю карточку |
 | T02 | 179 | Уточнить методы контроля и критерии дефектов |
-| S07 | 130 | Общие источники (R05); они не подтверждают параметры конкретного процесса/марки |
+| S07 | 129 | Общие источники (R05); они не подтверждают параметры конкретного процесса/марки |
 | T03 | 108 | Описание поверхностное; нужны инженерные различия и ограничения |
 | L02 | 74 | Нет конкретных материалов: не добавлять неподтверждённых связей |
 | L03 | 7 | Нет достоверно связанного процесса; не подставлять неподходящий |
-| S04 | 5 | Зарегистрировано дополнительных ссылок, не показанных в карточке: 1 |
+| S04 | 4 | Зарегистрировано дополнительных ссылок, не показанных в карточке: 1 |
 | E01 | 2 | Частный проверенный тезис в реестре отсутствует; нужна предметная проверка первоисточника |
 
 ## Процессы — каждая карточка
@@ -106,7 +106,7 @@ P0 — битый ID или обязательные поля; P1 — недос
 | [Автоматическая установка SMD-компонентов (smt-placement)](../processes.html#smt-placement) | electronics | частный тезис | P1 | S07, E02, T02 |
 | [Пайка оплавлением (reflow-soldering)](../processes.html#reflow-soldering) | electronics | частный тезис | P1 | S07, E02, T02 |
 | [Пайка волной припоя (wave-soldering)](../processes.html#wave-soldering) | electronics | частный тезис | P1 | S07, E02, T02 |
-| [Защитное покрытие электронных сборок (conformal-coating)](../processes.html#conformal-coating) | electronics | частный тезис | P1 | S07, E02, T02 |
+| [Защитное покрытие электронных сборок (conformal-coating)](../processes.html#conformal-coating) | electronics | частный тезис | P2 | E02, T02 |
 | [Автоматизированная оптическая инспекция плат (aoi-pcb)](../processes.html#aoi-pcb) | electronics | частный тезис | P1 | S07, E02, T02 |
 | [Бланширование пищевого сырья (blanching-food)](../processes.html#blanching-food) | food | частный тезис | P1 | S07, E02, T02 |
 | [Тепловая стерилизация пищевой продукции (thermal-sterilization-food)](../processes.html#thermal-sterilization-food) | food | частный тезис | P1 | S07, E02, T02 |
@@ -350,7 +350,7 @@ P0 — битый ID или обязательные поля; P1 — недос
 | [Паяльная паста (solder-paste)](../materials.html#solder-paste) | electronics, chemicals | частный тезис | P1 | S04, E02, T03 |
 | [Флюс для электронного монтажа (solder-flux)](../materials.html#solder-flux) | electronics, chemicals | частный тезис | P1 | S04, E02 |
 | [Компаунд для заливки электронных узлов (electronic-encapsulant)](../materials.html#electronic-encapsulant) | electronics, polymers | частный тезис | P1 | S07, E02 |
-| [Лак для защитного покрытия плат (conformal-coating-material)](../materials.html#conformal-coating-material) | electronics, polymers | частный тезис | P1 | S04, E02, T03 |
+| [Лак для защитного покрытия плат (conformal-coating-material)](../materials.html#conformal-coating-material) | electronics, polymers | частный тезис | P2 | E02, T03 |
 | [Известняк промышленный (lime-stone)](../materials.html#lime-stone) | chemicals, construction, mining | частный тезис | P2 | E02, T03 |
 | [Кальцинированная сода (soda-ash)](../materials.html#soda-ash) | chemicals, ceramics | частный тезис | P2 | E02 |
 | [Сера промышленная (industrial-sulfur)](../materials.html#industrial-sulfur) | chemicals, mining | частный тезис | P2 | E02, T03 |

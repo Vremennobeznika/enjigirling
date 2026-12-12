@@ -7,8 +7,8 @@
     "materials": 172,
     "total": 382,
     "P0": 0,
-    "P1": 137,
-    "P2": 245,
+    "P1": 135,
+    "P2": 247,
     "claimCheckedEntries": 380
   },
   "methodology": [
@@ -27,11 +27,11 @@
     "Все карточки требуют индивидуальной предметной проверки содержимого документов"
   ],
   "issueCounts": {
-    "S07": 130,
+    "S07": 129,
     "E02": 380,
     "L02": 74,
     "T02": 179,
-    "S04": 5,
+    "S04": 4,
     "E01": 2,
     "T03": 108,
     "L03": 7
@@ -2608,22 +2608,17 @@
       "type": "processes",
       "industry": "electronics",
       "page": "https://vremennobeznika.github.io/enjigirling/processes.html#conformal-coating",
-      "priority": "P1",
+      "priority": "P2",
       "technicalVerification": "не завершена",
       "sourceCount": 2,
       "primaryAuthorityLinks": 1,
       "sourceUrls": [
-        "https://www.ipc.org/news-release/ipc-releases-j-revisions-two-leading-standards-electronics-assembly",
+        "https://www.ipc.org/TOC/IPC-HDBK-830A.pdf#page=1",
         "https://www.nordson.com/en/about-us/nordson-blog/electronics-solutions-blogs/conformal-coating-automation-the-final-step-to-coating-success"
       ],
       "additionalRegistryUrls": [],
       "claimCheckedInRegistry": 1,
       "issues": [
-        {
-          "code": "S07",
-          "level": "P1",
-          "details": "Общие источники (R06); они не подтверждают параметры конкретного процесса/марки"
-        },
         {
           "code": "E02",
           "level": "P2",
@@ -10563,24 +10558,17 @@
         "polymers"
       ],
       "page": "https://vremennobeznika.github.io/enjigirling/materials.html#conformal-coating-material",
-      "priority": "P1",
+      "priority": "P2",
       "technicalVerification": "не завершена",
       "sourceCount": 2,
       "primaryAuthorityLinks": 1,
       "sourceUrls": [
-        "https://www.ipc.org/ipc-validation-services-qualified-products-list-qpl-ipc-4101",
+        "https://www.ipc.org/TOC/IPC-CC-830C-toc.pdf#page=1",
         "https://www.nordson.com/en/about-us/nordson-blog/electronics-solutions-blogs/conformal-coating-automation-the-final-step-to-coating-success"
       ],
-      "additionalRegistryUrls": [
-        "https://www.electronics.org/TOC/IPC-CC-830C-toc.pdf#page=4"
-      ],
+      "additionalRegistryUrls": [],
       "claimCheckedInRegistry": 1,
       "issues": [
-        {
-          "code": "S04",
-          "level": "P1",
-          "details": "Зарегистрировано дополнительных ссылок, не показанных в карточке: 1"
-        },
         {
           "code": "E02",
           "level": "P2",

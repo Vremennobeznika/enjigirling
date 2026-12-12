@@ -41,7 +41,8 @@ test.describe('Инженерный календарь — проверка по
   await page.locator('#searchInput').fill('День робототехники');
   await expect(page.locator('.holiday-card')).toHaveCount(1);
   await expect(page.locator('.holiday-card .holiday-status')).toContainText('Редакционная дата · источник указан');
-  await expect(page.locator('.holiday-card .holiday-source')).toHaveAttribute('href','https://92.mchs.gov.ru/deyatelnost/press-centr/novosti/4675643');
+  await expect(page.locator('.holiday-card .holiday-source')).toHaveAttribute('href','https://roboticsrus.ru/?p=1450');
+  await expect(page.locator('.holiday-card .holiday-note')).toContainText('Неофициальная отраслевая дата');
   await page.locator('#searchInput').fill('День тестировщика');
   await expect(page.locator('.holiday-card .holiday-status')).toContainText('Редакционная дата · источник указан');
   await expect(page.locator('.holiday-card .holiday-note')).toContainText('Неофициальная');
@@ -63,7 +64,9 @@ test.describe('Инженерный календарь — проверка по
 test('calendar sources replace unreachable references without changing dates',async({page})=>{
  await page.goto('/calendar.html');await page.locator('#yearFilter').selectOption('2026');
  for(const [q,date,href] of [
-  ['Всемирный день гражданской обороны','2026-03-01','https://mchs.gov.ru/deyatelnost/press-centr/novosti/1441858'],
+  ['Всемирный день гражданской обороны','2026-03-01','https://icdo.org/newslist/news.html?idd=74'],
+  ['Всемирный день водных ресурсов','2026-03-22','https://www.un.org/en/observances/water-day/background'],
+  ['Всемирный день электросвязи','2026-05-17','https://wtisd.itu.int/2026/about/history-of-wtisd/'],
   ['День работников пищевой промышленности','2026-10-18','https://54.rosstat.gov.ru/storage/mediabank/Fb09p3G2/p54_PRESS268_2020.pdf#page=1']
  ]){
  await page.locator('#searchInput').fill(q);

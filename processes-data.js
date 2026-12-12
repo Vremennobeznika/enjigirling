@@ -2470,8 +2470,8 @@ window.engineeringProcesses = [
     "profession": "electrical-engineer",
     "sources": [
       {
-        "title": "IPC — стандарты сборки электроники (обзор) — общий контекст; не техкарта",
-        "url": "https://www.ipc.org/news-release/ipc-releases-j-revisions-two-leading-standards-electronics-assembly"
+        "title": "IPC-HDBK-830A — справочник по защитным покрытиям (оглавление; не техкарта)",
+        "url": "https://www.ipc.org/TOC/IPC-HDBK-830A.pdf#page=1"
       },
       {
         "title": "Conformal Coating Automation: The Final Step to Coating Success",

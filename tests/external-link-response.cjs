@@ -1,11 +1,12 @@
 'use strict';
 
-const blockedTitles = /^(?:checking (?:your|the) browser(?: before accessing(?: .*)?)?|just a moment|access denied|attention required(?:\s*\|\s*cloudflare)?|verify (?:that )?you (?:are|['’]re) (?:human|not a robot))[\s.!…]*$/i;
+const blockedTitles = /^(?:checking (?:your|the) browser(?: before accessing(?: .*)?)?|just a moment|client challenge|access denied|attention required(?:\s*\|\s*cloudflare)?|verify (?:that )?you (?:are|['’]re) (?:human|not a robot))[\s.!…]*$/i;
 const missingTitles = /^(?:(?:error|ошибка)\s+)?(?:404|410)(?:\s*[-–—:|]\s*(?:page not found|not found|gone|страница не найдена))?$|^(?:page not found|not found|страница не найдена)[.!]?$/i;
 const byteLimit = 48 * 1024;
 
 async function semanticResponseIssue(response, requestedUrl = response.url) {
-  if (response.headers.get('cf-mitigated')?.trim().toLowerCase() === 'challenge') return 'access_challenge';
+  if (response.headers.get('cf-mitigated')?.trim().toLowerCase() === 'challenge' ||
+      response.headers.get('x-amzn-waf-action')?.trim().toLowerCase() === 'challenge') return 'access_challenge';
   if (!/^(?:text\/html|application\/xhtml\+xml)(?:\s*;|$)/i.test(response.headers.get('content-type')?.trim() || '')) return null;
   let expectsPdf = false;
   try { expectsPdf = /\.pdf$/i.test(new URL(requestedUrl).pathname); } catch {}

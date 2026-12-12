@@ -51,9 +51,9 @@
 - **month:** Февраль
 - **name:** День робототехники
 - **ids:** ["robotics-engineer","embedded-engineer","electrical-engineer"]
-- **note:** Профильная дата для специалистов по робототехнике, автоматике и встраиваемым системам.
+- **note:** Неофициальная отраслевая дата для специалистов по робототехнике, автоматике и встраиваемым системам.
 - **kind:** editorial
-- **source:** https://92.mchs.gov.ru/deyatelnost/press-centr/novosti/4675643
+- **source:** https://roboticsrus.ru/?p=1450
 
 ### День работника гражданской авиации — авиационные инженеры
 - **rule:** 9 февраля
@@ -80,7 +80,7 @@
 - **ids:** ["civil-defense-engineer"]
 - **note:** Дата посвящена гражданской защите и системам реагирования на чрезвычайные ситуации.
 - **kind:** editorial
-- **source:** https://mchs.gov.ru/deyatelnost/press-centr/novosti/1441858
+- **source:** https://icdo.org/newslist/news.html?idd=74
 
 ### День геодезии и картографии — геодезические инженеры
 - **rule:** 2@0
@@ -98,7 +98,7 @@
 - **ids:** ["water-engineer"]
 - **note:** Инженерные задачи водного хозяйства, гидротехнических сооружений и управления ресурсами.
 - **kind:** editorial
-- **source:** https://www.meteorf.gov.ru/special/press/news/16150/
+- **source:** https://www.un.org/en/observances/water-day/background
 
 ### День рождения Рунета — инженеры связи и IT
 - **rule:** 7 апреля
@@ -161,7 +161,7 @@
 - **ids:** ["telecom-engineer","data-engineer"]
 - **note:** Дата отрасли электросвязи и информационного общества.
 - **kind:** editorial
-- **source:** https://www.itu.int/en/history/Pages/WTISDEventsCollection.aspx
+- **source:** https://wtisd.itu.int/2026/about/history-of-wtisd/
 
 ### Всемирный день метрологии — инженеры КИПиА и метрологи
 - **rule:** 20 мая

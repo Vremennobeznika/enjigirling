@@ -5980,7 +5980,7 @@
     {
       "sourceId": "ipc-coating-830c",
       "title": "IPC-CC-830C — защитные изоляционные покрытия печатных узлов",
-      "url": "https://www.electronics.org/TOC/IPC-CC-830C-toc.pdf#page=4",
+      "url": "https://www.ipc.org/TOC/IPC-CC-830C-toc.pdf#page=1",
       "publisher": "IPC",
       "documentDate": "2018-12",
       "checkedAt": "2026-12-12",
@@ -8517,6 +8517,17 @@
       "appliesTo": "Общие примеры технического иглопробивного войлока; не оценка пригодности для объекта.",
       "access": "public_abstract_or_overview",
       "notes": "Общедоступная страница издателя, организации или производителя."
+    },
+    {
+      "sourceId": "ipc-coating-handbook-830a",
+      "title": "IPC-HDBK-830A — справочник по защитным покрытиям",
+      "url": "https://www.ipc.org/TOC/IPC-HDBK-830A.pdf#page=1",
+      "publisher": "IPC",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Тема справочника: выбор, нанесение и применение защитных покрытий печатных узлов. Открытое оглавление не устанавливает режим или критерии приёмки конкретной платы.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытый PDF издателя: титульный лист и оглавление."
     }
   ],
   "recordEvidence": [
@@ -9542,10 +9553,11 @@
     {
       "recordType": "processes",
       "recordId": "conformal-coating",
-      "sourceId": "atlas-pcb-assembly",
+      "sourceId": "ipc-coating-handbook-830a",
       "claimPath": "industry",
       "verificationStatus": "source_located",
-      "claimScope": "Publisher source provides sector or method-family context only, not validation of this record's individual process steps, defects, materials or safety decisions."
+      "claimScope": "Тема справочника: выбор, нанесение и применение защитных покрытий печатных узлов. Открытое оглавление не устанавливает режим или критерии приёмки конкретной платы.",
+      "reviewScope": "Тема справочника: выбор, нанесение и применение защитных покрытий печатных узлов. Открытое оглавление не устанавливает режим или критерии приёмки конкретной платы."
     },
     {
       "recordType": "processes",

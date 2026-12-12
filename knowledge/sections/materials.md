@@ -1494,7 +1494,7 @@
 - **process:** ["conformal-coating"]
 - **note:** Состав рецептуры, техническая спецификация, совместимость, условия хранения и переработки, методы контроля и риски применения.
 - **industries:** ["electronics","polymers"]
-- **sources:** [{"title":"IPC — IPC-4101 Base Materials","url":"https://www.ipc.org/ipc-validation-services-qualified-products-list-qpl-ipc-4101"},{"title":"Conformal Coating Automation: The Final Step to Coating Success","url":"https://www.nordson.com/en/about-us/nordson-blog/electronics-solutions-blogs/conformal-coating-automation-the-final-step-to-coating-success"}]
+- **sources:** [{"title":"IPC-CC-830C — защитные изоляционные покрытия печатных узлов (оглавление и область применения)","url":"https://www.ipc.org/TOC/IPC-CC-830C-toc.pdf#page=1"},{"title":"Conformal Coating Automation: The Final Step to Coating Success","url":"https://www.nordson.com/en/about-us/nordson-blog/electronics-solutions-blogs/conformal-coating-automation-the-final-step-to-coating-success"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Материалы conformal coating предназначены для защитного покрытия плат; их подготовка и отверждение требуют согласованного процесса.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Известняк промышленный
