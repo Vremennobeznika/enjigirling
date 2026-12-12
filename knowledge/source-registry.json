@@ -5371,6 +5371,149 @@
       "appliesTo": "Введение: движитель, тяга и сопротивление",
       "access": "public_text",
       "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-plastic",
+      "title": "IUPAC Gold Book: plastic",
+      "url": "https://goldbook.iupac.org/terms/view/13915/plain",
+      "publisher": "IUPAC",
+      "documentDate": "5-е изд.; исходная рекомендация 2012",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Определение и примечание об отличии термина от polymer",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-comp",
+      "title": "IUPAC Gold Book: polymer composite",
+      "url": "https://goldbook.iupac.org/terms/view/PT07242/plain",
+      "publisher": "IUPAC",
+      "documentDate": "5-е изд.; исходная рекомендация 2004",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Определение polymer composite; пример из материаловедения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-fiber",
+      "title": "DoITPoMS: Fibre Composites",
+      "url": "https://www.doitpoms.ac.uk/tlplib/fibre_composites/intro.php",
+      "publisher": "University of Cambridge",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Introduction: стекловолокно, полимерная матрица и ориентация волокон",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-ceramic",
+      "title": "DoITPoMS: Properties of ceramics",
+      "url": "https://www.doitpoms.ac.uk/tlplib/ceramics/properties.php",
+      "publisher": "University of Cambridge",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Вводные абзацы: определения и примеры керамик",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-erosion",
+      "title": "NIST: Erosion by solid particle impact",
+      "url": "https://www.nist.gov/publications/erosion-solid-particle-impact",
+      "publisher": "National Institute of Standards and Technology",
+      "documentDate": "1979",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Официальная карточка отчёта о частицах, ударяющих о твёрдую поверхность",
+      "access": "public_abstract_or_overview",
+      "notes": "Проверена официальная аннотация; полный стандарт не проверялся."
+    },
+    {
+      "sourceId": "dict-20261212-fatigue",
+      "title": "Universität Siegen: Material Fatigue",
+      "url": "https://www.uni-siegen.de/en/research-material-fatigue",
+      "publisher": "Universität Siegen",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Разд. What is material fatigue?: повторяющиеся нагрузки, возникновение и рост трещин",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-hard",
+      "title": "DoITPoMS: Indentation Hardness Measurement",
+      "url": "https://www.doitpoms.ac.uk/tlplib/mechanical_testing_metals/indentation.php",
+      "publisher": "University of Cambridge",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение: методы вдавливания и зависимость показателя от метода",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-brittle",
+      "title": "DoITPoMS: Fracture: toughness",
+      "url": "https://www.doitpoms.ac.uk/tlplib/mechanical_properties/fracture.php",
+      "publisher": "University of Cambridge",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Сопоставление пластичного и хрупкого разрушения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-fracture",
+      "title": "DoITPoMS: Tensile Testing – Necking and Failure",
+      "url": "https://www.doitpoms.ac.uk/tlplib/mechanical_testing_metals/necking.php",
+      "publisher": "University of Cambridge",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Диаграмма растяжения, максимум условного напряжения и последующий разрыв",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-labour209",
+      "title": "ТК РФ, статья 209",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_34683/78f36e7afa535cf23e1e865a0f38cd3d230eecf0/",
+      "publisher": "Трудовой кодекс РФ; опубликованная редакция",
+      "documentDate": "Ст. 209 в ред. 02.07.2021 № 311-ФЗ",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Определение «охрана труда»; Определения средств индивидуальной и коллективной защиты",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-training",
+      "title": "Правила обучения по охране труда, постановление № 2464",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_405174/c06032833ad3d62c83ee7d795f68e0a1e618378e/",
+      "publisher": "Правительство РФ; опубликованная редакция",
+      "documentDate": "30.06.2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Разд. II: виды инструктажей",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-industry",
+      "title": "116-ФЗ «О промышленной безопасности опасных производственных объектов»",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_15234/6e6f05ccd3871ccf7c46d3e6c58825905360a67c/",
+      "publisher": "Федеральный закон РФ; опубликованная редакция",
+      "documentDate": "31.07.2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Ст. 1: промышленная безопасность и система управления промышленной безопасностью",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-asqQc",
+      "title": "ASQ: Quality Assurance vs Quality Control",
+      "url": "https://asq.org/quality-resources/quality-assurance-vs-control",
+      "publisher": "ASQ",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Определения Quality Control и Quality Assurance",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
     }
   ],
   "recordEvidence": [
@@ -15557,6 +15700,118 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "П. 2.3.7: капитальный ремонт технического объекта; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Охрана труда",
+      "sourceId": "dict-20261212-labour209",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Определение «охрана труда»; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Инструктаж",
+      "sourceId": "dict-20261212-training",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разд. II: виды инструктажей; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "СИЗ",
+      "sourceId": "dict-20261212-labour209",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Определения средств индивидуальной и коллективной защиты; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Промышленная безопасность",
+      "sourceId": "dict-20261212-industry",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Ст. 1: промышленная безопасность и система управления промышленной безопасностью; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Контроль качества",
+      "sourceId": "dict-20261212-asqQc",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Определения Quality Control и Quality Assurance; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПКМ",
+      "sourceId": "dict-20261212-comp",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Определение polymer composite; пример из материаловедения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Стеклопластик",
+      "sourceId": "dict-20261212-fiber",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Introduction: стекловолокно, полимерная матрица и ориентация волокон; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Керамика",
+      "sourceId": "dict-20261212-ceramic",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Вводные абзацы: определения и примеры керамик; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Пластик",
+      "sourceId": "dict-20261212-plastic",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Определение и примечание об отличии термина от polymer; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Эрозия",
+      "sourceId": "dict-20261212-erosion",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Официальная карточка отчёта о частицах, ударяющих о твёрдую поверхность; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Усталость материала",
+      "sourceId": "dict-20261212-fatigue",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разд. What is material fatigue?: повторяющиеся нагрузки, возникновение и рост трещин; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Твёрдость",
+      "sourceId": "dict-20261212-hard",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение: методы вдавливания и зависимость показателя от метода; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Хрупкость",
+      "sourceId": "dict-20261212-brittle",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Сопоставление пластичного и хрупкого разрушения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Прочность на разрыв",
+      "sourceId": "dict-20261212-fracture",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Диаграмма растяжения, максимум условного напряжения и последующий разрыв; редакционное определение, без расширения на другие нормы или области."
     }
   ],
   "policy": {
