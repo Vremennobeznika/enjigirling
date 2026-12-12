@@ -285,7 +285,7 @@
 - **process:** ["sawmilling","wood-drying"]
 - **note:** Проверять влажность, сорт и дефекты древесины.
 - **industries:** ["wood","construction"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook (2021)","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood","url":"https://research.fs.usda.gov/download/treesearch/62243.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook (2021)","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood · начало на с. 95 PDF, 103 МБ","url":"https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo158673/pdf/GOVPUB-A13-PURL-gpo158673.pdf#page=95"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Изменение влажности влияет на свойства древесины; конкретный сорт и порода отдельно не аттестованы.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Печатная плата (основание)
@@ -1312,7 +1312,7 @@
 - **process:** ["sawmilling","wood-drying"]
 - **note:** Обозначение полимера/волокна; конкретная рецептура и добавки; условия переработки; свойства партии и ограничения применения.
 - **industries:** ["wood","construction"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood","url":"https://research.fs.usda.gov/download/treesearch/62243.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood · начало на с. 95 PDF, 103 МБ","url":"https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo158673/pdf/GOVPUB-A13-PURL-gpo158673.pdf#page=95"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Изменение влажности влияет на свойства древесины; конкретный сорт и порода отдельно не аттестованы.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Сосновые пиломатериалы
@@ -1325,7 +1325,7 @@
 - **process:** ["sawmilling","wood-drying"]
 - **note:** Обозначение полимера/волокна; конкретная рецептура и добавки; условия переработки; свойства партии и ограничения применения.
 - **industries:** ["wood","construction"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood","url":"https://research.fs.usda.gov/download/treesearch/62243.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood · начало на с. 95 PDF, 103 МБ","url":"https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo158673/pdf/GOVPUB-A13-PURL-gpo158673.pdf#page=95"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Изменение влажности влияет на свойства древесины; конкретный сорт и порода отдельно не аттестованы.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Лущёный шпон
@@ -1403,7 +1403,7 @@
 - **process:** ["wood-preservation"]
 - **note:** Состав рецептуры, техническая спецификация, совместимость, условия хранения и переработки, методы контроля и риски применения.
 - **industries:** ["wood","chemicals"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"Wood Handbook 2021 — Chapter 15: Wood Preservatives","url":"https://research.fs.usda.gov/treesearch/download/62259.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"Wood Handbook 2021 — Chapter 15: Wood Preservatives · начало на с. 365 PDF, 103 МБ","url":"https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo158673/pdf/GOVPUB-A13-PURL-gpo158673.pdf#page=365"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Химические защитные составы применяют для повышения биостойкости древесины; выбор состава и условия применения требуют отдельного подбора.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Препрег для печатных плат
