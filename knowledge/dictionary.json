@@ -2871,7 +2871,13 @@
     },
     {
       "term": "Охрана труда",
-      "def": "Система мер по сохранению жизни и здоровья работников в процессе труда.",
+      "def": "В Трудовом кодексе РФ: система сохранения жизни и здоровья работников в процессе труда. Включает не только меры техники безопасности, но и правовые, организационные и другие мероприятия.",
+      "sources": [
+        {
+          "title": "ТК РФ, статья 209 · Определение «охрана труда»",
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_34683/78f36e7afa535cf23e1e865a0f38cd3d230eecf0/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2880,7 +2886,13 @@
     },
     {
       "term": "Инструктаж",
-      "def": "Обучение работника правилам безопасного выполнения работ перед их началом.",
+      "def": "Инструктаж по охране труда — одна из форм обучения требованиям охраны труда. Правила различают вводный, инструктаж на рабочем месте и целевой; это не только разъяснение перед началом конкретной работы.",
+      "sources": [
+        {
+          "title": "Правила обучения по охране труда, постановление № 2464 · Разд. II: виды инструктажей",
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_405174/c06032833ad3d62c83ee7d795f68e0a1e618378e/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2889,7 +2901,13 @@
     },
     {
       "term": "СИЗ",
-      "def": "Средства индивидуальной защиты — каска, перчатки, очки, респиратор и др.",
+      "def": "Средства индивидуальной защиты: средства, которые защищают конкретного работника от опасных или вредных факторов, особых температурных условий и загрязнения. Применимость конкретного СИЗ зависит от риска.",
+      "sources": [
+        {
+          "title": "ТК РФ, статья 209 · Определения средств индивидуальной и коллективной защиты",
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_34683/78f36e7afa535cf23e1e865a0f38cd3d230eecf0/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2898,7 +2916,13 @@
     },
     {
       "term": "Промышленная безопасность",
-      "def": "Система мер, предотвращающих аварии на опасных производственных объектах.",
+      "def": "В 116-ФЗ: защищённость жизненно важных интересов людей и общества от аварий на опасных производственных объектах и их последствий. Это не то же самое, что система мер по управлению этой безопасностью.",
+      "sources": [
+        {
+          "title": "116-ФЗ «О промышленной безопасности опасных производственных объектов» · Ст. 1: промышленная безопасность и система управления промышленной безопасностью",
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_15234/6e6f05ccd3871ccf7c46d3e6c58825905360a67c/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3012,7 +3036,13 @@
     },
     {
       "term": "Контроль качества",
-      "def": "Система проверок соответствия продукции установленным требованиям и стандартам.",
+      "def": "Практические действия для выполнения требований к качеству. Например, проверка размера детали относительно допуска. Контроль отличается от обеспечения качества, которое охватывает систему запланированных действий.",
+      "sources": [
+        {
+          "title": "ASQ: Quality Assurance vs Quality Control · Определения Quality Control и Quality Assurance",
+          "url": "https://asq.org/quality-resources/quality-assurance-vs-control"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3144,7 +3174,13 @@
     },
     {
       "term": "ПКМ",
-      "def": "Полимерные композиционные материалы — материалы из матрицы и армирующего наполнителя.",
+      "def": "Полимерные композиционные материалы: композиты, в которых как минимум один компонент является полимером. Типичный пример — стекловолокно в полимерной матрице.",
+      "sources": [
+        {
+          "title": "IUPAC Gold Book: polymer composite · Определение polymer composite; пример из материаловедения",
+          "url": "https://goldbook.iupac.org/terms/view/PT07242/plain"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3153,7 +3189,13 @@
     },
     {
       "term": "Стеклопластик",
-      "def": "Композитный материал из стекловолокна и полимерной матрицы, лёгкий и прочный.",
+      "def": "Композит, где стеклянные волокна армируют полимерную матрицу. Свойства зависят в том числе от того, как ориентированы и уложены волокна.",
+      "sources": [
+        {
+          "title": "DoITPoMS: Fibre Composites · Introduction: стекловолокно, полимерная матрица и ориентация волокон",
+          "url": "https://www.doitpoms.ac.uk/tlplib/fibre_composites/intro.php"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3162,7 +3204,13 @@
     },
     {
       "term": "Керамика",
-      "def": "Материал из неорганических соединений, полученный спеканием, твёрдый и термостойкий.",
+      "def": "Широкая группа твёрдых неорганических неметаллических материалов. В материаловедении керамику обычно отличают от неорганических стёкол по упорядоченности атомной структуры, но у группы есть пограничные случаи.",
+      "sources": [
+        {
+          "title": "DoITPoMS: Properties of ceramics · Вводные абзацы: определения и примеры керамик",
+          "url": "https://www.doitpoms.ac.uk/tlplib/ceramics/properties.php"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3186,7 +3234,13 @@
     },
     {
       "term": "Пластик",
-      "def": "Материал на основе полимеров, легко формуемый и широко применяемый в промышленности.",
+      "def": "Общее название полимерных материалов, в которые могут вводить наполнители и другие добавки. Пластик не равнозначен полимеру: полимер может быть одним из компонентов материала.",
+      "sources": [
+        {
+          "title": "IUPAC Gold Book: plastic · Определение и примечание об отличии термина от polymer",
+          "url": "https://goldbook.iupac.org/terms/view/13915/plain"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3210,7 +3264,13 @@
     },
     {
       "term": "Эрозия",
-      "def": "Разрушение поверхности материала под действием потока среды или частиц.",
+      "def": "В контексте поверхности детали — постепенная потеря поверхностного материала. Один из видов — эрозия от повторяющихся ударов твёрдых частиц.",
+      "sources": [
+        {
+          "title": "NIST: Erosion by solid particle impact · Официальная карточка отчёта о частицах, ударяющих о твёрдую поверхность",
+          "url": "https://www.nist.gov/publications/erosion-solid-particle-impact"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3219,7 +3279,13 @@
     },
     {
       "term": "Усталость материала",
-      "def": "Разрушение материала под действием многократно повторяющихся переменных нагрузок.",
+      "def": "Постепенное накопление повреждений при повторяющемся нагружении. Могут возникать и расти трещины, поэтому усталость не сводится к моменту окончательного разрушения.",
+      "sources": [
+        {
+          "title": "Universität Siegen: Material Fatigue · Разд. What is material fatigue?: повторяющиеся нагрузки, возникновение и рост трещин",
+          "url": "https://www.uni-siegen.de/en/research-material-fatigue"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3228,7 +3294,13 @@
     },
     {
       "term": "Твёрдость",
-      "def": "Свойство материала сопротивляться проникновению в него другого, более твёрдого тела.",
+      "def": "Сопротивление материала локальной необратимой деформации. При испытаниях вдавливанием показатель получают по отпечатку или глубине внедрения; числа следует сравнивать в одной и той же шкале.",
+      "sources": [
+        {
+          "title": "DoITPoMS: Indentation Hardness Measurement · Введение: методы вдавливания и зависимость показателя от метода",
+          "url": "https://www.doitpoms.ac.uk/tlplib/mechanical_testing_metals/indentation.php"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3252,7 +3324,13 @@
     },
     {
       "term": "Хрупкость",
-      "def": "Свойство материала разрушаться без заметной пластической деформации.",
+      "def": "Склонность материала разрушаться без заметной пластической деформации перед разрушением.",
+      "sources": [
+        {
+          "title": "DoITPoMS: Fracture: toughness · Сопоставление пластичного и хрупкого разрушения",
+          "url": "https://www.doitpoms.ac.uk/tlplib/mechanical_properties/fracture.php"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3261,7 +3339,13 @@
     },
     {
       "term": "Прочность на разрыв",
-      "def": "Максимальное напряжение, которое материал выдерживает при растяжении без разрушения.",
+      "def": "Неоднозначное название показателя при растяжении. Максимум условного напряжения на диаграмме и напряжение в момент разрыва — разные показатели: у пластичного образца разрыв может наступать после максимума.",
+      "sources": [
+        {
+          "title": "DoITPoMS: Tensile Testing – Necking and Failure · Диаграмма растяжения, максимум условного напряжения и последующий разрыв",
+          "url": "https://www.doitpoms.ac.uk/tlplib/mechanical_testing_metals/necking.php"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
