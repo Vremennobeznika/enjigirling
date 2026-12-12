@@ -77,3 +77,44 @@ for(const theme of ['dark','light'])test(`homepage opens the document builder di
  await expect(page.locator('h1')).toContainText('Конструктор документов');
  await expect(page.locator('html')).toHaveClass(new RegExp('theme-'+theme));
 });
+
+for(const width of [320,390,1366])for(const theme of ['dark','light']){
+ test(`shared heading rails and theme controls ${width} ${theme}`,async({page})=>{
+  test.setTimeout(50000);
+  await page.route(url=>!['127.0.0.1','localhost'].includes(url.hostname),r=>r.abort());
+  await page.setViewportSize({width,height:820});
+  await page.addInitScript(t=>localStorage.setItem('theme',t),theme);
+  const title=page.getByRole('heading',{level:1}),top=page.locator('.site-topbar');
+  await page.goto('/resources.html');
+  const baseline=await title.evaluate(el=>({font:getComputedStyle(el).fontFamily,size:getComputedStyle(el).fontSize}));
+  for(const name of ['ai.html','iishnitsa.html','robotics.html','source-access.html','document-builder.html']){
+   await page.goto('/'+name);
+   await expect(title).toBeVisible();
+   expect(await title.evaluate(el=>({font:getComputedStyle(el).fontFamily,size:getComputedStyle(el).fontSize})),name).toEqual(baseline);
+   const coords=await Promise.all([title.boundingBox(),top.boundingBox()]);
+   expect(Math.abs(coords[0].x-coords[1].x),name).toBeLessThanOrEqual(1);
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth),name).toBeLessThanOrEqual(1);
+   const toggle=top.locator('.theme-toggle');
+   await expect(toggle).toHaveAccessibleName(theme==='dark'?'Включить светлую тему':'Включить тёмную тему');
+   await expect(toggle).toHaveText(theme==='dark'?'☀':'☾');
+  }
+  await page.goto('/source-access.html');
+  const skip=page.getByRole('link',{name:'Перейти к содержимому'});
+  const pos=await skip.boundingBox();
+  expect(pos.y+pos.height).toBeLessThan(0);
+  await page.keyboard.press('Tab');
+  await expect(skip).toBeFocused();
+  expect((await skip.boundingBox()).y).toBeGreaterThanOrEqual(0);
+  if(width<600){
+   const row=page.locator('.source-access-table tbody tr').first();
+   await expect(row).toHaveCSS('border-radius','8px');
+  }
+  if(width>600){
+   const link=page.getByRole('link',{name:'← К ресурсам',exact:true});
+   const before=await link.boundingBox();
+   await link.hover();
+   await expect(link).toHaveCSS('background-color',theme==='dark'?'rgb(255, 255, 255)':'rgb(0, 0, 0)');
+   expect(await link.boundingBox()).toEqual(before);
+  }
+ });
+}
