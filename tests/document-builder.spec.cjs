@@ -283,9 +283,18 @@ test("weather compares exact entered limits; a breach blocks technical files",as
  await page.locator("#generate").click();await expect(page.locator("#reviewStatus")).toContainText("вне введённых пределов");
  await expect(page.locator("#results")).toBeHidden();
  await page.locator("#weatherGust").fill("9,25");
+ await page.locator("#generate").click();
+ await expect(page.locator("#reviewStatus")).toContainText("допустимо ли значение ровно на пороге");
+ await expect(page.locator("#results")).toBeHidden();
+ await page.locator("#weatherGustBoundary").selectOption("strict");
+ await page.locator("#generate").click();
+ await expect(page.locator("#reviewStatus")).toContainText("вне введённых пределов");
+ await expect(page.locator("#results")).toBeHidden();
+ await page.locator("#weatherGustBoundary").selectOption("inclusive");
  await page.locator("#weatherCheck").click();await expect(page.locator("#weatherStatus")).toContainText("нужна ручная сверка");
  await page.locator("#generate").click();await expect(page.locator("#results")).toBeVisible();
  await expect(page.locator("#preview")).toContainText("Учебный замер");
+ await expect(page.locator("#preview")).toContainText("не более 9,25 м/с");
  await expect(page.locator("#preview")).not.toContainText("предел: не задан");
  await page.locator("#weatherSource").fill("");
  await expect(page.locator("#results")).toBeHidden();

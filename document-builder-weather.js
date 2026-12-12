@@ -2,9 +2,9 @@
 "use strict";
 const ids=new Set(["permit","ppr","techCard"]);
 const metrics=[
- {value:"gust",limit:"maxGust",name:"Порывы ветра",unit:"м/с",min:0,max:150,upper:true},
- {value:"temp",limit:"minTemp",name:"Температура",unit:"°C",min:-100,max:100,upper:false},
- {value:"visibility",limit:"minVisibility",name:"Видимость",unit:"м",min:0,max:100000,upper:false}
+ {value:"gust",limit:"maxGust",boundary:"gustBoundary",name:"Порывы ветра",unit:"м/с",min:0,max:150,upper:true},
+ {value:"temp",limit:"minTemp",boundary:"tempBoundary",name:"Температура",unit:"°C",min:-100,max:100,upper:false},
+ {value:"visibility",limit:"minVisibility",boundary:"visibilityBoundary",name:"Видимость",unit:"м",min:0,max:100000,upper:false}
 ];
 const has=v=>typeof v==="string"&&v.trim().length>0;
 const val=v=>has(v)?v.trim():"";
@@ -55,11 +55,17 @@ function review(input={},now=Date.now()){
   else if(has(input[m.limit])&&limit===null)status="предел некорректен";
   if(value!==null&&limit!==null){
    compared++;
-   const exceeds=m.upper?value>limit:value<limit;
-   status=exceeds?"вне введённого предела":"в пределах введённого порога";
-   failed||=exceeds;
+   const boundary=input[m.boundary];
+   if(value===limit&&!["strict","inclusive"].includes(boundary)){
+    status="ровно на пороге — проверьте формулировку документа";
+    problems.push("для показателя «"+m.name+"» уточните, допустимо ли значение ровно на пороге");
+   }else{
+    const exceeds=(m.upper?value>limit:value<limit)||(value===limit&&boundary==="strict");
+    status=exceeds?"вне введённого предела":"в пределах введённого порога";
+    failed||=exceeds;
+   }
   }
-  rows.push({name:m.name,unit:m.unit,value,limit,status});
+  rows.push({name:m.name,unit:m.unit,value,limit,status,boundary:input[m.boundary],upper:m.upper});
  }
  if(!compared)problems.push("задайте хотя бы один числовой предел из документа; остальные показатели останутся на ручной сверке");
  return {state:failed?"exceeded":problems.length?"incomplete":"recorded",problems,rows};
@@ -80,7 +86,7 @@ function describe(input,result){
   "Период (UTC"+val(input.offset)+"): "+time(input.start)+" — "+time(input.end),
   "Источник: "+val(input.source)+"; сверка "+time(input.checked)+" (UTC"+val(input.offset)+")",
   "Основание порогов: "+val(input.basis),
-  ...result.rows.map(r=>r.name+": "+format(r.value)+" "+r.unit+(r.limit===null?"":"; предел: "+format(r.limit)+" "+r.unit)),
+  ...result.rows.map(r=>r.name+": "+format(r.value)+" "+r.unit+(r.limit===null?"":"; предел: "+(r.boundary==="strict"?(r.upper?"менее ":"более "):r.boundary==="inclusive"?(r.upper?"не более ":"не менее "):"")+format(r.limit)+" "+r.unit)),
   "Осадки, обледенение, гроза и местные особенности: "+val(input.events)
  ].join("\n");
 }
