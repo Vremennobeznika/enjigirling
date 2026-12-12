@@ -277,7 +277,7 @@ async function extractDocx(bytes){const b=new Uint8Array(bytes),v=new DataView(b
  }
  throw Error("Текст DOCX не найден");
 }
-const cardLimits={works:20000,task:500,source:200000,workSite:500,workConditions:4000,workRisks:16,riskReference:500,weatherMode:16,weatherBasis:500,weatherMaxGust:10,weatherMinTemp:10,weatherMinVisibility:10};
+const cardLimits={works:20000,task:500,source:200000,workSite:500,workConditions:4000,workRisks:16,riskReference:500,weatherMode:16,weatherBasis:500,weatherMaxGust:10,weatherMinTemp:10,weatherMinVisibility:10,weatherGustBoundary:9,weatherTempBoundary:9,weatherVisibilityBoundary:9};
 const cardSize=2*1024*1024;
 function objectCard(inputs,values){
  const input=Object.create(null),review=Object.create(null);
@@ -288,6 +288,7 @@ function objectCard(inputs,values){
  }
  if(!["","potential","not-identified"].includes(input.workRisks))throw Error("Неизвестный статус опасностей в карточке.");
  if(!["","dependent","unaffected"].includes(input.weatherMode))throw Error("Неизвестное состояние проверки погоды в карточке.");
+ for(const key of ["weatherGustBoundary","weatherTempBoundary","weatherVisibilityBoundary"])if(!["","inclusive","strict"].includes(input[key]))throw Error("Неизвестный тип погодного порога в карточке.");
  for(const key of Object.keys(labels)){
   const value=values?.[key];
   if(value===undefined||value==="")continue;

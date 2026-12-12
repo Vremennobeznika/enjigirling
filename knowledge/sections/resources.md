@@ -19,7 +19,7 @@
 Показать ещё
 Для поиска по каталогу нужен JavaScript. [Список ресурсов в Markdown](https://vremennobeznika.github.io/enjigirling/knowledge/sections/resources.md).
 
-## Полные записи справочника (186 записей/групп)
+## Полные записи справочника (188 записей/групп)
 
 ### CADmaster
 - **id:** mag-cadmaster
@@ -243,6 +243,20 @@
 - **name:** NX Open: программа курса Siemens
 - **desc:** Официальная программа курса для NX 2312: журналирование и основы NX Open API. Это описание учебного курса, не открытый учебник.
 - **link:** https://training.plm.automation.siemens.com/ilt/iltdescription.cfm?pID=TRCT1205______NX___2312.0_B1____en_US
+
+### SOLIDWORKS: обучение и поддержка
+- **id:** dev-solidworks-beginners-guide
+- **type:** САПР и конструирование
+- **name:** SOLIDWORKS: обучение и поддержка
+- **desc:** Официальный каталог курсов SOLIDWORKS по проектированию, моделированию и другим разделам программы.
+- **link:** https://www.solidworks.com/support/training
+
+### SOLIDWORKS API: макросы и автоматизация
+- **id:** dev-solidworks-api-fundamentals
+- **type:** САПР и конструирование
+- **name:** SOLIDWORKS API: макросы и автоматизация
+- **desc:** Официальное описание курса по автоматизации и настройке SOLIDWORKS через API. Это программа курса, не открытый учебник.
+- **link:** https://www.solidworks.com/support/training/api-fundamentals
 
 ### FreeCAD
 - **id:** dev-freecad

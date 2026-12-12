@@ -7,7 +7,7 @@ function invalidateFiles(){fileEpoch++;if($("generate").disabled)$("reviewStatus
 function reset(){generation++;prepared=-1;$("review").hidden=true;invalidateFiles();}
 function safety(){return {site:$("workSite").value,conditions:$("workConditions").value,risks:$("workRisks").value,reference:$("riskReference").value};}
 const weatherApi=window.documentBuilderWeather, weatherField={
- mode:"weatherMode",basis:"weatherBasis",kind:"weatherKind",source:"weatherSource",start:"weatherStart",end:"weatherEnd",offset:"weatherOffset",checked:"weatherChecked",gust:"weatherGust",maxGust:"weatherMaxGust",temp:"weatherTemp",minTemp:"weatherMinTemp",visibility:"weatherVisibility",minVisibility:"weatherMinVisibility",phenomena:"weatherPhenomena",events:"weatherEvents"
+ mode:"weatherMode",basis:"weatherBasis",kind:"weatherKind",source:"weatherSource",start:"weatherStart",end:"weatherEnd",offset:"weatherOffset",checked:"weatherChecked",gust:"weatherGust",maxGust:"weatherMaxGust",gustBoundary:"weatherGustBoundary",temp:"weatherTemp",minTemp:"weatherMinTemp",tempBoundary:"weatherTempBoundary",visibility:"weatherVisibility",minVisibility:"weatherMinVisibility",visibilityBoundary:"weatherVisibilityBoundary",phenomena:"weatherPhenomena",events:"weatherEvents"
 };
 function weatherInput(){return Object.fromEntries(Object.entries(weatherField).map(([k,id])=>[k,$(id).value]));}
 function refreshWeather(){

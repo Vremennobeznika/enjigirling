@@ -92,7 +92,22 @@ assert.equal(api.quickRequest("КП: разрешение на начало ра
 const weather=require("../document-builder-weather.js");
 const wx={mode:"dependent",basis:"Учебные пределы",kind:"forecast",source:"Учебный прогноз",start:"2026-12-10T10:00",end:"2026-12-10T17:00",offset:"+03:00",checked:"2026-12-09T15:00",gust:"9,25",maxGust:"9.25",temp:"−5",minTemp:"-10",visibility:"1000",minVisibility:"",phenomena:"not-observed",events:"Сверены по источнику; учебный пример"};
 const now=Date.parse("2026-12-09T13:00:00Z");
-assert.equal(weather.review(wx,now).state,"recorded");
+assert.equal(weather.review(wx,now).state,"incomplete");
+assert.equal(weather.review({...wx,gustBoundary:"strict"},now).state,"exceeded");
+const allowed=weather.review({...wx,gustBoundary:"inclusive"},now);
+assert.equal(allowed.state,"recorded");
+assert.match(weather.describe({...wx,gustBoundary:"inclusive"},allowed),/не более 9,25 м\/с/);
+for(const [limit,field,boundary,value] of [
+ ["maxGust","gust","gustBoundary","9,25"],
+ ["minTemp","temp","tempBoundary","−5"],
+ ["minVisibility","visibility","visibilityBoundary","1000"]
+]){
+ const input={...wx,gust:"9", [limit]:value,[field]:value};
+ assert.equal(weather.review(input,now).state,"incomplete");
+ assert.equal(weather.review({...input,[boundary]:"strict"},now).state,"exceeded");
+ assert.equal(weather.review({...input,[boundary]:"inclusive"},now).state,"recorded");
+}
+wx.gustBoundary="inclusive";
 assert.match(weather.review(wx,now).rows[2].status,/ручная/);
 assert.equal(weather.review({...wx,gust:"9,26"},now).state,"exceeded");
 assert.equal(weather.review({...wx,minTemp:"-4"},now).state,"exceeded");
