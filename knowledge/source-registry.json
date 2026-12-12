@@ -5041,6 +5041,94 @@
       "appliesTo": "Раздел Elasticity and Plasticity: необратимая деформация после снятия нагрузки",
       "access": "public_text",
       "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-g",
+      "title": "ГОСТ Р 59853-2021",
+      "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/9/gost_r_59853-2021_natsionalnyy_standart_rossiyskoy.html",
+      "publisher": "Росстандарт; опубликованный текст стандарта",
+      "documentDate": "2021",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Разд. 2, термины 1 и 5: автоматизированный и автоматический процессы; Разд. 2, термин 2 и примечания 1–2: персонал и средства автоматизации; объект управления; Разд. 2, термин 2, примечание 1: САПР как вид автоматизированной системы",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-f",
+      "title": "Endress+Hauser: Flow measurement",
+      "url": "https://www.afs.endress.com/en/field-instruments-overview/flow-measurement-product-overview",
+      "publisher": "Endress+Hauser",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Раздел Vortex measuring principle: массовый и объёмный расход жидкости, газа и пара",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-l",
+      "title": "Endress+Hauser: Level measurement",
+      "url": "https://www.endress.com/en/field-instruments-overview/level-measurement",
+      "publisher": "Endress+Hauser",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Разделы Level measurement и Level switch vs level transmitter",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-m",
+      "title": "Microchip Developer Help: MCU and MPU",
+      "url": "https://developerhelp.microchip.com/xwiki/bin/view/products/mcu-mpu/32bit-mpu/differences-between-mcu-and-mpu-development/",
+      "publisher": "Microchip Technology",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Hardware Architecture → Microcontroller Units: CPU, память и периферия",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-r",
+      "title": "ASQ: Root Cause Analysis",
+      "url": "https://asq.org/quality-resources/root-cause-analysis",
+      "publisher": "American Society for Quality",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Overview: семейство методов поиска причин проблемы",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-p",
+      "title": "ASQ: Pareto Chart",
+      "url": "https://asq.org/quality-resources/pareto",
+      "publisher": "American Society for Quality",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение и Pareto chart procedure, шаги 1–9: выбор метрики и сортировка категорий",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-i",
+      "title": "ASQ: Fishbone Diagram",
+      "url": "https://asq.org/quality-resources/fishbone",
+      "publisher": "American Society for Quality",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "What is a fishbone diagram? и Procedure: группировка возможных причин",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-s",
+      "title": "ASQ: Statistical Process Control",
+      "url": "https://asq.org/quality-resources/statistical-process-control",
+      "publisher": "American Society for Quality",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Overview и SQC versus SPC: статистические методы контроля процесса",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
     }
   ],
   "recordEvidence": [
@@ -14931,6 +15019,86 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "Corrosion resistance: способность противостоять коррозии в заданной среде; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Автоматизация",
+      "sourceId": "dict-20261212-g",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разд. 2, термины 1 и 5: автоматизированный и автоматический процессы; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "АСУ ТП",
+      "sourceId": "dict-20261212-g",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разд. 2, термин 2 и примечания 1–2: персонал и средства автоматизации; объект управления; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Расходомер",
+      "sourceId": "dict-20261212-f",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Раздел Vortex measuring principle: массовый и объёмный расход жидкости, газа и пара; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Уровнемер",
+      "sourceId": "dict-20261212-l",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разделы Level measurement и Level switch vs level transmitter; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Микроконтроллер",
+      "sourceId": "dict-20261212-m",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Hardware Architecture → Microcontroller Units: CPU, память и периферия; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "САПР",
+      "sourceId": "dict-20261212-g",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разд. 2, термин 2, примечание 1: САПР как вид автоматизированной системы; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Root Cause Analysis",
+      "sourceId": "dict-20261212-r",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Overview: семейство методов поиска причин проблемы; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Pareto Analysis",
+      "sourceId": "dict-20261212-p",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение и Pareto chart procedure, шаги 1–9: выбор метрики и сортировка категорий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Диаграмма Исикавы",
+      "sourceId": "dict-20261212-i",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "What is a fishbone diagram? и Procedure: группировка возможных причин; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "SPC",
+      "sourceId": "dict-20261212-s",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Overview и SQC versus SPC: статистические методы контроля процесса; редакционное определение, без расширения на другие нормы или области."
     }
   ],
   "policy": {
