@@ -4722,6 +4722,94 @@
       "appliesTo": "Таблица 9.1 и зависимость удельного сопротивления от температуры",
       "access": "public_text",
       "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-skf-bearing-basics",
+      "title": "SKF, Bearing basics",
+      "url": "https://www.skf.com/skf/campaign/aptitudearchive/training/brgbasics_v2/presentation_content/external_files/Bbasics_transcript.pdf#page=1",
+      "publisher": "SKF",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Модуль 1, с. 1: Why bearings?",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-skf-bearing-interfaces",
+      "title": "SKF, Bearing basics",
+      "url": "https://www.skf.com/skf/campaign/aptitudearchive/training/brgbasics_v2/presentation_content/external_files/Bbasics_transcript.pdf#page=2",
+      "publisher": "SKF",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Модуль 1, с. 2: Friction, Page 2; Модуль 1, с. 2: Friction, Pages 3–4",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-gear-definitions",
+      "title": "ГОСТ 16530-83",
+      "url": "https://meganorm.ru/Data/392/39255.pdf#page=20",
+      "publisher": "Госстандарт; копия официального издания",
+      "documentDate": "1983; переиздание 2004",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 2.2.4 и примечание; Пп. 2.1.1–2.1.2: передача и зацепление",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-valve-definitions",
+      "title": "ГОСТ 24856-2014",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/2/gost_24856-2014_mezhgosudarstvennyy_standart_armatura.html",
+      "publisher": "Росстандарт; текст межгосударственного стандарта",
+      "documentDate": "2014",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 4.1: направление движения запирающего элемента; П. 4.2 и приложение А: клапан как тип арматуры; П. 7.9: детали затвора; п. 4.4: отдельный тип арматуры",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-pump-definition",
+      "title": "ГОСТ ISO 17769-1-2014",
+      "url": "https://files.stroyinf.ru/Data/605/60592.pdf#page=7",
+      "publisher": "Росстандарт; копия официального издания",
+      "documentDate": "2014; поправка 2021",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 2.1.1.1: назначение жидкостного насоса",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-ksb-pump-head",
+      "title": "KSB Centrifugal Pump Lexicon: Head",
+      "url": "https://www.ksb.com/en-global/centrifugal-pump-lexicon/article/head-1115612",
+      "publisher": "KSB",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Различие между напором насоса, напором системы и геодезической высотой",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-ksb-cavitation",
+      "title": "KSB Centrifugal Pump Lexicon: Cavitation",
+      "url": "https://www.ksb.com/en-global/centrifugal-pump-lexicon/article/cavitation-1117364",
+      "publisher": "KSB",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Vapour cavitation: образование и схлопывание полостей",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-ferc-water-hammer",
+      "title": "FERC Engineering Guidelines, Ch. 12: Water Conveyance",
+      "url": "https://www.ferc.gov/sites/default/files/2020-04/chap12.pdf#page=8",
+      "publisher": "Federal Energy Regulatory Commission",
+      "documentDate": "2018",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Ch. 12, Failure Due to Overpressure, шаг 4: волна при быстром закрытии",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
     }
   ],
   "recordEvidence": [
@@ -14308,6 +14396,102 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "§§ 14.1–14.7: статика, течение и гидравлические системы; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Подшипник",
+      "sourceId": "dict-20261212-skf-bearing-basics",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Модуль 1, с. 1: Why bearings?; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Подшипник скольжения",
+      "sourceId": "dict-20261212-skf-bearing-interfaces",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Модуль 1, с. 2: Friction, Page 2; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Подшипник качения",
+      "sourceId": "dict-20261212-skf-bearing-interfaces",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Модуль 1, с. 2: Friction, Pages 3–4; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Шестерня",
+      "sourceId": "dict-20261212-gost-gear-definitions",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 2.2.4 и примечание; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Зубчатая передача",
+      "sourceId": "dict-20261212-gost-gear-definitions",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пп. 2.1.1–2.1.2: передача и зацепление; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Клапан",
+      "sourceId": "dict-20261212-gost-valve-definitions",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 4.2 и приложение А: клапан как тип арматуры; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Насос",
+      "sourceId": "dict-20261212-gost-pump-definition",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 2.1.1.1: назначение жидкостного насоса; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Напор",
+      "sourceId": "dict-20261212-ksb-pump-head",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Различие между напором насоса, напором системы и геодезической высотой; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Задвижка",
+      "sourceId": "dict-20261212-gost-valve-definitions",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 4.1: направление движения запирающего элемента; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Затвор",
+      "sourceId": "dict-20261212-gost-valve-definitions",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 7.9: детали затвора; п. 4.4: отдельный тип арматуры; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кавитация",
+      "sourceId": "dict-20261212-ksb-cavitation",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Vapour cavitation: образование и схлопывание полостей; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Гидроудар",
+      "sourceId": "dict-20261212-ferc-water-hammer",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Ch. 12, Failure Due to Overpressure, шаг 4: волна при быстром закрытии; редакционное определение, без расширения на другие нормы или области."
     }
   ],
   "policy": {
