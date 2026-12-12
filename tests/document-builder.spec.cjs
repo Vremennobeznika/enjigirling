@@ -502,3 +502,23 @@ test('смета без единицы измерения не показыва�
  await page.getByLabel("Единица измерения",{exact:true}).fill("шт.");
  await expect(page.locator("#summary")).toContainText("Итого: 24,68 ₽");
 });
+
+test("cost-estimate sources distinguish the November FSNB update from applicability",async({page})=>{
+ await page.goto("/document-builder.html");
+ await page.locator("#works").fill("Монтаж СКУД\nМонтаж наружного освещения");
+ await page.locator("summary").getByText("ГОСТ, СП и правила по списку работ").click();
+ const list=page.locator("#builderNorms");
+ await page.locator("#normWorkDate").fill("2026-11-24");
+ await page.locator("#screenNorms").click();
+ await expect(list.getByRole("link",{name:"Приказ № 727/пр",exact:true})).toHaveCount(1);
+ await expect(list.getByRole("link",{name:"Федеральный реестр сметных нормативов",exact:true})).toHaveAttribute("href","https://fgiscs.minstroyrf.ru/frsn/fsnb");
+ await expect(list).toContainText("действовавшую на дату работ");
+ await page.locator("#normWorkDate").fill("2026-11-25");
+ await expect(list.getByRole("link",{name:"Приказ № 727/пр",exact:true})).toHaveCount(0);
+ await page.locator("#screenNorms").click();
+ await expect(list).toContainText("с учётом приказа № 727/пр и последующих изменений");
+ await expect(list).toContainText("Применимость к объекту не подтверждена");
+ await page.locator("#works").fill("Электросварка");
+ await page.locator("#screenNorms").click();
+ await expect(list.getByRole("link",{name:"Приказ № 727/пр",exact:true})).toHaveCount(0);
+});

@@ -14,9 +14,10 @@ function check(value,source,found){
 const education=new Set();
 schools.forEach(s=>check(s,'map-data.js',education));
 const norms=new Set();
-const registry=require('../estimate-norm-registry.js').records;
+const normApi=require('../estimate-norm-registry.js');
+const registry=normApi.records;
 assert.ok(registry.length>=38,'normative registry unexpectedly shortened');
-registry.forEach(r=>check(r,'estimate-norm-registry.js',norms));
+registry.forEach(r=>{check(r,'estimate-norm-registry.js',norms);check(normApi.fsnbEvidence(r),'estimate-norm-registry.js',norms);});
 assert.ok(norms.size>=74,'normative sources unexpectedly shortened');
 const atlas=new Set(), calc={window:{}};
 vm.runInNewContext(fs.readFileSync('calculator-atlas-data.js','utf8'),calc,{timeout:3000});

@@ -348,9 +348,17 @@ $("screenNorms").addEventListener("click",()=>{
  }catch{/* неоднозначный запрос не мешает подбору по работам */}
  if(!lines.length){box.append(e("p","Сначала укажите список работ."));return;}
  if(lines.length>100){box.append(e("p","Проверяйте не более 100 строк за один просмотр."));return;}
- for(const name of lines){
+ const matches=lines.map(name=>({name,sources:window.estimateNorms.match({name})}));
+ const fsnb=matches.flatMap(({sources})=>sources).map(item=>window.estimateNorms.fsnbEvidence?.(item)).find(Boolean);
+ if(fsnb){
+  const hint=e("p","ФСНБ-2022: дополнение № 20 действует с 25.11.2026. Сборники ниже — справочные ссылки. Редакцию и шифр для даты работ сверяйте в реестре. ");
+  for(const [label,url] of [["Приказ № 727/пр",fsnb.orderUrl],["Федеральный реестр сметных нормативов",fsnb.registryUrl],["Дата вступления в силу",fsnb.explanationUrl]]){
+   const link=e("a",label);link.href=url;link.target="_blank";link.rel="noopener noreferrer";hint.append(link," ");
+  }
+  box.append(hint);
+ }
+ for(const {name,sources} of matches){
   const block=e("section");block.append(e("h3",name));
-  const sources=window.estimateNorms.match({name});
   if(!sources.length)block.append(e("p","Совпадений нет. Это пробел реестра, а не отсутствие требований."));
   if(sources.length)block.append(e("p","Подбор по названию. Применимость к объекту не подтверждена."));
   const list=e("ul");

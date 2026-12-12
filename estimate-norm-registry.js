@@ -1,4 +1,14 @@
 (function(root){"use strict";
+const fsnbUpdate=Object.freeze({
+ number:"727/пр", issuedOn:"2026-11-10", effectiveFrom:"2026-11-25",
+ orderUrl:"https://www.minstroyrf.gov.ru/docs/490990/",
+ registryUrl:"https://fgiscs.minstroyrf.ru/frsn/fsnb",
+ explanationUrl:"https://ivanovoexpert.ru/press-center/news/novosti-organizatsii/vstupila-v-deystvie-novaya-redaktsiya-fsnb-2022-2026/"
+});
+const fsnbGroups=new Set(["ГЭСН","ГЭСНм","ГЭСНп"]);
+function fsnbEvidence(record){
+ return fsnbGroups.has(record.group)?fsnbUpdate:null;
+}
 const records=[
   {
     "id": "access",
@@ -332,6 +342,16 @@ const records=[
     "reviewed": "2026-12-09"
   },
   {
+    "id": "pue-cable-lines",
+    "title": "ПУЭ, глава 2.3 (6-е издание)",
+    "group": "Правила",
+    "pattern": "кабельн[а-я]*\\s+лини[а-я]*|(?:^|[^а-я])кл[\\s-]*\\d+(?:[.,]\\d+)?\\s*кв(?=$|[^а-я])|лини[а-я]*\\s+(?:из\\s+)?контрольн[а-я]*\\s+кабел[а-я]*",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_91911/a8c30a4f6c54e68628a2228796641d8e18fe0ed3/",
+    "scope": "П. 2.3.1: силовые кабельные линии до 220 кВ и линии из контрольных кабелей. Это справка об области главы, а не утверждение, что всякая разводка или кабель нуждается в применении этого пункта. Сверьте вид линии и требования проекта.",
+    "status": "section",
+    "reviewed": "2026-12-12"
+  },
+  {
     "id": "gesnm8",
     "title": "ГЭСНм 81-03-08-2022",
     "group": "ГЭСНм",
@@ -653,6 +673,11 @@ function editionDateStatus(record,date){
   const later=catalog.changes.length-included.length;
   return "По карточке на дату работ: изменений и поправок — "+included.length+(later?", более поздних — "+later:"")+". Сверьте полный текст, переходные условия и применимость.";
  }
+ const fsnb=fsnbEvidence(record);
+ if(fsnb){
+  if(date<fsnb.effectiveFrom)return "Работы до 25.11.2026: откройте в ФРСН редакцию, действовавшую на дату работ.";
+  return "Работы с 25.11.2026: сверьте конкретный шифр и редакцию в ФРСН с учётом приказа № 727/пр и последующих изменений. Открытая копия и дата не подтверждают применимость.";
+ }
  if(!edition)return "Нет дат редакции в справочнике: нужна ручная сверка.";
  if(date<edition.effectiveFrom)return "Работы до вступления этой редакции в силу: нужна редакция на дату работ.";
  if(date>=edition.expiresOn)return "Дата работ на границе срока или позже: нужна повторная сверка.";
@@ -666,5 +691,5 @@ function catalogEvidence(record){
   changes:c.changes.map(x=>({...x,label:x.title+" с "+ruDate(x.effectiveFrom)}))
  };
 }
-const api={records,match,statusLabel,editionLabel,editionDateStatus,catalogEvidence};if(typeof module!=="undefined")module.exports=api;else root.estimateNorms=api;
+const api={records,match,statusLabel,editionLabel,editionDateStatus,catalogEvidence,fsnbEvidence};if(typeof module!=="undefined")module.exports=api;else root.estimateNorms=api;
 })(typeof globalThis!=="undefined"?globalThis:this);

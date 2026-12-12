@@ -69,3 +69,22 @@ assert.equal(official.flatMap(x=>x.catalog.changes).length,22);
 assert.ok(ids({name:"Проектирование моста"}).includes("bridge-design"));
 assert.ok(!ids({name:"Ремонт моста"}).includes("bridge-design"));
 assert.ok(ids({name:"Организация строительства"}).includes("organization"));
+
+for(const id of ["gesnm8","gesnm10","gesnp2","gesn1"]){
+ const evidence=registry.fsnbEvidence(byId(id));
+ assert.equal(evidence.number,"727/пр");
+ assert.equal(evidence.effectiveFrom,"2026-11-25");
+ assert.match(dateStatus(id,"2026-11-24"),/действовавшую на дату работ/);
+ assert.match(dateStatus(id,"2026-11-25"),/727\/пр и последующих изменений/);
+ assert.match(dateStatus(id,""),/не указана/);
+}
+assert.equal(registry.fsnbEvidence(byId("earth")),null);
+assert.equal(registry.fsnbEvidence(byId("method")),null);
+
+for(const name of ["Ремонт кабельной линии","Прокладка КЛ-10 кВ","Линия из контрольных кабелей"]){
+ assert.ok(ids({name}).includes("pue-cable-lines"),name);
+}
+for(const name of ["Монтаж видеокамер","Прокладка интернет-кабеля","Внутренняя электропроводка"]){
+ assert.ok(!ids({name}).includes("pue-cable-lines"),name);
+}
+assert.match(byId("pue-cable-lines").scope,/П\. 2\.3\.1/);
