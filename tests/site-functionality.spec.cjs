@@ -404,3 +404,38 @@ test('dictionary: НД is not a blanket obligation and СЦР is not a maintenan
   await expect(card.locator('a[href="'+source+'"]')).toBeVisible();
  }
 });
+
+test('dictionary coverage: all public terms have references in the generated collection and evidence registry',async()=>{
+ const dictionary=require('../knowledge/dictionary.json');
+ const registry=require('../knowledge/source-registry.json');
+ const byId=new Map(registry.sources.map(source=>[source.sourceId,source]));
+ const lookup=new Map();
+ for(const claim of registry.recordEvidence.filter(item=>item.recordType==='dictionary')){
+  const entry=lookup.get(claim.recordId)||new Set();
+  entry.add(byId.get(claim.sourceId)?.url);
+  lookup.set(claim.recordId,entry);
+ }
+ expect(dictionary.items.length).toBeGreaterThanOrEqual(562);
+ const missing=dictionary.items.filter(item=>!item.sources?.length||!item.sources.some(source=>lookup.get(item.term)?.has(source.url)));
+ expect(missing.map(item=>item.term)).toEqual([]);
+});
+
+test('dictionary coverage: work examples and current versus future rules are separate',async({page})=>{
+ const checks=[
+  ['Масштаб','1 октября 2027 года','https://protect.gost.ru/gost/details/c8a1ab70-2670-4e27-b74e-59b7c3f7e060'],
+  ['УГС','перенесено на 1 сентября 2027 года','https://fgosvo.ru/news/view/9139'],
+  ['Реле','не для всех видов реле','https://webstore.iec.ch/en/publication/59762'],
+  ['Предприятие','а не само юридическое лицо','https://rospatent.gov.ru/ru/documents/1-civil-code-of-the-russian-federation-part-one/download#page=154'],
+  ['Катализатор','может участвовать в промежуточных стадиях','https://goldbook.iupac.org/terms/view/C00876'],
+  ['Грузоподъёмность','не заменяет паспортную характеристику','https://protect.gost.ru/gost/details/88543cd2-2a8f-476d-98e8-ce9acbb53988']
+ ];
+ for(const [term,fragment,source] of checks){
+  await page.goto(base+'dictionary.html?q='+encodeURIComponent(term));
+  const card=page.locator('article').filter({has:page.getByRole('heading',{name:term,exact:true})});
+  await expect(card).toHaveCount(1);
+  await expect(card.locator('.eng-desc')).toContainText(fragment);
+  await card.getByText('Источники',{exact:true}).click();
+  await expect(card.locator('a[href="'+source+'"]')).toBeVisible();
+  if(term==='Масштаб') await expect(card.locator('a[href*="gost-2-302-68.pdf"]')).toBeVisible();
+ }
+});

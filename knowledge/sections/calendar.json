@@ -54,9 +54,9 @@
         "embedded-engineer",
         "electrical-engineer"
       ],
-      "note": "Профильная дата для специалистов по робототехнике, автоматике и встраиваемым системам.",
+      "note": "Неофициальная отраслевая дата для специалистов по робототехнике, автоматике и встраиваемым системам.",
       "kind": "editorial",
-      "source": "https://92.mchs.gov.ru/deyatelnost/press-centr/novosti/4675643"
+      "source": "https://roboticsrus.ru/?p=1450"
     },
     {
       "rule": "9 февраля",
@@ -98,7 +98,7 @@
       ],
       "note": "Дата посвящена гражданской защите и системам реагирования на чрезвычайные ситуации.",
       "kind": "editorial",
-      "source": "https://mchs.gov.ru/deyatelnost/press-centr/novosti/1441858"
+      "source": "https://icdo.org/newslist/news.html?idd=74"
     },
     {
       "rule": "2@0",
@@ -120,7 +120,7 @@
       ],
       "note": "Инженерные задачи водного хозяйства, гидротехнических сооружений и управления ресурсами.",
       "kind": "editorial",
-      "source": "https://www.meteorf.gov.ru/special/press/news/16150/"
+      "source": "https://www.un.org/en/observances/water-day/background"
     },
     {
       "rule": "7 апреля",
@@ -207,7 +207,7 @@
       ],
       "note": "Дата отрасли электросвязи и информационного общества.",
       "kind": "editorial",
-      "source": "https://www.itu.int/en/history/Pages/WTISDEventsCollection.aspx"
+      "source": "https://wtisd.itu.int/2026/about/history-of-wtisd/"
     },
     {
       "rule": "20 мая",

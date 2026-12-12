@@ -5,6 +5,9 @@ const html=(text,extra={})=>new Response(text,{headers:{'content-type':'text/htm
 (async()=>{
   assert.equal(await isAccessChallenge(html('<title>Checking your browser</title>')),true);
   assert.equal(await isAccessChallenge(html('<title>Just a moment…</title>')),true);
+  assert.equal(await isAccessChallenge(html('<title>Client Challenge</title>')),true);
+  assert.equal(await isAccessChallenge(html('<title>Client Challenge: case studies</title>')),false);
+  assert.equal(await semanticResponseIssue(new Response('',{status:202,headers:{'x-amzn-waf-action':'Challenge'}}),'https://example.test/record'), 'access_challenge');
   assert.equal(await isAccessChallenge(html('<title>Engineering journal</title>',{'cf-mitigated':'challenge'})),true);
   assert.equal(await isAccessChallenge(html('<title>How browser verification works</title>')),false);
   assert.equal(await isAccessChallenge(html('<title>Engineering journal</title><p>Security: never enter passwords on a challenge page.</p>')),false);
@@ -21,5 +24,5 @@ const html=(text,extra={})=>new Response(text,{headers:{'content-type':'text/htm
   assert.equal(await semanticResponseIssue(new Response('%PDF-1.6',{headers:{'content-type':'application/pdf'}}),'https://example.test/resource.pdf'),null);
   assert.equal(await semanticResponseIssue(new Response('%PDF-1.6',{headers:{'content-type':'application/octet-stream'}}),'https://example.test/resource.pdf'),null);
   assert.equal(await semanticResponseIssue(html('<title>HTML with PDFs</title>'),'https://example.test/resource?next=one.pdf'),null);
-  console.log('16/16 link response checks passed');
+  console.log('19/19 link response checks passed');
 })().catch(err=>{console.error(err);process.exitCode=1;});

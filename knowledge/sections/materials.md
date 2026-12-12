@@ -1234,7 +1234,7 @@
 - **process:** ["needle-punching-nonwovens"]
 - **note:** Матрица и армирование, ориентация, доля наполнителя, метод формования, условия отверждения, испытания и дефекты.
 - **industries:** ["textiles","food"]
-- **sources:** [{"title":"CottonWorks — Технологии производства хлопкового текстиля","url":"https://cottonworks.com/learning-hub/"},{"title":"Sandler — Needlepunch technology","url":"https://www.sandler-group.com/de-en/competencies/needlepunch"}]
+- **sources:** [{"title":"EDANA: что такое нетканое полотно","url":"https://www.edana.org/nw-related-industry/what-are-nonwovens"},{"title":"Sandler — Needlepunch technology","url":"https://www.sandler-group.com/de-en/competencies/needlepunch"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Иглопробивные нетканые полотна применяют для фильтрации и технических изделий. Применимость всей категории к упаковке не проверена.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Трикотажное полотно
@@ -1247,7 +1247,7 @@
 - **process:** ["knitting","sewing"]
 - **note:** Обозначение полимера/волокна; конкретная рецептура и добавки; условия переработки; свойства партии и ограничения применения.
 - **industries:** ["textiles"]
-- **sources:** [{"title":"CottonWorks — Технологии производства хлопкового текстиля","url":"https://cottonworks.com/learning-hub/"},{"title":"CottonWorks — Knit Basics","url":"https://cottonworks.com/learning-hub/knitting/knit-basics/"}]
+- **sources:** [{"title":"ISO 16322-2:2021 — ткани и трикотажные полотна","url":"https://www.iso.org/standard/78781.html"},{"title":"CottonWorks — Knit Basics","url":"https://cottonworks.com/learning-hub/knitting/knit-basics/"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Структура и длина петли влияют на свойства трикотажного полотна.","reviewScope":"Подтверждён только указанный тезис. Остальные поля, технологическая применимость к маркам и критерии приёмки остаются непроверенными.","checkedAt":"2026-10-25"}
 
 ### Швейные нитки
@@ -1260,7 +1260,7 @@
 - **process:** ["sewing"]
 - **note:** Обозначение полимера/волокна; конкретная рецептура и добавки; условия переработки; свойства партии и ограничения применения.
 - **industries:** ["textiles"]
-- **sources:** [{"title":"CottonWorks — Технологии производства хлопкового текстиля","url":"https://cottonworks.com/learning-hub/"},{"title":"Coats — Selecting Your Sewing Threads, Bulletin 07","url":"https://www.coats.com/en-us/info-hub/selecting-your-sewing-threads/"}]
+- **sources:** [{"title":"Coats — Selecting Your Sewing Threads, Bulletin 07","url":"https://www.coats.com/en-us/info-hub/selecting-your-sewing-threads/"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Швейные нитки различаются волокнистым составом, структурой, толщиной и отделкой, влияющими на их поведение при шитье. Численные критерии качества партии не проверены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Основная пряжа
@@ -1273,7 +1273,7 @@
 - **process:** ["warping","warp-sizing"]
 - **note:** Обозначение полимера/волокна; конкретная рецептура и добавки; условия переработки; свойства партии и ограничения применения.
 - **industries:** ["textiles"]
-- **sources:** [{"title":"CottonWorks — Технологии производства хлопкового текстиля","url":"https://cottonworks.com/learning-hub/"},{"title":"CottonWorks — Weaving Basics","url":"https://cottonworks.com/learning-hub/weaving/weaving-basics/"}]
+- **sources:** [{"title":"ISO 3572:1976 — термины ткачества","url":"https://www.iso.org/standard/8977.html"},{"title":"CottonWorks — Weaving Basics","url":"https://cottonworks.com/learning-hub/weaving/weaving-basics/"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Нити основы проходят вдоль ткани и испытывают натяжение и истирание при ткачестве.","reviewScope":"Подтверждён только указанный тезис. Остальные поля, технологическая применимость к маркам и критерии приёмки остаются непроверенными.","checkedAt":"2026-10-25"}
 
 ### Текстильный краситель
@@ -1286,7 +1286,7 @@
 - **process:** ["textile-finishing"]
 - **note:** Состав рецептуры, техническая спецификация, совместимость, условия хранения и переработки, методы контроля и риски применения.
 - **industries:** ["textiles","chemicals"]
-- **sources:** [{"title":"CottonWorks — Технологии производства хлопкового текстиля","url":"https://cottonworks.com/learning-hub/"},{"title":"DyStar — Textile Dyes and Pigments","url":"https://www.dystar.com/textile-dyes-pigments/"}]
+- **sources:** [{"title":"DyStar — Textile Dyes and Pigments","url":"https://www.dystar.com/textile-dyes-pigments/"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Для окрашивания текстиля предлагаются различные классы красителей, подобранные под целлюлозные, полиэфирные, полиамидные и шерстяные волокна. Режим фиксации и допуски не подтверждены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Технический войлок
@@ -1299,7 +1299,7 @@
 - **process:** ["needle-punching-nonwovens"]
 - **note:** Обозначение полимера/волокна; конкретная рецептура и добавки; условия переработки; свойства партии и ограничения применения.
 - **industries:** ["textiles","construction"]
-- **sources:** [{"title":"CottonWorks — Технологии производства хлопкового текстиля","url":"https://cottonworks.com/learning-hub/"},{"title":"Donaldson — Specialty Bag Filters","url":"https://www.donaldson.com/en/products/bag-filters/specialty-replacement-filters/"}]
+- **sources:** [{"title":"BWF Protec: Technical Needle Felts","url":"https://bwf-group.com/en/protec/products/technical-needle-felts/"},{"title":"Donaldson — Specialty Bag Filters","url":"https://www.donaldson.com/en/products/bag-filters/specialty-replacement-filters/"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Иглопробивной технический войлок применяется как материал рукавных фильтров. Тезис относится к описанным фильтровальным материалам; прокладки, изоляция и все виды войлока не проверены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Пиломатериалы из ели
@@ -1494,7 +1494,7 @@
 - **process:** ["conformal-coating"]
 - **note:** Состав рецептуры, техническая спецификация, совместимость, условия хранения и переработки, методы контроля и риски применения.
 - **industries:** ["electronics","polymers"]
-- **sources:** [{"title":"IPC — IPC-4101 Base Materials","url":"https://www.ipc.org/ipc-validation-services-qualified-products-list-qpl-ipc-4101"},{"title":"Conformal Coating Automation: The Final Step to Coating Success","url":"https://www.nordson.com/en/about-us/nordson-blog/electronics-solutions-blogs/conformal-coating-automation-the-final-step-to-coating-success"}]
+- **sources:** [{"title":"IPC-CC-830C — защитные изоляционные покрытия печатных узлов (оглавление и область применения)","url":"https://www.ipc.org/TOC/IPC-CC-830C-toc.pdf#page=1"},{"title":"Conformal Coating Automation: The Final Step to Coating Success","url":"https://www.nordson.com/en/about-us/nordson-blog/electronics-solutions-blogs/conformal-coating-automation-the-final-step-to-coating-success"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Материалы conformal coating предназначены для защитного покрытия плат; их подготовка и отверждение требуют согласованного процесса.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Известняк промышленный

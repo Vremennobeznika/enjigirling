@@ -1199,7 +1199,7 @@
 - **checks:** Толщина, пропуски, пузыри
 - **materials:** ["pcb","solder"]
 - **profession:** electrical-engineer
-- **sources:** [{"title":"IPC — стандарты сборки электроники (обзор) — общий контекст; не техкарта","url":"https://www.ipc.org/news-release/ipc-releases-j-revisions-two-leading-standards-electronics-assembly"},{"title":"Conformal Coating Automation: The Final Step to Coating Success","url":"https://www.nordson.com/en/about-us/nordson-blog/electronics-solutions-blogs/conformal-coating-automation-the-final-step-to-coating-success"}]
+- **sources:** [{"title":"IPC-HDBK-830A — справочник по защитным покрытиям (оглавление; не техкарта)","url":"https://www.ipc.org/TOC/IPC-HDBK-830A.pdf#page=1"},{"title":"Conformal Coating Automation: The Final Step to Coating Success","url":"https://www.nordson.com/en/about-us/nordson-blog/electronics-solutions-blogs/conformal-coating-automation-the-final-step-to-coating-success"}]
 - **evidence:** {"verificationStatus":"source_located","verifiedClaim":"Защитное покрытие наносится на платы; подходящий процесс сушки/отверждения предотвращает миграцию и дефекты покрытия. Состав и численный режим не подтверждены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 - **reviewStatus:** source_located
 
