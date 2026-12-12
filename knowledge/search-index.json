@@ -7513,7 +7513,7 @@
       "id": "term:324",
       "type": "term",
       "title": "ЧПУ",
-      "description": "Числовое программное управление — автоматическое управление станком по программе.",
+      "description": "Числовое программное управление: станок выполняет заданные программой движения и операции. Например, программа задаёт перемещение инструмента, скорость шпинделя и подачу.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A7%D0%9F%D0%A3",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7521,7 +7521,7 @@
       "id": "term:325",
       "type": "term",
       "title": "CAD",
-      "description": "Computer-Aided Design — система автоматизированного проектирования (AutoCAD, Компас).",
+      "description": "Computer-Aided Design: автоматизированное проектирование. CAD используют, чтобы создавать и изменять чертежи и цифровые модели изделий; это не то же самое, что программирование изготовления.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=CAD",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7529,7 +7529,7 @@
       "id": "term:326",
       "type": "term",
       "title": "CAE",
-      "description": "Computer-Aided Engineering — программы инженерного анализа (ANSYS, расчёт прочности).",
+      "description": "Computer-Aided Engineering: компьютерное моделирование и анализ инженерных решений. Примеры: расчёт напряжений методом конечных элементов или моделирование потока жидкости. Расчёт сам по себе не заменяет приёмку изделия.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=CAE",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7537,7 +7537,7 @@
       "id": "term:327",
       "type": "term",
       "title": "CAM",
-      "description": "Computer-Aided Manufacturing — системы автоматизированной подготовки производства.",
+      "description": "Computer-Aided Manufacturing: компьютерная подготовка изготовления изделия. Например, CAM помогает по модели спланировать траектории инструмента и подготовить программу для станка с ЧПУ.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=CAM",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7545,7 +7545,7 @@
       "id": "term:328",
       "type": "term",
       "title": "BIM",
-      "description": "Building Information Modeling — информационное моделирование зданий.",
+      "description": "Building Information Modeling: процесс создания и ведения информации об объекте строительства на разных стадиях его жизненного цикла. Модель объединяет геометрию и структурированные данные, поэтому BIM не сводится к 3D-визуализации.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=BIM",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7569,7 +7569,7 @@
       "id": "term:331",
       "type": "term",
       "title": "ERP",
-      "description": "Enterprise Resource Planning — система планирования ресурсов предприятия (например, 1С).",
+      "description": "Enterprise Resource Planning: система, которая объединяет данные и основные операции предприятия, например финансы, закупки и производство. В отличие от MRP, её задачи не ограничиваются расчётом потребности в материалах.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=ERP",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7577,7 +7577,7 @@
       "id": "term:332",
       "type": "term",
       "title": "CRM",
-      "description": "Customer Relationship Management — система управления взаимоотношениями с клиентами.",
+      "description": "Customer Relationship Management: управление отношениями с действующими и потенциальными клиентами. CRM-система хранит историю взаимодействия с ними, а не только список контактов.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=CRM",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7593,7 +7593,7 @@
       "id": "term:334",
       "type": "term",
       "title": "IoT",
-      "description": "Internet of Things — интернет вещей, сеть связанных между собой устройств.",
+      "description": "Internet of Things, или интернет вещей: сеть устройств, которые обмениваются данными. Например, датчик передаёт показания, а исполнительное устройство получает команды.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=IoT",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7601,7 +7601,7 @@
       "id": "term:335",
       "type": "term",
       "title": "GPS / ГНСС",
-      "description": "Глобальные навигационные спутниковые системы — определение координат по спутникам.",
+      "description": "ГНСС — общее название глобальных навигационных спутниковых систем. GPS — одна из них, как ГЛОНАСС или Galileo. Они дают данные для определения местоположения, навигации и синхронизации времени.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=GPS%20%2F%20%D0%93%D0%9D%D0%A1%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7609,7 +7609,7 @@
       "id": "term:336",
       "type": "term",
       "title": "ГИС",
-      "description": "Геоинформационная система — система для работы с пространственными данными и картами.",
+      "description": "Геоинформационная система: система для хранения, обработки, анализа и отображения данных, привязанных к местоположению. Карта может быть результатом работы ГИС, но не заменяет её функций.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%98%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7617,7 +7617,7 @@
       "id": "term:337",
       "type": "term",
       "title": "ДЗЗ",
-      "description": "Дистанционное зондирование Земли — получение данных о поверхности со спутников.",
+      "description": "Дистанционное зондирование Земли: получение сведений о поверхности или атмосфере с помощью датчиков без прямого контакта с объектом. Датчики могут находиться на спутнике или самолёте.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%97%D0%97",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8313,7 +8313,7 @@
       "id": "term:424",
       "type": "term",
       "title": "BOM",
-      "description": "Bill of Materials — ведомость состава изделия с перечнем компонентов и их количества.",
+      "description": "Bill of Materials: перечень деталей, узлов и материалов с их количеством для изготовления изделия. В многоуровневой BOM отдельно раскрывается состав сборочных единиц.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=BOM",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8569,7 +8569,7 @@
       "id": "term:456",
       "type": "term",
       "title": "Цифровой двойник",
-      "description": "Цифровое представление физического объекта или процесса, связанное с его данными и используемое для анализа или управления.",
+      "description": "В производстве: цифровое представление станка, линии или другого наблюдаемого элемента, которое синхронизируют с этим элементом для конкретной задачи. Сам по себе статический 3D-чертёж двойником не является.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A6%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%B4%D0%B2%D0%BE%D0%B9%D0%BD%D0%B8%D0%BA",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8577,7 +8577,7 @@
       "id": "term:457",
       "type": "term",
       "title": "MES",
-      "description": "Manufacturing Execution System — система оперативного управления и мониторинга производственных процессов.",
+      "description": "Manufacturing Execution System: система для оперативного управления и отслеживания работ на производстве. Она показывает, как выполняются задания на участке, а не только что запланировано.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=MES",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8585,7 +8585,7 @@
       "id": "term:458",
       "type": "term",
       "title": "MRP",
-      "description": "Material Requirements Planning — планирование потребности в материалах на основе производственного плана и структуры изделия.",
+      "description": "Material Requirements Planning: расчёт того, какие материалы и комплектующие нужны, в каком количестве и к какому сроку. Использует производственный план, состав изделия и доступные запасы; классический расчёт сам по себе не проверяет загрузку мощностей.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=MRP",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8593,7 +8593,7 @@
       "id": "term:459",
       "type": "term",
       "title": "BPM",
-      "description": "Business Process Management — управление и совершенствование бизнес-процессов организации.",
+      "description": "Business Process Management: управленческая дисциплина, которая рассматривает работу организации через её процессы. Программы могут помочь управлять процессами, но не заменяют саму дисциплину.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=BPM",
       "dataset": "knowledge/dictionary.json"
     },

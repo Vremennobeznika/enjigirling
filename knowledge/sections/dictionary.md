@@ -1445,23 +1445,28 @@
 
 ### ЧПУ
 - **term:** ЧПУ
-- **def:** Числовое программное управление — автоматическое управление станком по программе.
+- **def:** Числовое программное управление: станок выполняет заданные программой движения и операции. Например, программа задаёт перемещение инструмента, скорость шпинделя и подачу.
+- **sources:** [{"title":"Autodesk: CNC Machining Software · Разделы определения CNC и What is CNC machining?","url":"https://www.autodesk.com/uk/solutions/cnc-machining-software"}]
 
 ### CAD
 - **term:** CAD
-- **def:** Computer-Aided Design — система автоматизированного проектирования (AutoCAD, Компас).
+- **def:** Computer-Aided Design: автоматизированное проектирование. CAD используют, чтобы создавать и изменять чертежи и цифровые модели изделий; это не то же самое, что программирование изготовления.
+- **sources:** [{"title":"Autodesk: CAD/CAM Software · Раздел What is CAD/CAM software?: проектирование и программирование производства","url":"https://www.autodesk.com/ca-en/solutions/cad-cam"}]
 
 ### CAE
 - **term:** CAE
-- **def:** Computer-Aided Engineering — программы инженерного анализа (ANSYS, расчёт прочности).
+- **def:** Computer-Aided Engineering: компьютерное моделирование и анализ инженерных решений. Примеры: расчёт напряжений методом конечных элементов или моделирование потока жидкости. Расчёт сам по себе не заменяет приёмку изделия.
+- **sources:** [{"title":"Autodesk: Computer-Aided Engineering · Определение CAE, примеры FEA и CFD","url":"https://www.autodesk.com/solutions/computer-aided-engineering-cae"}]
 
 ### CAM
 - **term:** CAM
-- **def:** Computer-Aided Manufacturing — системы автоматизированной подготовки производства.
+- **def:** Computer-Aided Manufacturing: компьютерная подготовка изготовления изделия. Например, CAM помогает по модели спланировать траектории инструмента и подготовить программу для станка с ЧПУ.
+- **sources:** [{"title":"Autodesk: CAD/CAM Software · Раздел What is CAD/CAM software?: программирование процессов обработки на ЧПУ","url":"https://www.autodesk.com/ca-en/solutions/cad-cam"}]
 
 ### BIM
 - **term:** BIM
-- **def:** Building Information Modeling — информационное моделирование зданий.
+- **def:** Building Information Modeling: процесс создания и ведения информации об объекте строительства на разных стадиях его жизненного цикла. Модель объединяет геометрию и структурированные данные, поэтому BIM не сводится к 3D-визуализации.
+- **sources:** [{"title":"Autodesk: What Is BIM? · What is BIM?: структурированные данные и стадии жизненного цикла","url":"https://www.autodesk.com/solutions/aec/bim"}]
 
 ### ПО
 - **term:** ПО
@@ -1474,11 +1479,13 @@
 
 ### ERP
 - **term:** ERP
-- **def:** Enterprise Resource Planning — система планирования ресурсов предприятия (например, 1С).
+- **def:** Enterprise Resource Planning: система, которая объединяет данные и основные операции предприятия, например финансы, закупки и производство. В отличие от MRP, её задачи не ограничиваются расчётом потребности в материалах.
+- **sources:** [{"title":"SAP: What is ERP? · What is ERP? и How do ERP systems work?","url":"https://www.sap.com/resources/what-is-erp"}]
 
 ### CRM
 - **term:** CRM
-- **def:** Customer Relationship Management — система управления взаимоотношениями с клиентами.
+- **def:** Customer Relationship Management: управление отношениями с действующими и потенциальными клиентами. CRM-система хранит историю взаимодействия с ними, а не только список контактов.
+- **sources:** [{"title":"Salesforce: What Is CRM? · Введение: отслеживание взаимодействий с клиентами и потенциальными клиентами","url":"https://www.salesforce.com/ca/crm/what-is-crm/"}]
 
 ### ЦПС
 - **term:** ЦПС
@@ -1486,19 +1493,23 @@
 
 ### IoT
 - **term:** IoT
-- **def:** Internet of Things — интернет вещей, сеть связанных между собой устройств.
+- **def:** Internet of Things, или интернет вещей: сеть устройств, которые обмениваются данными. Например, датчик передаёт показания, а исполнительное устройство получает команды.
+- **sources:** [{"title":"NIST CSRC Glossary: Internet of Things · Определение из NIST SP 1800-16B: соединение, взаимодействие и обмен данными","url":"https://csrc.nist.gov/glossary/term/internet_of_things"}]
 
 ### GPS / ГНСС
 - **term:** GPS / ГНСС
-- **def:** Глобальные навигационные спутниковые системы — определение координат по спутникам.
+- **def:** ГНСС — общее название глобальных навигационных спутниковых систем. GPS — одна из них, как ГЛОНАСС или Galileo. Они дают данные для определения местоположения, навигации и синхронизации времени.
+- **sources:** [{"title":"GPS.gov: Other Global Navigation Satellite Systems · Введение и перечень глобальных систем: GPS, ГЛОНАСС, Galileo","url":"https://www.gps.gov/other-global-navigation-satellite-systems-gnss"}]
 
 ### ГИС
 - **term:** ГИС
-- **def:** Геоинформационная система — система для работы с пространственными данными и картами.
+- **def:** Геоинформационная система: система для хранения, обработки, анализа и отображения данных, привязанных к местоположению. Карта может быть результатом работы ГИС, но не заменяет её функций.
+- **sources:** [{"title":"USGS: Lidar Base Specification Glossary · Статья geographic information system (GIS)","url":"https://www.usgs.gov/ngp-standards-and-specifications/lidar-base-specification-glossary"}]
 
 ### ДЗЗ
 - **term:** ДЗЗ
-- **def:** Дистанционное зондирование Земли — получение данных о поверхности со спутников.
+- **def:** Дистанционное зондирование Земли: получение сведений о поверхности или атмосфере с помощью датчиков без прямого контакта с объектом. Датчики могут находиться на спутнике или самолёте.
+- **sources:** [{"title":"NASA Earth Observatory: Remote Sensing · Введение: бесконтактное наблюдение; платформы и регистрируемые сигналы","url":"https://science.nasa.gov/earth/earth-observatory/remote-sensing/"}]
 
 ### ОВОС
 - **term:** ОВОС
@@ -1866,7 +1877,8 @@
 
 ### BOM
 - **term:** BOM
-- **def:** Bill of Materials — ведомость состава изделия с перечнем компонентов и их количества.
+- **def:** Bill of Materials: перечень деталей, узлов и материалов с их количеством для изготовления изделия. В многоуровневой BOM отдельно раскрывается состав сборочных единиц.
+- **sources:** [{"title":"SAP: What is MRP? · How does MRP work?, шаг 1: состав изделия и уровни подузлов","url":"https://www.sap.com/resources/what-is-material-resource-planning-mrp"}]
 
 ### PDM
 - **term:** PDM
@@ -2004,19 +2016,23 @@
 
 ### Цифровой двойник
 - **term:** Цифровой двойник
-- **def:** Цифровое представление физического объекта или процесса, связанное с его данными и используемое для анализа или управления.
+- **def:** В производстве: цифровое представление станка, линии или другого наблюдаемого элемента, которое синхронизируют с этим элементом для конкретной задачи. Сам по себе статический 3D-чертёж двойником не является.
+- **sources:** [{"title":"NIST AMS 100-68 · Введение: manufacturing digital twin по ISO 23247","url":"https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.100-68.pdf#page=8"}]
 
 ### MES
 - **term:** MES
-- **def:** Manufacturing Execution System — система оперативного управления и мониторинга производственных процессов.
+- **def:** Manufacturing Execution System: система для оперативного управления и отслеживания работ на производстве. Она показывает, как выполняются задания на участке, а не только что запланировано.
+- **sources:** [{"title":"Siemens: Manufacturing execution system software · Введение и Production tracking: выполнение и отслеживание производства","url":"https://www.siemens.com/en-us/solutions/manufacturing-execution-system-mes/"}]
 
 ### MRP
 - **term:** MRP
-- **def:** Material Requirements Planning — планирование потребности в материалах на основе производственного плана и структуры изделия.
+- **def:** Material Requirements Planning: расчёт того, какие материалы и комплектующие нужны, в каком количестве и к какому сроку. Использует производственный план, состав изделия и доступные запасы; классический расчёт сам по себе не проверяет загрузку мощностей.
+- **sources:** [{"title":"SAP: What is MRP? · How does MRP work? и Capacity planning with MRP","url":"https://www.sap.com/resources/what-is-material-resource-planning-mrp"}]
 
 ### BPM
 - **term:** BPM
-- **def:** Business Process Management — управление и совершенствование бизнес-процессов организации.
+- **def:** Business Process Management: управленческая дисциплина, которая рассматривает работу организации через её процессы. Программы могут помочь управлять процессами, но не заменяют саму дисциплину.
+- **sources:** [{"title":"ABPMP: The BPM Profession · Введение: управленческая дисциплина и поддерживающие технологии","url":"https://www.abpmp.org/general/custom.asp?page=BPM_Profession"}]
 
 ### KPI
 - **term:** KPI
