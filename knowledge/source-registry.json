@@ -5129,6 +5129,160 @@
       "appliesTo": "Overview и SQC versus SPC: статистические методы контроля процесса",
       "access": "public_text",
       "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-twin",
+      "title": "NIST AMS 100-68",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.100-68.pdf#page=8",
+      "publisher": "NIST",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение: manufacturing digital twin по ISO 23247",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-mes",
+      "title": "Siemens: Manufacturing execution system software",
+      "url": "https://www.siemens.com/en-us/solutions/manufacturing-execution-system-mes/",
+      "publisher": "Siemens",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение и Production tracking: выполнение и отслеживание производства",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-mrp",
+      "title": "SAP: What is MRP?",
+      "url": "https://www.sap.com/resources/what-is-material-resource-planning-mrp",
+      "publisher": "SAP",
+      "documentDate": "2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "How does MRP work? и Capacity planning with MRP; How does MRP work?, шаг 1: состав изделия и уровни подузлов",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-bpm",
+      "title": "ABPMP: The BPM Profession",
+      "url": "https://www.abpmp.org/general/custom.asp?page=BPM_Profession",
+      "publisher": "ABPMP International",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение: управленческая дисциплина и поддерживающие технологии",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-erp",
+      "title": "SAP: What is ERP?",
+      "url": "https://www.sap.com/resources/what-is-erp",
+      "publisher": "SAP",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "What is ERP? и How do ERP systems work?",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-crm",
+      "title": "Salesforce: What Is CRM?",
+      "url": "https://www.salesforce.com/ca/crm/what-is-crm/",
+      "publisher": "Salesforce",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение: отслеживание взаимодействий с клиентами и потенциальными клиентами",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gnss",
+      "title": "GPS.gov: Other Global Navigation Satellite Systems",
+      "url": "https://www.gps.gov/other-global-navigation-satellite-systems-gnss",
+      "publisher": "U.S. Government / GPS.gov",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение и перечень глобальных систем: GPS, ГЛОНАСС, Galileo",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gis",
+      "title": "USGS: Lidar Base Specification Glossary",
+      "url": "https://www.usgs.gov/ngp-standards-and-specifications/lidar-base-specification-glossary",
+      "publisher": "USGS",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Статья geographic information system (GIS)",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-remote",
+      "title": "NASA Earth Observatory: Remote Sensing",
+      "url": "https://science.nasa.gov/earth/earth-observatory/remote-sensing/",
+      "publisher": "NASA",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение: бесконтактное наблюдение; платформы и регистрируемые сигналы",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-iot",
+      "title": "NIST CSRC Glossary: Internet of Things",
+      "url": "https://csrc.nist.gov/glossary/term/internet_of_things",
+      "publisher": "NIST",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Определение из NIST SP 1800-16B: соединение, взаимодействие и обмен данными",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-cadcam",
+      "title": "Autodesk: CAD/CAM Software",
+      "url": "https://www.autodesk.com/ca-en/solutions/cad-cam",
+      "publisher": "Autodesk",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Раздел What is CAD/CAM software?: проектирование и программирование производства; Раздел What is CAD/CAM software?: программирование процессов обработки на ЧПУ",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-cae",
+      "title": "Autodesk: Computer-Aided Engineering",
+      "url": "https://www.autodesk.com/solutions/computer-aided-engineering-cae",
+      "publisher": "Autodesk",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Определение CAE, примеры FEA и CFD",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-cnc",
+      "title": "Autodesk: CNC Machining Software",
+      "url": "https://www.autodesk.com/uk/solutions/cnc-machining-software",
+      "publisher": "Autodesk",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Разделы определения CNC и What is CNC machining?",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-bim",
+      "title": "Autodesk: What Is BIM?",
+      "url": "https://www.autodesk.com/solutions/aec/bim",
+      "publisher": "Autodesk",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "What is BIM?: структурированные данные и стадии жизненного цикла",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
     }
   ],
   "recordEvidence": [
@@ -15099,6 +15253,134 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "Overview и SQC versus SPC: статистические методы контроля процесса; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ЧПУ",
+      "sourceId": "dict-20261212-cnc",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разделы определения CNC и What is CNC machining?; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "CAD",
+      "sourceId": "dict-20261212-cadcam",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Раздел What is CAD/CAM software?: проектирование и программирование производства; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "CAE",
+      "sourceId": "dict-20261212-cae",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Определение CAE, примеры FEA и CFD; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "CAM",
+      "sourceId": "dict-20261212-cadcam",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Раздел What is CAD/CAM software?: программирование процессов обработки на ЧПУ; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "BIM",
+      "sourceId": "dict-20261212-bim",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "What is BIM?: структурированные данные и стадии жизненного цикла; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ERP",
+      "sourceId": "dict-20261212-erp",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "What is ERP? и How do ERP systems work?; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "CRM",
+      "sourceId": "dict-20261212-crm",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение: отслеживание взаимодействий с клиентами и потенциальными клиентами; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "IoT",
+      "sourceId": "dict-20261212-iot",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Определение из NIST SP 1800-16B: соединение, взаимодействие и обмен данными; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "GPS / ГНСС",
+      "sourceId": "dict-20261212-gnss",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение и перечень глобальных систем: GPS, ГЛОНАСС, Galileo; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ГИС",
+      "sourceId": "dict-20261212-gis",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Статья geographic information system (GIS); редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ДЗЗ",
+      "sourceId": "dict-20261212-remote",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение: бесконтактное наблюдение; платформы и регистрируемые сигналы; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "BOM",
+      "sourceId": "dict-20261212-mrp",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "How does MRP work?, шаг 1: состав изделия и уровни подузлов; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Цифровой двойник",
+      "sourceId": "dict-20261212-twin",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение: manufacturing digital twin по ISO 23247; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "MES",
+      "sourceId": "dict-20261212-mes",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение и Production tracking: выполнение и отслеживание производства; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "MRP",
+      "sourceId": "dict-20261212-mrp",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "How does MRP work? и Capacity planning with MRP; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "BPM",
+      "sourceId": "dict-20261212-bpm",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение: управленческая дисциплина и поддерживающие технологии; редакционное определение, без расширения на другие нормы или области."
     }
   ],
   "policy": {
