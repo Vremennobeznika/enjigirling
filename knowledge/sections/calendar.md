@@ -80,7 +80,7 @@
 - **ids:** ["civil-defense-engineer"]
 - **note:** Дата посвящена гражданской защите и системам реагирования на чрезвычайные ситуации.
 - **kind:** editorial
-- **source:** https://mchs.gov.ru/event/civil-defanse-ww
+- **source:** https://mchs.gov.ru/deyatelnost/press-centr/novosti/1441858
 
 ### День геодезии и картографии — геодезические инженеры
 - **rule:** 2@0
@@ -377,7 +377,7 @@
 - **ids:** ["food-engineer"]
 - **note:** Традиционная дата пищевой отрасли. Отмечается в третье воскресенье октября.
 - **kind:** editorial
-- **source:** https://infocenter.cntd.ru/news/read/konsorcium-kodeks-pozdravliaet-specialistov-s-professionalnym-prazdnikom-dnem-rabotnika-pishhevoi-promyslennosti/novosti-pischevoy-otrasli
+- **source:** https://54.rosstat.gov.ru/storage/mediabank/Fb09p3G2/p54_PRESS268_2020.pdf#page=1
 
 ### День работников дорожного хозяйства — дорожные инженеры
 - **rule:** 3@0

@@ -6521,7 +6521,7 @@
       "id": "term:200",
       "type": "term",
       "title": "Токарная обработка",
-      "description": "Обработка вращающейся заготовки резцом на токарном станке для получения тел вращения.",
+      "description": "Обработка резанием, при которой заготовка вращается, а режущий инструмент снимает материал. Так получают, например, цилиндрические и профильные поверхности.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%BE%D0%BA%D0%B0%D1%80%D0%BD%D0%B0%D1%8F%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6889,7 +6889,7 @@
       "id": "term:246",
       "type": "term",
       "title": "Технологический процесс",
-      "description": "Последовательность операций по изготовлению продукции.",
+      "description": "Часть производственного процесса, где целенаправленно меняют или проверяют состояние предмета труда. Например, обработка и контроль размеров детали могут входить в один процесс.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7849,7 +7849,7 @@
       "id": "term:366",
       "type": "term",
       "title": "Технологическая документация",
-      "description": "Комплект документов, устанавливающих порядок изготовления, контроля и обслуживания изделия или выполнения процесса.",
+      "description": "Совокупность документов, которые описывают выполняемые процессы и отдельные операции изготовления или ремонта изделия. Не сводится к чертежам детали.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7857,7 +7857,7 @@
       "id": "term:367",
       "type": "term",
       "title": "Технологическая операция",
-      "description": "Законченная часть технологического процесса, выполняемая на одном рабочем месте.",
+      "description": "Отдельная завершённая часть технологического процесса на одном рабочем месте. Может включать несколько переходов.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7865,7 +7865,7 @@
       "id": "term:368",
       "type": "term",
       "title": "Технологический переход",
-      "description": "Часть операции, выполняемая при неизменном инструменте и условиях обработки.",
+      "description": "Завершённая часть операции: средства оснащения, режим и установка остаются теми же. Смена инструмента может быть вспомогательным переходом.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7889,7 +7889,7 @@
       "id": "term:371",
       "type": "term",
       "title": "Норма времени",
-      "description": "Регламентированное время, необходимое для выполнения определённой работы при заданных условиях.",
+      "description": "Установленное время для заданного объёма работы в оговорённых производственных условиях и при нужной квалификации исполнителя. Не равно любому замеренному времени.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%BE%D1%80%D0%BC%D0%B0%20%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7897,7 +7897,7 @@
       "id": "term:372",
       "type": "term",
       "title": "Штучное время",
-      "description": "Время, затрачиваемое на изготовление одной единицы изделия или выполнение одной операции.",
+      "description": "Время на одно изделие: при одновременной обработке нескольких изделий цикл операции делят на их количество. Для сборочной операции берут её календарную длительность.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A8%D1%82%D1%83%D1%87%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7905,7 +7905,7 @@
       "id": "term:373",
       "type": "term",
       "title": "Подготовительно-заключительное время",
-      "description": "Время на подготовку рабочего места, оборудования и завершение работ перед началом и после выполнения партии.",
+      "description": "В нормировании — время подготовки людей и средств производства к операции и действий по их возвращению к исходному состоянию после неё. Отличается от нормы на одну единицу работы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%B7%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8009,7 +8009,7 @@
       "id": "term:386",
       "type": "term",
       "title": "Дефект",
-      "description": "Несоответствие установленному требованию, способное повлиять на характеристики или пригодность продукции.",
+      "description": "Недостаток, связанный с тем, пригоден ли результат для ожидаемого применения. Не всякое формальное несоответствие означает дефект изделия.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%B5%D1%84%D0%B5%D0%BA%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8017,7 +8017,7 @@
       "id": "term:387",
       "type": "term",
       "title": "Несоответствие",
-      "description": "Невыполнение заданного требования к продукции, процессу, документации или системе.",
+      "description": "Ситуация, когда заданное требование не выполнено. Например, отсутствует требуемая запись контроля, даже если у самой детали не обнаружено дефекта.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%B5%D1%81%D0%BE%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8025,7 +8025,7 @@
       "id": "term:388",
       "type": "term",
       "title": "Критический дефект",
-      "description": "Дефект, создающий недопустимый риск безопасности, работоспособности или соответствия обязательным требованиям.",
+      "description": "Одна из категорий тяжести дефекта. Какой дефект относится к критическим, определяют по утверждённым критериям конкретного изделия, а не только по его названию.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D1%80%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8057,7 +8057,7 @@
       "id": "term:392",
       "type": "term",
       "title": "СМК",
-      "description": "Система менеджмента качества — совокупность процессов и правил управления качеством организации.",
+      "description": "Система менеджмента качества: согласованные процессы и правила, с помощью которых организация управляет качеством и выполнением требований. ISO 9000 объясняет её принципы и термины; требования к СМК задаёт ISO 9001.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%9C%D0%9A",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8177,7 +8177,7 @@
       "id": "term:407",
       "type": "term",
       "title": "Установ",
-      "description": "Часть технологической операции, выполняемая при неизменном закреплении заготовки.",
+      "description": "Часть операции, в которой заготовку или собираемый узел не перезакрепляют. В одном установе возможны несколько переходов.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8185,7 +8185,7 @@
       "id": "term:408",
       "type": "term",
       "title": "Припуск",
-      "description": "Слой материала, удаляемый или изменяемый при последующей обработке для получения заданных размеров и качества поверхности.",
+      "description": "Слой материала, который снимают с заготовки, чтобы получить требуемую поверхность, например нужный размер или шероховатость. Это не допуск на полученный размер.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D1%80%D0%B8%D0%BF%D1%83%D1%81%D0%BA",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8193,7 +8193,7 @@
       "id": "term:409",
       "type": "term",
       "title": "Заготовка",
-      "description": "Предмет производства, из которого последующей обработкой получают деталь.",
+      "description": "Предмет труда, из которого делают деталь, меняя форму, размеры, свойства поверхности или материала. До первой операции это исходная заготовка.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%97%D0%B0%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8201,7 +8201,7 @@
       "id": "term:410",
       "type": "term",
       "title": "Оснастка",
-      "description": "Приспособления и вспомогательные устройства, применяемые для изготовления, сборки или контроля изделий.",
+      "description": "Средства, которыми дополняют технологическое оборудование для выполнения нужной части процесса. Приспособление, инструмент или штамп могут быть оснасткой.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D1%81%D0%BD%D0%B0%D1%81%D1%82%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8209,7 +8209,7 @@
       "id": "term:411",
       "type": "term",
       "title": "Приспособление",
-      "description": "Устройство для установки, закрепления и ориентирования заготовки, детали или инструмента.",
+      "description": "Часть технологической оснастки, которая фиксирует, устанавливает или направляет заготовку либо инструмент при операции. Пример: приспособление для сверления.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D1%80%D0%B8%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8217,7 +8217,7 @@
       "id": "term:412",
       "type": "term",
       "title": "Режим резания",
-      "description": "Совокупность параметров обработки резанием: скорость, подача, глубина резания и связанные с ними условия.",
+      "description": "Набор параметров обработки резанием. Для точения к основным относятся скорость резания, подача и глубина; конкретные значения зависят от операции, материала и инструмента.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B5%D0%B6%D0%B8%D0%BC%20%D1%80%D0%B5%D0%B7%D0%B0%D0%BD%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8225,7 +8225,7 @@
       "id": "term:413",
       "type": "term",
       "title": "Скорость резания",
-      "description": "Скорость относительного движения режущей кромки и обрабатываемой поверхности в зоне резания.",
+      "description": "Относительная скорость режущей кромки и поверхности в направлении главного движения резания. При точении её выражают в метрах в минуту; это не частота вращения шпинделя.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D1%8C%20%D1%80%D0%B5%D0%B7%D0%B0%D0%BD%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8233,7 +8233,7 @@
       "id": "term:414",
       "type": "term",
       "title": "Подача",
-      "description": "Перемещение инструмента или заготовки за один оборот, зуб, ход или единицу времени в зависимости от метода обработки.",
+      "description": "Продвижение инструмента относительно заготовки в направлении подачи. Для точения её часто задают в миллиметрах на оборот; при других операциях применяют иные единицы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%BE%D0%B4%D0%B0%D1%87%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8241,7 +8241,7 @@
       "id": "term:415",
       "type": "term",
       "title": "Глубина резания",
-      "description": "Толщина слоя материала, снимаемого режущим инструментом за один проход.",
+      "description": "В наружном точении — толщина снимаемого слоя по радиусу за проход. Уменьшение диаметра от такого прохода вдвое больше глубины резания.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D0%B0%20%D1%80%D0%B5%D0%B7%D0%B0%D0%BD%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8273,7 +8273,7 @@
       "id": "term:419",
       "type": "term",
       "title": "3D-модель",
-      "description": "Цифровое объёмное представление геометрии объекта в системе автоматизированного проектирования.",
+      "description": "Цифровое описание трёхмерной формы. В CAD её можно представить, например, объёмным телом или набором поверхностей; это не то же самое, что картинка отрисованной детали.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=3D-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8281,7 +8281,7 @@
       "id": "term:420",
       "type": "term",
       "title": "Параметрическое моделирование",
-      "description": "Создание модели, геометрия которой управляется заданными параметрами и взаимосвязями.",
+      "description": "Способ строить модель с помощью параметров, связанных с её размерами, элементами или ограничениями. При изменении параметра пересчитываются зависящие от него элементы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8289,7 +8289,7 @@
       "id": "term:421",
       "type": "term",
       "title": "Твердотельное моделирование",
-      "description": "Метод построения цифровых моделей, представляющих объекты как замкнутые объёмы с физически определённой геометрией.",
+      "description": "Построение модели как тела, которое ограничивает замкнутый объём. Это отличает его от отдельной поверхности без толщины.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B2%D0%B5%D1%80%D0%B4%D0%BE%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8297,7 +8297,7 @@
       "id": "term:422",
       "type": "term",
       "title": "Поверхностное моделирование",
-      "description": "Метод построения цифровой геометрии с помощью поверхностей, описывающих форму объекта.",
+      "description": "Построение формы из поверхностей. Модель может не замыкать объём; чтобы получить тело, иногда поверхности нужно замкнуть или задать толщину.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%BE%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%BE%D1%81%D1%82%D0%BD%D0%BE%D0%B5%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8305,7 +8305,7 @@
       "id": "term:423",
       "type": "term",
       "title": "Сборка",
-      "description": "Цифровая или физическая совокупность деталей и узлов, соединённых в изделие.",
+      "description": "В контексте CAD — модель из связанных компонентов. Их взаимное положение и допустимые движения задают сборочными связями. Не путать с производственной операцией соединения деталей.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%B1%D0%BE%D1%80%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8321,7 +8321,7 @@
       "id": "term:425",
       "type": "term",
       "title": "PDM",
-      "description": "Product Data Management — управление инженерными данными, версиями и документами изделия.",
+      "description": "Управление инженерными данными об изделии, например моделями, чертежами, версиями и доступом к ним. PDM может входить в PLM, но не охватывает весь жизненный цикл.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=PDM",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8329,7 +8329,7 @@
       "id": "term:426",
       "type": "term",
       "title": "PLM",
-      "description": "Product Lifecycle Management — управление данными и процессами на протяжении жизненного цикла изделия.",
+      "description": "Управление данными и процессами по всему жизненному циклу изделия, от разработки до производства, обслуживания и завершения эксплуатации. Шире хранения файлов CAD.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=PLM",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8337,7 +8337,7 @@
       "id": "term:427",
       "type": "term",
       "title": "ECAD",
-      "description": "Electrical Computer-Aided Design — системы автоматизированного проектирования электрических и электронных схем и изделий.",
+      "description": "САПР для электронных схем и печатных плат. Например, в ней ведут схему, размещение компонентов и трассировку платы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=ECAD",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8345,7 +8345,7 @@
       "id": "term:428",
       "type": "term",
       "title": "MCAD",
-      "description": "Mechanical Computer-Aided Design — системы автоматизированного проектирования механических конструкций и деталей.",
+      "description": "САПР для механической части изделия: например, геометрии деталей, корпусов и сборок. При работе над устройством её модели согласуют с данными электронной части.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=MCAD",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8353,7 +8353,7 @@
       "id": "term:429",
       "type": "term",
       "title": "DXF",
-      "description": "Формат обмена чертежами и геометрическими данными между CAD-системами.",
+      "description": "Обменный формат Autodesk для данных чертежей. Бывает текстовым и двоичным; при обмене нужно учитывать версию и поддерживаемые объекты.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=DXF",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8361,7 +8361,7 @@
       "id": "term:430",
       "type": "term",
       "title": "STEP",
-      "description": "Международный формат обмена данными о цифровом представлении изделий и их геометрии.",
+      "description": "Семейство стандартов ISO 10303 для представления и обмена данными об изделии. Расширение .step обычно используют для обменного файла; состав данных зависит от выбранного прикладного протокола и экспорта.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=STEP",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8369,7 +8369,7 @@
       "id": "term:431",
       "type": "term",
       "title": "STL",
-      "description": "Формат треугольной сетки, широко применяемый для передачи геометрии в аддитивное производство и 3D-печать.",
+      "description": "Формат поверхности 3D-объекта в виде треугольной сетки. Есть текстовый и двоичный варианты; STL не хранит историю построения модели.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=STL",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8377,7 +8377,7 @@
       "id": "term:432",
       "type": "term",
       "title": "G-код",
-      "description": "Набор команд, описывающих перемещения и технологические действия станка с ЧПУ.",
+      "description": "Распространённое обозначение языка управляющих программ ЧПУ. Состав команд и их трактовка могут зависеть от контроллера; файл нельзя считать универсальным для всех станков.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=G-%D0%BA%D0%BE%D0%B4",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8385,7 +8385,7 @@
       "id": "term:433",
       "type": "term",
       "title": "Постпроцессор",
-      "description": "Программный модуль, преобразующий траекторию обработки CAM-системы в управляющую программу конкретного оборудования.",
+      "description": "В CAM — средство преобразования рассчитанных траекторий в управляющую программу для конкретного станка и его контроллера.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%BE%D1%81%D1%82%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8681,7 +8681,7 @@
       "id": "term:470",
       "type": "term",
       "title": "Управление конфигурацией",
-      "description": "Контроль состава, версий и взаимосвязей компонентов изделия и связанных с ним документов.",
+      "description": "Идентификация состава и состояния изделия, контроль изменений, учёт их статуса и проверка конфигурации. Это не просто архивация старых файлов.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B5%D0%B9",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8713,7 +8713,7 @@
       "id": "term:474",
       "type": "term",
       "title": "Надёжность",
-      "description": "Способность объекта сохранять требуемые функции и характеристики в заданных условиях в течение установленного времени.",
+      "description": "Свойство объекта сохранять способность выполнять нужные функции во времени при заданных условиях. Может включать безотказность, долговечность, ремонтопригодность и сохраняемость.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%B0%D0%B4%D1%91%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8721,7 +8721,7 @@
       "id": "term:475",
       "type": "term",
       "title": "Безотказность",
-      "description": "Способность объекта непрерывно сохранять работоспособность в течение заданного времени или наработки.",
+      "description": "Способность оставаться работоспособным без перерыва в течение заданного времени или наработки в оговорённых условиях. Не равна всей надёжности.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%91%D0%B5%D0%B7%D0%BE%D1%82%D0%BA%D0%B0%D0%B7%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8729,7 +8729,7 @@
       "id": "term:476",
       "type": "term",
       "title": "Ремонтопригодность",
-      "description": "Приспособленность объекта к предупреждению, обнаружению и устранению отказов и неисправностей.",
+      "description": "Приспособленность объекта к поддержанию и восстановлению работоспособности обслуживанием и ремонтом. Это характеристика объекта, а не факт уже выполненного ремонта.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%BF%D1%80%D0%B8%D0%B3%D0%BE%D0%B4%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8777,7 +8777,7 @@
       "id": "term:482",
       "type": "term",
       "title": "Ресурсные испытания",
-      "description": "Испытания для определения или подтверждения ресурса, долговечности и способности изделия работать заданное время или наработку.",
+      "description": "Испытания на долговечность: оценивают или проверяют, какую наработку выдерживает объект до предельного состояния в заданных условиях.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B5%D1%81%D1%83%D1%80%D1%81%D0%BD%D1%8B%D0%B5%20%D0%B8%D1%81%D0%BF%D1%8B%D1%82%D0%B0%D0%BD%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },

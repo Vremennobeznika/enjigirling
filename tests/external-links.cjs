@@ -4,8 +4,8 @@
 const fs=require('node:fs');
 const vm=require('node:vm');
 const path=require('node:path');
-const {isAccessChallenge}=require('./external-link-response.cjs');
-const sources=['resources-data.js','data.js','map-data.js','salary-sources.js','materials-data.js','processes-data.js','career-standards-data.js','calendar-data.js','dictionary-data.js','coding-data.js'];
+const {semanticResponseIssue}=require('./external-link-response.cjs');
+const sources=['resources-data.js','data.js','map-data.js','salary-sources.js','materials-data.js','processes-data.js','career-standards-data.js','calendar-data.js','dictionary-data.js','coding-data.js','calculator-atlas-data.js','estimate-norm-registry.js'];
 const links=new Map();
 function add(url,source){
  if(typeof url!=='string'||!/^https?:\/\//i.test(url))return;
@@ -25,6 +25,10 @@ for(const file of sources){
      if(typeof v==='object')for(const x of Object.values(v))walk(x,depth+1);
    };
    walk(sandbox.window);
+   if(file==='estimate-norm-registry.js'){
+     if(!Array.isArray(sandbox.estimateNorms?.records))throw Error('Document Builder normative inventory not loaded');
+     walk(sandbox.estimateNorms.records);
+   }
    if(file==='resources-data.js')walk(vm.runInNewContext(code+'\nresources',{}, {timeout:3000}));
    if(file==='coding-data.js')walk(vm.runInNewContext(code+'\ncodingResources',{}, {timeout:3000}));
    if(file==='map-data.js')walk(vm.runInNewContext(code+'\nfederalDistricts',{}, {timeout:3000}));
@@ -69,9 +73,16 @@ async function check(url){
    const response=await fetch(url,{method:'GET',redirect:'follow',signal:controller.signal,headers:{'User-Agent':'ENJIGIRLING-link-audit/1.0'}});
    const status=response.status;
    const successful=status>=200&&status<400;
-   const challenge=successful&&await isAccessChallenge(response);
+   const issue=successful&&await semanticResponseIssue(response,url);
    if(response.body&&!response.body.locked)await response.body.cancel().catch(()=>{});
-   if(challenge)return {url,status,result:'unverified',reason:'Browser verification or access challenge, not the requested page',sources:[...(links.get(url)||[])]};
+   if(issue){
+     const reason={
+       access_challenge:'Browser verification or access challenge, not the requested page',
+       missing_page_title:'HTTP success but page title indicates not found; confirm manually',
+       pdf_returned_html:'PDF address returned an HTML page; confirm the document manually'
+     }[issue];
+     return {url,status,result:'unverified',reason,sources:[...(links.get(url)||[])]};
+   }
    const siteAccessRestricted=manualBrowserChecked.has(url)&&(status===404||status===410);
    return {url,status,result:siteAccessRestricted?'unverified':status>=200&&status<400?'ok':status===404||status===410?'broken':'unverified',reason:siteAccessRestricted?'HTTP 404 from CI client; publisher page opened independently (not validated by CI; see audit records)':'',sources:[...(links.get(url)||[])]};
  }catch(e){return {url,status:null,result:'unverified',reason:String(e.message||e).slice(0,140),sources:[...(links.get(url)||[])]};}
@@ -85,7 +96,7 @@ if(process.argv.includes('--inventory')){
  const summary={scope:retryReport?'previously_unverified':'full_inventory',retryReport:retryReport||null,checked:results.length,ok:results.filter(x=>x.result==='ok').length,broken:results.filter(x=>x.result==='broken').length,unverified:results.filter(x=>x.result==='unverified').length,generatedAt:new Date().toISOString()};
  fs.mkdirSync('audit',{recursive:true});
  fs.writeFileSync('audit/external-links.json',JSON.stringify({summary,results},null,2)+'\n');
- const report=['# External link audit','',...Object.entries(summary).map(([k,v])=>'- '+k+': '+v),'','## Broken (HTTP 404 / 410)','',...results.filter(x=>x.result==='broken').map(x=>'- '+x.status+' '+x.url+' ('+x.sources.join(', ')+')'),'','## Unverified (network errors, anti-bot or other HTTP status)','',...results.filter(x=>x.result==='unverified').map(x=>'- '+(x.status||x.reason)+' '+x.url)];
+ const report=['# External link audit','',...Object.entries(summary).map(([k,v])=>'- '+k+': '+v),'','## Broken (HTTP 404 / 410)','',...results.filter(x=>x.result==='broken').map(x=>'- '+x.status+' '+x.url+' ('+x.sources.join(', ')+')'),'','## Unverified (network errors, anti-bot or other HTTP status)','',...results.filter(x=>x.result==='unverified').map(x=>'- '+(x.status??'')+' '+x.url+(x.reason?' ('+x.reason+')':''))];
  fs.writeFileSync('audit/external-links.md',report.join('\n')+'\n');
  console.log(JSON.stringify(summary));
  for(const issue of results.filter(x=>x.result==='broken'))console.error('BROKEN LINK:',issue.status,issue.url,issue.sources.join(', '));

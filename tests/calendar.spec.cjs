@@ -59,3 +59,17 @@ test.describe('Инженерный календарь — проверка по
   await expect(page.locator('.holiday-card time')).toHaveAttribute('datetime','2026-05-29');
  });
 });
+
+test('calendar sources replace unreachable references without changing dates',async({page})=>{
+ await page.goto('/calendar.html');await page.locator('#yearFilter').selectOption('2026');
+ for(const [q,date,href] of [
+  ['Всемирный день гражданской обороны','2026-03-01','https://mchs.gov.ru/deyatelnost/press-centr/novosti/1441858'],
+  ['День работников пищевой промышленности','2026-10-18','https://54.rosstat.gov.ru/storage/mediabank/Fb09p3G2/p54_PRESS268_2020.pdf#page=1']
+ ]){
+ await page.locator('#searchInput').fill(q);
+ await expect(page.locator('.holiday-card')).toHaveCount(1);
+ await expect(page.locator('.holiday-card time')).toHaveAttribute('datetime',date);
+ await expect(page.locator('.holiday-card .holiday-source')).toHaveAttribute('href',href);
+ await expect(page.locator('.holiday-card .holiday-status')).toContainText('Редакционная дата');
+ }
+});
