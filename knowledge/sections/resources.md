@@ -19,7 +19,7 @@
 Показать ещё
 Для поиска по каталогу нужен JavaScript. [Список ресурсов в Markdown](https://vremennobeznika.github.io/enjigirling/knowledge/sections/resources.md).
 
-## Полные записи справочника (181 записей/групп)
+## Полные записи справочника (186 записей/групп)
 
 ### CADmaster
 - **id:** mag-cadmaster
@@ -206,8 +206,43 @@
 - **id:** dev-autodesk-platform-services
 - **type:** САПР и конструирование
 - **name:** Autodesk Platform Services
-- **desc:** Набор облачных API и сервисов Autodesk для интеграции CAD/BIM-данных, автоматизации и создания собственных инженерных приложений.
-- **link:** https://aps.autodesk.com/
+- **desc:** Документация облачного Automation API: пакетная обработка CAD/BIM-файлов. Это облачный сервис, не локальный макрос.
+- **link:** https://aps.autodesk.com/en/docs/design-automation/v3/overview
+
+### КОМПАС-3D v25: автоматизация (АСКОН)
+- **id:** dev-ascon-kompas-sdk-automation
+- **type:** САПР и конструирование
+- **name:** КОМПАС-3D v25: автоматизация (АСКОН)
+- **desc:** Отправная точка для автоматизации КОМПАС-3D через интерфейсы IDispatch; справка SDK для версии v25.
+- **link:** https://help.ascon.ru/KOMPAS_SDK/25/ru-RU/automation.html
+
+### nanoCAD: API для разработчиков
+- **id:** dev-nanocad-api
+- **type:** САПР и конструирование
+- **name:** nanoCAD: API для разработчиков
+- **desc:** Таблица поддерживаемых языков и инструментов отдельно для платформы и её отраслевых решений.
+- **link:** https://nanocad.ru/developers/
+
+### Creo TOOLKIT: возможности API (PTC)
+- **id:** dev-ptc-creo-toolkit
+- **type:** САПР и конструирование
+- **name:** Creo TOOLKIT: возможности API (PTC)
+- **desc:** Что позволяет Creo TOOLKIT и для каких расширений Creo Parametric он подходит; раздел руководства PTC для версии 12.
+- **link:** https://support.ptc.com/help/creo_toolkit/protoolkit_pma/r12/usascii/creo_toolkit/get_started/What_Can_You_Do_with_Creo_TOOLKIT_.html
+
+### Ansys Mechanical: старт с PyMechanical
+- **id:** dev-ansys-pymechanical
+- **type:** САПР и конструирование
+- **name:** Ansys Mechanical: старт с PyMechanical
+- **desc:** Как начать работать с Mechanical из Python; документация различает встраивание в процесс и удалённую сессию.
+- **link:** https://mechanical.docs.pyansys.com/version/stable/getting_started/index.html
+
+### NX Open: программа курса Siemens
+- **id:** dev-siemens-nxopen-course
+- **type:** САПР и конструирование
+- **name:** NX Open: программа курса Siemens
+- **desc:** Официальная программа курса для NX 2312: журналирование и основы NX Open API. Это описание учебного курса, не открытый учебник.
+- **link:** https://training.plm.automation.siemens.com/ilt/iltdescription.cfm?pID=TRCT1205______NX___2312.0_B1____en_US
 
 ### FreeCAD
 - **id:** dev-freecad
