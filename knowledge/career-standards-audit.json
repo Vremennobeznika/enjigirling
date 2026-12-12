@@ -566,13 +566,13 @@
         {
           "name": "Специалист по метрологии",
           "order": "229н от 21.04.2022",
-          "url": "https://nangs.org/docs/mintrud-rossii-prikaz-ot-21-04-2022-229n-ob-utverzhdenii-professionalnogo-standarta-spetsialist-po-metrologii-pdf",
+          "url": "https://mintrud.gov.ru/docs/mintrud/orders/2332",
           "effectiveFrom": "2022-09-01",
           "effectiveUntil": "2028-09-01",
           "periodStatus": "in_force_on_review_date",
           "relationship": "related_or_narrower_function",
-          "sourceLabel": "НАНГС — копия текста приказа Минтруда",
-          "linkCheckedAt": "2026-10-27"
+          "sourceLabel": "Минтруд России — приказ № 229н",
+          "linkCheckedAt": "2026-12-12"
         }
       ]
     },

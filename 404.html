@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="color-scheme" content="light dark">
+  <title>Страница не найдена · ENJIGIRLING</title>
+  <script>
+    function setPageTheme(theme) {
+      document.documentElement.dataset.theme=theme;
+      document.documentElement.classList.toggle('theme-dark',theme==='dark');
+      document.documentElement.classList.toggle('theme-light',theme==='light');
+      const toggle=document.querySelector('.theme-toggle');
+      if(toggle){
+        toggle.textContent=theme==='dark'?'☀':'☾';
+        toggle.setAttribute('aria-label',theme==='dark'?'Включить светлую тему':'Включить тёмную тему');
+        toggle.setAttribute('aria-pressed',String(theme==='dark'));
+      }
+    }
+    let initialTheme='dark';
+    try { if(localStorage.getItem('theme')==='light')initialTheme='light'; } catch (_) {}
+    setPageTheme(initialTheme);
+  </script>
+  <style>
+    :root{color-scheme:light dark;--bg:#fff;--fg:#111;--edge:#aaa}
+    @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111;--fg:#fff;--edge:#777}}
+    :root[data-theme=dark]{--bg:#111;--fg:#fff;--edge:#777}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,sans-serif}
+    main{max-width:42rem;margin:auto;padding:clamp(2rem,8vw,5rem) 1.25rem}
+    h1{line-height:1.15;font-size:clamp(1.7rem,5vw,2.5rem)}
+    .site-topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:42rem;margin:auto;padding:1rem 1.25rem 0}
+    .site-topbar .site-brand{border-color:transparent;padding-inline:0;font-weight:700}
+    .theme-toggle{flex:0 0 44px;height:44px;background:var(--bg);color:var(--fg);border:1px solid var(--edge);border-radius:8px;font:inherit;cursor:pointer}
+    .theme-toggle:hover,.theme-toggle:focus-visible{background:var(--fg);color:var(--bg)}
+    footer{display:flex;flex-wrap:wrap;gap:.65rem;max-width:42rem;margin:auto;padding:0 1.25rem 1.25rem}
+    nav{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.4rem}
+    a{color:inherit;min-height:44px;padding:.5rem .85rem;border:1px solid var(--edge);border-radius:8px;display:inline-flex;align-items:center;text-underline-offset:.2em}
+    a:hover,a:focus-visible{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+    a:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+  </style>
+</head>
+<body>
+  <header class="site-topbar">
+    <a class="site-brand" href="https://vremennobeznika.github.io/enjigirling/">ENJIGIRLING</a>
+    <button class="theme-toggle" type="button" aria-label="Переключить тему">☀</button>
+  </header>
+  <main>
+    <p>ENJIGIRLING · 404</p>
+    <h1>Страница не найдена</h1>
+    <p>Адрес мог измениться. Откройте главную и поищите нужный раздел или сразу перейдите в каталог.</p>
+    <nav aria-label="Вернуться на сайт">
+      <a href="https://vremennobeznika.github.io/enjigirling/">Главная и поиск</a>
+      <a href="https://vremennobeznika.github.io/enjigirling/processes.html">Процессы</a>
+      <a href="https://vremennobeznika.github.io/enjigirling/document-builder.html">Документы и сметы</a>
+    </nav>
+  </main>
+  <footer aria-label="Поддержать проект">
+    <a class="footer-btn" href="https://web.tribute.tg/d/Mue" target="_blank" rel="noopener noreferrer">Поддержать (Tribute)</a>
+    <a class="footer-btn" href="https://pay.cloudtips.ru/p/72472d16" target="_blank" rel="noopener noreferrer">Поддержать (CloudTips)</a>
+  </footer>
+  <script>
+    setPageTheme(initialTheme);
+    document.querySelector('.theme-toggle').addEventListener('click',()=>{
+      const next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+      setPageTheme(next);
+      try { localStorage.setItem('theme',next); } catch (_) {}
+    });
+  </script>
+</body>
+</html>
