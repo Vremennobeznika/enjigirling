@@ -1,0 +1,13 @@
+{
+  "reviewedAt": "2026-12-12",
+  "records": [
+    {
+      "organization": "Политехнический колледж им. Н. Н. Годовикова",
+      "field": "year",
+      "statement": "В архивном документе приёма за 2025/26 учебный год",
+      "sourceUrl": "https://www.mos.ru/upload/documents/files/5842/PRIKAZDLYaPYBLIKACII928ot19092025.pdf#page=14",
+      "sourceDocumentSha256": "44a694501c58c12911d9d7d129e19ba72c9e40931fd45b9895b8f1ddbd7d8615",
+      "evidenceLocator": "Титульная часть: учебный год 2025/2026; стр. 14 PDF, строка 337: колледж Годовикова, 25.02.06. Условия нового набора не подтверждает."
+    }
+  ]
+}

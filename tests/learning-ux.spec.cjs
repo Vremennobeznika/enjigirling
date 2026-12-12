@@ -83,3 +83,20 @@ test('map redesigned for 320px: filters accessible and no horizontal overflow',a
  await expect(page.locator('nav.eng-tabs a')).toHaveCount(14);
  await expect(page.locator('nav.eng-tabs a[href$="document-builder.html"]')).toHaveCount(1);
 });
+
+test('Moscow colleges expose exact programme sources without implying next-cycle admissions',async({page})=>{
+ await page.goto('/map.html');
+ const rows=[
+  ['Годовикова','25.02.06','https://www.mos.ru/upload/documents/files/5842/PRIKAZDLYaPYBLIKACII928ot19092025.pdf#page=14','за 2025/26 учебный год'],
+  ['МГКЭИТ','09.02.12','https://itmoscow.pro/parent','условия следующего набора не подтверждены']
+ ];
+ for(const [query,code,source,scope] of rows){
+  await page.locator('#educationSearch').fill(query);
+  const card=page.locator('#educationResults .education-card');
+  await expect(card).toHaveCount(1);
+  await card.locator('summary').click();
+  await expect(card.getByRole('link',{name:new RegExp('Программа '+code)})).toHaveAttribute('href',source);
+  await expect(card).toContainText(scope);
+  await expect(card).not.toContainText('Бюджетных мест:');
+ }
+});

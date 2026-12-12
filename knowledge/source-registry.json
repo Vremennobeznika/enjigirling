@@ -5998,6 +5998,919 @@
       "appliesTo": "Область применения охватывает квалификацию и соответствие защитных электроизоляционных покрытий печатных узлов, а не пригодность покрытия для конкретной среды. Соответствие конкретной марки или партии не проверялось.",
       "access": "public_abstract_or_overview",
       "notes": "Открытая область применения указанной редакции; полнота текста, последняя редакция и применение к конкретному изделию здесь не устанавливаются."
+    },
+    {
+      "sourceId": "glossary-energy-gost19431",
+      "title": "ГОСТ 19431-2023 · текст стандарта",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_19431-2023_mezhgosudarstvennyy_standart_energetika_i.html",
+      "publisher": "Росстандарт (текст стандарта в открытой правовой базе)",
+      "documentDate": "2023-10-24",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-gost19431card",
+      "title": "ГОСТ 19431-2023 · официальная карточка",
+      "url": "https://protect.gost.ru/gost/details/a53e20f1-e659-4a6e-915c-ca0933232e99",
+      "publisher": "Росстандарт",
+      "documentDate": "2023-10-24",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-pue23",
+      "title": "ПУЭ, 6-е изд., глава 2.3 · кабельные линии",
+      "url": "https://base.garant.ru/3923095/9b4beb5583a0da68549c480ddd5b0837/",
+      "publisher": "Минэнерго СССР (текст в ГАРАНТе)",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-pue24",
+      "title": "ПУЭ, 7-е изд., глава 2.4 · ВЛ до 1 кВ",
+      "url": "https://base.garant.ru/3923916/14422fcdc85612a80b1cc50581816329/",
+      "publisher": "Минэнерго России (текст в ГАРАНТе)",
+      "documentDate": "2003-05-20",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-pue25",
+      "title": "ПУЭ, 7-е изд., глава 2.5 · ВЛ выше 1 кВ",
+      "url": "https://base.garant.ru/3923916/655e76370c2d1c7b34cd7953b60761c0/",
+      "publisher": "Минэнерго России (текст в ГАРАНТе)",
+      "documentDate": "2003-05-20",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-federal35",
+      "title": "35-ФЗ об электроэнергетике · статья 3",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_41502/71625ffeb7a7e19aab8cf4cc4632d3769a124d32/",
+      "publisher": "Российская Федерация (текст в КонсультантПлюс)",
+      "documentDate": "2003-03-26",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-gost33115",
+      "title": "ГОСТ 33115-2014 · установки с дизельными и газовыми двигателями",
+      "url": "https://protect.gost.ru/gost/details/2583f4fb-8c43-4c4d-882b-86daba684652",
+      "publisher": "Росстандарт",
+      "documentDate": "2014",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-federal190",
+      "title": "190-ФЗ о теплоснабжении · статья 2",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_102975/b819c620a8c698de35861ad4c9d9696ee0c3ee7a/",
+      "publisher": "Российская Федерация (текст в КонсультантПлюс)",
+      "documentDate": "2010-07-27",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-eiapgu",
+      "title": "EIA · Combined cycle",
+      "url": "https://www.eia.gov/tools/glossary/index.php?id=Combined+Cycle",
+      "publisher": "U.S. Energy Information Administration",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-eianeft",
+      "title": "EIA · отличия нефти и нефтепродуктов",
+      "url": "https://www.eia.gov/tools/faqs/faq.php?id=40&t=9",
+      "publisher": "U.S. Energy Information Administration",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-eiagas",
+      "title": "EIA · Natural gas explained",
+      "url": "https://www.eia.gov/energyexplained/natural-gas/",
+      "publisher": "U.S. Energy Information Administration",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-eiarefinery",
+      "title": "EIA · Petroleum refinery",
+      "url": "https://www.eia.gov/tools/glossary/?id=p",
+      "publisher": "U.S. Energy Information Administration",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-eiawell",
+      "title": "EIA · словарь нефтегазовых скважин",
+      "url": "https://www.eia.gov/tools/glossary/index.php?id=finance",
+      "publisher": "U.S. Energy Information Administration",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология в указанной отрасли и по разделу, названному в карточке. Применимость к объекту отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный текст либо раздел издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-energy-gost15845",
+      "title": "ГОСТ 15845-2024 · раздел 3, термины 1–3",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_15845-2024_mezhgosudarstvennyy_standart_izdeliya.html",
+      "publisher": "Росстандарт (текст в открытой правовой базе)",
+      "documentDate": "2024-05-29",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Раздел 3, термин 2; электрический кабель, без выбора марки или условий прокладки.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка или доступный нормативный текст; применение к объекту отдельно не устанавливается."
+    },
+    {
+      "sourceId": "glossary-energy-gost15845card",
+      "title": "ГОСТ 15845-2024 · официальная карточка",
+      "url": "https://protect.gost.ru/gost/details/abd89432-3daa-4ed9-9da6-de223241a788",
+      "publisher": "Росстандарт",
+      "documentDate": "2024-05-29",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Раздел 3, термин 2; электрический кабель, без выбора марки или условий прокладки.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка или доступный нормативный текст; применение к объекту отдельно не устанавливается."
+    },
+    {
+      "sourceId": "glossary-energy-pp937def",
+      "title": "ПП РФ № 937 · раздел I: основные понятия",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_304807/8bfe0a654b5a9576772805139258a1d81e489e1c/",
+      "publisher": "Правительство РФ (текст в КонсультантПлюс)",
+      "documentDate": "2018-08-13",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Разделы I и VII; назначение группы систем в электроэнергетике, без уставок, настройки или требований к конкретной установке.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка или доступный нормативный текст; применение к объекту отдельно не устанавливается."
+    },
+    {
+      "sourceId": "glossary-energy-pp937rza",
+      "title": "ПП РФ № 937 · раздел VII: РЗА в энергосистеме",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_304807/72c8290dbef57dfbbee7ec41efa1e4fb2048bd9c/",
+      "publisher": "Правительство РФ (текст в КонсультантПлюс)",
+      "documentDate": "2018-08-13",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Разделы I и VII; назначение группы систем в электроэнергетике, без уставок, настройки или требований к конкретной установке.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка или доступный нормативный текст; применение к объекту отдельно не устанавливается."
+    },
+    {
+      "sourceId": "glossary-pto-terms-grk1",
+      "title": "ГрК РФ · статья 1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_51040/cdec16ec747f11f3a7a39c7303d03373e0ef91c4/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2004-12-29",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-method421",
+      "title": "Методика Минстроя № 421/пр · локальные сметы",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_362957/eff30fda34f43ceb92d2279361a83cb48d6deebc/",
+      "publisher": "Минстрой России (копия официального текста)",
+      "documentDate": "2020-08-04",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-law162",
+      "title": "162-ФЗ · статья 2",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_181810/4ceedc6beeab98acfcffe6b042e41a8319e1c922/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2015-06-29",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-law162rules",
+      "title": "162-ФЗ · статья 26",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_181810/0b41c80a4b380c5845a29b37afa6f49390738b18/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2015-06-29",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-law184",
+      "title": "184-ФЗ · статья 2",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_40241/4ceedc6beeab98acfcffe6b042e41a8319e1c922/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2002-12-27",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-trud",
+      "title": "ТК РФ · статья 209",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_34683/78f36e7afa535cf23e1e865a0f38cd3d230eecf0/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2001-12-30",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-law116",
+      "title": "116-ФЗ · статья 1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_15234/6e6f05ccd3871ccf7c46d3e6c58825905360a67c/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "1997-07-21",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-law28",
+      "title": "28-ФЗ · статья 1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_17861/bb9e97fad9d14ac66df4b6e67c453d1be3b77b4c/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "1998-02-12",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-law68",
+      "title": "68-ФЗ · статья 1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_5295/bb9e97fad9d14ac66df4b6e67c453d1be3b77b4c/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "1994-12-21",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-mchs868",
+      "title": "Положение о МЧС России, указ № 868",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_48356/eccfa50bcca6f0b9f0972a492f90e1ee8263e9c7/",
+      "publisher": "Президент Российской Федерации (копия официального текста)",
+      "documentDate": "2004-07-11",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-law218",
+      "title": "218-ФЗ · статья 8",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_182661/bc326ae3c1b555e686e6baaea1f061af46fad306/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2015-07-13",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-gk1354",
+      "title": "ГК РФ · статья 1354",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/01dd6760f9a5cba6c8224dbc6feb1fd2cd111b55/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2006-12-18",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-law89",
+      "title": "89-ФЗ · статья 1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_19109/bb9e97fad9d14ac66df4b6e67c453d1be3b77b4c/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "1998-06-24",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-law7",
+      "title": "7-ФЗ · статья 1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_34823/bb9e97fad9d14ac66df4b6e67c453d1be3b77b4c/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2002-01-10",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-law7assess",
+      "title": "7-ФЗ · статья 32",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_34823/22ff5ed049c33d6e71c1aff212b36a0cba0def9a/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2002-01-10",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-isorisk",
+      "title": "ISO 31000:2018 · область менеджмента риска",
+      "url": "https://www.iso.org/standard/31000",
+      "publisher": "ISO",
+      "documentDate": "2018",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-isorisktext",
+      "title": "ISO 31000:2018 · термин 3.1",
+      "url": "https://gso-sims-preview-doc-aws.s3-eu-west-1.amazonaws.com/iso-31000-2018-en.html",
+      "publisher": "ISO (официальный фрагмент через орган стандартизации GSO)",
+      "documentDate": "2018",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-quality",
+      "title": "ГОСТ Р ИСО 9000-2015 · терминология качества",
+      "url": "https://base.garant.ru/71283064/",
+      "publisher": "Росстандарт (копия официального текста)",
+      "documentDate": "2015-09-28",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-qualitycard",
+      "title": "ГОСТ Р ИСО 9000-2015 · карточка",
+      "url": "https://protect.gost.ru/gost/details/10cd24e9-c51a-4001-936e-e7bfc1618246",
+      "publisher": "Росстандарт",
+      "documentDate": "2015-09-28",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-defect",
+      "title": "ГОСТ 15467-79 · терминология качества продукции",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/8/gost_15467-79_st_sev_3519-81_upravlenie_kachestvom.html",
+      "publisher": "Госстандарт СССР (копия официального текста)",
+      "documentDate": "1979-01-26",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-capa",
+      "title": "ICH Q10 · система CAPA, 3.2.2",
+      "url": "https://database.ich.org/sites/default/files/Q10_Guideline.pdf#page=13",
+      "publisher": "ICH",
+      "documentDate": "2008",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-nk",
+      "title": "ГОСТ Р 56542-2019 · виды и методы НК",
+      "url": "https://protect.gost.ru/gost/details/cb79b6b3-44c9-4799-8f5e-d0c1e8c59b71",
+      "publisher": "Росстандарт",
+      "documentDate": "2019-10-30",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-vik",
+      "title": "ГОСТ Р ИСО 17637-2024 · визуальный контроль сварных соединений",
+      "url": "https://protect.gost.ru/gost/details/55afa067-6474-4e7a-b158-ddfcfb254be1",
+      "publisher": "Росстандарт",
+      "documentDate": "2024",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-gost21495",
+      "title": "ГОСТ 21495-76 · базирование и базы",
+      "url": "https://law.rufox.com/view/standarti/284.htm",
+      "publisher": "Госстандарт СССР (копия официального текста)",
+      "documentDate": "1976-01-26",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-gost21495card",
+      "title": "ГОСТ 21495-76 · карточка",
+      "url": "https://protect.gost.ru/gost/details/1f139e7c-6eca-4a8c-8c72-a984d74772f7",
+      "publisher": "Росстандарт",
+      "documentDate": "1976-01-26",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-gost53442",
+      "title": "ГОСТ Р 53442-2015 · геометрические допуски",
+      "url": "https://protect.gost.ru/gost/details/4c6f01a3-99b9-41a3-9917-680a82da7825",
+      "publisher": "Росстандарт",
+      "documentDate": "2015",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-gost316",
+      "title": "ГОСТ Р 2.316-2023 · технические требования в КД",
+      "url": "https://base.garant.ru/408164557/",
+      "publisher": "Росстандарт (копия официального текста)",
+      "documentDate": "2023-11-08",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-gost31109",
+      "title": "ГОСТ 3.1109-82 · терминология технологических процессов",
+      "url": "https://base.garant.ru/12137956/",
+      "publisher": "Госстандарт СССР (копия официального текста)",
+      "documentDate": "1982-07-30",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-gost23887",
+      "title": "ГОСТ 23887-79 · терминология сборки",
+      "url": "https://e-ecolog.ru/docs/hpNtN1pvSyBrfbhClFzkQ",
+      "publisher": "Госстандарт СССР (копия официального текста)",
+      "documentDate": "1979-11-14",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-gost25866",
+      "title": "ГОСТ 25866-83 · эксплуатация техники",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/23/gost_25866-83_gosudarstvennyy_standart_soyuza_ssr.html",
+      "publisher": "Госстандарт СССР (копия официального текста)",
+      "documentDate": "1983-07-13",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-terms-gost27102",
+      "title": "ГОСТ Р 27.102-2021 · терминология надёжности",
+      "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/1/gost_r_27_102-2021_natsionalnyy_standart_rossiyskoy.html",
+      "publisher": "Росстандарт (копия официального текста)",
+      "documentDate": "2021-10-08",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо фрагмент издателя; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-design",
+      "title": "ABET · критерии инженерных программ 2026–27",
+      "url": "https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2026-2027/",
+      "publisher": "ABET",
+      "documentDate": "2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-competence",
+      "title": "UNESCO UIS · образовательный глоссарий",
+      "url": "https://databrowser.uis.unesco.org/resources/glossary",
+      "publisher": "UNESCO Institute for Statistics",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-abstract",
+      "title": "ГОСТ Р 7.0.99-2018 · реферат и аннотация",
+      "url": "https://lib.uni-dubna.ru/biblweb/recomends/gost_r_7.0.99-2018.pdf#page=6",
+      "publisher": "Росстандарт (копия официального текста в университетской библиотеке)",
+      "documentDate": "2018-08-01",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-vkr",
+      "title": "МФ МГТУ им. Н. Э. Баумана · положение о защите ВКР",
+      "url": "https://mf.bmstu.ru/info/uu/ot/normcontrol/",
+      "publisher": "МФ МГТУ им. Н. Э. Баумана",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-vkrtext",
+      "title": "МГТУ им. Н. Э. Баумана · порядок подготовки и защиты ВКР",
+      "url": "https://mf.bmstu.ru/assets/info/uu/ot/norm_docs/docs/1557_Polozhenie%20o%20VKR.pdf",
+      "publisher": "МГТУ им. Н. Э. Баумана",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-zet",
+      "title": "273-ФЗ · статья 13, часть 4",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_140174/96a55e6276d23fa2609de2846df744c4feecd927/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2012-12-29",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-science",
+      "title": "127-ФЗ о науке · статья 2",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_11507/c0a49fc869aeeb5b28ca88d3d37b7d8f7474375f/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "1996-08-23",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-gk769",
+      "title": "ГК РФ · статья 769",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_9027/0ee419ba85ccba3a856846751c1e208007aa9b05/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "1996-01-26",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-nir",
+      "title": "ГОСТ Р 15.101-2021 · выполнение НИР",
+      "url": "https://protect.gost.ru/gost/details/e46e7e33-7927-409e-a12f-f7f919ce7f1d",
+      "publisher": "Росстандарт",
+      "documentDate": "2021",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-okr",
+      "title": "ГОСТ Р 15.301-2016 · разработка производственной продукции",
+      "url": "https://protect.gost.ru/gost/details/1f2633c8-1897-484d-b9f8-a16aeea674d6",
+      "publisher": "Росстандарт",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-tax146",
+      "title": "НК РФ · глава 21, статья 146",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_28165/08c2f3c592f23af58538e4378ae625a583418fb0/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2000-08-05",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-account402",
+      "title": "402-ФЗ · статья 10",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_122855/4d85ac1b1651e133989ea8e90b0c278b71133817/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2011-12-06",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-account20",
+      "title": "План счетов · счёт 20 «Основное производство»",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_29165/41dd7561da3faf75bb6bc46fa55b02ead3771234/",
+      "publisher": "Минфин России (копия официального текста)",
+      "documentDate": "2000-10-31",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-stock5",
+      "title": "ФСБУ 5/2019 · оценка запасов",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_348523/6e26351bbcd51d60662b4c72d7fbff6658110800/",
+      "publisher": "Минфин России (копия официального текста)",
+      "documentDate": "2019-11-15",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-account6",
+      "title": "ФСБУ 6/2020 · амортизация основных средств",
+      "url": "https://base.garant.ru/74765146/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+      "publisher": "Минфин России (копия официального текста)",
+      "documentDate": "2020-09-17",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-nistprogram",
+      "title": "NIST CSRC Glossary · computer",
+      "url": "https://csrc.nist.gov/glossary/term/computer",
+      "publisher": "NIST",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-pg",
+      "title": "PostgreSQL · основные понятия",
+      "url": "https://www.postgresql.org/docs/current/tutorial-concepts.html",
+      "publisher": "PostgreSQL Global Development Group",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-server",
+      "title": "NIST CSRC Glossary · server",
+      "url": "https://csrc.nist.gov/glossary/term/server",
+      "publisher": "NIST",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-gdb",
+      "title": "GNU GDB · назначение отладчика",
+      "url": "https://sourceware.org/gdb/current/onlinedocs/gdb.html/Summary.html",
+      "publisher": "GNU Project",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-review",
+      "title": "Google Engineering Practices · code review",
+      "url": "https://google.github.io/eng-practices/review/",
+      "publisher": "Google",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-it",
+      "title": "NIST CSRC Glossary · information technology",
+      "url": "https://csrc.nist.gov/glossary/term/information_technology",
+      "publisher": "NIST",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-git",
+      "title": "Git · контроль версий",
+      "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control",
+      "publisher": "Git project",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-dataanalysis",
+      "title": "OpenStax · Principles of Data Science",
+      "url": "https://openstax.org/books/principles-data-science/pages/3-introduction",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-dataquality",
+      "title": "ISO/IEC 25012:2008 · модель качества данных",
+      "url": "https://www.iso.org/standard/35736.html",
+      "publisher": "ISO",
+      "documentDate": "2008",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-validate",
+      "title": "NIST CSRC Glossary · data validation",
+      "url": "https://csrc.nist.gov/glossary/term/data_validation",
+      "publisher": "NIST",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-clean",
+      "title": "Microsoft Power Query · проверка и очистка данных",
+      "url": "https://learn.microsoft.com/en-us/power-query/data-profiling-tools",
+      "publisher": "Microsoft",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-llminj",
+      "title": "OWASP · глоссарий Prompt Injection",
+      "url": "https://genai.owasp.org/glossary/prompt-injection/",
+      "publisher": "OWASP",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-eval",
+      "title": "NIST AI RMF · задачи тестирования и оценки",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/appendices/app-a-descriptions-of-ai-actor-tasks/",
+      "publisher": "NIST",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-agents",
+      "title": "OECD · определение ИИ-агента",
+      "url": "https://www.oecd.org/en/publications/competition-and-agentic-ai_d1a3ee15-en/full-report/component-4.html",
+      "publisher": "OECD",
+      "documentDate": "2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-drift",
+      "title": "Google Cloud · дрейф входных данных модели",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/model-monitoring/overview",
+      "publisher": "Google Cloud",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-mlops",
+      "title": "Google Cloud · MLOps, автоматизация жизненного цикла",
+      "url": "https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning/",
+      "publisher": "Google Cloud",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-micro",
+      "title": "NIST SP 800-204 · микросервисная архитектура",
+      "url": "https://csrc.nist.gov/pubs/sp/800/204/final",
+      "publisher": "NIST",
+      "documentDate": "2019",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-arch",
+      "title": "ISO/IEC/IEEE 42010:2022 · описание архитектуры",
+      "url": "https://www.iso.org/standard/74393.html",
+      "publisher": "ISO",
+      "documentDate": "2022",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-integration",
+      "title": "Microsoft Azure · основы интеграционной архитектуры",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/integration/integration-start-here",
+      "publisher": "Microsoft",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-edu-it-fin-debt",
+      "title": "Software Engineering Institute · технический долг",
+      "url": "https://www.sei.cmu.edu/library/managing-technical-debt-in-complex-software-systems/",
+      "publisher": "Carnegie Mellon University Software Engineering Institute",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
     }
   ],
   "recordEvidence": [
@@ -16904,6 +17817,1050 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "П. 7.1 и раздел 7: сокращение и область; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Электрическая сеть",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 40; состав сети. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 40; состав сети. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Электрическая сеть",
+      "sourceId": "glossary-energy-gost19431card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 40; состав сети. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 40; состав сети. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Теплоэлектростанция (ТЭС)",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 29; электрическая и совместная выработка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 29; электрическая и совместная выработка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Теплоэлектростанция (ТЭС)",
+      "sourceId": "glossary-energy-gost19431card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 29; электрическая и совместная выработка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 29; электрическая и совместная выработка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Гидроэлектростанция (ГЭС)",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 32; механическая энергия воды. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 32; механическая энергия воды. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Гидроэлектростанция (ГЭС)",
+      "sourceId": "glossary-energy-gost19431card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 32; механическая энергия воды. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 32; механическая энергия воды. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Атомная электростанция (АЭС)",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 30; преобразование энергии деления на электростанции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 30; преобразование энергии деления на электростанции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Атомная электростанция (АЭС)",
+      "sourceId": "glossary-energy-gost19431card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 30; преобразование энергии деления на электростанции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 30; преобразование энергии деления на электростанции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "АЭС",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 30; сокращение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 30; сокращение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "АЭС",
+      "sourceId": "glossary-energy-gost19431card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 30; сокращение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 30; сокращение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПС",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 39; только электроэнергетический контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 39; только электроэнергетический контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПС",
+      "sourceId": "glossary-energy-gost19431card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин 39; только электроэнергетический контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин 39; только электроэнергетический контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ЛЭП",
+      "sourceId": "glossary-energy-gost19431",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термины 37–40 и ПУЭ, п. 2.3.2; линия, не только провода на опорах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термины 37–40 и ПУЭ, п. 2.3.2; линия, не только провода на опорах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ЛЭП",
+      "sourceId": "glossary-energy-pue23",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термины 37–40 и ПУЭ, п. 2.3.2; линия, не только провода на опорах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термины 37–40 и ПУЭ, п. 2.3.2; линия, не только провода на опорах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ВЛ",
+      "sourceId": "glossary-energy-pue24",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ПУЭ 2.4.2 и 2.5.2; разные главы для разных классов напряжения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ПУЭ 2.4.2 и 2.5.2; разные главы для разных классов напряжения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ВЛ",
+      "sourceId": "glossary-energy-pue25",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ПУЭ 2.4.2 и 2.5.2; разные главы для разных классов напряжения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ПУЭ 2.4.2 и 2.5.2; разные главы для разных классов напряжения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "КЛ",
+      "sourceId": "glossary-energy-pue23",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ПУЭ 2.3.2; состав кабельной линии, а не требования к выбору трассы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ПУЭ 2.3.2; состав кабельной линии, а не требования к выбору трассы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Диспетчеризация",
+      "sourceId": "glossary-energy-federal35",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "35-ФЗ, статья 3; специальное определение для электроэнергетики. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "35-ФЗ, статья 3; специальное определение для электроэнергетики. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ДЭС",
+      "sourceId": "glossary-energy-gost33115",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Карточка ГОСТ 33115-2014; дизельные электрогенераторные установки, а не выбор режима конкретной ДЭС. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Карточка ГОСТ 33115-2014; дизельные электрогенераторные установки, а не выбор режима конкретной ДЭС. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ТЭЦ",
+      "sourceId": "glossary-energy-federal190",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "190-ФЗ, статья 2, п. 25; комбинированная выработка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "190-ФЗ, статья 2, п. 25; комбинированная выработка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПГУ",
+      "sourceId": "glossary-energy-eiapgu",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "EIA, Combined cycle; связь газового и парового циклов без гарантии конкретного КПД. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "EIA, Combined cycle; связь газового и парового циклов без гарантии конкретного КПД. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Нефть",
+      "sourceId": "glossary-energy-eianeft",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "EIA; различие между сырой нефтью и нефтепродуктами. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "EIA; различие между сырой нефтью и нефтепродуктами. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Газ природный",
+      "sourceId": "glossary-energy-eiagas",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "EIA; сырой и подготовленный природный газ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "EIA; сырой и подготовленный природный газ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "НПЗ",
+      "sourceId": "glossary-energy-eiarefinery",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "EIA, Petroleum refinery; назначение предприятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "EIA, Petroleum refinery; назначение предприятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "НПЗ",
+      "sourceId": "glossary-energy-eianeft",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "EIA, Petroleum refinery; назначение предприятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "EIA, Petroleum refinery; назначение предприятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Скважина",
+      "sourceId": "glossary-energy-eiawell",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "EIA, Well; нефтегазовый контекст, не исчерпывающий все виды скважин. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "EIA, Well; нефтегазовый контекст, не исчерпывающий все виды скважин. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кабель",
+      "sourceId": "glossary-energy-gost15845",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Раздел 3, термин 2; электрический кабель, без выбора марки или условий прокладки.",
+      "reviewScope": "Раздел 3, термин 2; электрический кабель, без выбора марки или условий прокладки."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кабель",
+      "sourceId": "glossary-energy-gost15845card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Раздел 3, термин 2; электрический кабель, без выбора марки или условий прокладки.",
+      "reviewScope": "Раздел 3, термин 2; электрический кабель, без выбора марки или условий прокладки."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "РЗА",
+      "sourceId": "glossary-energy-pp937def",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разделы I и VII; назначение группы систем в электроэнергетике, без уставок, настройки или требований к конкретной установке.",
+      "reviewScope": "Разделы I и VII; назначение группы систем в электроэнергетике, без уставок, настройки или требований к конкретной установке."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "РЗА",
+      "sourceId": "glossary-energy-pp937rza",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разделы I и VII; назначение группы систем в электроэнергетике, без уставок, настройки или требований к конкретной установке.",
+      "reviewScope": "Разделы I и VII; назначение группы систем в электроэнергетике, без уставок, настройки или требований к конкретной установке."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Смета",
+      "sourceId": "glossary-pto-terms-grk1",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГрК РФ, п. 30 статьи 1; Методика № 421/пр, раздел III. Не расчёт цены договора. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГрК РФ, п. 30 статьи 1; Методика № 421/пр, раздел III. Не расчёт цены договора. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Смета",
+      "sourceId": "glossary-pto-terms-method421",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГрК РФ, п. 30 статьи 1; Методика № 421/пр, раздел III. Не расчёт цены договора. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГрК РФ, п. 30 статьи 1; Методика № 421/пр, раздел III. Не расчёт цены договора. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Норматив",
+      "sourceId": "glossary-pto-terms-grk1",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГрК РФ, пп. 31 и 33 статьи 1. Только специальное значение для строительной сметы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГрК РФ, пп. 31 и 33 статьи 1. Только специальное значение для строительной сметы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Стандарт",
+      "sourceId": "glossary-pto-terms-law162",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "162-ФЗ, статья 2 и общие правила статьи 26. Не правовое заключение по объекту. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "162-ФЗ, статья 2 и общие правила статьи 26. Не правовое заключение по объекту. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Стандарт",
+      "sourceId": "glossary-pto-terms-law162rules",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "162-ФЗ, статья 2 и общие правила статьи 26. Не правовое заключение по объекту. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "162-ФЗ, статья 2 и общие правила статьи 26. Не правовое заключение по объекту. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сертификация",
+      "sourceId": "glossary-pto-terms-law184",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "184-ФЗ, статья 2: сертификация, декларирование, сертификат и декларация. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "184-ФЗ, статья 2: сертификация, декларирование, сертификат и декларация. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технический регламент",
+      "sourceId": "glossary-pto-terms-law184",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "184-ФЗ, статья 2. Обязательность и объект технического регулирования. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "184-ФЗ, статья 2. Обязательность и объект технического регулирования. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ОТ",
+      "sourceId": "glossary-pto-terms-trud",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ТК РФ, статья 209: охрана труда. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ТК РФ, статья 209: охрана труда. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ОТиПБ",
+      "sourceId": "glossary-pto-terms-trud",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ТК РФ, статья 209; 116-ФЗ, статья 1. Не определяет, относится ли конкретный объект к ОПО. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ТК РФ, статья 209; 116-ФЗ, статья 1. Не определяет, относится ли конкретный объект к ОПО. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ОТиПБ",
+      "sourceId": "glossary-pto-terms-law116",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ТК РФ, статья 209; 116-ФЗ, статья 1. Не определяет, относится ли конкретный объект к ОПО. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ТК РФ, статья 209; 116-ФЗ, статья 1. Не определяет, относится ли конкретный объект к ОПО. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ГО и ЧС",
+      "sourceId": "glossary-pto-terms-law28",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "28-ФЗ и 68-ФЗ, статьи 1. Два самостоятельных понятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "28-ФЗ и 68-ФЗ, статьи 1. Два самостоятельных понятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ГО и ЧС",
+      "sourceId": "glossary-pto-terms-law68",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "28-ФЗ и 68-ФЗ, статьи 1. Два самостоятельных понятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "28-ФЗ и 68-ФЗ, статьи 1. Два самостоятельных понятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ЧС",
+      "sourceId": "glossary-pto-terms-law68",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "68-ФЗ, статья 1. Это термин закона, а не квалификация конкретного события. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "68-ФЗ, статья 1. Это термин закона, а не квалификация конкретного события. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "МЧС",
+      "sourceId": "glossary-pto-terms-mchs868",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Положение о МЧС России: официальное полное название. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Положение о МЧС России: официальное полное название. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кадастр",
+      "sourceId": "glossary-pto-terms-law218",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "218-ФЗ, статья 8: сведения об объектах недвижимости. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "218-ФЗ, статья 8: сведения об объектах недвижимости. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Патент",
+      "sourceId": "glossary-pto-terms-gk1354",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГК РФ, статья 1354, п. 1. Не патент для налогового режима. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГК РФ, статья 1354, п. 1. Не патент для налогового режима. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Отходы",
+      "sourceId": "glossary-pto-terms-law89",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "89-ФЗ, статья 1. Классификацию конкретного вещества или партии здесь не проводят. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "89-ФЗ, статья 1. Классификацию конкретного вещества или партии здесь не проводят. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ОВОС",
+      "sourceId": "glossary-pto-terms-law7",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "7-ФЗ, статьи 1 и 32: назначение оценки и область проведения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "7-ФЗ, статьи 1 и 32: назначение оценки и область проведения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ОВОС",
+      "sourceId": "glossary-pto-terms-law7assess",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "7-ФЗ, статьи 1 и 32: назначение оценки и область проведения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "7-ФЗ, статьи 1 и 32: назначение оценки и область проведения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Риск",
+      "sourceId": "glossary-pto-terms-isorisk",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ISO 31000:2018, п. 3.1. Термин менеджмента риска, а не порог безопасности. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ISO 31000:2018, п. 3.1. Термин менеджмента риска, а не порог безопасности. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Риск",
+      "sourceId": "glossary-pto-terms-isorisktext",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ISO 31000:2018, п. 3.1. Термин менеджмента риска, а не порог безопасности. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ISO 31000:2018, п. 3.1. Термин менеджмента риска, а не порог безопасности. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Качество",
+      "sourceId": "glossary-pto-terms-quality",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р ИСО 9000-2015, термин 3.6.2: качество в менеджменте. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р ИСО 9000-2015, термин 3.6.2: качество в менеджменте. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Качество",
+      "sourceId": "glossary-pto-terms-qualitycard",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р ИСО 9000-2015, термин 3.6.2: качество в менеджменте. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р ИСО 9000-2015, термин 3.6.2: качество в менеджменте. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Брак",
+      "sourceId": "glossary-pto-terms-defect",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 15467-79, термины «дефект» и «брак». Не решение о состоянии партии. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 15467-79, термины «дефект» и «брак». Не решение о состоянии партии. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "CAPA",
+      "sourceId": "glossary-pto-terms-capa",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ICH Q10, 3.2.2 — пример системы CAPA в менеджменте качества; не универсальная обязанность. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ICH Q10, 3.2.2 — пример системы CAPA в менеджменте качества; не универсальная обязанность. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "НК",
+      "sourceId": "glossary-pto-terms-nk",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р 56542-2019: классификация видов и методов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р 56542-2019: классификация видов и методов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Визуально-измерительный контроль",
+      "sourceId": "glossary-pto-terms-vik",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р ИСО 17637-2024 — только сварные соединения, выполненные сваркой плавлением. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р ИСО 17637-2024 — только сварные соединения, выполненные сваркой плавлением. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Визуально-измерительный контроль",
+      "sourceId": "glossary-pto-terms-nk",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р ИСО 17637-2024 — только сварные соединения, выполненные сваркой плавлением. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р ИСО 17637-2024 — только сварные соединения, выполненные сваркой плавлением. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "База",
+      "sourceId": "glossary-pto-terms-gost21495",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 21495-76, термин «база», машиностроение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 21495-76, термин «база», машиностроение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "База",
+      "sourceId": "glossary-pto-terms-gost21495card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 21495-76, термин «база», машиностроение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 21495-76, термин «база», машиностроение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Базирование",
+      "sourceId": "glossary-pto-terms-gost21495",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 21495-76, термины «базирование» и «закрепление». Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 21495-76, термины «базирование» и «закрепление». Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Базирование",
+      "sourceId": "glossary-pto-terms-gost21495card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 21495-76, термины «базирование» и «закрепление». Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 21495-76, термины «базирование» и «закрепление». Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технологическая база",
+      "sourceId": "glossary-pto-terms-gost21495",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 21495-76, классификация баз по назначению. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 21495-76, классификация баз по назначению. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технологическая база",
+      "sourceId": "glossary-pto-terms-gost21495card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 21495-76, классификация баз по назначению. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 21495-76, классификация баз по назначению. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Допуск формы",
+      "sourceId": "glossary-pto-terms-gost53442",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р 53442-2015: форма выделена отдельно от ориентации и месторасположения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р 53442-2015: форма выделена отдельно от ориентации и месторасположения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Допуск расположения",
+      "sourceId": "glossary-pto-terms-gost53442",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р 53442-2015: группы геометрических допусков. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р 53442-2015: группы геометрических допусков. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технические требования",
+      "sourceId": "glossary-pto-terms-gost316",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р 2.316-2023: технические требования в графических документах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р 2.316-2023: технические требования в графических документах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Механическая обработка",
+      "sourceId": "glossary-pto-terms-gost31109",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 3.1109-82, термин 27. Контекст ЕСТД для изготовления и ремонта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 3.1109-82, термин 27. Контекст ЕСТД для изготовления и ремонта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Монтаж",
+      "sourceId": "glossary-pto-terms-gost23887",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 23887-79, термин «монтаж». Не нормы производства строительно-монтажных работ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 23887-79, термин «монтаж». Не нормы производства строительно-монтажных работ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Эксплуатация",
+      "sourceId": "glossary-pto-terms-gost25866",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 25866-83, термины «эксплуатация» и «техническая эксплуатация». Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 25866-83, термины «эксплуатация» и «техническая эксплуатация». Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Резерв",
+      "sourceId": "glossary-pto-terms-gost27102",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р 27.102-2021, термин 122, надёжность техники. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р 27.102-2021, термин 122, надёжность техники. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Резервирование",
+      "sourceId": "glossary-pto-terms-gost27102",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р 27.102-2021, термин 121. Не оценка конкретной схемы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р 27.102-2021, термин 121. Не оценка конкретной схемы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Инженерия",
+      "sourceId": "glossary-edu-it-fin-design",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ABET: инженерное проектирование как решение задачи с учётом ограничений. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ABET: инженерное проектирование как решение задачи с учётом ограничений. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Компетенция",
+      "sourceId": "glossary-edu-it-fin-competence",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Глоссарий UNESCO UIS, Competence; образовательный контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Глоссарий UNESCO UIS, Competence; образовательный контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Реферат",
+      "sourceId": "glossary-edu-it-fin-abstract",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р 7.0.99-2018, п. 3.1; реферат на документ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р 7.0.99-2018, п. 3.1; реферат на документ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ВКР",
+      "sourceId": "glossary-edu-it-fin-vkr",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Официальные положения МГТУ: подготовка и защита, пример правил конкретного вуза. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Официальные положения МГТУ: подготовка и защита, пример правил конкретного вуза. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ВКР",
+      "sourceId": "glossary-edu-it-fin-vkrtext",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Официальные положения МГТУ: подготовка и защита, пример правил конкретного вуза. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Официальные положения МГТУ: подготовка и защита, пример правил конкретного вуза. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ЗЕТ",
+      "sourceId": "glossary-edu-it-fin-zet",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "273-ФЗ, статья 13, ч. 4; не единый пересчёт часов для всех программ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "273-ФЗ, статья 13, ч. 4; не единый пересчёт часов для всех программ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Исследование",
+      "sourceId": "glossary-edu-it-fin-science",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "127-ФЗ, статья 2: научная деятельность, фундаментальные и прикладные исследования. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "127-ФЗ, статья 2: научная деятельность, фундаментальные и прикладные исследования. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "НИР",
+      "sourceId": "glossary-edu-it-fin-gk769",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГК РФ, статья 769; ГОСТ Р 15.101-2021: организация НИР. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГК РФ, статья 769; ГОСТ Р 15.101-2021: организация НИР. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "НИР",
+      "sourceId": "glossary-edu-it-fin-nir",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГК РФ, статья 769; ГОСТ Р 15.101-2021: организация НИР. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГК РФ, статья 769; ГОСТ Р 15.101-2021: организация НИР. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "НИОКР",
+      "sourceId": "glossary-edu-it-fin-gk769",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГК РФ, статья 769: разные предметы договора; не единый шаблон обязательных результатов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГК РФ, статья 769: разные предметы договора; не единый шаблон обязательных результатов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ОКР",
+      "sourceId": "glossary-edu-it-fin-gk769",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГК РФ, статья 769; ГОСТ Р 15.301-2016 для продукции производственно-технического назначения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГК РФ, статья 769; ГОСТ Р 15.301-2016 для продукции производственно-технического назначения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ОКР",
+      "sourceId": "glossary-edu-it-fin-okr",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГК РФ, статья 769; ГОСТ Р 15.301-2016 для продукции производственно-технического назначения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГК РФ, статья 769; ГОСТ Р 15.301-2016 для продукции производственно-технического назначения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ОТР",
+      "sourceId": "glossary-edu-it-fin-gk769",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГК РФ, статья 769: технологические работы; сокращение используется в инженерной практике. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГК РФ, статья 769: технологические работы; сокращение используется в инженерной практике. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Инновация",
+      "sourceId": "glossary-edu-it-fin-science",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "127-ФЗ, статья 2: понятие инновации. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "127-ФЗ, статья 2: понятие инновации. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "НДС",
+      "sourceId": "glossary-edu-it-fin-tax146",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "НК РФ, гл. 21, ст. 146; 7-ФЗ, ст. 1. Два самостоятельных значения, без расчёта налога или лимита. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "НК РФ, гл. 21, ст. 146; 7-ФЗ, ст. 1. Два самостоятельных значения, без расчёта налога или лимита. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "НДС",
+      "sourceId": "glossary-pto-terms-law7",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "НК РФ, гл. 21, ст. 146; 7-ФЗ, ст. 1. Два самостоятельных значения, без расчёта налога или лимита. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "НК РФ, гл. 21, ст. 146; 7-ФЗ, ст. 1. Два самостоятельных значения, без расчёта налога или лимита. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Дебет",
+      "sourceId": "glossary-edu-it-fin-account402",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "402-ФЗ, ст. 10, ч. 3; пример записей по счёту 20. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "402-ФЗ, ст. 10, ч. 3; пример записей по счёту 20. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Дебет",
+      "sourceId": "glossary-edu-it-fin-account20",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "402-ФЗ, ст. 10, ч. 3; пример записей по счёту 20. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "402-ФЗ, ст. 10, ч. 3; пример записей по счёту 20. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кредит",
+      "sourceId": "glossary-edu-it-fin-account402",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "402-ФЗ, ст. 10, ч. 3; пример записей по счёту 20. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "402-ФЗ, ст. 10, ч. 3; пример записей по счёту 20. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кредит",
+      "sourceId": "glossary-edu-it-fin-account20",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "402-ФЗ, ст. 10, ч. 3; пример записей по счёту 20. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "402-ФЗ, ст. 10, ч. 3; пример записей по счёту 20. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Себестоимость",
+      "sourceId": "glossary-edu-it-fin-stock5",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ФСБУ 5/2019, раздел II, пп. 23–27 — состав производственных затрат в бухгалтерском учёте. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ФСБУ 5/2019, раздел II, пп. 23–27 — состав производственных затрат в бухгалтерском учёте. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Калькуляция",
+      "sourceId": "glossary-edu-it-fin-stock5",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ФСБУ 5/2019, состав прямых и косвенных затрат; счёт 20 — пример производственного учёта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ФСБУ 5/2019, состав прямых и косвенных затрат; счёт 20 — пример производственного учёта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Калькуляция",
+      "sourceId": "glossary-edu-it-fin-account20",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ФСБУ 5/2019, состав прямых и косвенных затрат; счёт 20 — пример производственного учёта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ФСБУ 5/2019, состав прямых и косвенных затрат; счёт 20 — пример производственного учёта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Амортизация",
+      "sourceId": "glossary-edu-it-fin-account6",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ФСБУ 6/2020, раздел III. Не расчёт амортизации для конкретного имущества. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ФСБУ 6/2020, раздел III. Не расчёт амортизации для конкретного имущества. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Программа",
+      "sourceId": "glossary-edu-it-fin-nistprogram",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NIST CSRC, определение компьютера через исполнение инструкций. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "NIST CSRC, определение компьютера через исполнение инструкций. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "База данных",
+      "sourceId": "glossary-edu-it-fin-pg",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Документация PostgreSQL, реляционные понятия; не универсальная схема базы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Документация PostgreSQL, реляционные понятия; не универсальная схема базы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сервер",
+      "sourceId": "glossary-edu-it-fin-server",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Глоссарий NIST, server; сетевой контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Глоссарий NIST, server; сетевой контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Отладка",
+      "sourceId": "glossary-edu-it-fin-gdb",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Руководство GNU GDB, назначение отладчика. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Руководство GNU GDB, назначение отладчика. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Код-ревью",
+      "sourceId": "glossary-edu-it-fin-review",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Google Engineering Practices, вводный раздел Code Review. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Google Engineering Practices, вводный раздел Code Review. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "IT / ИТ",
+      "sourceId": "glossary-edu-it-fin-it",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Глоссарий NIST, information technology; общее назначение средств, не правовой статус в РФ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Глоссарий NIST, information technology; общее назначение средств, не правовой статус в РФ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Версионность",
+      "sourceId": "glossary-edu-it-fin-git",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Документация Git: назначение контроля версий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Документация Git: назначение контроля версий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Анализ данных",
+      "sourceId": "glossary-edu-it-fin-dataanalysis",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "OpenStax, Principles of Data Science, введение в статистический анализ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "OpenStax, Principles of Data Science, введение в статистический анализ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Data Quality",
+      "sourceId": "glossary-edu-it-fin-dataquality",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ISO/IEC 25012:2008, модель качества структурированных данных. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ISO/IEC 25012:2008, модель качества структурированных данных. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Валидация данных",
+      "sourceId": "glossary-edu-it-fin-validate",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Глоссарий NIST, data validation; проверка по заданным критериям. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Глоссарий NIST, data validation; проверка по заданным критериям. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Очистка данных",
+      "sourceId": "glossary-edu-it-fin-clean",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Документация Microsoft Power Query, профилирование и подготовка данных. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Документация Microsoft Power Query, профилирование и подготовка данных. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Prompt injection",
+      "sourceId": "glossary-edu-it-fin-llminj",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Глоссарий OWASP: определение и оборонительный контекст, без способов обхода. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Глоссарий OWASP: определение и оборонительный контекст, без способов обхода. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Evaluation",
+      "sourceId": "glossary-edu-it-fin-eval",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NIST AI RMF, задачи тестирования и оценки на жизненном цикле. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "NIST AI RMF, задачи тестирования и оценки на жизненном цикле. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "AI-agent",
+      "sourceId": "glossary-edu-it-fin-agents",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "OECD: AI agent и отличие от группы взаимодействующих агентов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "OECD: AI agent и отличие от группы взаимодействующих агентов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Модельный дрейф",
+      "sourceId": "glossary-edu-it-fin-drift",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Google Cloud: мониторинг сдвига признаков; не автоматическое доказательство деградации. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Google Cloud: мониторинг сдвига признаков; не автоматическое доказательство деградации. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "MLOps",
+      "sourceId": "glossary-edu-it-fin-mlops",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Архитектурная документация Google Cloud: автоматизация ML-процессов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Архитектурная документация Google Cloud: автоматизация ML-процессов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Микросервис",
+      "sourceId": "glossary-edu-it-fin-micro",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NIST SP 800-204: независимое развертывание и взаимодействие сервисов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "NIST SP 800-204: независимое развертывание и взаимодействие сервисов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Архитектура системы",
+      "sourceId": "glossary-edu-it-fin-arch",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ISO/IEC/IEEE 42010:2022: область описания архитектуры; не готовая архитектура для любой задачи. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ISO/IEC/IEEE 42010:2022: область описания архитектуры; не готовая архитектура для любой задачи. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Интеграция",
+      "sourceId": "glossary-edu-it-fin-integration",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Microsoft Azure Architecture Center: назначение интеграции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Microsoft Azure Architecture Center: назначение интеграции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технический долг",
+      "sourceId": "glossary-edu-it-fin-debt",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Software Engineering Institute: стоимость будущих изменений из-за краткосрочного решения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Software Engineering Institute: стоимость будущих изменений из-за краткосрочного решения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
     }
   ],
   "policy": {

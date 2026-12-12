@@ -4929,7 +4929,7 @@
       "id": "term:1",
       "type": "term",
       "title": "Инженерия",
-      "description": "Профессиональная деятельность по применению научных знаний для создания и эксплуатации технических систем, машин и сооружений.",
+      "description": "Применение знаний и методов проектирования к практическим задачам: создать или улучшить систему, изделие либо процесс, соблюдая заданные ограничения.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -4945,7 +4945,7 @@
       "id": "term:3",
       "type": "term",
       "title": "Компетенция",
-      "description": "Совокупность знаний, умений и опыта, необходимых для выполнения определённой профессиональной задачи.",
+      "description": "Способность применить знания и навыки, когда нужно решить конкретную задачу. Перечень пройденных тем сам по себе ещё не доказывает эту способность.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%BE%D0%BC%D0%BF%D0%B5%D1%82%D0%B5%D0%BD%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5017,7 +5017,7 @@
       "id": "term:12",
       "type": "term",
       "title": "Реферат",
-      "description": "Краткое письменное изложение содержания научного труда или исследования по заданной теме.",
+      "description": "Краткое изложение основных сведений и выводов исходного документа без самостоятельной критической оценки. Требования к учебной работе с таким названием могут быть другими.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5593,7 +5593,7 @@
       "id": "term:84",
       "type": "term",
       "title": "РЗА",
-      "description": "Релейная защита и автоматика — системы защиты энергетического оборудования.",
+      "description": "Релейная защита и автоматика в электроэнергетике. Защита выявляет повреждения и ненормальные режимы, а автоматика выполняет предусмотренные действия при заданных условиях.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%97%D0%90",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5649,7 +5649,7 @@
       "id": "term:91",
       "type": "term",
       "title": "Кабель",
-      "description": "Проводник с изоляцией для передачи электроэнергии или сигналов.",
+      "description": "Электрический кабель состоит из одной или нескольких жил с изоляцией под общей оболочкой. Защита поверх оболочки зависит от назначения и исполнения. Оптические кабели относятся к отдельной группе.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5673,7 +5673,7 @@
       "id": "term:94",
       "type": "term",
       "title": "Электрическая сеть",
-      "description": "Совокупность линий и оборудования для передачи и распределения электроэнергии.",
+      "description": "Соединённые линиями электропередачи подстанции и распределительные устройства, через которые электроэнергия передаётся и распределяется.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%81%D0%B5%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5697,7 +5697,7 @@
       "id": "term:97",
       "type": "term",
       "title": "Теплоэлектростанция (ТЭС)",
-      "description": "Электростанция, вырабатывающая энергию за счёт сжигания органического топлива.",
+      "description": "Станция, где энергия топлива используется для выработки электричества. Некоторые ТЭС одновременно отпускают тепло.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D0%BF%D0%BB%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20(%D0%A2%D0%AD%D0%A1)",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5705,7 +5705,7 @@
       "id": "term:98",
       "type": "term",
       "title": "Гидроэлектростанция (ГЭС)",
-      "description": "Электростанция, использующая энергию потока воды для выработки электричества.",
+      "description": "Станция, преобразующая механическую энергию воды в электричество.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20(%D0%93%D0%AD%D0%A1)",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5713,7 +5713,7 @@
       "id": "term:99",
       "type": "term",
       "title": "Атомная электростанция (АЭС)",
-      "description": "Электростанция, вырабатывающая энергию за счёт ядерной реакции деления.",
+      "description": "Станция, где тепло от деления ядер используется для выработки электричества; станция может также отпускать тепло.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D1%82%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20(%D0%90%D0%AD%D0%A1)",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5913,7 +5913,7 @@
       "id": "term:124",
       "type": "term",
       "title": "Программа",
-      "description": "Набор инструкций, исполняемых компьютером для выполнения задачи.",
+      "description": "В вычислительной технике — записанные инструкции, по которым компьютер обрабатывает данные и выполняет задачу.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5961,7 +5961,7 @@
       "id": "term:130",
       "type": "term",
       "title": "База данных",
-      "description": "Организованная совокупность структурированных данных для хранения и обработки.",
+      "description": "Упорядоченная совокупность данных, которую можно хранить и запрашивать по правилам выбранной системы. Таблицы — типичный способ устройства реляционной базы, но не всех баз данных.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%91%D0%B0%D0%B7%D0%B0%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5993,7 +5993,7 @@
       "id": "term:134",
       "type": "term",
       "title": "Сервер",
-      "description": "Компьютер или программа, предоставляющие услуги другим устройствам сети.",
+      "description": "Программа или компьютер, который отвечает на запросы клиентов и предоставляет им данные либо функции. Сервером называют и роль программы, и оборудование, на котором она работает.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6049,7 +6049,7 @@
       "id": "term:141",
       "type": "term",
       "title": "Отладка",
-      "description": "Процесс поиска и устранения ошибок в программном коде.",
+      "description": "Разбор того, почему программа ведёт себя не так, как ожидалось. Отладчик помогает наблюдать выполнение и состояние программы; исправление затем проверяют отдельно.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D1%82%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6057,7 +6057,7 @@
       "id": "term:142",
       "type": "term",
       "title": "Код-ревью",
-      "description": "Проверка программного кода другими разработчиками для выявления ошибок и улучшения качества.",
+      "description": "Проверка изменения в исходном коде другим разработчиком или ответственным за код. Ревью помогает заметить ошибки в логике и дизайне, но не заменяет тестирование.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%BE%D0%B4-%D1%80%D0%B5%D0%B2%D1%8C%D1%8E",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6265,7 +6265,7 @@
       "id": "term:168",
       "type": "term",
       "title": "Смета",
-      "description": "Расчёт стоимости строительных работ и материалов.",
+      "description": "Документ с расчётом стоимости работ. В строительстве локальную смету составляют на конкретные виды или комплексы работ. Сметная стоимость и цена договора не обязаны совпадать.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%BC%D0%B5%D1%82%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6513,7 +6513,7 @@
       "id": "term:199",
       "type": "term",
       "title": "Механическая обработка",
-      "description": "Обработка металла резанием на станках для придания точной формы и размеров.",
+      "description": "Обработка материала механическим воздействием. В терминологии ЕСТД сюда включают обработку давлением и резанием, а не только снятие стружки.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6609,7 +6609,7 @@
       "id": "term:211",
       "type": "term",
       "title": "Отходы",
-      "description": "Материалы, образующиеся в производстве и не являющиеся целевым продуктом.",
+      "description": "В производстве, работах, услугах или потреблении образуются вещества и предметы, которые удаляют, намерены удалить или должны удалить по закону. Не всякий остаток автоматически является отходом.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6617,7 +6617,7 @@
       "id": "term:212",
       "type": "term",
       "title": "Нефть",
-      "description": "Природная горючая жидкость — сырьё для топлива, масел и нефтехимии.",
+      "description": "Природная жидкая смесь углеводородов. Нефть до переработки и продукты её переработки, например бензин, не одно и то же.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%B5%D1%84%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6625,7 +6625,7 @@
       "id": "term:213",
       "type": "term",
       "title": "Газ природный",
-      "description": "Горючее природное ископаемое, смесь углеводородов, используемое как топливо и сырьё.",
+      "description": "Природная газовая смесь, в которой обычно преобладает метан. До подготовки она может содержать другие углеводороды, воду и примеси.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%B0%D0%B7%20%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6641,7 +6641,7 @@
       "id": "term:215",
       "type": "term",
       "title": "Скважина",
-      "description": "Горная выработка круглого сечения, пробуренная для добычи полезного ископаемого.",
+      "description": "Пробуренное отверстие в недрах. В нефтегазовой отрасли скважины создают не только для добычи, но и для поиска и оценки залежей и других технологических задач.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6649,7 +6649,7 @@
       "id": "term:216",
       "type": "term",
       "title": "НПЗ",
-      "description": "Нефтеперерабатывающий завод — предприятие по переработке нефти в топливо и продукты.",
+      "description": "Нефтеперерабатывающий завод: предприятие, где из сырой нефти и других углеводородных потоков получают топливо и другие нефтепродукты.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%9F%D0%97",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6905,7 +6905,7 @@
       "id": "term:248",
       "type": "term",
       "title": "Себестоимость",
-      "description": "Сумма затрат на производство и реализацию единицы продукции.",
+      "description": "Затраты, которые по принятой методике относят к продукции, работе или услуге. Производственная себестоимость готовой продукции не равна её продажной цене или всем расходам компании.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%B5%D0%B1%D0%B5%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6913,7 +6913,7 @@
       "id": "term:249",
       "type": "term",
       "title": "Калькуляция",
-      "description": "Расчёт себестоимости единицы продукции или стоимости работ.",
+      "description": "Расчёт затрат по статьям для изделия, работы, услуги или их единицы. В калькуляции важно явно указать, какие затраты включены и к какому объёму они относятся.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6921,7 +6921,7 @@
       "id": "term:250",
       "type": "term",
       "title": "Амортизация",
-      "description": "Постепенное перенесение стоимости основных фондов на стоимость производимой продукции.",
+      "description": "Учётное распределение амортизируемой стоимости основного средства по мере его полезного использования. Это не оценка того, насколько оно физически износилось или упало в рыночной цене.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D0%BC%D0%BE%D1%80%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6929,7 +6929,7 @@
       "id": "term:251",
       "type": "term",
       "title": "Дебет",
-      "description": "В бухгалтерии — увеличение активов и уменьшение пассивов организации.",
+      "description": "Сторона бухгалтерского счёта. При двойной записи сумму отражают по дебету одного счёта и кредиту другого; означает ли дебет увеличение остатка, зависит от вида счёта.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%B5%D0%B1%D0%B5%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6937,7 +6937,7 @@
       "id": "term:252",
       "type": "term",
       "title": "Кредит",
-      "description": "В бухгалтерии — увеличение пассивов и уменьшение активов организации.",
+      "description": "Сторона бухгалтерского счёта, противоположная дебету. Кредитовая запись не равна получению займа и не означает уменьшение остатка на любом счёте.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6953,7 +6953,7 @@
       "id": "term:254",
       "type": "term",
       "title": "Брак",
-      "description": "Продукция, не соответствующая установленным требованиям качества.",
+      "description": "Продукция с дефектами, из-за которых её нельзя передавать потребителю. Дефект описывает отклонение, а решение о браке относится к продукции и возможности её передачи.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%91%D1%80%D0%B0%D0%BA",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6969,7 +6969,7 @@
       "id": "term:256",
       "type": "term",
       "title": "Норматив",
-      "description": "Установленный показатель расхода ресурсов или техническая норма.",
+      "description": "Установленное для данной области правило или расчётная величина. В строительной смете «сметные нормативы» — более широкое понятие, чем отдельная норма: это также методики расчёта.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%B2",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6993,7 +6993,7 @@
       "id": "term:259",
       "type": "term",
       "title": "Эксплуатация",
-      "description": "Стадия жизненного цикла объекта, включающая его использование по назначению.",
+      "description": "Этап жизни техники, когда её используют по назначению и поддерживают в нужном состоянии. Хранение, перевозка, обслуживание и ремонт могут входить в техническую эксплуатацию.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%AD%D0%BA%D1%81%D0%BF%D0%BB%D1%83%D0%B0%D1%82%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7009,7 +7009,7 @@
       "id": "term:261",
       "type": "term",
       "title": "Резерв",
-      "description": "Запас ресурсов или мощностей на случай непредвиденных ситуаций.",
+      "description": "Дополнительные средства или возможности, которые предусмотрены для выполнения функции при отказе либо недоступности основной части системы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B5%D0%B7%D0%B5%D1%80%D0%B2",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7025,7 +7025,7 @@
       "id": "term:263",
       "type": "term",
       "title": "Монтаж",
-      "description": "Сборка и установка оборудования или конструкций на месте эксплуатации.",
+      "description": "В машиностроении это установка изделия или его частей там, где их будут использовать. Сборку изделия можно выполнить и вне места его работы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%B6",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7161,7 +7161,7 @@
       "id": "term:280",
       "type": "term",
       "title": "ОТ",
-      "description": "Отдел труда (охрана труда) — подразделение, отвечающее за безопасность труда на предприятии.",
+      "description": "Охрана труда: меры, которые помогают сохранить жизнь и здоровье работников во время работы. Это понятие шире инструктажа или отдельно взятой техники безопасности.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%A2",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7185,7 +7185,7 @@
       "id": "term:283",
       "type": "term",
       "title": "ГО и ЧС",
-      "description": "Гражданская оборона и чрезвычайные ситуации — система защиты населения при ЧС.",
+      "description": "Сокращение для двух направлений: гражданская оборона и работа по предупреждению и ликвидации чрезвычайных ситуаций. Их определения и задачи установлены разными актами.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%9E%20%D0%B8%20%D0%A7%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7193,7 +7193,7 @@
       "id": "term:284",
       "type": "term",
       "title": "МЧС",
-      "description": "Министерство по чрезвычайным ситуациям — ведомство по ликвидации последствий ЧС.",
+      "description": "МЧС России: Министерство Российской Федерации по делам гражданской обороны, чрезвычайным ситуациям и ликвидации последствий стихийных бедствий.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%A7%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7313,7 +7313,7 @@
       "id": "term:299",
       "type": "term",
       "title": "Диспетчеризация",
-      "description": "Централизованное управление технологическими процессами и объектами в реальном времени.",
+      "description": "Организация централизованного наблюдения и управления работой объектов. В электроэнергетике оперативно-диспетчерское управление имеет отдельное определение в законе.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%B8%D1%81%D0%BF%D0%B5%D1%82%D1%87%D0%B5%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7321,7 +7321,7 @@
       "id": "term:300",
       "type": "term",
       "title": "ПС",
-      "description": "Подстанция — электроустановка для преобразования и распределения электроэнергии.",
+      "description": "В электроэнергетике: подстанция, то есть электроустановка, которая преобразует и распределяет электрическую энергию.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7329,7 +7329,7 @@
       "id": "term:301",
       "type": "term",
       "title": "ЛЭП",
-      "description": "Линия электропередачи — система проводов и опор для передачи электроэнергии.",
+      "description": "Линия электропередачи между пунктами электрической сети. ЛЭП не обязательно воздушная: для передачи применяют и кабельные линии.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9B%D0%AD%D0%9F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7337,7 +7337,7 @@
       "id": "term:302",
       "type": "term",
       "title": "ВЛ",
-      "description": "Воздушная линия — линия электропередачи, проложенная по воздуху на опорах.",
+      "description": "Воздушная линия электропередачи: провода проходят на открытом воздухе и закрепляются на опорах либо других предусмотренных конструкциях.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%92%D0%9B",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7345,7 +7345,7 @@
       "id": "term:303",
       "type": "term",
       "title": "КЛ",
-      "description": "Кабельная линия — линия электропередачи, проложенная кабелем (в земле или кабельных сооружениях).",
+      "description": "Кабельная линия электропередачи: один или несколько кабелей с необходимыми муфтами, концевыми заделками и креплениями. Название не означает, что линия обязательно подземная.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%9B",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7353,7 +7353,7 @@
       "id": "term:304",
       "type": "term",
       "title": "ДЭС",
-      "description": "Дизельная электростанция — резервный или автономный источник электроэнергии.",
+      "description": "Дизельная электростанция: электроэнергию вырабатывает генератор с приводом от дизельного двигателя.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%AD%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7361,7 +7361,7 @@
       "id": "term:305",
       "type": "term",
       "title": "ТЭЦ",
-      "description": "Теплоэлектроцентраль — электростанция, вырабатывающая электричество и тепло.",
+      "description": "Теплоэлектроцентраль: тепловая электростанция, где выработка электричества связана с производством полезного тепла для потребителей.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%AD%D0%A6",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7369,7 +7369,7 @@
       "id": "term:306",
       "type": "term",
       "title": "ПГУ",
-      "description": "Парогазовая установка — комбинированная энергоустановка с повышенным КПД.",
+      "description": "Парогазовая установка: газовая турбина вырабатывает мощность, а тепло её выхлопа используется для получения пара, который работает в паровой части цикла.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%93%D0%A3",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7377,7 +7377,7 @@
       "id": "term:307",
       "type": "term",
       "title": "АЭС",
-      "description": "Атомная электростанция — электростанция на ядерном топливе.",
+      "description": "Сокращение от «атомная электростанция».",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D0%AD%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7385,7 +7385,7 @@
       "id": "term:308",
       "type": "term",
       "title": "НК",
-      "description": "Неразрушающий контроль — методы проверки качества без повреждения изделия (ультразвук, рентген).",
+      "description": "Неразрушающий контроль: проверка объекта методами, которые сохраняют его пригодность к применению. Пригодность конкретного метода определяется объектом и задачей контроля.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%9A",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7433,7 +7433,7 @@
       "id": "term:314",
       "type": "term",
       "title": "ВКР",
-      "description": "Выпускная квалификационная работа — итоговая работа выпускника вуза.",
+      "description": "Выпускная квалификационная работа. Выпускник выполняет и защищает её, если этого требует его программа итоговой аттестации; форму и критерии уточняют в правилах вуза.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%92%D0%9A%D0%A0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7441,7 +7441,7 @@
       "id": "term:315",
       "type": "term",
       "title": "ЗЕТ",
-      "description": "Зачётная единица трудоёмкости — единица измерения учебной нагрузки студента (1 ЗЕТ ≈ 36 часов).",
+      "description": "Зачётная единица трудоёмкости. Это мера всей учебной нагрузки, включая занятия, самостоятельную работу и практику, а не только часы в аудитории. Перевод в часы уточняют по программе.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%97%D0%95%D0%A2",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7449,7 +7449,7 @@
       "id": "term:316",
       "type": "term",
       "title": "НИР",
-      "description": "Научно-исследовательская работа — деятельность по получению новых знаний.",
+      "description": "Научно-исследовательская работа. В ней получают и обосновывают знания или результаты исследования по поставленной задаче; опытный образец не обязателен для каждой НИР.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%98%D0%A0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7457,7 +7457,7 @@
       "id": "term:317",
       "type": "term",
       "title": "НИОКР",
-      "description": "Научно-исследовательские и опытно-конструкторские работы — разработка новой техники.",
+      "description": "Научно-исследовательские и опытно-конструкторские работы. Исследовательская часть отвечает на вопрос, что удалось установить; конструкторская даёт решение, документацию или опытный образец в зависимости от задания.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%98%D0%9E%D0%9A%D0%A0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7465,7 +7465,7 @@
       "id": "term:318",
       "type": "term",
       "title": "ОКР",
-      "description": "Опытно-конструкторская работа — разработка конструкторской документации и опытного образца.",
+      "description": "Опытно-конструкторская работа: разработка нового изделия и документации, а где предусмотрено заданием — изготовление и испытание опытного образца.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%9A%D0%A0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7473,7 +7473,7 @@
       "id": "term:319",
       "type": "term",
       "title": "ОТР",
-      "description": "Опытно-технологическая работа — отработка технологии изготовления изделия.",
+      "description": "В контексте разработки продукции — опытно-технологическая работа: разработка и отработка технологии и относящейся к ней документации. Содержание определяет задание.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%A2%D0%A0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7561,7 +7561,7 @@
       "id": "term:330",
       "type": "term",
       "title": "IT / ИТ",
-      "description": "Информационные технологии — область создания, обработки и передачи информации.",
+      "description": "Информационные технологии: средства и способы сбора, хранения, обработки и передачи информации. Это шире одного программирования.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=IT%20%2F%20%D0%98%D0%A2",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7625,7 +7625,7 @@
       "id": "term:338",
       "type": "term",
       "title": "ОВОС",
-      "description": "Оценка воздействия на окружающую среду — процедура экологической оценки проекта.",
+      "description": "Оценка воздействия на окружающую среду. До принятия решения о планируемой деятельности выявляют и оценивают её возможные прямые и косвенные последствия для окружающей среды.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%92%D0%9E%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7633,7 +7633,7 @@
       "id": "term:339",
       "type": "term",
       "title": "НДС",
-      "description": "Нормативы допустимых сбросов — предельные нормы загрязнений, сбрасываемых в среду.",
+      "description": "В расчёте цены НДС — налог на добавленную стоимость. В природоохранной документации те же буквы могут означать нормативы допустимых сбросов. Значение определяется разделом документа.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%94%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7665,7 +7665,7 @@
       "id": "term:343",
       "type": "term",
       "title": "ЧС",
-      "description": "Чрезвычайная ситуация — обстановка, угрожающая жизни и здоровью людей.",
+      "description": "Чрезвычайная ситуация: обстановка на определённой территории из-за аварии, опасного природного явления или другого бедствия, которая привела или может привести к серьёзным последствиям для людей, среды или условий жизни.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A7%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7705,7 +7705,7 @@
       "id": "term:348",
       "type": "term",
       "title": "Стандарт",
-      "description": "Нормативный документ, устанавливающий требования к продукции, процессам или услугам.",
+      "description": "Документ с общими характеристиками, правилами или принципами, которые применяют многократно. Обязательность конкретного документа устанавливают отдельно: название «ГОСТ» само по себе её не доказывает.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7713,7 +7713,7 @@
       "id": "term:349",
       "type": "term",
       "title": "Сертификация",
-      "description": "Процедура подтверждения соответствия продукции установленным требованиям.",
+      "description": "Подтверждение органом по сертификации того, что объект соответствует установленным требованиям. Это не то же самое, что декларация, которую принимает заявитель.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7721,7 +7721,7 @@
       "id": "term:350",
       "type": "term",
       "title": "Патент",
-      "description": "Охранный документ, подтверждающий исключительное право на изобретение.",
+      "description": "В патентном праве России документ, который удостоверяет приоритет, авторство и исключительное право на изобретение, полезную модель или промышленный образец.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%B0%D1%82%D0%B5%D0%BD%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7737,7 +7737,7 @@
       "id": "term:352",
       "type": "term",
       "title": "Технический регламент",
-      "description": "Нормативный акт, устанавливающий обязательные требования к продукции.",
+      "description": "Документ с обязательными требованиями к продукции и связанным с ней процессам, если они входят в его область. Не любой технический стандарт является регламентом.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B5%D0%B3%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7753,7 +7753,7 @@
       "id": "term:354",
       "type": "term",
       "title": "Инновация",
-      "description": "Внедрённое новшество, дающее значительное улучшение продукции или процесса.",
+      "description": "Новый или существенно улучшенный продукт, процесс либо метод, который вошёл в практическое употребление. Идею, которую ещё не внедрили, полезно отличать от инновации.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D0%BD%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7761,7 +7761,7 @@
       "id": "term:355",
       "type": "term",
       "title": "Исследование",
-      "description": "Научная работа по изучению объекта с целью получения новых знаний.",
+      "description": "Систематическое изучение вопроса или объекта для получения и проверки знаний. Прикладное исследование дополнительно ориентировано на решение практической задачи.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7793,7 +7793,7 @@
       "id": "term:359",
       "type": "term",
       "title": "Риск",
-      "description": "Вероятность возникновения нежелательного события и его последствий.",
+      "description": "В менеджменте риск описывает, как неопределённость может повлиять на цель. Влияние не обязательно отрицательное; метод оценки зависит от задачи.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B8%D1%81%D0%BA",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7801,7 +7801,7 @@
       "id": "term:360",
       "type": "term",
       "title": "Кадастр",
-      "description": "Систематизированный свод сведений об объектах, земельных участках и их правовом статусе.",
+      "description": "Кадастр недвижимости — часть ЕГРН, где хранятся сведения об объектах: например, их кадастровые номера, виды и характеристики. Это не то же самое, что запись о праве на объект.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%B0%D0%B4%D0%B0%D1%81%D1%82%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7809,7 +7809,7 @@
       "id": "term:361",
       "type": "term",
       "title": "Технические требования",
-      "description": "Набор обязательных и желательных характеристик, которым должны соответствовать изделие, система или процесс.",
+      "description": "В конструкторском документе это указания об изделии, например требования к его изготовлению и контролю, которые приводятся текстом. Они не заменяют размеры и обозначения на изображении.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8001,7 +8001,7 @@
       "id": "term:385",
       "type": "term",
       "title": "Качество",
-      "description": "Степень соответствия продукции, процесса или услуги установленным требованиям и назначению.",
+      "description": "Степень соответствия свойств объекта предъявленным к нему требованиям. Без указания требований слово «качество» ничего не говорит о пригодности объекта для конкретной задачи.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8089,7 +8089,7 @@
       "id": "term:396",
       "type": "term",
       "title": "CAPA",
-      "description": "Corrective and Preventive Action — корректирующие и предупреждающие действия по устранению причин несоответствий и предотвращению их повторения.",
+      "description": "Система корректирующих и предупреждающих действий. Первые устраняют причину уже выявленного несоответствия, вторые направлены на предотвращение возможной проблемы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=CAPA",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8137,7 +8137,7 @@
       "id": "term:402",
       "type": "term",
       "title": "Допуск формы",
-      "description": "Предельное отклонение реальной формы поверхности от заданной геометрической формы.",
+      "description": "Допустимый диапазон отклонения формы геометрического элемента, например от заданной плоскостности. Не задаёт, где сам элемент должен находиться.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%BE%D0%BF%D1%83%D1%81%D0%BA%20%D1%84%D0%BE%D1%80%D0%BC%D1%8B",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8145,7 +8145,7 @@
       "id": "term:403",
       "type": "term",
       "title": "Допуск расположения",
-      "description": "Предельное отклонение взаимного расположения элементов относительно баз или друг друга.",
+      "description": "В чертёжной практике так называют ограничение отклонений положения элементов друг относительно друга. Конкретный геометрический допуск уточняют по его обозначению: современный стандарт различает ориентацию и месторасположение.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%BE%D0%BF%D1%83%D1%81%D0%BA%20%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8153,7 +8153,7 @@
       "id": "term:404",
       "type": "term",
       "title": "База",
-      "description": "Элемент детали или изделия, используемый для определения положения других элементов при изготовлении, контроле или сборке.",
+      "description": "В машиностроении поверхность, её сочетание, ось или точка, по которым задают положение заготовки или изделия.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%91%D0%B0%D0%B7%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8161,7 +8161,7 @@
       "id": "term:405",
       "type": "term",
       "title": "Базирование",
-      "description": "Придание заготовке или детали требуемого положения относительно выбранных баз.",
+      "description": "Задание нужного положения заготовки или изделия относительно выбранных координат. Закрепление удерживает это положение, а не заменяет базирование.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%91%D0%B0%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8169,7 +8169,7 @@
       "id": "term:406",
       "type": "term",
       "title": "Технологическая база",
-      "description": "Поверхность, ось или точка, используемая для определения положения детали при изготовлении.",
+      "description": "База, по которой позиционируют заготовку или изделие при изготовлении или ремонте. Измерительная и технологическая базы могут не совпадать.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B1%D0%B0%D0%B7%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8657,7 +8657,7 @@
       "id": "term:467",
       "type": "term",
       "title": "Версионность",
-      "description": "Управление последовательностью изменений документа, модели, программы или набора данных.",
+      "description": "Управление редакциями файла, модели или программы так, чтобы различать изменения, сопоставлять версии и возвращаться к прежнему состоянию.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8809,7 +8809,7 @@
       "id": "term:486",
       "type": "term",
       "title": "Визуально-измерительный контроль",
-      "description": "Контроль объекта с помощью визуального осмотра и измерительных средств без разрушения изделия.",
+      "description": "Осмотр и измерение доступных поверхностей или размеров объекта по контролируемым признакам. Визуальный контроль сварных швов не подтверждает отсутствие скрытых дефектов.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%92%D0%B8%D0%B7%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE-%D0%B8%D0%B7%D0%BC%D0%B5%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8841,7 +8841,7 @@
       "id": "term:490",
       "type": "term",
       "title": "ОТиПБ",
-      "description": "Охрана труда и промышленная безопасность — комплекс требований и мероприятий по предотвращению травм, аварий и опасных воздействий.",
+      "description": "Охрана труда и промышленная безопасность. Охрана труда касается жизни и здоровья работников. Промышленная безопасность в смысле закона относится к авариям на опасных производственных объектах и их последствиям.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%A2%D0%B8%D0%9F%D0%91",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8937,7 +8937,7 @@
       "id": "term:502",
       "type": "term",
       "title": "Анализ данных",
-      "description": "Исследование набора данных для выявления закономерностей, зависимостей, аномалий и получения выводов.",
+      "description": "Изучение данных, чтобы ответить на вопрос: описать различия, проверить связь, заметить необычные значения или оценить неопределённость. Обнаруженная связь не доказывает причинность.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8985,7 +8985,7 @@
       "id": "term:508",
       "type": "term",
       "title": "Data Quality",
-      "description": "Качество данных, оцениваемое по полноте, точности, согласованности, актуальности и другим характеристикам.",
+      "description": "Качество данных: насколько они подходят для конкретного использования. Его оценивают по таким свойствам, как полнота, точность, согласованность и актуальность.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=Data%20Quality",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8993,7 +8993,7 @@
       "id": "term:509",
       "type": "term",
       "title": "Валидация данных",
-      "description": "Проверка данных на соответствие структуре, ограничениям, правилам и ожидаемому диапазону значений.",
+      "description": "Проверка данных на соответствие заданным условиям, например формату, диапазону или согласованности полей. Она обнаруживает нарушения правил, но сама по себе не доказывает истинность записи.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%92%D0%B0%D0%BB%D0%B8%D0%B4%D0%B0%D1%86%D0%B8%D1%8F%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9001,7 +9001,7 @@
       "id": "term:510",
       "type": "term",
       "title": "Очистка данных",
-      "description": "Обнаружение и исправление ошибок, дублей, пропусков и других проблем в наборе данных.",
+      "description": "Выявление и обработка ошибок, пропусков, дубликатов и несогласованных значений в наборе данных. Выбор между исправлением, пометкой и исключением зависит от задачи.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9113,7 +9113,7 @@
       "id": "term:524",
       "type": "term",
       "title": "Prompt injection",
-      "description": "Попытка внедрить в входные данные инструкции, изменяющие поведение модели вопреки исходным правилам системы.",
+      "description": "Риск, при котором приложение на языковой модели воспринимает недоверенный текст как указание, а не как данные. На её ответ нельзя возлагать решение о разрешении действия со значимыми последствиями.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=Prompt%20injection",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9129,7 +9129,7 @@
       "id": "term:526",
       "type": "term",
       "title": "Evaluation",
-      "description": "Систематическая оценка качества модели, системы или результата по заранее заданным критериям и тестовым данным.",
+      "description": "Оценка модели или системы по заранее заданным критериям и условиям. Её результаты относятся к проверенным задачам и данным; удачный пример не заменяет отдельные проверки.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=Evaluation",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9137,7 +9137,7 @@
       "id": "term:527",
       "type": "term",
       "title": "AI-agent",
-      "description": "Система на базе модели ИИ, способная планировать последовательность действий и использовать внешние инструменты.",
+      "description": "Система на базе ИИ, способная воспринимать контекст и предпринимать действия для достижения заданной цели с некоторой самостоятельностью. Доступные инструменты и пределы действий задаёт окружение.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=AI-agent",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9153,7 +9153,7 @@
       "id": "term:529",
       "type": "term",
       "title": "Модельный дрейф",
-      "description": "Изменение свойств данных или целевой зависимости, из-за которого качество модели со временем ухудшается.",
+      "description": "Изменение данных или связи между входом и результатом со временем, из-за которого прежние свойства модели могут перестать сохраняться. Сдвиг признаков и падение качества проверяют раздельно.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%B4%D1%80%D0%B5%D0%B9%D1%84",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9161,7 +9161,7 @@
       "id": "term:530",
       "type": "term",
       "title": "MLOps",
-      "description": "Практики разработки, развёртывания, мониторинга и сопровождения моделей машинного обучения в эксплуатации.",
+      "description": "Практики, помогающие воспроизводимо обучать, проверять, выпускать и наблюдать модели после развёртывания. Они относятся к жизненному циклу системы, а не только к запуску обучения.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=MLOps",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9225,7 +9225,7 @@
       "id": "term:538",
       "type": "term",
       "title": "Микросервис",
-      "description": "Небольшой автономный сервис, реализующий отдельную функцию и взаимодействующий с другими сервисами через интерфейсы связи.",
+      "description": "Отдельная часть приложения с собственным интерфейсом и относительно самостоятельным развёртыванием. Не размер кода сам по себе делает компонент микросервисом.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9233,7 +9233,7 @@
       "id": "term:539",
       "type": "term",
       "title": "Архитектура системы",
-      "description": "Структура компонентов системы, их взаимосвязей, интерфейсов и принципов взаимодействия.",
+      "description": "Существенные решения об устройстве системы: её компоненты, связи, границы и принципы изменения. Диаграмма описывает архитектуру, но не исчерпывает её.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9241,7 +9241,7 @@
       "id": "term:540",
       "type": "term",
       "title": "Интеграция",
-      "description": "Объединение систем, данных или процессов для совместной работы и обмена информацией.",
+      "description": "Соединение приложений, данных и процессов так, чтобы они обменивались информацией и выполняли общую работу, не обязательно превращаясь в одну систему.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9249,7 +9249,7 @@
       "id": "term:541",
       "type": "term",
       "title": "Технический долг",
-      "description": "Накопленные последствия временных или неоптимальных технических решений, увеличивающие будущие затраты на изменения и сопровождение.",
+      "description": "Последствия технического решения, которое экономит усилия сейчас, но может сделать последующие изменения или сопровождение дороже. Не всякая ошибка в коде является техническим долгом.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B4%D0%BE%D0%BB%D0%B3",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9265,7 +9265,7 @@
       "id": "term:543",
       "type": "term",
       "title": "Резервирование",
-      "description": "Создание дополнительных компонентов или каналов, позволяющих сохранить работоспособность системы при отказе части оборудования.",
+      "description": "Способ повысить надёжность с помощью дополнительных средств или возможностей. Наличие запасного элемента само по себе не подтверждает, что вся система выдержит отказ.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B5%D0%B7%D0%B5%D1%80%D0%B2%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
