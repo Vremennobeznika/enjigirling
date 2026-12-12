@@ -2930,8 +2930,8 @@ window.engineeringMaterials = [
     ],
     "sources": [
       {
-        "title": "CottonWorks — Технологии производства хлопкового текстиля",
-        "url": "https://cottonworks.com/learning-hub/"
+        "title": "EDANA: что такое нетканое полотно",
+        "url": "https://www.edana.org/nw-related-industry/what-are-nonwovens"
       },
       {
         "title": "Sandler — Needlepunch technology",
@@ -2962,8 +2962,8 @@ window.engineeringMaterials = [
     ],
     "sources": [
       {
-        "title": "CottonWorks — Технологии производства хлопкового текстиля",
-        "url": "https://cottonworks.com/learning-hub/"
+        "title": "ISO 16322-2:2021 — ткани и трикотажные полотна",
+        "url": "https://www.iso.org/standard/78781.html"
       },
       {
         "title": "CottonWorks — Knit Basics",
@@ -2993,10 +2993,6 @@ window.engineeringMaterials = [
     ],
     "sources": [
       {
-        "title": "CottonWorks — Технологии производства хлопкового текстиля",
-        "url": "https://cottonworks.com/learning-hub/"
-      },
-      {
         "title": "Coats — Selecting Your Sewing Threads, Bulletin 07",
         "url": "https://www.coats.com/en-us/info-hub/selecting-your-sewing-threads/"
       }
@@ -3025,8 +3021,8 @@ window.engineeringMaterials = [
     ],
     "sources": [
       {
-        "title": "CottonWorks — Технологии производства хлопкового текстиля",
-        "url": "https://cottonworks.com/learning-hub/"
+        "title": "ISO 3572:1976 — термины ткачества",
+        "url": "https://www.iso.org/standard/8977.html"
       },
       {
         "title": "CottonWorks — Weaving Basics",
@@ -3057,10 +3053,6 @@ window.engineeringMaterials = [
     ],
     "sources": [
       {
-        "title": "CottonWorks — Технологии производства хлопкового текстиля",
-        "url": "https://cottonworks.com/learning-hub/"
-      },
-      {
         "title": "DyStar — Textile Dyes and Pigments",
         "url": "https://www.dystar.com/textile-dyes-pigments/"
       }
@@ -3089,8 +3081,8 @@ window.engineeringMaterials = [
     ],
     "sources": [
       {
-        "title": "CottonWorks — Технологии производства хлопкового текстиля",
-        "url": "https://cottonworks.com/learning-hub/"
+        "title": "BWF Protec: Technical Needle Felts",
+        "url": "https://bwf-group.com/en/protec/products/technical-needle-felts/"
       },
       {
         "title": "Donaldson — Specialty Bag Filters",

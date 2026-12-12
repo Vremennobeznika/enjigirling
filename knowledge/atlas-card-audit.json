@@ -9899,7 +9899,7 @@
       "sourceCount": 2,
       "primaryAuthorityLinks": 0,
       "sourceUrls": [
-        "https://cottonworks.com/learning-hub/",
+        "https://www.edana.org/nw-related-industry/what-are-nonwovens",
         "https://www.sandler-group.com/de-en/competencies/needlepunch"
       ],
       "additionalRegistryUrls": [],
@@ -9929,9 +9929,9 @@
       "priority": "P2",
       "technicalVerification": "не завершена",
       "sourceCount": 2,
-      "primaryAuthorityLinks": 0,
+      "primaryAuthorityLinks": 1,
       "sourceUrls": [
-        "https://cottonworks.com/learning-hub/",
+        "https://www.iso.org/standard/78781.html",
         "https://cottonworks.com/learning-hub/knitting/knit-basics/"
       ],
       "additionalRegistryUrls": [],
@@ -9960,10 +9960,9 @@
       "page": "https://vremennobeznika.github.io/enjigirling/materials.html#sewing-thread",
       "priority": "P2",
       "technicalVerification": "не завершена",
-      "sourceCount": 2,
+      "sourceCount": 1,
       "primaryAuthorityLinks": 0,
       "sourceUrls": [
-        "https://cottonworks.com/learning-hub/",
         "https://www.coats.com/en-us/info-hub/selecting-your-sewing-threads/"
       ],
       "additionalRegistryUrls": [],
@@ -9993,9 +9992,9 @@
       "priority": "P2",
       "technicalVerification": "не завершена",
       "sourceCount": 2,
-      "primaryAuthorityLinks": 0,
+      "primaryAuthorityLinks": 1,
       "sourceUrls": [
-        "https://cottonworks.com/learning-hub/",
+        "https://www.iso.org/standard/8977.html",
         "https://cottonworks.com/learning-hub/weaving/weaving-basics/"
       ],
       "additionalRegistryUrls": [],
@@ -10020,10 +10019,9 @@
       "page": "https://vremennobeznika.github.io/enjigirling/materials.html#technical-dye",
       "priority": "P2",
       "technicalVerification": "не завершена",
-      "sourceCount": 2,
+      "sourceCount": 1,
       "primaryAuthorityLinks": 0,
       "sourceUrls": [
-        "https://cottonworks.com/learning-hub/",
         "https://www.dystar.com/textile-dyes-pigments/"
       ],
       "additionalRegistryUrls": [],
@@ -10056,7 +10054,7 @@
       "sourceCount": 2,
       "primaryAuthorityLinks": 0,
       "sourceUrls": [
-        "https://cottonworks.com/learning-hub/",
+        "https://bwf-group.com/en/protec/products/technical-needle-felts/",
         "https://www.donaldson.com/en/products/bag-filters/specialty-replacement-filters/"
       ],
       "additionalRegistryUrls": [],

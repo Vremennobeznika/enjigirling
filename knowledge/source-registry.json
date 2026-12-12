@@ -863,17 +863,6 @@
       "notes": "Проверена только открытая описательная часть, не текст платного стандарта."
     },
     {
-      "sourceId": "materials-textile-textile",
-      "title": "CottonWorks — Технологии производства хлопкового текстиля",
-      "url": "https://cottonworks.com/learning-hub/",
-      "publisher": "Cotton Incorporated",
-      "documentDate": "undated",
-      "checkedAt": "2026-10-22",
-      "appliesTo": "Технические учебные ресурсы по производству хлопкового текстиля; применимость к другим волокнам и параметры конкретной ткани отдельно не проверены.",
-      "access": "public_abstract_or_overview",
-      "notes": "Проверена только открытая описательная часть, не текст платного стандарта."
-    },
-    {
       "sourceId": "atlas-extra-additive-1",
       "title": "NIST — аддитивное производство методом экструзии материала",
       "url": "https://www.nist.gov/additive-manufacturing/research-areas/technologies/material-extrusion",
@@ -7725,6 +7714,809 @@
       "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
       "access": "public_abstract_or_overview",
       "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-motor",
+      "title": "ABB · принципы работы асинхронных двигателей",
+      "url": "https://library.e.abb.com/public/2299a08049e547ea939f3e9966f59b96/ACH550-PHPB11U-EN.pdf#page=1",
+      "publisher": "ABB",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-relay",
+      "title": "ГОСТ IEC 61810-1-2013 · логические электромеханические реле",
+      "url": "https://protect.gost.ru/gost/details/4bdae25a-25fd-49d5-89eb-7a436be4393e",
+      "publisher": "Росстандарт",
+      "documentDate": "2013",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-relaysmeasure",
+      "title": "IEC 60255-1:2022 · измерительные реле",
+      "url": "https://webstore.iec.ch/en/publication/59762",
+      "publisher": "IEC",
+      "documentDate": "2022",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-breaker",
+      "title": "ГОСТ IEC 60898-1-2020 · бытовые автоматические выключатели",
+      "url": "https://protect.gost.ru/gost/details/8fcc0e72-206d-4876-a320-92f59b97a659",
+      "publisher": "Росстандарт",
+      "documentDate": "2020",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-servo",
+      "title": "Rockwell Automation · позиционный сервопривод",
+      "url": "https://www.rockwellautomation.com/en-ro/docs/studio-5000-logix-designer/39-00/contents-ditamap/instruction-set/cip-axis-attributes/position-control-mode.html",
+      "publisher": "Rockwell Automation",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-feedback",
+      "title": "Rockwell Automation · понятие замкнутого контура",
+      "url": "https://literature.rockwellautomation.com/idc/groups/literature/documents/um/1771-um672_-en-p.pdf#page=226",
+      "publisher": "Rockwell Automation",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-alarm",
+      "title": "ISA-18.2 · сигнализация технологических процессов",
+      "url": "https://www.isa.org/standard/isa-18-2",
+      "publisher": "International Society of Automation",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-interlock",
+      "title": "ISO 14119:2024 · блокировки ограждений машин",
+      "url": "https://www.iso.org/standard/75942.html",
+      "publisher": "ISO",
+      "documentDate": "2024",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-hmi",
+      "title": "ГОСТ Р МЭК 60073-2000 · органы управления и обозначения",
+      "url": "https://protect.gost.ru/gost/details/1c9caac0-516e-4a34-86fc-386027fc66b3",
+      "publisher": "Росстандарт",
+      "documentDate": "2000",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-profinet",
+      "title": "PI · обзор промышленной сети PROFINET",
+      "url": "https://www.profibus.com/download/profinet-technology-and-application-system-description",
+      "publisher": "PROFIBUS & PROFINET International",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-telemetry",
+      "title": "ГОСТ 26.005-82 · терминология телемеханики",
+      "url": "https://protect.gost.ru/gost/details/af5c087d-c0f3-4864-9db5-d627f9e25fcf",
+      "publisher": "Росстандарт",
+      "documentDate": "1982",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-load",
+      "title": "ISO 22400-2:2014 · производственные показатели",
+      "url": "https://www.iso.org/standard/54497.html",
+      "publisher": "ISO",
+      "documentDate": "2014",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-bottleneck",
+      "title": "ASQ · глоссарий качества, Constraint",
+      "url": "https://asq.org/quality-resources/quality-glossary/c",
+      "publisher": "American Society for Quality",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-life",
+      "title": "ISO/IEC/IEEE 15288:2023 · процессы жизненного цикла",
+      "url": "https://www.iso.org/standard/81702.html",
+      "publisher": "ISO",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-revision",
+      "title": "ГОСТ Р 2.503-2023 · изменения конструкторских документов",
+      "url": "https://protect.gost.ru/gost/details/407f65aa-afd7-466b-ac32-725e3654a138",
+      "publisher": "Росстандарт",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-audit",
+      "title": "ISO 19011:2026 · руководство по аудиту систем менеджмента",
+      "url": "https://www.iso.org/standard/19011",
+      "publisher": "ISO",
+      "documentDate": "2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-core",
+      "title": "NRC · глоссарий гражданской атомной энергетики, Reactor core",
+      "url": "https://www.nrc.gov/education-regulatory-research/glossary/reactor-core",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-neutron",
+      "title": "DOE Office of Science · нейтроны",
+      "url": "https://www.energy.gov/science/doe-explainsneutrons",
+      "publisher": "U.S. Department of Energy Office of Science",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-remaining-automation-process-neutroncomposition",
+      "title": "DOE Office of Science · кварки и глюоны",
+      "url": "https://www.energy.gov/science/doe-explainsquarks-and-gluons",
+      "publisher": "U.S. Department of Energy Office of Science",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-gost-scale-2026-future",
+      "title": "ГОСТ Р 2.302-2026 · официальная карточка и дата введения",
+      "url": "https://protect.gost.ru/gost/details/c8a1ab70-2670-4e27-b74e-59b7c3f7e060",
+      "publisher": "Росстандарт",
+      "documentDate": "2026-08-27",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Официальная карточка: ГОСТ Р 2.302-2026 принят 27.08.2026, дата введения 01.10.2027. Ввод не наступил на дату проверки.",
+      "access": "public_abstract_or_overview",
+      "notes": "Карточка удостоверяет дату введения, а не пригодность документа для работы до неё."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-sb",
+      "title": "ГОСТ 23887-79. Сборка",
+      "url": "https://protect.gost.ru/gost/details/bacb396a-1d2f-434d-8174-83691ad258cb",
+      "publisher": "Росстандарт",
+      "documentDate": "1979",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-es",
+      "title": "ГОСТ Р 2.101-2023. Виды изделий",
+      "url": "https://protect.gost.ru/gost/details/c02efd82-1e32-43d2-8933-618a524390b8",
+      "publisher": "Росстандарт",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-cmu2",
+      "title": "Mechanisms and Simple Machines",
+      "url": "https://www.scs.cmu.edu/~rapidproto/mechanisms/chpt2.html",
+      "publisher": "Carnegie Mellon University",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-machine",
+      "title": "ГОСТ ISO 12100-2013. Безопасность машин",
+      "url": "https://protect.gost.ru/gost/details/f6662f13-f49d-4470-a0c9-8849ddaeedd1",
+      "publisher": "Росстандарт",
+      "documentDate": "2013",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-chamfer",
+      "title": "AutoCAD: About Chamfers and Bevels",
+      "url": "https://help.autodesk.com/cloudhelp/2022/ENU/AutoCAD-Core/files/GUID-97D6FA66-3A0D-4F16-9D6F-092220F76C99.htm",
+      "publisher": "Autodesk",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-skf",
+      "title": "Precision shaft alignment",
+      "url": "https://www.skf.com/ng/services/training/instructor-led-training/mechanical-maintenance-training/we240-precision-shaft-alignment",
+      "publisher": "SKF",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-khk",
+      "title": "Spur Gears: Technical Information",
+      "url": "https://khkgears.net/pdf/spur-tech.pdf#page=4",
+      "publisher": "KHK",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-sew",
+      "title": "Gear units",
+      "url": "https://www.sew-eurodrive.de/products/gear-units/gear-units.html",
+      "publisher": "SEW‑EURODRIVE",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-cmu3",
+      "title": "More on Machines and Mechanisms",
+      "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt3.html",
+      "publisher": "Carnegie Mellon University",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-cmue",
+      "title": "Examples of Mechanisms",
+      "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/examples.html",
+      "publisher": "Carnegie Mellon University",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-fluid",
+      "title": "ISO 5598:2020. Fluid power systems and components — Vocabulary",
+      "url": "https://www.iso.org/standard/67985.html",
+      "publisher": "ISO",
+      "documentDate": "2020",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-cats",
+      "title": "Cat Pumps: вопросы о насосах",
+      "url": "https://www.catpumps.com/faq",
+      "publisher": "Cat Pumps",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-brake",
+      "title": "ISO 611:2003. Road vehicles — Braking vocabulary",
+      "url": "https://www.iso.org/standard/28733.html",
+      "publisher": "ISO",
+      "documentDate": "2003",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-vib",
+      "title": "ISO 10846-1:2008. Передача вибрации через упругие элементы",
+      "url": "https://www.iso.org/standard/38936.html",
+      "publisher": "ISO",
+      "documentDate": "2008",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-stamp",
+      "title": "ГОСТ 18970-84. Ковка и штамповка: термины",
+      "url": "https://protect.gost.ru/gost/details/7bfaf2cb-75bd-4011-a8a3-3acf1fe61cc9",
+      "publisher": "Росстандарт",
+      "documentDate": "1984",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-lathe",
+      "title": "Haas: Manual Lathe — Operation",
+      "url": "https://haascnc.com/service/online-manuals/hml-manual-lathe-operators-service-manual/manual-lathe-operation.html",
+      "publisher": "Haas",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-mill",
+      "title": "Haas: Mill Operator’s Manual",
+      "url": "https://haascnc.com/content/dam/haascnc/en/service/manual/operator/english---mill-operator%27s-manual---2008.pdf#page=8",
+      "publisher": "Haas",
+      "documentDate": "2008",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-simple-mechanics-cnc",
+      "title": "ISO 2806:1994. Числовое программное управление машинами",
+      "url": "https://www.iso.org/standard/7798.html",
+      "publisher": "ISO",
+      "documentDate": "1994",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-steel",
+      "title": "Worldsteel: Steelmaking",
+      "url": "https://worldsteel.org/about-steel/steelmaking-process/",
+      "publisher": "World Steel Association",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-feed",
+      "title": "Worldsteel: Raw materials",
+      "url": "https://worldsteel.org/steel-topics/raw-materials/",
+      "publisher": "World Steel Association",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-chem",
+      "title": "MIT: Integrated Chemical Engineering I",
+      "url": "https://ocw.mit.edu/courses/10-490-integrated-chemical-engineering-i-fall-2006/pages/syllabus/",
+      "publisher": "MIT OpenCourseWare",
+      "documentDate": "2006",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-mitsep",
+      "title": "MIT: Separation Processes",
+      "url": "https://ocw.mit.edu/courses/10-32-separation-processes-spring-2005/pages/syllabus/",
+      "publisher": "MIT OpenCourseWare",
+      "documentDate": "2005",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-ncsu",
+      "title": "Chemical Reaction Engineering",
+      "url": "https://engineeringonline.ncsu.edu/online-courses/fall-2023/che-717-chemical-reaction-engineering/",
+      "publisher": "North Carolina State University",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-iupacc",
+      "title": "IUPAC Gold Book: catalyst",
+      "url": "https://goldbook.iupac.org/terms/view/C00876",
+      "publisher": "IUPAC",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-iupacp",
+      "title": "IUPAC Gold Book: product",
+      "url": "https://goldbook.iupac.org/terms/view/P04861",
+      "publisher": "IUPAC",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-shaft",
+      "title": "ГОСТ Р 57719-2017. Горные выработки: термины и определения",
+      "url": "https://protect.gost.ru/gost/details/71c1a486-5736-4d6f-ab26-91cdf51d5c8f",
+      "publisher": "Росстандарт",
+      "documentDate": "2017",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-bore",
+      "title": "ГОСТ Р 57053-2016. Геологоразведочное бурение в твёрдых породах: термины",
+      "url": "https://protect.gost.ru/gost/details/202511a9-f116-41d8-983b-73f02b76eb71",
+      "publisher": "Росстандарт",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-slb",
+      "title": "SLB Energy Glossary: wellbore",
+      "url": "https://glossary.slb.com/en/terms/w/wellbore",
+      "publisher": "SLB",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-dist",
+      "title": "University of Michigan: ChE 343, Separation Processes",
+      "url": "https://che.engin.umich.edu/undergraduate/requirements/courses-course-profiles/che-343-separation-processes/",
+      "publisher": "University of Michigan",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-iupace",
+      "title": "IUPAC Gold Book: extraction",
+      "url": "https://goldbook.iupac.org/terms/view/E02302",
+      "publisher": "IUPAC",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-usgs",
+      "title": "USGS: How do we extract minerals?",
+      "url": "https://www.usgs.gov/faqs/how-do-we-extract-minerals",
+      "publisher": "U.S. Geological Survey",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-ore",
+      "title": "USGS: EarthWord — Ore",
+      "url": "https://www.usgs.gov/communications-and-publishing/news/earthword-ore",
+      "publisher": "U.S. Geological Survey",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-transport",
+      "title": "Glossary for Transport Statistics, 6th ed.",
+      "url": "https://unece.org/info/Transport/pub/411667",
+      "publisher": "UNECE, ITF, Eurostat",
+      "documentDate": "2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-cscmp",
+      "title": "CSCMP: Supply Chain Management Definitions and Glossary",
+      "url": "https://cscmp.org/CSCMP/cscmp/educate/scm_definitions_and_glossary_of_terms.aspx",
+      "publisher": "CSCMP",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-crane",
+      "title": "ГОСТ 33709.1-2015. Краны грузоподъёмные: словарь",
+      "url": "https://protect.gost.ru/gost/details/88543cd2-2a8f-476d-98e8-ce9acbb53988",
+      "publisher": "Росстандарт",
+      "documentDate": "2015",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-runway",
+      "title": "ICAO/ECCAIRS: Entities and Attributes, Runway",
+      "url": "https://www.icao.int/sites/default/files/airnavigation/AIG/ECCAIRS-Aviation-1.3.0.12-Entities-and-Attributes-en.id_.pdf#page=65",
+      "publisher": "ICAO",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-conveyor",
+      "title": "ГОСТ EN 620-2012. Стационарные ленточные конвейеры для сыпучих материалов",
+      "url": "https://protect.gost.ru/gost/details/b6c680fc-9192-4c08-b84e-6d2b41cccf07",
+      "publisher": "Росстандарт",
+      "documentDate": "2012",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-production-transport-handling",
+      "title": "ГОСТ EN 618-2015. Оборудование и системы для непрерывной погрузки",
+      "url": "https://protect.gost.ru/gost/details/5ef321ab-73e6-4c79-a7e2-7d895a3c653d",
+      "publisher": "Росстандарт",
+      "documentDate": "2015",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-common-technical-tusur",
+      "title": "ТУСУР: ОС ТУСУР 01-2021, виды выпускных работ",
+      "url": "https://ui.tusur.ru/uploads/other/30ef-ad07-%D0%9E%D0%A1%20%D0%A2%D0%A3%D0%A1%D0%A3%D0%A0%2001-2021%20%281%29.pdf#page=8",
+      "publisher": "ТУСУР",
+      "documentDate": "2021",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-common-technical-resume",
+      "title": "Минтруд: размещение резюме на портале «Работа в России»",
+      "url": "https://mintrud.gov.ru/reception/help",
+      "publisher": "Минтруд России",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-common-technical-pattern",
+      "title": "ГОСТ 20521-75. Технология швейного производства",
+      "url": "https://protect.gost.ru/gost/details/0950e9c7-a2e6-46ff-a953-a7807d6910d4",
+      "publisher": "Росстандарт",
+      "documentDate": "1975",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-common-technical-bjd",
+      "title": "НИУ «МЭИ»: аннотация дисциплины «Безопасность жизнедеятельности», Б1.О.04",
+      "url": "https://mpei.ru/Education/educationalprograms/2021/profiledoc/3342020_%D0%90%D0%BD%D0%BD%D0%BE%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B4%D0%B8%D1%81%D1%86%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD.pdf#page=5",
+      "publisher": "НИУ МЭИ",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытый PDF проверен, страница 5: цели и основные разделы дисциплины."
+    },
+    {
+      "sourceId": "glossary-common-technical-civil",
+      "title": "ГК РФ, часть первая, статья 132",
+      "url": "https://rospatent.gov.ru/ru/documents/1-civil-code-of-the-russian-federation-part-one/download#page=154",
+      "publisher": "Роспатент",
+      "documentDate": "1994",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-common-technical-tech",
+      "title": "ГОСТ 3.1109-82. Термины ЕСТД: процесс, операция и нормирование",
+      "url": "https://protect.gost.ru/gost/details/601981b1-a1f6-4e9d-af91-1db6b893dc31",
+      "publisher": "Росстандарт",
+      "documentDate": "1982",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-common-technical-ugs",
+      "title": "Перечни направлений и специальностей высшего образования, приказ № 1061",
+      "url": "https://ruc.su/upload/documents/science/prikaz1061.pdf#page=23",
+      "publisher": "Минобрнауки России; копия РУК",
+      "documentDate": "2013",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-common-technical-future",
+      "title": "ФГОС ВО: приказ № 201 и перенос срока нового перечня",
+      "url": "https://fgosvo.ru/news/view/9139",
+      "publisher": "Портал Федеральных УМО",
+      "documentDate": "2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-common-technical-mock",
+      "title": "ГОСТ 2.119-2013. Эскизный проект",
+      "url": "https://protect.gost.ru/gost/details/f92b12a1-0129-494f-84e2-1d9db83cba10",
+      "publisher": "Росстандарт",
+      "documentDate": "2013",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-common-technical-hcd",
+      "title": "ISO 9241-210:2019. Проектирование интерактивных систем",
+      "url": "https://www.iso.org/standard/77520.html",
+      "publisher": "ISO",
+      "documentDate": "2019",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-common-technical-module",
+      "title": "ISO 22166-1:2021. Модульность сервисных роботов",
+      "url": "https://www.iso.org/standard/72715.html",
+      "publisher": "ISO",
+      "documentDate": "2021",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "materials-textile-dec12-nonwoven-fabric",
+      "title": "EDANA: что такое нетканое полотно",
+      "url": "https://www.edana.org/nw-related-industry/what-are-nonwovens",
+      "publisher": "EDANA",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Определение нетканых материалов и отличия от тканей и трикотажа; не свойства отдельной партии.",
+      "access": "public_abstract_or_overview",
+      "notes": "Общедоступная страница издателя, организации или производителя."
+    },
+    {
+      "sourceId": "materials-textile-dec12-knitted-fabric",
+      "title": "ISO 16322-2:2021 — ткани и трикотажные полотна",
+      "url": "https://www.iso.org/standard/78781.html",
+      "publisher": "ISO",
+      "documentDate": "2021",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Назначение стандарта в части различения тканей и трикотажных полотен, без оценки усадки или свойств марки.",
+      "access": "public_abstract_or_overview",
+      "notes": "Общедоступная страница издателя, организации или производителя."
+    },
+    {
+      "sourceId": "materials-textile-dec12-warp-yarn",
+      "title": "ISO 3572:1976 — термины ткачества",
+      "url": "https://www.iso.org/standard/8977.html",
+      "publisher": "ISO",
+      "documentDate": "1976",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Терминология основы и утка; не требования к диаметру или натяжению.",
+      "access": "public_abstract_or_overview",
+      "notes": "Общедоступная страница издателя, организации или производителя."
+    },
+    {
+      "sourceId": "materials-textile-dec12-technical-felt",
+      "title": "BWF Protec: Technical Needle Felts",
+      "url": "https://bwf-group.com/en/protec/products/technical-needle-felts/",
+      "publisher": "BWF Protec",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Общие примеры технического иглопробивного войлока; не оценка пригодности для объекта.",
+      "access": "public_abstract_or_overview",
+      "notes": "Общедоступная страница издателя, организации или производителя."
     }
   ],
   "recordEvidence": [
@@ -10666,56 +11458,56 @@
     {
       "recordType": "materials",
       "recordId": "nonwoven-fabric",
-      "sourceId": "materials-textile-textile",
+      "sourceId": "materials-textile-dec12-nonwoven-fabric",
       "claimPath": "family",
       "verificationStatus": "source_located",
-      "claimScope": "Технические учебные ресурсы по производству хлопкового текстиля; применимость к другим волокнам и параметры конкретной ткани отдельно не проверены.",
-      "reviewScope": "Технические учебные ресурсы по производству хлопкового текстиля; применимость к другим волокнам и параметры конкретной ткани отдельно не проверены."
+      "claimScope": "Определение нетканых материалов и отличия от тканей и трикотажа; не свойства отдельной партии.",
+      "reviewScope": "Определение нетканых материалов и отличия от тканей и трикотажа; не свойства отдельной партии."
     },
     {
       "recordType": "materials",
       "recordId": "knitted-fabric",
-      "sourceId": "materials-textile-textile",
+      "sourceId": "materials-textile-dec12-knitted-fabric",
       "claimPath": "family",
       "verificationStatus": "source_located",
-      "claimScope": "Технические учебные ресурсы по производству хлопкового текстиля; применимость к другим волокнам и параметры конкретной ткани отдельно не проверены.",
-      "reviewScope": "Технические учебные ресурсы по производству хлопкового текстиля; применимость к другим волокнам и параметры конкретной ткани отдельно не проверены."
+      "claimScope": "Назначение стандарта в части различения тканей и трикотажных полотен, без оценки усадки или свойств марки.",
+      "reviewScope": "Назначение стандарта в части различения тканей и трикотажных полотен, без оценки усадки или свойств марки."
     },
     {
       "recordType": "materials",
       "recordId": "sewing-thread",
-      "sourceId": "materials-textile-textile",
+      "sourceId": "review-coats-thread",
       "claimPath": "family",
       "verificationStatus": "source_located",
-      "claimScope": "Технические учебные ресурсы по производству хлопкового текстиля; применимость к другим волокнам и параметры конкретной ткани отдельно не проверены.",
-      "reviewScope": "Технические учебные ресурсы по производству хлопкового текстиля; применимость к другим волокнам и параметры конкретной ткани отдельно не проверены."
+      "claimScope": "Виды и свойства швейных ниток; не подбор нити для конкретного изделия.",
+      "reviewScope": "Виды и свойства швейных ниток; не подбор нити для конкретного изделия."
     },
     {
       "recordType": "materials",
       "recordId": "warp-yarn",
-      "sourceId": "materials-textile-textile",
+      "sourceId": "materials-textile-dec12-warp-yarn",
       "claimPath": "family",
       "verificationStatus": "source_located",
-      "claimScope": "Технические учебные ресурсы по производству хлопкового текстиля; применимость к другим волокнам и параметры конкретной ткани отдельно не проверены.",
-      "reviewScope": "Технические учебные ресурсы по производству хлопкового текстиля; применимость к другим волокнам и параметры конкретной ткани отдельно не проверены."
+      "claimScope": "Терминология основы и утка; не требования к диаметру или натяжению.",
+      "reviewScope": "Терминология основы и утка; не требования к диаметру или натяжению."
     },
     {
       "recordType": "materials",
       "recordId": "technical-dye",
-      "sourceId": "materials-textile-textile",
+      "sourceId": "review-dystar-dyes",
       "claimPath": "family",
       "verificationStatus": "source_located",
-      "claimScope": "Технические учебные ресурсы по производству хлопкового текстиля; применимость к другим волокнам и параметры конкретной ткани отдельно не проверены.",
-      "reviewScope": "Технические учебные ресурсы по производству хлопкового текстиля; применимость к другим волокнам и параметры конкретной ткани отдельно не проверены."
+      "claimScope": "Обзор красителей и пигментов для текстиля; не режим окрашивания и не экологическая декларация.",
+      "reviewScope": "Обзор красителей и пигментов для текстиля; не режим окрашивания и не экологическая декларация."
     },
     {
       "recordType": "materials",
       "recordId": "technical-felt",
-      "sourceId": "materials-textile-textile",
+      "sourceId": "materials-textile-dec12-technical-felt",
       "claimPath": "family",
       "verificationStatus": "source_located",
-      "claimScope": "Технические учебные ресурсы по производству хлопкового текстиля; применимость к другим волокнам и параметры конкретной ткани отдельно не проверены.",
-      "reviewScope": "Технические учебные ресурсы по производству хлопкового текстиля; применимость к другим волокнам и параметры конкретной ткани отдельно не проверены."
+      "claimScope": "Общие примеры технического иглопробивного войлока; не оценка пригодности для объекта.",
+      "reviewScope": "Общие примеры технического иглопробивного войлока; не оценка пригодности для объекта."
     },
     {
       "recordType": "materials",
@@ -20539,6 +21331,789 @@
       "verificationStatus": "source_located",
       "claimScope": "MIT OpenCourseWare: limit, failure и safety factor; учебное объяснение без нормативных значений. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
       "reviewScope": "MIT OpenCourseWare: limit, failure и safety factor; учебное объяснение без нормативных значений. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Асинхронный двигатель",
+      "sourceId": "glossary-remaining-automation-process-motor",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ABB: асинхронная машина и скольжение; не схема управления конкретным двигателем. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ABB: асинхронная машина и скольжение; не схема управления конкретным двигателем. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Реле",
+      "sourceId": "glossary-remaining-automation-process-relay",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ IEC 61810-1-2013 и IEC 60255-1:2022: разные классы реле. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ IEC 61810-1-2013 и IEC 60255-1:2022: разные классы реле. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Реле",
+      "sourceId": "glossary-remaining-automation-process-relaysmeasure",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ IEC 61810-1-2013 и IEC 60255-1:2022: разные классы реле. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ IEC 61810-1-2013 и IEC 60255-1:2022: разные классы реле. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Автомат",
+      "sourceId": "glossary-remaining-automation-process-breaker",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ IEC 60898-1-2020: отдельное электротехническое значение, без подбора номинала. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ IEC 60898-1-2020: отдельное электротехническое значение, без подбора номинала. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сервопривод",
+      "sourceId": "glossary-remaining-automation-process-servo",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Rockwell Automation, пример позиционного сервопривода. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Rockwell Automation, пример позиционного сервопривода. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Обратная связь",
+      "sourceId": "glossary-remaining-automation-process-feedback",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Rockwell Automation: feedback loop, общий принцип, без настроек контура. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Rockwell Automation: feedback loop, общий принцип, без настроек контура. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сигнализация",
+      "sourceId": "glossary-remaining-automation-process-alarm",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ISA-18.2, сигнализация в технологических системах; отличие от защитного управления. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ISA-18.2, сигнализация в технологических системах; отличие от защитного управления. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Блокировка",
+      "sourceId": "glossary-remaining-automation-process-interlock",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ISO 14119:2024: конкретный класс защитных блокировок ограждений. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ISO 14119:2024: конкретный класс защитных блокировок ограждений. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Пульт",
+      "sourceId": "glossary-remaining-automation-process-hmi",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р МЭК 60073-2000: органы управления и индикация интерфейса. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р МЭК 60073-2000: органы управления и индикация интерфейса. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Промышленная сеть",
+      "sourceId": "glossary-remaining-automation-process-profinet",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "PI: PROFINET как пример промышленной сети, не универсальная схема. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "PI: PROFINET как пример промышленной сети, не универсальная схема. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Телеметрия",
+      "sourceId": "glossary-remaining-automation-process-telemetry",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 26.005-82: терминология телеизмерения и телемеханики. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 26.005-82: терминология телеизмерения и телемеханики. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Загрузка оборудования",
+      "sourceId": "glossary-remaining-automation-process-load",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ISO 22400-2:2014, производственные показатели. Не тождественно OEE. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ISO 22400-2:2014, производственные показатели. Не тождественно OEE. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Узкое место",
+      "sourceId": "glossary-remaining-automation-process-bottleneck",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ASQ: Constraint, ограничение производительности. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ASQ: Constraint, ограничение производительности. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Жизненный цикл изделия",
+      "sourceId": "glossary-remaining-automation-process-life",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ISO/IEC/IEEE 15288:2023, системные процессы жизненного цикла. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ISO/IEC/IEEE 15288:2023, системные процессы жизненного цикла. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Ревизия",
+      "sourceId": "glossary-remaining-automation-process-revision",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р 2.503-2023: внесение изменений в КД; редакционное название, не новый нормативный символ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р 2.503-2023: внесение изменений в КД; редакционное название, не новый нормативный символ. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Трассируемость",
+      "sourceId": "glossary-pto-terms-quality",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р ИСО 9000-2015, термин 3.6.13. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р ИСО 9000-2015, термин 3.6.13. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технический аудит",
+      "sourceId": "glossary-remaining-automation-process-audit",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ISO 19011:2026: руководящие принципы аудита систем менеджмента, не специальная экспертиза объекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ISO 19011:2026: руководящие принципы аудита систем менеджмента, не специальная экспертиза объекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Активная зона реактора",
+      "sourceId": "glossary-remaining-automation-process-core",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NRC, термин reactor core, общий контекст гражданской энергетики. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "NRC, термин reactor core, общий контекст гражданской энергетики. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Нейтрон",
+      "sourceId": "glossary-remaining-automation-process-neutron",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "DOE Office of Science, Neutrons и Quarks and Gluons: базовые сведения о частицах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "DOE Office of Science, Neutrons и Quarks and Gluons: базовые сведения о частицах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Нейтрон",
+      "sourceId": "glossary-remaining-automation-process-neutroncomposition",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "DOE Office of Science, Neutrons и Quarks and Gluons: базовые сведения о частицах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "DOE Office of Science, Neutrons и Quarks and Gluons: базовые сведения о частицах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Масштаб",
+      "sourceId": "glossary-gost-scale-2026-future",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Официальная карточка: ГОСТ Р 2.302-2026 принят 27.08.2026, дата введения 01.10.2027. Ввод не наступил на дату проверки.",
+      "reviewScope": "Официальная карточка: ГОСТ Р 2.302-2026 принят 27.08.2026, дата введения 01.10.2027. Ввод не наступил на дату проверки."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Узел",
+      "sourceId": "glossary-simple-mechanics-sb",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Сборка и виды изделий по ЕСКД. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Сборка и виды изделий по ЕСКД. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Узел",
+      "sourceId": "glossary-simple-mechanics-es",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Сборка и виды изделий по ЕСКД. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Сборка и виды изделий по ЕСКД. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Механизм",
+      "sourceId": "glossary-simple-mechanics-cmu2",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Кинематика машин и механизмов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Кинематика машин и механизмов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Машина",
+      "sourceId": "glossary-simple-mechanics-cmu2",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Машиноведение; отдельное нормативное определение для оценки риска. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Машиноведение; отдельное нормативное определение для оценки риска. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Машина",
+      "sourceId": "glossary-simple-mechanics-machine",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Машиноведение; отдельное нормативное определение для оценки риска. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Машиноведение; отдельное нормативное определение для оценки риска. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Фаска",
+      "sourceId": "glossary-simple-mechanics-chamfer",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Геометрия детали и моделирование. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Геометрия детали и моделирование. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Центровка",
+      "sourceId": "glossary-simple-mechanics-skf",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Выверка соединяемых валов, не допуск для конкретного агрегата. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Выверка соединяемых валов, не допуск для конкретного агрегата. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Люфт",
+      "sourceId": "glossary-simple-mechanics-khk",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Кинематический зазор; пример зубчатой передачи. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Кинематический зазор; пример зубчатой передачи. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Редуктор",
+      "sourceId": "glossary-simple-mechanics-sew",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Механические редукторы, не регуляторы давления. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Механические редукторы, не регуляторы давления. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кривошип",
+      "sourceId": "glossary-simple-mechanics-cmu3",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Кривошипно-шатунный механизм. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Кривошипно-шатунный механизм. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кривошип",
+      "sourceId": "glossary-simple-mechanics-cmue",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Кривошипно-шатунный механизм. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Кривошипно-шатунный механизм. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Шатун",
+      "sourceId": "glossary-simple-mechanics-cmue",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Кривошипно-шатунный механизм. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Кривошипно-шатунный механизм. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Поршень",
+      "sourceId": "glossary-simple-mechanics-cmue",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Цилиндропоршневая пара и гидропривод. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Цилиндропоршневая пара и гидропривод. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Поршень",
+      "sourceId": "glossary-simple-mechanics-fluid",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Цилиндропоршневая пара и гидропривод. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Цилиндропоршневая пара и гидропривод. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Цилиндр",
+      "sourceId": "glossary-simple-mechanics-fluid",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Исполнительный цилиндр и корпус; не геометрическое тело. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Исполнительный цилиндр и корпус; не геометрическое тело. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Плунжер",
+      "sourceId": "glossary-simple-mechanics-cats",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Объёмные насосы; расположение уплотнений зависит от конструкции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Объёмные насосы; расположение уплотнений зависит от конструкции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Плунжер",
+      "sourceId": "glossary-simple-mechanics-fluid",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Объёмные насосы; расположение уплотнений зависит от конструкции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Объёмные насосы; расположение уплотнений зависит от конструкции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Тормоз",
+      "sourceId": "glossary-simple-mechanics-brake",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пример функций: тормозное оборудование дорожных транспортных средств. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Пример функций: тормозное оборудование дорожных транспортных средств. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Виброизоляция",
+      "sourceId": "glossary-simple-mechanics-vib",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Передача вибраций через упругие элементы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Передача вибраций через упругие элементы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Штамповка",
+      "sourceId": "glossary-simple-mechanics-stamp",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Операции обработки металлов давлением. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Операции обработки металлов давлением. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Токарный станок",
+      "sourceId": "glossary-simple-mechanics-lathe",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Типовая токарная операция. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Типовая токарная операция. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Фрезерный станок",
+      "sourceId": "glossary-simple-mechanics-mill",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Типовая фрезерная операция. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Типовая фрезерная операция. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Станок с ЧПУ",
+      "sourceId": "glossary-simple-mechanics-cnc",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Терминология числового программного управления. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Терминология числового программного управления. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Металлургия",
+      "sourceId": "glossary-production-transport-steel",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пример отраслевого охвата: чёрная металлургия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Пример отраслевого охвата: чёрная металлургия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Металлургия",
+      "sourceId": "glossary-production-transport-feed",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пример отраслевого охвата: чёрная металлургия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Пример отраслевого охвата: чёрная металлургия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Химическая технология",
+      "sourceId": "glossary-production-transport-chem",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Производственные процессы химической инженерии. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Производственные процессы химической инженерии. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Химическая технология",
+      "sourceId": "glossary-production-transport-mitsep",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Производственные процессы химической инженерии. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Производственные процессы химической инженерии. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Реактор",
+      "sourceId": "glossary-production-transport-ncsu",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Аппараты химической технологии; не инструкция по эксплуатации. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Аппараты химической технологии; не инструкция по эксплуатации. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Катализатор",
+      "sourceId": "glossary-production-transport-iupacc",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Химический катализ; не утверждение, что катализатор никогда не меняется. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Химический катализ; не утверждение, что катализатор никогда не меняется. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сырьё",
+      "sourceId": "glossary-production-transport-feed",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Производственные входы; пример из сталеплавления. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Производственные входы; пример из сталеплавления. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Продукт",
+      "sourceId": "glossary-production-transport-iupacp",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Химический продукт реакции; не все выходные потоки процесса. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Химический продукт реакции; не все выходные потоки процесса. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Продукт",
+      "sourceId": "glossary-production-transport-chem",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Химический продукт реакции; не все выходные потоки процесса. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Химический продукт реакции; не все выходные потоки процесса. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Бурение",
+      "sourceId": "glossary-production-transport-shaft",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Горные выработки и геологоразведочное бурение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Горные выработки и геологоразведочное бурение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Бурение",
+      "sourceId": "glossary-production-transport-bore",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Горные выработки и геологоразведочное бурение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Горные выработки и геологоразведочное бурение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Бурение",
+      "sourceId": "glossary-production-transport-slb",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Горные выработки и геологоразведочное бурение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Горные выработки и геологоразведочное бурение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Ректификация",
+      "sourceId": "glossary-production-transport-dist",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Многоступенчатая дистилляция; без расчёта или режимов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Многоступенчатая дистилляция; без расчёта или режимов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Ректификация",
+      "sourceId": "glossary-production-transport-mitsep",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Многоступенчатая дистилляция; без расчёта или режимов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Многоступенчатая дистилляция; без расчёта или режимов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Экстракция",
+      "sourceId": "glossary-production-transport-iupace",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин химического разделения, не горное извлечение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин химического разделения, не горное извлечение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Экстракция",
+      "sourceId": "glossary-production-transport-mitsep",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин химического разделения, не горное извлечение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Термин химического разделения, не горное извлечение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Горное дело",
+      "sourceId": "glossary-production-transport-usgs",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Характер работ и виды добычи; не горный допуск. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Характер работ и виды добычи; не горный допуск. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Горное дело",
+      "sourceId": "glossary-production-transport-shaft",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Характер работ и виды добычи; не горный допуск. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Характер работ и виды добычи; не горный допуск. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Полезное ископаемое",
+      "sourceId": "glossary-production-transport-usgs",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Минеральные ресурсы; не оценка запасов или права пользования. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Минеральные ресурсы; не оценка запасов или права пользования. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Полезное ископаемое",
+      "sourceId": "glossary-production-transport-ore",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Минеральные ресурсы; не оценка запасов или права пользования. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Минеральные ресурсы; не оценка запасов или права пользования. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Шахта",
+      "sourceId": "glossary-production-transport-usgs",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Подземная разработка; отличие предприятия от выработки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Подземная разработка; отличие предприятия от выработки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Шахта",
+      "sourceId": "glossary-production-transport-shaft",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Подземная разработка; отличие предприятия от выработки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Подземная разработка; отличие предприятия от выработки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Карьер",
+      "sourceId": "glossary-production-transport-usgs",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Открытый способ разработки; не юридический статус объекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Открытый способ разработки; не юридический статус объекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Транспорт",
+      "sourceId": "glossary-production-transport-transport",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Виды транспорта, пассажирские и грузовые перевозки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Виды транспорта, пассажирские и грузовые перевозки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Логистика",
+      "sourceId": "glossary-production-transport-cscmp",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Логистика в цепях поставок. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Логистика в цепях поставок. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Грузоподъёмность",
+      "sourceId": "glossary-production-transport-crane",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Грузоподъёмные краны; не подбор оборудования или разрешение на операцию. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Грузоподъёмные краны; не подбор оборудования или разрешение на операцию. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ВПП",
+      "sourceId": "glossary-production-transport-runway",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Терминология гражданской авиации. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Терминология гражданской авиации. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Конвейер",
+      "sourceId": "glossary-production-transport-conveyor",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Непрерывное транспортирование материалов и изделий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Непрерывное транспортирование материалов и изделий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Конвейер",
+      "sourceId": "glossary-production-transport-handling",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Непрерывное транспортирование материалов и изделий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Непрерывное транспортирование материалов и изделий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Дипломный проект",
+      "sourceId": "glossary-common-technical-tusur",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пример инженерного дипломного проекта в стандарте университета. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Пример инженерного дипломного проекта в стандарте университета. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Резюме",
+      "sourceId": "glossary-common-technical-resume",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Трудоустройство и применение резюме в подборе. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Трудоустройство и применение резюме в подборе. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Лекало",
+      "sourceId": "glossary-common-technical-pattern",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Швейная технология; раскладка лекал и раскрой. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Швейная технология; раскладка лекал и раскрой. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Безопасность жизнедеятельности",
+      "sourceId": "glossary-common-technical-bjd",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Содержание вузовской дисциплины; не инструкция для конкретного объекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Содержание вузовской дисциплины; не инструкция для конкретного объекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "БЖД",
+      "sourceId": "glossary-common-technical-bjd",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Вузовский контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Вузовский контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Предприятие",
+      "sourceId": "glossary-common-technical-civil",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Производственный и гражданско-правовой контексты различаются. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Производственный и гражданско-правовой контексты различаются. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технология",
+      "sourceId": "glossary-common-technical-tech",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Производственная технология и понятия ЕСТД. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Производственная технология и понятия ЕСТД. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "УГС",
+      "sourceId": "glossary-common-technical-ugs",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Классификация российского высшего образования; новый перечень до указанной даты не выдаётся за действующий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Классификация российского высшего образования; новый перечень до указанной даты не выдаётся за действующий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "УГС",
+      "sourceId": "glossary-common-technical-future",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Классификация российского высшего образования; новый перечень до указанной даты не выдаётся за действующий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Классификация российского высшего образования; новый перечень до указанной даты не выдаётся за действующий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Макет",
+      "sourceId": "glossary-common-technical-mock",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Применение макетов при эскизном проектировании. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Применение макетов при эскизном проектировании. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Прототип",
+      "sourceId": "glossary-common-technical-hcd",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Проектирование интерактивных систем; отличие от формального опытного образца. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Проектирование интерактивных систем; отличие от формального опытного образца. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Прототип",
+      "sourceId": "glossary-edu-it-fin-okr",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Проектирование интерактивных систем; отличие от формального опытного образца. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Проектирование интерактивных систем; отличие от формального опытного образца. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Модуль",
+      "sourceId": "glossary-common-technical-module",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Модульное построение систем; пример сервисной робототехники. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Модульное построение систем; пример сервисной робототехники. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Техническая норма",
+      "sourceId": "glossary-common-technical-tech",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ЕСТД: технологическое нормирование производственных ресурсов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ЕСТД: технологическое нормирование производственных ресурсов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
     }
   ],
   "policy": {
