@@ -10,6 +10,7 @@ on:
       - 'career-standards-data.js'
       - 'calendar-data.js'
       - 'dictionary-data.js'
+      - 'knowledge/source-registry.json'
       - 'calculator-atlas-data.js'
       - 'estimate-norm-registry.js'
       - 'resources-data.js'

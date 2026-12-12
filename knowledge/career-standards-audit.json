@@ -844,13 +844,13 @@
         {
           "name": "Специалист по патентоведению",
           "order": "748н от 21.10.2021",
-          "url": "https://nangs.org/docs/mintrud-rossii-prikaz-ot-21-10-2021-748n-ob-utverzhdenii-professionalnogo-standarta-spetsialist-po-patentovedeniyu-pdf",
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_401272/",
           "effectiveFrom": "2022-03-01",
-          "effectiveUntil": null,
+          "effectiveUntil": "2028-03-01",
           "periodStatus": "in_force_on_review_date",
           "relationship": "functional_overlap",
-          "sourceLabel": "НАНГС — копия текста приказа Минтруда",
-          "linkCheckedAt": "2026-10-27"
+          "sourceLabel": "КонсультантПлюс — копия текста приказа Минтруда",
+          "linkCheckedAt": "2026-12-12"
         }
       ]
     },

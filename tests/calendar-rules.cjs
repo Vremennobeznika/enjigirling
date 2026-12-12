@@ -26,6 +26,8 @@ for(const [name,year,want] of expected)assert.equal(day(name,year),want,name);
 assert.equal(day('радиоэлектронной борьбе',2026),'15-4');
 assert.equal(records.find(x=>x.name==='День сварщика').since,2025);
 assert.equal(records.find(x=>x.name==='День архитектора (Россия)').since,2025);
+assert.equal(day('День информатики',2026),'4-12');
+assert.match(records.find(x=>x.name.startsWith('День информатики')).source,/^https:\/\/www\.benran\.ru\//);
 const page=fs.readFileSync('calendar.html','utf8');
 for(const token of ['src="calendar-data.js"','id="yearFilter"','aria-live="polite"','aria-pressed'])assert.ok(page.includes(token),token);
 assert.ok(records.length>=55,'event loss');

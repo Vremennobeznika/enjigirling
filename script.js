@@ -155,11 +155,12 @@ function renderNormativeReferences(profession) {
       : doc.periodStatus === 'publication_found_effective_date_requires_confirmation'
         ? 'Приказ официально опубликован; дата начала действия требует отдельной проверки.'
         : 'Действующий на дату ревизии документ (начало '+escapeHTML(doc.effectiveFrom)+')';
+    const end = doc.effectiveUntil ? ' Срок действия ограничен: '+escapeHTML(doc.effectiveUntil)+'.' : '';
     const limits = doc.relationship === 'related_or_narrower_function'
       ? 'Частичная/смежная функция, без автоматического переноса на всю профессию.'
       : 'Соответствие функций оценивается для конкретной должности.';
     return '<li><a href="'+escapeHTML(doc.url)+'" target="_blank" rel="noopener noreferrer">'+
-      escapeHTML(doc.name)+'</a><p>'+escapeHTML(doc.order)+(doc.sourceLabel?' · '+escapeHTML(doc.sourceLabel):'')+'. '+when+'. '+limits+'</p></li>';
+      escapeHTML(doc.name)+'</a><p>'+escapeHTML(doc.order)+(doc.sourceLabel?' · '+escapeHTML(doc.sourceLabel):'')+'. '+when+'.'+end+' '+limits+'</p></li>';
   }).join('');
   const details = rows
     ? '<p>Профессиональные стандарты и документы для сопоставления трудовых функций:</p><ul>'+rows+'</ul>'

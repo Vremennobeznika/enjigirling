@@ -35,6 +35,11 @@ for(const file of sources){
    if(file==='map-data.js')walk(vm.runInNewContext(code+'\nfederalDistricts',{}, {timeout:3000}));
  }catch(e){console.error('Cannot parse '+file+': '+e.message);process.exitCode=1;}
 }
+// Material and process cards can expose evidence links stored only in this JSON registry.
+const registryFile='knowledge/source-registry.json';
+const registry=JSON.parse(fs.readFileSync(registryFile,'utf8'));
+const referenced=new Set(registry.recordEvidence.map(row=>row.sourceId));
+for(const source of registry.sources)if(referenced.has(source.sourceId))add(source.url,registryFile);
 // Professional-standard documents live in the UI script; collect literal URLs without executing DOM code.
 const normativeScript=fs.readFileSync('script.js','utf8');
 for(const match of normativeScript.matchAll(/\burl:\s*["'](https?:\/\/[^"']+)["']/g))add(match[1],'script.js');

@@ -7,8 +7,8 @@
     "materials": 172,
     "total": 382,
     "P0": 0,
-    "P1": 133,
-    "P2": 249,
+    "P1": 137,
+    "P2": 245,
     "claimCheckedEntries": 380
   },
   "methodology": [
@@ -31,7 +31,7 @@
     "E02": 380,
     "L02": 74,
     "T02": 179,
-    "S04": 1,
+    "S04": 5,
     "E01": 2,
     "T03": 108,
     "L03": 7
@@ -10417,7 +10417,7 @@
         "metals"
       ],
       "page": "https://vremennobeznika.github.io/enjigirling/materials.html#pcb-copper-foil",
-      "priority": "P2",
+      "priority": "P1",
       "technicalVerification": "не завершена",
       "sourceCount": 2,
       "primaryAuthorityLinks": 1,
@@ -10425,9 +10425,16 @@
         "https://www.ipc.org/ipc-validation-services-qualified-products-list-qpl-ipc-4101",
         "https://www.eurocircuits.com/technical-guidelines/pcb-manufacturing-technology/making-a-pcb-pcb-manufacture-step-by-step/"
       ],
-      "additionalRegistryUrls": [],
+      "additionalRegistryUrls": [
+        "https://www.electronics.org/TOC/IPC-4562B-TOC.pdf#page=5"
+      ],
       "claimCheckedInRegistry": 1,
       "issues": [
+        {
+          "code": "S04",
+          "level": "P1",
+          "details": "Зарегистрировано дополнительных ссылок, не показанных в карточке: 1"
+        },
         {
           "code": "E02",
           "level": "P2",
@@ -10450,7 +10457,7 @@
         "chemicals"
       ],
       "page": "https://vremennobeznika.github.io/enjigirling/materials.html#solder-paste",
-      "priority": "P2",
+      "priority": "P1",
       "technicalVerification": "не завершена",
       "sourceCount": 2,
       "primaryAuthorityLinks": 1,
@@ -10458,9 +10465,16 @@
         "https://www.ipc.org/ipc-validation-services-qualified-products-list-qpl-ipc-4101",
         "https://www.indium.com/blog/solder-paste-flux/"
       ],
-      "additionalRegistryUrls": [],
+      "additionalRegistryUrls": [
+        "https://www.electronics.org/TOC/IPC-J-STD-005B-TOC.pdf#page=4"
+      ],
       "claimCheckedInRegistry": 1,
       "issues": [
+        {
+          "code": "S04",
+          "level": "P1",
+          "details": "Зарегистрировано дополнительных ссылок, не показанных в карточке: 1"
+        },
         {
           "code": "E02",
           "level": "P2",
@@ -10483,7 +10497,7 @@
         "chemicals"
       ],
       "page": "https://vremennobeznika.github.io/enjigirling/materials.html#solder-flux",
-      "priority": "P2",
+      "priority": "P1",
       "technicalVerification": "не завершена",
       "sourceCount": 2,
       "primaryAuthorityLinks": 1,
@@ -10491,9 +10505,16 @@
         "https://www.ipc.org/ipc-validation-services-qualified-products-list-qpl-ipc-4101",
         "https://www.indium.com/blog/solder-paste-flux/"
       ],
-      "additionalRegistryUrls": [],
+      "additionalRegistryUrls": [
+        "https://www.electronics.org/TOC/IPC-J-STD-004D-TOC.pdf#page=5"
+      ],
       "claimCheckedInRegistry": 1,
       "issues": [
+        {
+          "code": "S04",
+          "level": "P1",
+          "details": "Зарегистрировано дополнительных ссылок, не показанных в карточке: 1"
+        },
         {
           "code": "E02",
           "level": "P2",
@@ -10544,7 +10565,7 @@
         "polymers"
       ],
       "page": "https://vremennobeznika.github.io/enjigirling/materials.html#conformal-coating-material",
-      "priority": "P2",
+      "priority": "P1",
       "technicalVerification": "не завершена",
       "sourceCount": 2,
       "primaryAuthorityLinks": 1,
@@ -10552,9 +10573,16 @@
         "https://www.ipc.org/ipc-validation-services-qualified-products-list-qpl-ipc-4101",
         "https://www.nordson.com/en/about-us/nordson-blog/electronics-solutions-blogs/conformal-coating-automation-the-final-step-to-coating-success"
       ],
-      "additionalRegistryUrls": [],
+      "additionalRegistryUrls": [
+        "https://www.electronics.org/TOC/IPC-CC-830C-toc.pdf#page=4"
+      ],
       "claimCheckedInRegistry": 1,
       "issues": [
+        {
+          "code": "S04",
+          "level": "P1",
+          "details": "Зарегистрировано дополнительных ссылок, не показанных в карточке: 1"
+        },
         {
           "code": "E02",
           "level": "P2",
