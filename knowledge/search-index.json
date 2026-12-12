@@ -4921,7 +4921,7 @@
       "id": "term:0",
       "type": "term",
       "title": "Инженер",
-      "description": "Специалист с высшим техническим образованием, который проектирует, разрабатывает, обслуживает и совершенствует технику, конструкции и технологические процессы.",
+      "description": "Специалист, который решает технические задачи: например, проектирует, проверяет, организует эксплуатацию или улучшает процессы. Требования к образованию и опыту зависят от должности и выполняемых функций.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5041,7 +5041,7 @@
       "id": "term:15",
       "type": "term",
       "title": "Эскиз",
-      "description": "Предварительный чертёж изделия, выполненный от руки, без точного соблюдения масштаба, для проработки идеи.",
+      "description": "Предварительное изображение изделия или решения, которое помогает уточнить форму и устройство. Эскизную конструкторскую документацию можно выполнять и в электронной форме, а не только от руки.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%AD%D1%81%D0%BA%D0%B8%D0%B7",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5201,7 +5201,7 @@
       "id": "term:35",
       "type": "term",
       "title": "Механика",
-      "description": "Наука о движении тел и действующих на них силах.",
+      "description": "Раздел физики, изучающий движение и равновесие тел и то, как на них действуют силы. Кинематика описывает движение, а динамика связывает его с причинами.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5233,7 +5233,7 @@
       "id": "term:39",
       "type": "term",
       "title": "Сопротивление материалов",
-      "description": "Наука о прочности, жёсткости и устойчивости элементов конструкций.",
+      "description": "Инженерная дисциплина о том, как детали и элементы конструкций деформируются и разрушаются под нагрузкой. Она различает прочность, жёсткость и устойчивость.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%BE%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%BE%D0%B2",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5241,7 +5241,7 @@
       "id": "term:40",
       "type": "term",
       "title": "Прочность",
-      "description": "Способность конструкции выдерживать нагрузки без разрушения.",
+      "description": "Способность материала или элемента сопротивляться разрушению при нагрузке. Учитывают вид нагрузки и условия: прочность при растяжении и при повторяющихся циклах не одно и то же.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D1%80%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5257,7 +5257,7 @@
       "id": "term:42",
       "type": "term",
       "title": "Устойчивость",
-      "description": "Способность конструкции сохранять исходную форму равновесия под нагрузкой.",
+      "description": "Способность системы сохранять исходную форму равновесия при возмущениях. Например, сжатый элемент может потерять устойчивость раньше, чем материал разрушится по прочности.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A3%D1%81%D1%82%D0%BE%D0%B9%D1%87%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5321,7 +5321,7 @@
       "id": "term:50",
       "type": "term",
       "title": "Вал",
-      "description": "Деталь машины, передающая вращающий момент и несущая на себе вращающиеся элементы.",
+      "description": "Деталь машины, которая служит для передачи крутящего момента. Вал может также нести установленные на нём детали; передача момента отличает его от оси в этом контексте.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%92%D0%B0%D0%BB",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5329,7 +5329,7 @@
       "id": "term:51",
       "type": "term",
       "title": "Ось",
-      "description": "Деталь, не передающая вращающий момент, а только поддерживающая вращающиеся элементы.",
+      "description": "В деталях машин — опорная деталь для вращающихся частей, которая не предназначена передавать крутящий момент. Ось может быть неподвижной или вращаться; это не термин геометрии «ось вращения».",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D1%81%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5385,7 +5385,7 @@
       "id": "term:58",
       "type": "term",
       "title": "Муфта",
-      "description": "Устройство для соединения двух валов и передачи между ними вращения.",
+      "description": "В приводе — деталь или узел, который соединяет валы и передаёт крутящий момент. Допускаемые смещения и другие функции зависят от исполнения. Трубная муфта — другой случай.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D1%83%D1%84%D1%82%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5393,7 +5393,7 @@
       "id": "term:59",
       "type": "term",
       "title": "Шкив",
-      "description": "Колесо с ободом для передачи движения с помощью ремня или каната.",
+      "description": "Колесо, взаимодействующее с ремнём или канатом. В ремённой передаче один шкив передаёт движение ремню, а другой получает движение от него.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A8%D0%BA%D0%B8%D0%B2",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5401,7 +5401,7 @@
       "id": "term:60",
       "type": "term",
       "title": "Ремённая передача",
-      "description": "Передача вращения между валами с помощью гибкого ремня и шкивов.",
+      "description": "Передача движения и мощности между шкивами при помощи гибкого ремня. Тип ремня и шкивов определяет, как устроена передача.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B5%D0%BC%D1%91%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%87%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5409,7 +5409,7 @@
       "id": "term:61",
       "type": "term",
       "title": "Цепная передача",
-      "description": "Передача вращения с помощью цепи и звёздочек.",
+      "description": "Передача движения и мощности цепью, которая входит в зацепление со звёздочками. В отличие от шкива для гладкого ремня, звёздочка взаимодействует со звеньями цепи.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A6%D0%B5%D0%BF%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%87%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5473,7 +5473,7 @@
       "id": "term:69",
       "type": "term",
       "title": "Сальник",
-      "description": "Уплотнение вала для предотвращения утечки жидкости или газа.",
+      "description": "Уплотнение вокруг подвижной детали, например штока. В сальниковом узле набивку поджимают для герметизации; не всякое уплотнение является сальниковым.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5489,7 +5489,7 @@
       "id": "term:71",
       "type": "term",
       "title": "Балансировка",
-      "description": "Процесс устранения дисбаланса вращающихся деталей машин и механизмов.",
+      "description": "Уменьшение дисбаланса ротора, чтобы уменьшить вращательные нагрузки и вызванную ими вибрацию. Балансировка не устраняет все возможные источники вибрации.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%91%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5585,7 +5585,7 @@
       "id": "term:83",
       "type": "term",
       "title": "Контактор",
-      "description": "Мощное коммутационное устройство для включения и отключения силовых цепей.",
+      "description": "Коммутационный аппарат для управляемого включения и отключения электрической цепи в рабочих режимах. Сам по себе контактор не заменяет защиту от короткого замыкания.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D0%BE%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5657,7 +5657,7 @@
       "id": "term:92",
       "type": "term",
       "title": "Аккумулятор",
-      "description": "Химический источник тока, способный накапливать и отдавать энергию многократно.",
+      "description": "Перезаряжаемый химический источник электрической энергии. Аккумуляторная батарея состоит из одного или нескольких таких элементов в зависимости от исполнения.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D0%BA%D0%BA%D1%83%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5681,7 +5681,7 @@
       "id": "term:95",
       "type": "term",
       "title": "Электрощит",
-      "description": "Распределительное устройство для приёма и распределения электроэнергии.",
+      "description": "Устройство или комплектная сборка, где размещают аппараты распределения, защиты, коммутации либо учёта электроэнергии. Назначение определяет состав конкретного щита.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%89%D0%B8%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5817,7 +5817,7 @@
       "id": "term:112",
       "type": "term",
       "title": "КИПиА",
-      "description": "Контрольно-измерительные приборы и автоматика — служба и комплекс средств автоматизации.",
+      "description": "Контрольно-измерительные приборы и автоматика: средства измерения, наблюдения и автоматического управления. Сокращение также используют в названиях профессий и служб.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%98%D0%9F%D0%B8%D0%90",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6081,7 +6081,7 @@
       "id": "term:145",
       "type": "term",
       "title": "Фундамент",
-      "description": "Нижняя несущая часть здания или сооружения, передающая нагрузку на грунт.",
+      "description": "Часть сооружения, через которую нагрузки передаются на грунт или скальное основание. Фундамент и грунтовое основание не одно и то же.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A4%D1%83%D0%BD%D0%B4%D0%B0%D0%BC%D0%B5%D0%BD%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6089,7 +6089,7 @@
       "id": "term:146",
       "type": "term",
       "title": "Каркас",
-      "description": "Несущая конструкция здания или сооружения, состоящая из колонн, балок и связей.",
+      "description": "Несущая система здания, в которой стойки, балки и связи работают совместно и передают нагрузки. Материал и схема каркаса могут быть разными.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%B0%D1%80%D0%BA%D0%B0%D1%81",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6097,7 +6097,7 @@
       "id": "term:147",
       "type": "term",
       "title": "Колонна",
-      "description": "Вертикальный несущий элемент, передающий нагрузку от перекрытий на фундамент.",
+      "description": "Стойка, которая передаёт нагрузки от расположенных выше конструкций. Обычно работает на сжатие, а в каркасе может воспринимать и изгиб.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%BD%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6105,7 +6105,7 @@
       "id": "term:148",
       "type": "term",
       "title": "Балка",
-      "description": "Горизонтальный элемент конструкции, работающий преимущественно на изгиб.",
+      "description": "Несущий элемент, который обычно работает прежде всего на изгиб и передаёт нагрузку на опоры. Одновременно в нём могут возникать и другие усилия.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%91%D0%B0%D0%BB%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6113,7 +6113,7 @@
       "id": "term:149",
       "type": "term",
       "title": "Ферма",
-      "description": "Решётчатая несущая конструкция из стержней, работающая на изгиб и осевые усилия.",
+      "description": "Несущая конструкция из соединённых стержней, обычно образующих треугольную решётку. Фермы применяют, например, чтобы перекрывать большие пролёты.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A4%D0%B5%D1%80%D0%BC%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6121,7 +6121,7 @@
       "id": "term:150",
       "type": "term",
       "title": "Перекрытие",
-      "description": "Горизонтальная конструкция, разделяющая этажи здания.",
+      "description": "Горизонтальная несущая конструкция, которая отделяет уровни здания и передаёт нагрузки на опоры. Плита — один из способов устроить перекрытие, но не любое перекрытие состоит только из плиты.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D1%8B%D1%82%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6129,7 +6129,7 @@
       "id": "term:151",
       "type": "term",
       "title": "Перемычка",
-      "description": "Конструктивный элемент, перекрывающий проём в стене над окном или дверью.",
+      "description": "Элемент над оконным, дверным или другим проёмом, передающий нагрузку на участки конструкции по сторонам проёма.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%B5%D1%80%D0%B5%D0%BC%D1%8B%D1%87%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6137,7 +6137,7 @@
       "id": "term:152",
       "type": "term",
       "title": "Кровля",
-      "description": "Верхний водонепроницаемый слой покрытия здания.",
+      "description": "Верхняя часть покрытия, которая защищает здание от осадков. Кровлю не следует путать со всей крышей, в которую входят и несущие элементы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D1%80%D0%BE%D0%B2%D0%BB%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6153,7 +6153,7 @@
       "id": "term:154",
       "type": "term",
       "title": "Арматура",
-      "description": "Стальные стержни или сетки, закладываемые в бетон для восприятия растягивающих нагрузок.",
+      "description": "В железобетоне — стержни, сетки и другие элементы, работающие совместно с бетоном. В трубопроводах тем же словом называют устройства управления потоком; смысл зависит от контекста.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D1%80%D0%BC%D0%B0%D1%82%D1%83%D1%80%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6161,7 +6161,7 @@
       "id": "term:155",
       "type": "term",
       "title": "ЖБИ",
-      "description": "Железобетонные изделия — готовые конструкции из армированного бетона заводского изготовления.",
+      "description": "Железобетонные изделия, например изготовленные отдельно плиты, перемычки или колонны. Это не название любого монолитного железобетона, уложенного непосредственно на объекте.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%96%D0%91%D0%98",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6201,7 +6201,7 @@
       "id": "term:160",
       "type": "term",
       "title": "Анкер",
-      "description": "Крепёжный элемент, закрепляемый в основании (бетоне, грунте) для восприятия нагрузок.",
+      "description": "Крепёж, который передаёт усилие от закреплённой детали или конструкции на основание. Анкерный болт — один из видов, а не название всех анкерных креплений.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D0%BD%D0%BA%D0%B5%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6209,7 +6209,7 @@
       "id": "term:161",
       "type": "term",
       "title": "Теплоизоляция",
-      "description": "Материалы, снижающие потери тепла через конструкции здания.",
+      "description": "Материал, изделие или слой, который уменьшает передачу тепла. Его выбирают с учётом места применения: здание, оборудование и трубопровод предъявляют разные требования.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D0%BF%D0%BB%D0%BE%D0%B8%D0%B7%D0%BE%D0%BB%D1%8F%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6217,7 +6217,7 @@
       "id": "term:162",
       "type": "term",
       "title": "Гидроизоляция",
-      "description": "Защита конструкций от проникновения влаги.",
+      "description": "Защита конструкции от проникновения и воздействия воды. Теплоизоляция решает другую задачу: уменьшает передачу тепла.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B8%D0%B7%D0%BE%D0%BB%D1%8F%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6273,7 +6273,7 @@
       "id": "term:169",
       "type": "term",
       "title": "ПТО",
-      "description": "Производственно-технический отдел — подразделение, ведающее технической документацией и планированием работ.",
+      "description": "Производственно-технический отдел. В строительной организации такая команда обычно занимается подготовкой работ, технической и исполнительной документацией и её проверкой. Полномочия зависят от организации.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%A2%D0%9E",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6321,7 +6321,7 @@
       "id": "term:175",
       "type": "term",
       "title": "Трубопровод",
-      "description": "Система труб для транспортировки жидкостей, газов или сыпучих материалов.",
+      "description": "Система труб и соединительных элементов, по которой перемещается жидкость, газ или пар. В зависимости от назначения в систему входят также арматура и другие узлы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D1%80%D1%83%D0%B1%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6329,7 +6329,7 @@
       "id": "term:176",
       "type": "term",
       "title": "Фланец",
-      "description": "Плоская деталь с отверстиями для болтового соединения труб и оборудования.",
+      "description": "Соединительная деталь или часть изделия с поверхностью для присоединения другого элемента. В трубопроводе фланцевое соединение обычно разъёмное.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A4%D0%BB%D0%B0%D0%BD%D0%B5%D1%86",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6337,7 +6337,7 @@
       "id": "term:177",
       "type": "term",
       "title": "Штуцер",
-      "description": "Соединительный элемент трубопровода с резьбой для подключения приборов.",
+      "description": "Присоединительная деталь или конец узла для подвода или отвода среды. Ввертной штуцер — один из вариантов для резьбовых соединений трубопроводов.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A8%D1%82%D1%83%D1%86%D0%B5%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6401,7 +6401,7 @@
       "id": "term:185",
       "type": "term",
       "title": "Гидротехническое сооружение",
-      "description": "Инженерное сооружение для использования или защиты водных ресурсов (плотина, дамба, канал).",
+      "description": "Сооружение, связанное с использованием воды, управлением её потоком или защитой от её воздействия. Плотина или шлюз — примеры, но правовой перечень и исключения нужно смотреть отдельно.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D1%81%D0%BE%D0%BE%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6409,7 +6409,7 @@
       "id": "term:186",
       "type": "term",
       "title": "Плотина",
-      "description": "Сооружение, перегораживающее реку для создания водохранилища или напора.",
+      "description": "Сооружение, преграждающее водоток или часть водоёма для удержания воды либо регулирования её движения. Плотина — один из видов гидротехнических сооружений.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%BB%D0%BE%D1%82%D0%B8%D0%BD%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6713,7 +6713,7 @@
       "id": "term:224",
       "type": "term",
       "title": "Маркшейдерия",
-      "description": "Раздел горного дела, обеспечивающий геодезическое сопровождение горных работ.",
+      "description": "Пространственные измерения и ведение планов при работах с недрами. Маркшейдерские данные помогают сопоставлять проектное и фактическое положение горных выработок.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%B0%D1%80%D0%BA%D1%88%D0%B5%D0%B9%D0%B4%D0%B5%D1%80%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6721,7 +6721,7 @@
       "id": "term:225",
       "type": "term",
       "title": "Геодезия",
-      "description": "Наука об измерении Земли, определение формы, размеров и координат точек на её поверхности.",
+      "description": "Определение координат, высот и положения объектов, а также их изменений во времени. Это нужно, например, для разбивки и проверки фактического положения сооружений.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%B5%D0%BE%D0%B4%D0%B5%D0%B7%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6729,7 +6729,7 @@
       "id": "term:226",
       "type": "term",
       "title": "Топография",
-      "description": "Раздел геодезии, занимающийся съёмкой местности и составлением карт.",
+      "description": "Изучение и отображение местности: рельефа и расположенных на ней объектов. Результатом топографической съёмки может быть карта или план, в том числе электронный.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7153,7 +7153,7 @@
       "id": "term:279",
       "type": "term",
       "title": "ОТК",
-      "description": "Отдел технического контроля — подразделение, проверяющее качество выпускаемой продукции.",
+      "description": "Отдел технического контроля. Подразделение, которое выполняет проверку продукции и операций по установленным правилам. Его полномочия определяются организацией и применимыми документами.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%A2%D0%9A",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7169,7 +7169,7 @@
       "id": "term:281",
       "type": "term",
       "title": "ОТК (контроль)",
-      "description": "Орган технического контроля, осуществляющий приёмку и проверку продукции на соответствие стандартам.",
+      "description": "В документах производства ОТК обычно обозначает отдел технического контроля, а «контроль ОТК» — выполняемую им проверку. Это не название самостоятельного метода испытаний.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%A2%D0%9A%20(%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C)",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7177,7 +7177,7 @@
       "id": "term:282",
       "type": "term",
       "title": "ТБ",
-      "description": "Техника безопасности — система организационных и технических мер по предотвращению травматизма.",
+      "description": "Техника безопасности — распространённое название мер, которые предотвращают травмы при выполнении работ. В трудовом законодательстве для более широкого круга мер используют понятие «охрана труда».",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%91",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7225,7 +7225,7 @@
       "id": "term:288",
       "type": "term",
       "title": "НД",
-      "description": "Нормативная документация — совокупность норм, правил и стандартов, обязательных к применению.",
+      "description": "В техдокументации сокращение «НД» часто означает нормативную документацию. Наличие стандарта в перечне не делает каждый документ автоматически обязательным: основание применения проверяют отдельно.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%94",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7297,7 +7297,7 @@
       "id": "term:297",
       "type": "term",
       "title": "АСУ",
-      "description": "Автоматизированная система управления — комплекс средств для автоматизации управления объектом.",
+      "description": "Автоматизированная система управления. Программные и технические средства помогают контролировать состояние объекта и управлять им; автоматизация не исключает участия персонала.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D0%A1%D0%A3",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7305,7 +7305,7 @@
       "id": "term:298",
       "type": "term",
       "title": "АСКУЭ",
-      "description": "Автоматизированная система коммерческого учёта электроэнергии.",
+      "description": "В электроэнергетике — автоматизированная система учёта электроэнергии: собирает и передаёт показания для учёта, в том числе коммерческого. В документах встречаются разные расшифровки и близкие сокращения.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D0%A1%D0%9A%D0%A3%D0%AD",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7393,7 +7393,7 @@
       "id": "term:309",
       "type": "term",
       "title": "РВД",
-      "description": "Ручной ввод данных / разрыв — термин используется в контексте систем учёта и контроля.",
+      "description": "Рукав высокого давления: гибкий элемент трубопровода для подачи жидкости под давлением. Сокращение не задаёт допустимое давление, тип арматуры или совместимость со средой.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%92%D0%94",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7505,7 +7505,7 @@
       "id": "term:323",
       "type": "term",
       "title": "СЦР",
-      "description": "Средний и текущий ремонт — категории плановых ремонтов оборудования.",
+      "description": "Сокращение не имеет единой межотраслевой расшифровки. Например, в ПНСТ 828-2023 по железнодорожной связи оно означало «сервер цифровой системы радиосвязи». Это не обозначение среднего и текущего ремонта.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%A6%D0%A0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7585,7 +7585,7 @@
       "id": "term:333",
       "type": "term",
       "title": "ЦПС",
-      "description": "Цифровая подстанция / централизованная приёмная сеть — термин зависит от контекста отрасли.",
+      "description": "В электроэнергетике — цифровая подстанция, в которой обмен информацией между системами строится на цифровых средствах связи и автоматизации. В другом документе расшифровку сокращения следует проверить отдельно.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A6%D0%9F%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7641,7 +7641,7 @@
       "id": "term:340",
       "type": "term",
       "title": "ПДК",
-      "description": "Предельно допустимая концентрация — максимально допустимое содержание вредного вещества.",
+      "description": "Предельно допустимая концентрация вещества в конкретной среде. Значение зависит от вещества, среды и условий оценки: норму для воздуха рабочей зоны нельзя автоматически переносить на воду или атмосферный воздух.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%94%D0%9A",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7649,7 +7649,7 @@
       "id": "term:341",
       "type": "term",
       "title": "ПДВ",
-      "description": "Предельно допустимые выбросы — нормативы выбросов загрязняющих веществ в атмосферу.",
+      "description": "Предельно допустимый выброс: норматив выброса загрязняющего вещества в воздух для источника или группы источников. Это не концентрация вещества в воздухе, которой характеризуют его качество.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%94%D0%92",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7673,7 +7673,7 @@
       "id": "term:344",
       "type": "term",
       "title": "РФ",
-      "description": "Российская Федерация — государство, в котором действуют указанные стандарты и нормы.",
+      "description": "Сокращение от «Российская Федерация». Конституция устанавливает равнозначность наименований «Российская Федерация» и «Россия».",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%A4",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7769,7 +7769,7 @@
       "id": "term:356",
       "type": "term",
       "title": "Расчёт",
-      "description": "Определение численных параметров конструкции или процесса по формулам.",
+      "description": "Определение величин по исходным данным и правилам модели. Для проверки результата важно сохранять условия, допущения и единицы, а не только итоговое число.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7777,7 +7777,7 @@
       "id": "term:357",
       "type": "term",
       "title": "Моделирование",
-      "description": "Создание и изучение модели для анализа поведения реальной системы.",
+      "description": "Создание и использование упрощённого описания объекта или процесса, чтобы ответить на определённый вопрос. Модель полезна в пределах принятых допущений и не заменяет сам объект.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7785,7 +7785,7 @@
       "id": "term:358",
       "type": "term",
       "title": "Оптимизация",
-      "description": "Процесс поиска наилучшего варианта решения по заданным критериям.",
+      "description": "Поиск наилучшего решения по выбранному критерию среди вариантов, которые удовлетворяют заданным ограничениям. Смена критерия может изменить предпочтительный вариант.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8249,7 +8249,7 @@
       "id": "term:416",
       "type": "term",
       "title": "Инструмент",
-      "description": "Техническое средство, непосредственно воздействующее на заготовку или материал при выполнении операции.",
+      "description": "Приспособление, которым выполняют работу. В обработке резанием режущий инструмент воздействует на заготовку режущей частью. Это конкретный вид инструмента, а не определение всех приспособлений.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8265,7 +8265,7 @@
       "id": "term:418",
       "type": "term",
       "title": "Стойкость инструмента",
-      "description": "Время работы инструмента до достижения установленного критерия затупления или износа.",
+      "description": "Способность инструмента работать до достижения установленного критерия затупления или износа. Период стойкости сравнивают при сопоставимых режимах и одинаковом критерии.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D1%82%D0%BE%D0%B9%D0%BA%D0%BE%D1%81%D1%82%D1%8C%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8393,7 +8393,7 @@
       "id": "term:434",
       "type": "term",
       "title": "CAE-расчёт",
-      "description": "Численный инженерный анализ, выполняемый средствами CAE для оценки поведения конструкции или процесса.",
+      "description": "Инженерный анализ с помощью компьютерной модели: например, оценка деформаций, переноса тепла или течения. Красивое изображение расчёта не подтверждает правильность исходных условий.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=CAE-%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8401,7 +8401,7 @@
       "id": "term:435",
       "type": "term",
       "title": "МКЭ",
-      "description": "Метод конечных элементов — численный метод расчёта конструкций и физических процессов.",
+      "description": "Метод конечных элементов. Область задачи делят на элементы и строят приближённое решение по их вкладам. Точность зависит не только от размера сетки, но и от модели.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%9A%D0%AD",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8409,7 +8409,7 @@
       "id": "term:436",
       "type": "term",
       "title": "CFD",
-      "description": "Computational Fluid Dynamics — численное моделирование течения жидкостей и газов и связанных физических процессов.",
+      "description": "Computational fluid dynamics: численное моделирование течения жидкостей и газов. Возможности результата зависят от физических моделей, сетки и граничных условий.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=CFD",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8417,7 +8417,7 @@
       "id": "term:437",
       "type": "term",
       "title": "Модальный анализ",
-      "description": "Расчёт собственных частот и форм колебаний конструкции.",
+      "description": "Анализ, который определяет собственные частоты и формы колебаний модели. Он сам по себе не показывает амплитуду реальной вибрации при заданной нагрузке.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%BE%D0%B4%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8425,7 +8425,7 @@
       "id": "term:438",
       "type": "term",
       "title": "Статический расчёт",
-      "description": "Расчёт напряжений, деформаций и перемещений конструкции при заданных статических нагрузках.",
+      "description": "Расчёт состояния системы без явного учёта её движения во времени. Подходит, когда влияние инерции можно обоснованно не учитывать; это проверяют для задачи.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D1%82%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8433,7 +8433,7 @@
       "id": "term:439",
       "type": "term",
       "title": "Усталостная прочность",
-      "description": "Способность материала или конструкции сопротивляться разрушению при циклическом нагружении.",
+      "description": "Сопротивление разрушению при многократном изменении нагрузки. Значение имеет смысл только при указанных условиях испытания и числе циклов.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A3%D1%81%D1%82%D0%B0%D0%BB%D0%BE%D1%81%D1%82%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8441,7 +8441,7 @@
       "id": "term:440",
       "type": "term",
       "title": "Коэффициент запаса",
-      "description": "Отношение предельного состояния или допустимой нагрузки к расчётному воздействию в принятой модели оценки.",
+      "description": "Показатель, который выражает предусмотренный запас между рабочим и предельным состоянием в конкретной методике. Его численное значение нельзя переносить между расчётами с разными критериями отказа.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%BE%D1%8D%D1%84%D1%84%D0%B8%D1%86%D0%B8%D0%B5%D0%BD%D1%82%20%D0%B7%D0%B0%D0%BF%D0%B0%D1%81%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8449,7 +8449,7 @@
       "id": "term:441",
       "type": "term",
       "title": "Предел текучести",
-      "description": "Напряжение, соответствующее началу заметной пластической деформации материала в принятой модели.",
+      "description": "Напряжение, по которому судят о начале или о заданной степени необратимой деформации материала. Физический и условный пределы определяют по разным критериям.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%20%D1%82%D0%B5%D0%BA%D1%83%D1%87%D0%B5%D1%81%D1%82%D0%B8",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8473,7 +8473,7 @@
       "id": "term:444",
       "type": "term",
       "title": "Коэффициент Пуассона",
-      "description": "Отношение поперечной относительной деформации к продольной при упругом растяжении или сжатии.",
+      "description": "Отношение поперечной деформации к продольной, взятое с противоположным знаком, при одноосном нагружении в упругой области.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%BE%D1%8D%D1%84%D1%84%D0%B8%D1%86%D0%B8%D0%B5%D0%BD%D1%82%20%D0%9F%D1%83%D0%B0%D1%81%D1%81%D0%BE%D0%BD%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8505,7 +8505,7 @@
       "id": "term:448",
       "type": "term",
       "title": "Термическая обработка",
-      "description": "Управляемое нагревание, выдержка и охлаждение материала для изменения его структуры и свойств.",
+      "description": "Изменение структуры и свойств материала контролируемым нагревом, выдержкой и охлаждением. Режим выбирают по материалу и требуемому результату.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%80%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8873,7 +8873,7 @@
       "id": "term:494",
       "type": "term",
       "title": "Инженерный расчёт",
-      "description": "Расчёт параметров технической системы, конструкции или процесса с применением физических, математических и нормативных моделей.",
+      "description": "Расчёт, связывающий технический вопрос с моделью, исходными данными и критерием проверки. Результат должен позволять понять, что было проверено и где заканчивается применимость.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8881,7 +8881,7 @@
       "id": "term:495",
       "type": "term",
       "title": "Расчётная схема",
-      "description": "Упрощённое представление конструкции или системы, используемое для выполнения инженерного расчёта.",
+      "description": "Упрощённое представление объекта: какие элементы, связи, опоры и нагрузки учитывает расчёт. Схема должна соответствовать проверяемой задаче, а не просто выглядеть как чертёж.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%BD%D0%B0%D1%8F%20%D1%81%D1%85%D0%B5%D0%BC%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8889,7 +8889,7 @@
       "id": "term:496",
       "type": "term",
       "title": "Граничные условия",
-      "description": "Условия, задающие поведение системы на границах расчётной области или в местах приложения воздействий.",
+      "description": "Условия, заданные на границах расчётной области: например, закрепление или требование к потоку через поверхность. Они отличаются от состояния всей системы в начальный момент.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%20%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8897,7 +8897,7 @@
       "id": "term:497",
       "type": "term",
       "title": "Начальные условия",
-      "description": "Заданные параметры системы в начальный момент времени, необходимые для решения задачи динамики или теплопередачи.",
+      "description": "Состояние модели на выбранный начальный момент. В нестационарной задаче начальные условия задают, откуда начинается изменение; границы области описываются отдельно.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8905,7 +8905,7 @@
       "id": "term:498",
       "type": "term",
       "title": "Численный метод",
-      "description": "Метод получения приближённого решения математической задачи с использованием вычислений.",
+      "description": "Алгоритм решения математической задачи с помощью вычислений, обычно приближённых. Метод оценивают по погрешности и поведению при изменении шага или других параметров.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A7%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B5%D1%82%D0%BE%D0%B4",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8913,7 +8913,7 @@
       "id": "term:499",
       "type": "term",
       "title": "Дискретизация",
-      "description": "Переход от непрерывной математической модели к конечному набору элементов, узлов или шагов для численного расчёта.",
+      "description": "Замена непрерывной задачи конечным набором элементов, узлов, шагов или величин, с которыми работает численный алгоритм. Такая замена вносит погрешность.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%B8%D1%81%D0%BA%D1%80%D0%B5%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8921,7 +8921,7 @@
       "id": "term:500",
       "type": "term",
       "title": "Сходимость расчёта",
-      "description": "Стабилизация результата численного решения при уточнении сетки, шага или другого параметра дискретизации.",
+      "description": "При устойчивом уточнении численного решения изменения результата уменьшаются. Сходимость итераций и сходимость при сгущении сетки — разные проверки; ни одна не доказывает правильность физической модели.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8929,7 +8929,7 @@
       "id": "term:501",
       "type": "term",
       "title": "Чувствительность модели",
-      "description": "Степень изменения результата расчёта при изменении входных параметров или допущений.",
+      "description": "То, насколько меняется вывод модели при изменении входных параметров, допущений или условий. Высокая чувствительность к параметру делает его величину особенно важной для вывода.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A7%D1%83%D0%B2%D1%81%D1%82%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8",
       "dataset": "knowledge/dictionary.json"
     },

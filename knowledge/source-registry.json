@@ -6911,6 +6911,820 @@
       "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
       "access": "public_abstract_or_overview",
       "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-aci32",
+      "title": "ACI CT-25 · foundation, p. 32 PDF",
+      "url": "https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf#page=32",
+      "publisher": "American Concrete Institute",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-frame",
+      "title": "Steel Construction Info · типы стальных каркасов",
+      "url": "https://steelconstruction.info/resources-for-students/framing-schematics/",
+      "publisher": "Steel Construction Institute / BCSA",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-aci16",
+      "title": "ACI CT-25 · column, p. 16 PDF",
+      "url": "https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf#page=16",
+      "publisher": "American Concrete Institute",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-aci7",
+      "title": "ACI CT-25 · beam, p. 7 PDF",
+      "url": "https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf#page=7",
+      "publisher": "American Concrete Institute",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-truss",
+      "title": "Steel Construction Info · определение фермы",
+      "url": "https://steelconstruction.info/topics/design/trusses/",
+      "publisher": "Steel Construction Institute / BCSA",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-aci62",
+      "title": "ACI CT-25 · slab, p. 62 PDF",
+      "url": "https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf#page=62",
+      "publisher": "American Concrete Institute",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-aci40",
+      "title": "ACI CT-25 · lintel, p. 40 PDF",
+      "url": "https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf#page=40",
+      "publisher": "American Concrete Institute",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-roof",
+      "title": "СП 17.13330.2017 · кровли",
+      "url": "https://protect.gost.ru/sp/details/844352c5-dda6-4006-acd8-b6875d1ed6a8",
+      "publisher": "Росстандарт",
+      "documentDate": "2017",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-aci55",
+      "title": "ACI CT-25 · reinforcement, p. 55 PDF",
+      "url": "https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf#page=55",
+      "publisher": "American Concrete Institute",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-reinforce",
+      "title": "ГОСТ 34028-2016 · арматурный прокат",
+      "url": "https://protect.gost.ru/gost/details/50236208-68a9-443c-974d-4cc3dc04d15a",
+      "publisher": "Росстандарт",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-gland",
+      "title": "ГОСТ 24856-2014 · сальниковое уплотнение",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/2/gost_24856-2014_mezhgosudarstvennyy_standart_armatura.html",
+      "publisher": "Росстандарт (копия официального текста)",
+      "documentDate": "2014-11-26",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-precast",
+      "title": "ГОСТ 13015-2012 · строительные бетонные и железобетонные изделия",
+      "url": "https://protect.gost.ru/gost/details/b397efe4-e302-4827-ab00-75b1bd9d12fc",
+      "publisher": "Росстандарт",
+      "documentDate": "2012",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-aci52",
+      "title": "ACI CT-25 · precast concrete, p. 52 PDF",
+      "url": "https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf#page=52",
+      "publisher": "American Concrete Institute",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-aci4",
+      "title": "ACI CT-25 · anchor bolt, p. 4 PDF",
+      "url": "https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf#page=4",
+      "publisher": "American Concrete Institute",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-anchor",
+      "title": "СП 513.1325800.2022 · анкерные крепления",
+      "url": "https://protect.gost.ru/sp/details/0e4d2775-1ce1-44d8-883e-86fedc5b6719",
+      "publisher": "Росстандарт",
+      "documentDate": "2022",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-thermal",
+      "title": "ГОСТ 31913-2022 · теплоизоляционные материалы и изделия",
+      "url": "https://protect.gost.ru/gost/details/5ce4eefa-ce45-4288-ab6c-af95186ad646",
+      "publisher": "Росстандарт",
+      "documentDate": "2022",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-proofing",
+      "title": "СП 71.13330.2017 · изоляционные покрытия",
+      "url": "https://protect.gost.ru/sp/details/ca915ed9-5bce-4de4-94af-debfd041a939",
+      "publisher": "Росстандарт",
+      "documentDate": "2017",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-pipes",
+      "title": "ГОСТ 32569-2013 · стальные технологические трубопроводы",
+      "url": "https://protect.gost.ru/gost/details/af144fc9-ade4-4666-8ee8-3c7945378c7a",
+      "publisher": "Росстандарт",
+      "documentDate": "2013",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-flange",
+      "title": "ГОСТ 33259-2015 · фланцы арматуры и трубопроводов",
+      "url": "https://protect.gost.ru/gost/details/66ebf93e-1d81-4202-b092-e10a05ad5c1d",
+      "publisher": "Росстандарт",
+      "documentDate": "2015",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-fit",
+      "title": "ГОСТ 21858-78 · ввертные штуцеры",
+      "url": "https://protect.gost.ru/gost/details/cf37673a-72c7-41c0-bf93-1a81a20256b8",
+      "publisher": "Росстандарт",
+      "documentDate": "1978",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-damlaw",
+      "title": "117-ФЗ · статья 3",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_15265/9371abf6b81551d7cf96db61478966ba2fd88505/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "1997-07-21",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-damusgs",
+      "title": "USGS · dam",
+      "url": "https://apps.usgs.gov/thesaurus/term-simple.php?code=262&thcode=61",
+      "publisher": "U.S. Geological Survey",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-hose",
+      "title": "ГОСТ 6286-2017 · резиновые рукава высокого давления",
+      "url": "https://protect.gost.ru/gost/details/331a9e3d-cb3e-4b32-95c4-9cfb963cf616",
+      "publisher": "Росстандарт",
+      "documentDate": "2017",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-shaft",
+      "title": "СПбГТИ · учебный источник по валам и осям",
+      "url": "https://technolog.edu.ru/public/userfiles/files/120/Mehanika.pdf#page=185",
+      "publisher": "Санкт-Петербургский государственный технологический институт",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-couple",
+      "title": "ГОСТ Р 50895-2025 · муфты зубчатые",
+      "url": "https://protect.gost.ru/gost/details/a3f18bf8-3bfc-421f-aad6-bc14922903cb",
+      "publisher": "Росстандарт",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-belt",
+      "title": "ISO 1081:2013 · ременные передачи и шкивы",
+      "url": "https://www.iso.org/standard/59452.html",
+      "publisher": "ISO",
+      "documentDate": "2013",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-chain",
+      "title": "ГОСТ 13568-2017 · приводные роликовые и втулочные цепи",
+      "url": "https://protect.gost.ru/gost/details/3e7b1b14-8f40-44fc-85ae-d4a91003233f",
+      "publisher": "Росстандарт",
+      "documentDate": "2017",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-sprocket",
+      "title": "ГОСТ Р 54917-2012 · цепи и звёздочки",
+      "url": "https://protect.gost.ru/gost/details/c4602987-c955-431d-b6e9-f039e0fac609",
+      "publisher": "Росстандарт",
+      "documentDate": "2012",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-balance",
+      "title": "ISO 21940-11:2016 · балансировка жёстких роторов",
+      "url": "https://www.iso.org/standard/54074.html",
+      "publisher": "ISO",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-yield",
+      "title": "ГОСТ 1497-2023 · испытания металлов на растяжение",
+      "url": "https://protect.gost.ru/gost/details/97f88333-117c-46a9-b7e3-f08871aa8829",
+      "publisher": "Росстандарт",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-aci78",
+      "title": "ACI CT-25 · yield strength, p. 78 PDF",
+      "url": "https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf#page=78",
+      "publisher": "American Concrete Institute",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-aci29",
+      "title": "ACI CT-25 · fatigue strength, p. 29 PDF",
+      "url": "https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf#page=29",
+      "publisher": "American Concrete Institute",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-poisson",
+      "title": "ASTM E132 · коэффициент Пуассона",
+      "url": "https://store.astm.org/standards/e132",
+      "publisher": "ASTM International",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-kip",
+      "title": "Приказ Минтруда № 239н · сокращения профстандарта КИПиА",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_505738/a8b182c7fdc789c3e9ce019302ae2b72d7189e61/",
+      "publisher": "Минтруд России (копия официального текста)",
+      "documentDate": "2025-04-14",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-as",
+      "title": "ГОСТ Р 59853-2021 · автоматизированные системы",
+      "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/9/gost_r_59853-2021_natsionalnyy_standart_rossiyskoy.html",
+      "publisher": "Росстандарт (копия официального текста)",
+      "documentDate": "2021-11-19",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-metering",
+      "title": "АСКУЭ · правила технической эксплуатации, раздел 6.12",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_43801/23ed4ae9e005f20b25d84a169d5fe297b7c92500/",
+      "publisher": "Минэнерго России (источник исторического употребления термина)",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-metering857",
+      "title": "Методические указания Минэнерго № 857 · сокращение АИИС КУЭ",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_351347/226e70ff751793059075f69e242a2a82aeb70fb5/",
+      "publisher": "Минэнерго России (копия официального текста)",
+      "documentDate": "2019-08-16",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-otk",
+      "title": "ГОСТ Р 72616-2026 · технический контроль",
+      "url": "https://protect.gost.ru/gost/details/1f421d54-4681-43d0-b46e-10ec5b57feca",
+      "publisher": "Росстандарт",
+      "documentDate": "2026-04-16",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-panel",
+      "title": "ГОСТ 32395-2020 · распределительные щитки",
+      "url": "https://protect.gost.ru/gost/details/9b02d3d0-089d-4082-8748-a60ac3a4a26b",
+      "publisher": "Росстандарт",
+      "documentDate": "2020",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-contactor",
+      "title": "ГОСТ IEC 60947-4-1-2021 · контакторы и пускатели",
+      "url": "https://protect.gost.ru/gost/details/d18d1abc-c0f4-4516-92d9-7974ada5d540",
+      "publisher": "Росстандарт",
+      "documentDate": "2021",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-battery",
+      "title": "ГОСТ Р МЭК 60050-482-2011 · вторичные элементы",
+      "url": "https://protect.gost.ru/gost/details/79d785fb-96e2-4a1e-a2c8-7bee06203ceb",
+      "publisher": "Росстандарт",
+      "documentDate": "2011",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-geo3",
+      "title": "431-ФЗ · статья 3, геодезия",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_191496/640b646ebe624065efa663d351a6f090e464a614/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2015-12-30",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-geo5",
+      "title": "431-ФЗ · статья 5, топографические работы",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_191496/36ab44bcbfbabf242fb34733e4c24589635713ee/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "2015-12-30",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-mine",
+      "title": "Приказ Ростехнадзора № 186 · маркшейдерская документация",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_448564/57b9dd5c276134735ad7cd7617a0a8080d0f50fc/",
+      "publisher": "Ростехнадзор (копия официального текста)",
+      "documentDate": "2023-05-19",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-sanpin",
+      "title": "СанПиН 1.2.3685-21 · гигиенические нормативы",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_375839/fa69e15a74de57cbe09d347462434c11fcfeeaca/",
+      "publisher": "Главный государственный санитарный врач РФ (копия официального текста)",
+      "documentDate": "2021-01-28",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-air",
+      "title": "96-ФЗ · статья 12, предельно допустимые выбросы",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_22971/c9805c71a5187f6a0b0d38e3f270f1e82d88872c/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "1999-05-04",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-structural-mechanical-rf",
+      "title": "Конституция РФ · статья 1",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_28399/b57f514e606ee66a6f97d072551b16a416610dfc/",
+      "publisher": "Российская Федерация (копия официального текста)",
+      "documentDate": "1993-12-12",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-physics",
+      "title": "OpenStax · University Physics, mechanics",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/5-1-forces",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-mechanics",
+      "title": "MIT OpenCourseWare · Mechanics of Materials",
+      "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/syllabus/",
+      "publisher": "Massachusetts Institute of Technology",
+      "documentDate": "1999",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-reliability",
+      "title": "ГОСТ 27751-2014 · надёжность строительных конструкций",
+      "url": "https://protect.gost.ru/gost/details/e4eba4be-53ab-4df2-ac3e-2bf10c2bea35",
+      "publisher": "Росстандарт",
+      "documentDate": "2014",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-vv",
+      "title": "ASME V&V 10 · проверка моделей механики",
+      "url": "https://www.asme.org/codes-standards/find-codes-standards/standard-for-verification-and-validation-in-computational-solid-mechanics/2019",
+      "publisher": "ASME",
+      "documentDate": "2019",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-modelling",
+      "title": "NASA-STD-7009B · Models and Simulations",
+      "url": "https://standards.nasa.gov/standard/nasa/nasa-std-7009",
+      "publisher": "NASA",
+      "documentDate": "2024",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-neos",
+      "title": "NEOS Guide · математическая оптимизация",
+      "url": "https://neos-guide.org/guide/types/",
+      "publisher": "University of Wisconsin–Madison / NEOS Project",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-cae",
+      "title": "Autodesk · компьютерная инженерия и расчёты (CAE)",
+      "url": "https://www.autodesk.com/solutions/computer-aided-engineering-cae",
+      "publisher": "Autodesk",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-fem",
+      "title": "COMSOL · глоссарий, FEM и дискретизация",
+      "url": "https://doc.comsol.com/6.4/doc/com.comsol.help.comsol/comsol_ref_glossary.39.2.html",
+      "publisher": "COMSOL",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-cfd",
+      "title": "NASA Glenn · обзор CFD и сверки моделей",
+      "url": "https://www.grc.nasa.gov/www/wind/valid/tutorial/overview.html",
+      "publisher": "NASA Glenn Research Center",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-modal",
+      "title": "COMSOL · Structural Mechanics Module, Eigenfrequency",
+      "url": "https://doc.comsol.com/6.3/doc/com.comsol.help.sme/StructuralMechanicsModuleUsersGuide.pdf#page=65",
+      "publisher": "COMSOL",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-static",
+      "title": "COMSOL · Structural Mechanics Module, Stationary",
+      "url": "https://doc.comsol.com/6.3/doc/com.comsol.help.sme/StructuralMechanicsModuleUsersGuide.pdf#page=63",
+      "publisher": "COMSOL",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-reliabilitycorr",
+      "title": "ГОСТ 27751-2014 · поправка ИУС 4-2026",
+      "url": "https://protect.gost.ru/gost/changesdetails/0cc74a18-ccd3-4abc-b1d2-5f8cec5166e1",
+      "publisher": "Росстандарт",
+      "documentDate": "2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-boundary",
+      "title": "OpenFOAM · граничные условия",
+      "url": "https://doc.openfoam.com/2306/tools/processing/boundary-conditions/",
+      "publisher": "OpenCFD",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-conditions",
+      "title": "OpenFOAM · исходные и граничные условия",
+      "url": "https://doc.openfoam.com/2606/quickstart/",
+      "publisher": "OpenCFD",
+      "documentDate": "2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-siam",
+      "title": "SIAM · Numerical Analysis",
+      "url": "https://epubs.siam.org/doi/abs/10.1137/1.9781611971323.int",
+      "publisher": "Society for Industrial and Applied Mathematics",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-grid",
+      "title": "NASA Glenn · погрешность и сходимость по сетке",
+      "url": "https://www.grc.nasa.gov/www/wind/valid/tutorial/verassess.html",
+      "publisher": "NASA Glenn Research Center",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-sensitivity",
+      "title": "NASA-STD-7009B · 4.3.5 Sensitivity Analysis",
+      "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B/1/NASA-STD-7009B-Final-3-5-2024.pdf#page=33",
+      "publisher": "NASA",
+      "documentDate": "2024",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-heat",
+      "title": "ГОСТ 33439-2015 · терминология термообработки",
+      "url": "https://protect.gost.ru/gost/details/ec16c85c-0d48-4a7b-86ae-61770005ea5d",
+      "publisher": "Росстандарт",
+      "documentDate": "2015-10-27",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-calculation-simulation-tools",
+      "title": "ГОСТ 25751-83 · режущие инструменты",
+      "url": "https://protect.gost.ru/gost/details/cb8815a0-5237-41ac-a2fe-02f53781b098",
+      "publisher": "Росстандарт",
+      "documentDate": "1983",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-clarifications-engineer",
+      "title": "Квалификационный справочник · должность «Инженер»",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_58804/40e51cab3d3012c37e574468108ad7e8b7bef6fe/",
+      "publisher": "Минтруд России (копия официального текста)",
+      "documentDate": "1998-08-21",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-clarifications-pto",
+      "title": "Профстандарт Минтруда № 412н · карта трудовых функций",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_448853/be5699ce0d6384f6708b6a1e27af4c3e90648b1b/",
+      "publisher": "Минтруд России (копия официального текста)",
+      "documentDate": "2023-04-27",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-clarifications-sketch",
+      "title": "ГОСТ 2.125-2008 · выполнение эскизных КД",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/4/gost_2_125-2008_edinaya_sistema_konstruktorskoy.html",
+      "publisher": "Росстандарт (копия официального текста)",
+      "documentDate": "2008-12-25",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-clarifications-nd",
+      "title": "Свод правил по пожаротушению · перечень сокращений",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_363050/bbda10711fd5d3a8ad8b5c3303160c4efa833f2d/",
+      "publisher": "МЧС России (копия официального текста)",
+      "documentDate": "2020",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-clarifications-scr",
+      "title": "ПНСТ 828-2023 · сокращения, архивное употребление",
+      "url": "https://meganorm.ru/mega_doc/norm/pnst_predvaritelnyj-nacionalnyj-standart/0/pnst_828-2023_predvaritelnyy_natsionalnyy_standart.html",
+      "publisher": "Росстандарт (копия официального текста)",
+      "documentDate": "2023-07-10",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-clarifications-scrcard",
+      "title": "ПНСТ 828-2023 · карточка",
+      "url": "https://protect.gost.ru/gost/details/43a4878f-5dd9-459a-8d4a-0be9353c9d4c",
+      "publisher": "Росстандарт",
+      "documentDate": "2023-07-10",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-clarifications-digs",
+      "title": "ПАО «Россети» · каталог стандартов по цифровым подстанциям",
+      "url": "https://rosseti.ru/suppliers/technical-policy/organization-standards/",
+      "publisher": "ПАО «Россети»",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
+    },
+    {
+      "sourceId": "glossary-pto-clarifications-safetyfactor",
+      "title": "MIT OpenCourseWare · Structural Design Process",
+      "url": "https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/df3e56f4626796ea5ed4c913c0e5a9cb_ho1.pdf#page=2",
+      "publisher": "Massachusetts Institute of Technology",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
+      "access": "public_abstract_or_overview",
+      "notes": "Открытая карточка, первичный нормативный текст либо источник выпускающей организации; формулировки в словаре редакционные."
     }
   ],
   "recordEvidence": [
@@ -18861,6 +19675,870 @@
       "verificationStatus": "source_located",
       "claimScope": "Software Engineering Institute: стоимость будущих изменений из-за краткосрочного решения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
       "reviewScope": "Software Engineering Institute: стоимость будущих изменений из-за краткосрочного решения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Фундамент",
+      "sourceId": "glossary-structural-mechanical-aci32",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ACI CT-25, foundation; только понятие, не расчёт основания. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ACI CT-25, foundation; только понятие, не расчёт основания. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Каркас",
+      "sourceId": "glossary-structural-mechanical-frame",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "SCI: семейства схем стальных каркасов. Не универсальный рецепт устройства здания. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "SCI: семейства схем стальных каркасов. Не универсальный рецепт устройства здания. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Колонна",
+      "sourceId": "glossary-structural-mechanical-aci16",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ACI CT-25, column; роль элемента. Размеры и расчёт зависят от проекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ACI CT-25, column; роль элемента. Размеры и расчёт зависят от проекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Колонна",
+      "sourceId": "glossary-structural-mechanical-frame",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ACI CT-25, column; роль элемента. Размеры и расчёт зависят от проекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ACI CT-25, column; роль элемента. Размеры и расчёт зависят от проекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Балка",
+      "sourceId": "glossary-structural-mechanical-aci7",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ACI CT-25, beam. Пояснение работы, не проверка прочности элемента. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ACI CT-25, beam. Пояснение работы, не проверка прочности элемента. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Ферма",
+      "sourceId": "glossary-structural-mechanical-truss",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "SCI, определение стальной фермы; не расчёт узлов и не подбор сечений. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "SCI, определение стальной фермы; не расчёт узлов и не подбор сечений. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Перекрытие",
+      "sourceId": "glossary-structural-mechanical-aci62",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ACI CT-25, slab; SCI, каркасы и схемы перекрытий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ACI CT-25, slab; SCI, каркасы и схемы перекрытий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Перекрытие",
+      "sourceId": "glossary-structural-mechanical-frame",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ACI CT-25, slab; SCI, каркасы и схемы перекрытий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ACI CT-25, slab; SCI, каркасы и схемы перекрытий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Перемычка",
+      "sourceId": "glossary-structural-mechanical-aci40",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ACI CT-25, lintel. Не расчёт длины опирания. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ACI CT-25, lintel. Не расчёт длины опирания. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кровля",
+      "sourceId": "glossary-structural-mechanical-roof",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "СП 17.13330.2017: область кровельных покрытий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "СП 17.13330.2017: область кровельных покрытий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Арматура",
+      "sourceId": "glossary-structural-mechanical-aci55",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ACI CT-25 и ГОСТ 34028-2016: армирование; ГОСТ 24856-2014: отдельное значение в трубопроводах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ACI CT-25 и ГОСТ 34028-2016: армирование; ГОСТ 24856-2014: отдельное значение в трубопроводах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Арматура",
+      "sourceId": "glossary-structural-mechanical-reinforce",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ACI CT-25 и ГОСТ 34028-2016: армирование; ГОСТ 24856-2014: отдельное значение в трубопроводах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ACI CT-25 и ГОСТ 34028-2016: армирование; ГОСТ 24856-2014: отдельное значение в трубопроводах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Арматура",
+      "sourceId": "glossary-structural-mechanical-gland",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ACI CT-25 и ГОСТ 34028-2016: армирование; ГОСТ 24856-2014: отдельное значение в трубопроводах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ACI CT-25 и ГОСТ 34028-2016: армирование; ГОСТ 24856-2014: отдельное значение в трубопроводах. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ЖБИ",
+      "sourceId": "glossary-structural-mechanical-precast",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 13015-2012 и ACI CT-25, precast concrete. Не перечень допустимых изделий на объекте. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 13015-2012 и ACI CT-25, precast concrete. Не перечень допустимых изделий на объекте. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ЖБИ",
+      "sourceId": "glossary-structural-mechanical-aci52",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 13015-2012 и ACI CT-25, precast concrete. Не перечень допустимых изделий на объекте. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 13015-2012 и ACI CT-25, precast concrete. Не перечень допустимых изделий на объекте. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Анкер",
+      "sourceId": "glossary-structural-mechanical-aci4",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ACI CT-25, anchor bolt; СП 513.1325800.2022, анкеры в бетонных основаниях. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ACI CT-25, anchor bolt; СП 513.1325800.2022, анкеры в бетонных основаниях. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Анкер",
+      "sourceId": "glossary-structural-mechanical-anchor",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ACI CT-25, anchor bolt; СП 513.1325800.2022, анкеры в бетонных основаниях. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ACI CT-25, anchor bolt; СП 513.1325800.2022, анкеры в бетонных основаниях. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Теплоизоляция",
+      "sourceId": "glossary-structural-mechanical-thermal",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 31913-2022: терминология теплоизоляционных материалов и изделий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 31913-2022: терминология теплоизоляционных материалов и изделий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Гидроизоляция",
+      "sourceId": "glossary-structural-mechanical-proofing",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "СП 71.13330.2017: изоляционные покрытия и их производство. Не выбор системы для объекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "СП 71.13330.2017: изоляционные покрытия и их производство. Не выбор системы для объекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Трубопровод",
+      "sourceId": "glossary-structural-mechanical-pipes",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 32569-2013 — стали и технологический контекст; не требования ко всем трубопроводам. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 32569-2013 — стали и технологический контекст; не требования ко всем трубопроводам. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Фланец",
+      "sourceId": "glossary-structural-mechanical-flange",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 33259-2015: присоединительные фланцы; без выбора типа и давления. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 33259-2015: присоединительные фланцы; без выбора типа и давления. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Штуцер",
+      "sourceId": "glossary-structural-mechanical-fit",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 21858-78: конкретный класс ввертных штуцеров. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 21858-78: конкретный класс ввертных штуцеров. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Гидротехническое сооружение",
+      "sourceId": "glossary-structural-mechanical-damlaw",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "117-ФЗ, статья 3. Не классификация конкретного сооружения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "117-ФЗ, статья 3. Не классификация конкретного сооружения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Плотина",
+      "sourceId": "glossary-structural-mechanical-damusgs",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "USGS, dam; 117-ФЗ, статья 3. Определение, не проектирование сооружения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "USGS, dam; 117-ФЗ, статья 3. Определение, не проектирование сооружения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Плотина",
+      "sourceId": "glossary-structural-mechanical-damlaw",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "USGS, dam; 117-ФЗ, статья 3. Определение, не проектирование сооружения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "USGS, dam; 117-ФЗ, статья 3. Определение, не проектирование сооружения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "РВД",
+      "sourceId": "glossary-structural-mechanical-hose",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 6286-2017: резиновые оплёточные рукава без концевой арматуры. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 6286-2017: резиновые оплёточные рукава без концевой арматуры. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сальник",
+      "sourceId": "glossary-structural-mechanical-gland",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 24856-2014, п. 7.31; трубопроводная арматура. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 24856-2014, п. 7.31; трубопроводная арматура. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Вал",
+      "sourceId": "glossary-structural-mechanical-shaft",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "СПбГТИ, учебный раздел «Валы и оси», стр. 185 PDF. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "СПбГТИ, учебный раздел «Валы и оси», стр. 185 PDF. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Ось",
+      "sourceId": "glossary-structural-mechanical-shaft",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "СПбГТИ, учебный раздел «Валы и оси», стр. 185 PDF. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "СПбГТИ, учебный раздел «Валы и оси», стр. 185 PDF. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Муфта",
+      "sourceId": "glossary-structural-mechanical-couple",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р 50895-2025: зубчатые муфты как пример класса. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р 50895-2025: зубчатые муфты как пример класса. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Шкив",
+      "sourceId": "glossary-structural-mechanical-belt",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ISO 1081:2013: клиновые и поликлиновые передачи; значение показано для ремня. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ISO 1081:2013: клиновые и поликлиновые передачи; значение показано для ремня. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Ремённая передача",
+      "sourceId": "glossary-structural-mechanical-belt",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ISO 1081:2013: терминология клиновых и поликлиновых передач. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ISO 1081:2013: терминология клиновых и поликлиновых передач. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Цепная передача",
+      "sourceId": "glossary-structural-mechanical-chain",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 13568-2017 и ГОСТ Р 54917-2012; приводные цепи и соответствующие звёздочки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 13568-2017 и ГОСТ Р 54917-2012; приводные цепи и соответствующие звёздочки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Цепная передача",
+      "sourceId": "glossary-structural-mechanical-sprocket",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 13568-2017 и ГОСТ Р 54917-2012; приводные цепи и соответствующие звёздочки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 13568-2017 и ГОСТ Р 54917-2012; приводные цепи и соответствующие звёздочки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Балансировка",
+      "sourceId": "glossary-structural-mechanical-balance",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ISO 21940-11:2016: жёсткие роторы; не метод балансировки любого механизма. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ISO 21940-11:2016: жёсткие роторы; не метод балансировки любого механизма. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Предел текучести",
+      "sourceId": "glossary-structural-mechanical-yield",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 1497-2023: физический и условный пределы при испытании металлов на растяжение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 1497-2023: физический и условный пределы при испытании металлов на растяжение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Предел текучести",
+      "sourceId": "glossary-structural-mechanical-aci78",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 1497-2023: физический и условный пределы при испытании металлов на растяжение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 1497-2023: физический и условный пределы при испытании металлов на растяжение. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Усталостная прочность",
+      "sourceId": "glossary-structural-mechanical-aci29",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ACI CT-25, fatigue strength; не расчёт категории усталости конструкции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ACI CT-25, fatigue strength; не расчёт категории усталости конструкции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Коэффициент Пуассона",
+      "sourceId": "glossary-structural-mechanical-poisson",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ASTM E132: измерение при комнатной температуре и границы трактовки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ASTM E132: измерение при комнатной температуре и границы трактовки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "КИПиА",
+      "sourceId": "glossary-structural-mechanical-kip",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Профстандарт Минтруда № 239н, раздел V: официальная расшифровка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Профстандарт Минтруда № 239н, раздел V: официальная расшифровка. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "АСУ",
+      "sourceId": "glossary-structural-mechanical-as",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р 59853-2021: понятие автоматизированной системы и роль персонала. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р 59853-2021: понятие автоматизированной системы и роль персонала. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "АСКУЭ",
+      "sourceId": "glossary-structural-mechanical-metering",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Историческое название АСКУЭ и современное отдельное сокращение АИИС КУЭ в отраслевом документе. Не требования к узлу учёта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Историческое название АСКУЭ и современное отдельное сокращение АИИС КУЭ в отраслевом документе. Не требования к узлу учёта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "АСКУЭ",
+      "sourceId": "glossary-structural-mechanical-metering857",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Историческое название АСКУЭ и современное отдельное сокращение АИИС КУЭ в отраслевом документе. Не требования к узлу учёта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Историческое название АСКУЭ и современное отдельное сокращение АИИС КУЭ в отраслевом документе. Не требования к узлу учёта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ОТК",
+      "sourceId": "glossary-structural-mechanical-otk",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р 72616-2026: технический контроль в составе производственного. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р 72616-2026: технический контроль в составе производственного. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ОТК (контроль)",
+      "sourceId": "glossary-structural-mechanical-otk",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р 72616-2026: подразделение и виды технического контроля. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р 72616-2026: подразделение и виды технического контроля. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Электрощит",
+      "sourceId": "glossary-structural-mechanical-panel",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 32395-2020: распределительные щитки жилых зданий как частный вид. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 32395-2020: распределительные щитки жилых зданий как частный вид. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Контактор",
+      "sourceId": "glossary-structural-mechanical-contactor",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ IEC 60947-4-1-2021: электромеханические контакторы и пускатели. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ IEC 60947-4-1-2021: электромеханические контакторы и пускатели. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Аккумулятор",
+      "sourceId": "glossary-structural-mechanical-battery",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ Р МЭК 60050-482-2011: вторичные элементы и батареи. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ Р МЭК 60050-482-2011: вторичные элементы и батареи. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Геодезия",
+      "sourceId": "glossary-structural-mechanical-geo3",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "431-ФЗ, статья 3: предмет геодезии шире строительной съёмки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "431-ФЗ, статья 3: предмет геодезии шире строительной съёмки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Топография",
+      "sourceId": "glossary-structural-mechanical-geo5",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "431-ФЗ, статья 5: топографические работы как часть картографической деятельности. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "431-ФЗ, статья 5: топографические работы как часть картографической деятельности. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Маркшейдерия",
+      "sourceId": "glossary-structural-mechanical-mine",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Приказ Ростехнадзора № 186: правила и документация; не лицензирование или допуск конкретной работы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Приказ Ростехнадзора № 186: правила и документация; не лицензирование или допуск конкретной работы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПДК",
+      "sourceId": "glossary-structural-mechanical-sanpin",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "СанПиН 1.2.3685-21: раздельные гигиенические нормативы, без числовых лимитов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "СанПиН 1.2.3685-21: раздельные гигиенические нормативы, без числовых лимитов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПДВ",
+      "sourceId": "glossary-structural-mechanical-air",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "96-ФЗ, статья 12. Не расчёт нормативов для предприятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "96-ФЗ, статья 12. Не расчёт нормативов для предприятия. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "РФ",
+      "sourceId": "glossary-structural-mechanical-rf",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Конституция РФ, статья 1, часть 2. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Конституция РФ, статья 1, часть 2. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Механика",
+      "sourceId": "glossary-calculation-simulation-physics",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "OpenStax, механика и силы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "OpenStax, механика и силы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сопротивление материалов",
+      "sourceId": "glossary-calculation-simulation-mechanics",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "MIT Mechanics of Materials, содержание курса; не проверка конкретной конструкции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "MIT Mechanics of Materials, содержание курса; не проверка конкретной конструкции. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Прочность",
+      "sourceId": "glossary-calculation-simulation-mechanics",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "MIT Mechanics of Materials. Не расчёт допустимой нагрузки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "MIT Mechanics of Materials. Не расчёт допустимой нагрузки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Устойчивость",
+      "sourceId": "glossary-calculation-simulation-mechanics",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "MIT Mechanics of Materials и ГОСТ 27751-2014; строительный смысл не переносится автоматически на другие системы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "MIT Mechanics of Materials и ГОСТ 27751-2014; строительный смысл не переносится автоматически на другие системы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Устойчивость",
+      "sourceId": "glossary-calculation-simulation-reliability",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "MIT Mechanics of Materials и ГОСТ 27751-2014; строительный смысл не переносится автоматически на другие системы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "MIT Mechanics of Materials и ГОСТ 27751-2014; строительный смысл не переносится автоматически на другие системы. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Расчёт",
+      "sourceId": "glossary-calculation-simulation-vv",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ASME V&V 10, контекст инженерных расчётов; не выбор методики для объекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ASME V&V 10, контекст инженерных расчётов; не выбор методики для объекта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Моделирование",
+      "sourceId": "glossary-calculation-simulation-modelling",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NASA-STD-7009B: модели, расчётное применение и достоверность. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "NASA-STD-7009B: модели, расчётное применение и достоверность. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Оптимизация",
+      "sourceId": "glossary-calculation-simulation-neos",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NEOS Guide: цель, переменные и ограничения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "NEOS Guide: цель, переменные и ограничения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "CAE-расчёт",
+      "sourceId": "glossary-calculation-simulation-cae",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Autodesk, CAE; NASA-STD-7009B, проверяемость моделей. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Autodesk, CAE; NASA-STD-7009B, проверяемость моделей. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "CAE-расчёт",
+      "sourceId": "glossary-calculation-simulation-modelling",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Autodesk, CAE; NASA-STD-7009B, проверяемость моделей. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Autodesk, CAE; NASA-STD-7009B, проверяемость моделей. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "МКЭ",
+      "sourceId": "glossary-calculation-simulation-fem",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "COMSOL, glossary: finite element method и discretization error. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "COMSOL, glossary: finite element method и discretization error. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "CFD",
+      "sourceId": "glossary-calculation-simulation-cfd",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NASA Glenn: верификация и валидация CFD. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "NASA Glenn: верификация и валидация CFD. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Модальный анализ",
+      "sourceId": "glossary-calculation-simulation-modal",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "COMSOL, Eigenfrequency study; отличие формы от вынужденного отклика. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "COMSOL, Eigenfrequency study; отличие формы от вынужденного отклика. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Статический расчёт",
+      "sourceId": "glossary-calculation-simulation-static",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "COMSOL, Stationary structural problem. Не универсальное разрешение игнорировать динамику. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "COMSOL, Stationary structural problem. Не универсальное разрешение игнорировать динамику. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Инженерный расчёт",
+      "sourceId": "glossary-calculation-simulation-vv",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ASME V&V 10; NASA-STD-7009B: проверка расчётов и границы использования моделей. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ASME V&V 10; NASA-STD-7009B: проверка расчётов и границы использования моделей. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Инженерный расчёт",
+      "sourceId": "glossary-calculation-simulation-modelling",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ASME V&V 10; NASA-STD-7009B: проверка расчётов и границы использования моделей. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ASME V&V 10; NASA-STD-7009B: проверка расчётов и границы использования моделей. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Расчётная схема",
+      "sourceId": "glossary-calculation-simulation-reliability",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 27751-2014 и карточка поправки: строительный контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 27751-2014 и карточка поправки: строительный контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Расчётная схема",
+      "sourceId": "glossary-calculation-simulation-reliabilitycorr",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 27751-2014 и карточка поправки: строительный контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 27751-2014 и карточка поправки: строительный контекст. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Граничные условия",
+      "sourceId": "glossary-calculation-simulation-boundary",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "OpenFOAM, а также общий контекст численной модели. Не выбор условий для конкретного расчёта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "OpenFOAM, а также общий контекст численной модели. Не выбор условий для конкретного расчёта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Граничные условия",
+      "sourceId": "glossary-calculation-simulation-conditions",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "OpenFOAM, а также общий контекст численной модели. Не выбор условий для конкретного расчёта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "OpenFOAM, а также общий контекст численной модели. Не выбор условий для конкретного расчёта. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Начальные условия",
+      "sourceId": "glossary-calculation-simulation-conditions",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "OpenFOAM: различие начальных и граничных условий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "OpenFOAM: различие начальных и граничных условий. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Численный метод",
+      "sourceId": "glossary-calculation-simulation-siam",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "SIAM, Numerical Analysis; без назначения алгоритма для конкретной задачи. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "SIAM, Numerical Analysis; без назначения алгоритма для конкретной задачи. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Численный метод",
+      "sourceId": "glossary-calculation-simulation-grid",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "SIAM, Numerical Analysis; без назначения алгоритма для конкретной задачи. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "SIAM, Numerical Analysis; без назначения алгоритма для конкретной задачи. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Дискретизация",
+      "sourceId": "glossary-calculation-simulation-fem",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "COMSOL и NASA Glenn, дискретизация в контексте численной проверки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "COMSOL и NASA Glenn, дискретизация в контексте численной проверки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Дискретизация",
+      "sourceId": "glossary-calculation-simulation-grid",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "COMSOL и NASA Glenn, дискретизация в контексте численной проверки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "COMSOL и NASA Glenn, дискретизация в контексте численной проверки. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сходимость расчёта",
+      "sourceId": "glossary-calculation-simulation-grid",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NASA Glenn, проверки итераций и сетки; ASME V&V 10. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "NASA Glenn, проверки итераций и сетки; ASME V&V 10. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сходимость расчёта",
+      "sourceId": "glossary-calculation-simulation-vv",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NASA Glenn, проверки итераций и сетки; ASME V&V 10. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "NASA Glenn, проверки итераций и сетки; ASME V&V 10. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Чувствительность модели",
+      "sourceId": "glossary-calculation-simulation-sensitivity",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NASA-STD-7009B, 4.3.5; не оценка точности без проверки исходных данных. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "NASA-STD-7009B, 4.3.5; не оценка точности без проверки исходных данных. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Чувствительность модели",
+      "sourceId": "glossary-calculation-simulation-modelling",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NASA-STD-7009B, 4.3.5; не оценка точности без проверки исходных данных. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "NASA-STD-7009B, 4.3.5; не оценка точности без проверки исходных данных. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Термическая обработка",
+      "sourceId": "glossary-calculation-simulation-heat",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 33439-2015, терминология для чёрных металлов и заданных групп сплавов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 33439-2015, терминология для чёрных металлов и заданных групп сплавов. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Инструмент",
+      "sourceId": "glossary-calculation-simulation-tools",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 25751-83: только режущие инструменты. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 25751-83: только режущие инструменты. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Стойкость инструмента",
+      "sourceId": "glossary-calculation-simulation-tools",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 25751-83: термины стойкости режущего инструмента. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 25751-83: термины стойкости режущего инструмента. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Инженер",
+      "sourceId": "glossary-pto-clarifications-engineer",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Квалификационный справочник: пример должности, не единое правило допуска для всех инженерных специальностей. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Квалификационный справочник: пример должности, не единое правило допуска для всех инженерных специальностей. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПТО",
+      "sourceId": "glossary-pto-clarifications-pto",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Минтруд № 412н: функции производственно-технического обеспечения строительства; не обязательный состав подразделения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Минтруд № 412н: функции производственно-технического обеспечения строительства; не обязательный состав подразделения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Эскиз",
+      "sourceId": "glossary-pto-clarifications-sketch",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ГОСТ 2.125-2008, разделы 3–4. Про правила эскизных КД, не про любой свободный набросок. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ГОСТ 2.125-2008, разделы 3–4. Про правила эскизных КД, не про любой свободный набросок. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "НД",
+      "sourceId": "glossary-pto-clarifications-nd",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Перечень сокращений конкретного СП; 162-ФЗ, статья 26 — правило и исключения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Перечень сокращений конкретного СП; 162-ФЗ, статья 26 — правило и исключения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "НД",
+      "sourceId": "glossary-pto-terms-law162rules",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Перечень сокращений конкретного СП; 162-ФЗ, статья 26 — правило и исключения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "Перечень сокращений конкретного СП; 162-ФЗ, статья 26 — правило и исключения. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ТБ",
+      "sourceId": "glossary-pto-terms-trud",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ТК РФ, статья 209, определение охраны труда; «ТБ» — обычное сокращение в рабочей речи. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ТК РФ, статья 209, определение охраны труда; «ТБ» — обычное сокращение в рабочей речи. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "СЦР",
+      "sourceId": "glossary-pto-clarifications-scr",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ПНСТ 828-2023, раздел 4 — историческое употребление, срок действия завершился в октябре 2026 года. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ПНСТ 828-2023, раздел 4 — историческое употребление, срок действия завершился в октябре 2026 года. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "СЦР",
+      "sourceId": "glossary-pto-clarifications-scrcard",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ПНСТ 828-2023, раздел 4 — историческое употребление, срок действия завершился в октябре 2026 года. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ПНСТ 828-2023, раздел 4 — историческое употребление, срок действия завершился в октябре 2026 года. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ЦПС",
+      "sourceId": "glossary-pto-clarifications-digs",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ПАО «Россети», каталог стандартов: ЦПС и цифровая подстанция. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "ПАО «Россети», каталог стандартов: ЦПС и цифровая подстанция. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Коэффициент запаса",
+      "sourceId": "glossary-pto-clarifications-safetyfactor",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "MIT OpenCourseWare: limit, failure и safety factor; учебное объяснение без нормативных значений. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "MIT OpenCourseWare: limit, failure и safety factor; учебное объяснение без нормативных значений. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
     }
   ],
   "policy": {

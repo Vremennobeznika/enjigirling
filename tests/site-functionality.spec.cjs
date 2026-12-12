@@ -373,3 +373,34 @@ test('dictionary: VAT and discharge limits are distinct meanings of НДС',asyn
  await expect(card.locator('a[href*="cons_doc_LAW_28165"]')).toBeVisible();
  await expect(card.locator('a[href*="cons_doc_LAW_34823"]')).toBeVisible();
 });
+
+test('dictionary: foundation, pipeline fittings and simulation convergence keep their own scopes',async({page})=>{
+ const checks=[
+  ['Фундамент','грунтовое основание не одно и то же','https://www.concrete.org/portals/0/files/pdf/ACI_Concrete_Terminology.pdf#page=32'],
+  ['Фланец','разъёмное','https://protect.gost.ru/gost/details/66ebf93e-1d81-4202-b092-e10a05ad5c1d'],
+  ['Сходимость расчёта','ни одна не доказывает правильность физической модели','https://www.grc.nasa.gov/www/wind/valid/tutorial/verassess.html']
+ ];
+ for(const [term,fragment,source] of checks){
+  await page.goto(base+'dictionary.html?q='+encodeURIComponent(term));
+  const card=page.locator('article').filter({has:page.getByRole('heading',{name:term,exact:true})});
+  await expect(card).toHaveCount(1);
+  await expect(card.locator('.eng-desc')).toContainText(fragment);
+  await card.getByText('Источники',{exact:true}).click();
+  await expect(card.locator('a[href="'+source+'"]')).toBeVisible();
+ }
+});
+
+test('dictionary: НД is not a blanket obligation and СЦР is not a maintenance category',async({page})=>{
+ const checks=[
+  ['НД','не делает каждый документ автоматически обязательным','https://www.consultant.ru/document/cons_doc_LAW_181810/0b41c80a4b380c5845a29b37afa6f49390738b18/'],
+  ['СЦР','Это не обозначение среднего и текущего ремонта','https://protect.gost.ru/gost/details/43a4878f-5dd9-459a-8d4a-0be9353c9d4c']
+ ];
+ for(const [term,fragment,source] of checks){
+  await page.goto(base+'dictionary.html?q='+encodeURIComponent(term));
+  const card=page.locator('article').filter({has:page.getByRole('heading',{name:term,exact:true})});
+  await expect(card).toHaveCount(1);
+  await expect(card.locator('.eng-desc')).toContainText(fragment);
+  await card.getByText('Источники',{exact:true}).click();
+  await expect(card.locator('a[href="'+source+'"]')).toBeVisible();
+ }
+});
