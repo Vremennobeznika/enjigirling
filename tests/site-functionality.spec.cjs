@@ -362,3 +362,14 @@ test('dictionary: a standard is not an automatically mandatory technical regulat
   await expect(card.locator('a[href="'+source+'"]')).toBeVisible();
  }
 });
+
+test('dictionary: VAT and discharge limits are distinct meanings of НДС',async({page})=>{
+ await page.goto(base+'dictionary.html?q='+encodeURIComponent('НДС'));
+ const card=page.locator('article').filter({has:page.getByRole('heading',{name:'НДС',exact:true})});
+ await expect(card).toHaveCount(1);
+ await expect(card.locator('.eng-desc')).toContainText('налог на добавленную стоимость');
+ await expect(card.locator('.eng-desc')).toContainText('нормативы допустимых сбросов');
+ await card.getByText('Источники',{exact:true}).click();
+ await expect(card.locator('a[href*="cons_doc_LAW_28165"]')).toBeVisible();
+ await expect(card.locator('a[href*="cons_doc_LAW_34823"]')).toBeVisible();
+});
