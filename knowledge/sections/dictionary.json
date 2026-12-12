@@ -2269,7 +2269,13 @@
     },
     {
       "term": "Литьё",
-      "def": "Технологический процесс получения деталей путём заливки расплавленного металла в форму.",
+      "def": "В металлообработке это получение отливки: форму заполняют расплавленным металлом, который затвердевает и принимает её очертания.",
+      "sources": [
+        {
+          "title": "AISI: Glossary of Steel Industry Terms · Casting: заполнение формы и получение твёрдой отливки",
+          "url": "https://www.steel.org/steel-technology/steel-production/glossary/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2278,7 +2284,13 @@
     },
     {
       "term": "Ковка",
-      "def": "Обработка металла давлением, придающая ему форму под ударами молота.",
+      "def": "Обработка металла давлением: форма заготовки меняется за счёт пластической деформации, например под ударами молота или усилием пресса. Нагрев зависит от технологии, а расплавлять металл для ковки не нужно.",
+      "sources": [
+        {
+          "title": "Forging Industry Association: What is forging? · What is forging?: деформация под давлением, удары и прессование",
+          "url": "https://www.forging.org/content/about/What_is_Forging.aspx"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2287,7 +2299,13 @@
     },
     {
       "term": "Прокатка",
-      "def": "Обработка металла пропусканием между вращающимися валками для изменения формы.",
+      "def": "Обработка давлением, при которой металл проходит между вращающимися валками и меняет размеры или форму. Например, листовую заготовку прокатывают, чтобы уменьшить толщину.",
+      "sources": [
+        {
+          "title": "AISI: Glossary of Steel Industry Terms · Rolling Mill и Hot-Strip Mill: деформация между вращающимися валками",
+          "url": "https://www.steel.org/steel-technology/steel-production/glossary/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2305,7 +2323,13 @@
     },
     {
       "term": "Сварка",
-      "def": "Технологический процесс соединения материалов путём местного нагрева до расплавления.",
+      "def": "Группа способов получения неразъёмного соединения материалов. При сварке плавлением материал плавится в зоне соединения. При сварке в твёрдом состоянии соединение образуется без расплавления основных материалов.",
+      "sources": [
+        {
+          "title": "TWI: What is Solid State Welding? · Вводная часть: твёрдофазные способы без плавления",
+          "url": "https://www.twi-global.com/technical-knowledge/faqs/what-is-solid-state-welding"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2314,7 +2338,13 @@
     },
     {
       "term": "Пайка",
-      "def": "Соединение металлических деталей с помощью расплавленного припоя.",
+      "def": "Соединение металлических деталей с помощью расплавленного припоя. Основной металл деталей не плавится. В русском языке «пайка» включает и низкотемпературные, и высокотемпературные варианты.",
+      "sources": [
+        {
+          "title": "TWI: Welding, Brazing and Soldering · Введение: плавится присадочный металл, а не соединяемые детали",
+          "url": "https://www.twi-global.com/technical-knowledge/faqs/welding-brazing-and-soldering"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2323,7 +2353,13 @@
     },
     {
       "term": "Термообработка",
-      "def": "Нагрев и охлаждение металла по заданному режиму для изменения его свойств (закалка, отпуск).",
+      "def": "Управляемый нагрев и охлаждение материала, например металла или сплава, для изменения его структуры и свойств. Режим выбирают по материалу и требуемому результату.",
+      "sources": [
+        {
+          "title": "Bodycote: Technical glossary · Heat treatment: изменение структуры и свойств нагревом и охлаждением",
+          "url": "https://www.bodycote.com/technical-glossary/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2341,7 +2377,13 @@
     },
     {
       "term": "Отжиг",
-      "def": "Нагрев металла с медленным охлаждением для снижения твёрдости и снятия напряжений.",
+      "def": "Группа режимов термообработки, при которых материал нагревают и охлаждают по заданному циклу, например для уменьшения твёрдости, снятия напряжений или изменения структуры. Медленное охлаждение характерно для полного отжига стали, а не для любого отжига.",
+      "sources": [
+        {
+          "title": "Bodycote: Technical glossary · Annealing, Full annealing, Process annealing",
+          "url": "https://www.bodycote.com/technical-glossary/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2368,7 +2410,13 @@
     },
     {
       "term": "Фрезерование",
-      "def": "Обработка поверхности заготовки вращающейся фрезой.",
+      "def": "Обработка резанием, при которой вращающаяся фреза снимает материал с заготовки. Режущие кромки последовательно входят в резание и выходят из него.",
+      "sources": [
+        {
+          "title": "Sandvik Coromant: Cutter path and chip formation in milling · Введение: кромки фрезы входят в резание и снимают материал",
+          "url": "https://www.sandvik.coromant.com/en-gb/knowledge/milling/cutter-path-and-chip-formation"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2377,7 +2425,13 @@
     },
     {
       "term": "Шлифование",
-      "def": "Обработка поверхности абразивным кругом для получения высокой точности и чистоты.",
+      "def": "Обработка абразивом: его зёрна снимают небольшие частицы материала с заготовки. Например, шлифовальный круг применяют для получения нужного размера и качества поверхности.",
+      "sources": [
+        {
+          "title": "Norton Abrasives: Grinding Wheels · Механизм съёма материала абразивными зёрнами на круге",
+          "url": "https://www.nortonabrasives.com/en-us/resources/expertise/grinding-wheels-self-sharpening-quality-explained"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2521,7 +2575,13 @@
     },
     {
       "term": "Дистилляция",
-      "def": "Разделение жидкостей по температуре кипения путём испарения и конденсации паров.",
+      "def": "Разделение жидкой смеси за счёт того, что её компоненты неодинаково легко переходят в пар. Часть смеси испаряют, а полученный пар конденсируют. Одна перегонка не гарантирует полного разделения.",
+      "sources": [
+        {
+          "title": "University of York: Distillation · Введение: испарение, конденсация и разделение смеси",
+          "url": "https://chemtl.york.ac.uk/techniques/purification/distillation"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -5170,7 +5230,13 @@
     },
     {
       "term": "Неразрушающий контроль",
-      "def": "Контроль состояния и характеристик объекта без нарушения его пригодности к дальнейшему использованию.",
+      "def": "Группа методов проверки материалов, деталей и конструкций без повреждения объекта. Метод выбирают под материал и вид искомых несплошностей. Сам результат контроля не равен разрешению на эксплуатацию.",
+      "sources": [
+        {
+          "title": "ASNT: What Is Nondestructive Testing? · The Basics of Nondestructive Testing: оценка без повреждения объекта",
+          "url": "https://www.asnt.org/what-is-nondestructive-testing"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -5179,7 +5245,13 @@
     },
     {
       "term": "Ультразвуковой контроль",
-      "def": "Метод неразрушающего контроля, использующий распространение и отражение ультразвуковых волн в материале.",
+      "def": "Метод неразрушающего контроля: в объект вводят ультразвуковые волны, а по отражённым или прошедшим сигналам судят о внутренней структуре и возможных несплошностях.",
+      "sources": [
+        {
+          "title": "ASNT: Ultrasonic Testing · How Ultrasonic Testing Works и UT Testing Modes",
+          "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/ultrasonic-testing"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -5188,7 +5260,13 @@
     },
     {
       "term": "Радиографический контроль",
-      "def": "Метод неразрушающего контроля с использованием рентгеновского или гамма-излучения для выявления внутренних дефектов.",
+      "def": "Метод неразрушающего контроля: внутреннюю структуру объекта оценивают по изображению, полученному с помощью прошедшего через него рентгеновского или гамма-излучения.",
+      "sources": [
+        {
+          "title": "ASNT: Radiographic Testing · Введение и Radiation Types in RT: формирование изображения",
+          "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/radiographic-testing"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",

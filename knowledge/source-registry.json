@@ -4810,6 +4810,105 @@
       "appliesTo": "Ch. 12, Failure Due to Overpressure, шаг 4: волна при быстром закрытии",
       "access": "public_text",
       "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-twi-solid-state",
+      "title": "TWI: What is Solid State Welding?",
+      "url": "https://www.twi-global.com/technical-knowledge/faqs/what-is-solid-state-welding",
+      "publisher": "TWI",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Вводная часть: твёрдофазные способы без плавления",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-twi-soldering",
+      "title": "TWI: Welding, Brazing and Soldering",
+      "url": "https://www.twi-global.com/technical-knowledge/faqs/welding-brazing-and-soldering",
+      "publisher": "TWI",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение: плавится присадочный металл, а не соединяемые детали",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-fia-forging",
+      "title": "Forging Industry Association: What is forging?",
+      "url": "https://www.forging.org/content/about/What_is_Forging.aspx",
+      "publisher": "Forging Industry Association",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "What is forging?: деформация под давлением, удары и прессование",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-aisi-processes",
+      "title": "AISI: Glossary of Steel Industry Terms",
+      "url": "https://www.steel.org/steel-technology/steel-production/glossary/",
+      "publisher": "American Iron and Steel Institute",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Casting: заполнение формы и получение твёрдой отливки; Rolling Mill и Hot-Strip Mill: деформация между вращающимися валками",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-asnt-basics",
+      "title": "ASNT: What Is Nondestructive Testing?",
+      "url": "https://www.asnt.org/what-is-nondestructive-testing",
+      "publisher": "ASNT",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "The Basics of Nondestructive Testing: оценка без повреждения объекта",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-sandvik-milling",
+      "title": "Sandvik Coromant: Cutter path and chip formation in milling",
+      "url": "https://www.sandvik.coromant.com/en-gb/knowledge/milling/cutter-path-and-chip-formation",
+      "publisher": "Sandvik Coromant",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение: кромки фрезы входят в резание и снимают материал",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-york-distillation",
+      "title": "University of York: Distillation",
+      "url": "https://chemtl.york.ac.uk/techniques/purification/distillation",
+      "publisher": "University of York, Chemistry Teaching Labs",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение: испарение, конденсация и разделение смеси",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-bodycote-heat-treatment",
+      "title": "Bodycote: Technical glossary",
+      "url": "https://www.bodycote.com/technical-glossary/",
+      "publisher": "Bodycote",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Heat treatment: изменение структуры и свойств нагревом и охлаждением; Annealing, Full annealing, Process annealing",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-norton-grinding",
+      "title": "Norton Abrasives: Grinding Wheels",
+      "url": "https://www.nortonabrasives.com/en-us/resources/expertise/grinding-wheels-self-sharpening-quality-explained",
+      "publisher": "Norton Abrasives",
+      "documentDate": "без указания редакции",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Механизм съёма материала абразивными зёрнами на круге",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
     }
   ],
   "recordEvidence": [
@@ -14492,6 +14591,110 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "Ch. 12, Failure Due to Overpressure, шаг 4: волна при быстром закрытии; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Литьё",
+      "sourceId": "dict-20261212-aisi-processes",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Casting: заполнение формы и получение твёрдой отливки; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Ковка",
+      "sourceId": "dict-20261212-fia-forging",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "What is forging?: деформация под давлением, удары и прессование; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Прокатка",
+      "sourceId": "dict-20261212-aisi-processes",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Rolling Mill и Hot-Strip Mill: деформация между вращающимися валками; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сварка",
+      "sourceId": "dict-20261212-twi-solid-state",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Вводная часть: твёрдофазные способы без плавления; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Пайка",
+      "sourceId": "dict-20261212-twi-soldering",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение: плавится присадочный металл, а не соединяемые детали; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Термообработка",
+      "sourceId": "dict-20261212-bodycote-heat-treatment",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Heat treatment: изменение структуры и свойств нагревом и охлаждением; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Отжиг",
+      "sourceId": "dict-20261212-bodycote-heat-treatment",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Annealing, Full annealing, Process annealing; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Фрезерование",
+      "sourceId": "dict-20261212-sandvik-milling",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение: кромки фрезы входят в резание и снимают материал; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Шлифование",
+      "sourceId": "dict-20261212-norton-grinding",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Механизм съёма материала абразивными зёрнами на круге; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Дистилляция",
+      "sourceId": "dict-20261212-york-distillation",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение: испарение, конденсация и разделение смеси; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Неразрушающий контроль",
+      "sourceId": "dict-20261212-asnt-basics",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "The Basics of Nondestructive Testing: оценка без повреждения объекта; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Ультразвуковой контроль",
+      "sourceId": "asnt-ut",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "How Ultrasonic Testing Works и UT Testing Modes; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Радиографический контроль",
+      "sourceId": "asnt-radiographic",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение и Radiation Types in RT: формирование изображения; редакционное определение, без расширения на другие нормы или области."
     }
   ],
   "policy": {
