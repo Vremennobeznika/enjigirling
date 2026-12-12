@@ -1292,13 +1292,13 @@
 - **desc:** Официальное сообщество Autodesk с форумами по AutoCAD, Inventor, Fusion, Revit, Civil 3D, Mechanical, CFD, CAM и другим инженерным продуктам.
 - **link:** https://forums.autodesk.com/
 
-### GrabCAD Community
+### GrabCAD Community: как войти в сообщество
 - **id:** forum-grabcad
 - **type:** Форумы
 - **topic:** САПР и конструирование
-- **name:** GrabCAD Community
-- **desc:** Вопросы по CAD, модели и группы инженеров; прямой доступ иногда ограничен антибот-защитой.
-- **link:** https://grabcad.com/community
+- **name:** GrabCAD Community: как войти в сообщество
+- **desc:** Официальная справка GrabCAD: как открыть разделы вопросов, групп и моделей. Для части функций нужна учётная запись.
+- **link:** https://help.grabcad.com/article/122-what-is-the-grabcad-community?locale=en
 
 ### SOLIDWORKS Community
 - **id:** forum-solidworks
@@ -4008,7 +4008,7 @@
 ### Транспорт
 - **term:** Транспорт
 - **def:** Перемещение людей или грузов, а также средства и инфраструктура, которые его обеспечивают. Перевозка — конкретная операция; транспорт — более широкое понятие.
-- **sources:** [{"title":"Glossary for Transport Statistics, 6th ed. · Виды транспорта, пассажирские и грузовые перевозки","url":"https://unece.org/info/Transport/pub/411667"}]
+- **sources:** [{"title":"Eurostat / ЕЭК ООН / МТФ · Glossary for Transport Statistics, 6-е издание · Виды транспорта, пассажирские и грузовые перевозки","url":"https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/w/ks-01-25-048"}]
 
 ### Логистика
 - **term:** Логистика
@@ -6519,7 +6519,7 @@
 - **city:** Краснодар
 - **focus:** Монтаж оборудования, инженерно-технические специальности
 - **profile:** Техникум
-- **site:** https://крмт.рф/
+- **site:** https://krmt-rf.gosuslugi.ru/
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://krmt-rf.gosuslugi.ru/novosti-i-sobytiya/priemnaya-kampaniya-v-kmt.html
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
@@ -6635,7 +6635,7 @@
 - **city:** Грозный
 - **focus:** Строительство, технические строительные специальности
 - **profile:** Техникум
-- **site:** https://chgsk.edu95.ru/
+- **site:** https://chgsk.prof95.ru/
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://www.mon95.ru/subordinate-organizations
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
@@ -6990,7 +6990,7 @@
 - **city:** Курган
 - **focus:** Машиностроение
 - **profile:** Классический
-- **site:** https://ksu.edu.ru/
+- **site:** https://kgsu.ru/
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://monitoring.miccedu.ru/iam/2025/_vpo/inst.php?id=112
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
@@ -9952,7 +9952,7 @@ SMV на изделие, мин
 - **checks:** Размер, волнистость, сколы
 - **materials:** ["timber","birch-plywood"]
 - **profession:** forest-engineer
-- **sources:** [{"title":"US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция","url":"https://research.fs.usda.gov/treesearch/37419"},{"title":"USDA — Knife Planing Across the Grain Can be Applied to Hardwoods","url":"https://research.fs.usda.gov/download/treesearch/11374.pdf"}]
+- **sources:** [{"title":"US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo11821"},{"title":"USDA — Knife Planing Across the Grain Can be Applied to Hardwoods","url":"https://research.fs.usda.gov/download/treesearch/11374.pdf"}]
 - **evidence:** {"verificationStatus":"source_located","verifiedClaim":"Ножевое строгание обрабатывает древесину резанием со снятием стружки; параметры ножа и подачи влияют на дефекты поверхности. Проверена механическая сущность, не рекомендуемые режимы конкретной породы.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 - **reviewStatus:** source_located
 
@@ -9966,7 +9966,7 @@ SMV на изделие, мин
 - **checks:** Толщина шпона, трещины, влажность
 - **materials:** ["timber","birch-plywood"]
 - **profession:** forest-engineer
-- **sources:** [{"title":"US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция","url":"https://research.fs.usda.gov/treesearch/37419"},{"title":"A guide to manufacturing rotary veneer and products from small logs","url":"https://era.dpi.qld.gov.au/id/eprint/5799/1/A%20guide%20to%20manufacturing%20rotary%20veneer%20ad%20products%20from%20small%20logs.pdf"}]
+- **sources:** [{"title":"US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo11821"},{"title":"A guide to manufacturing rotary veneer and products from small logs","url":"https://era.dpi.qld.gov.au/id/eprint/5799/1/A%20guide%20to%20manufacturing%20rotary%20veneer%20ad%20products%20from%20small%20logs.pdf"}]
 - **evidence:** {"verificationStatus":"source_located","verifiedClaim":"При лущении нож снимает непрерывную тонкую ленту древесины с вращающегося чурака.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 - **reviewStatus:** source_located
 
@@ -9980,7 +9980,7 @@ SMV на изделие, мин
 - **checks:** Клеевой шов, расслоение, геометрия
 - **materials:** ["timber","birch-plywood"]
 - **profession:** forest-engineer
-- **sources:** [{"title":"US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция","url":"https://research.fs.usda.gov/treesearch/37419"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
+- **sources:** [{"title":"US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo11821"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
 - **evidence:** {"verificationStatus":"source_located","verifiedClaim":"Фанера состоит из соединённых связующим слоёв шпона с заданной ориентацией; качество зависит от шпона, клея и условий склеивания.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 - **reviewStatus:** source_located
 
@@ -9994,7 +9994,7 @@ SMV на изделие, мин
 - **checks:** Глубина пропитки, влажность и требования безопасности
 - **materials:** ["timber","birch-plywood"]
 - **profession:** forest-engineer
-- **sources:** [{"title":"US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция","url":"https://research.fs.usda.gov/treesearch/37419"},{"title":"Wood Handbook 2021 — Chapter 15: Wood Preservatives","url":"https://research.fs.usda.gov/treesearch/download/62259.pdf"}]
+- **sources:** [{"title":"US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo11821"},{"title":"Wood Handbook 2021 — Chapter 15: Wood Preservatives","url":"https://research.fs.usda.gov/treesearch/download/62259.pdf"}]
 - **evidence:** {"verificationStatus":"source_located","verifiedClaim":"Защитный состав вводят в древесину; эффективность зависит от его удержания, проникновения и породы. Универсальная глубина этим не установлена.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 - **reviewStatus:** source_located
 
@@ -10008,7 +10008,7 @@ SMV на изделие, мин
 - **checks:** Плотность, толщина, расслоение
 - **materials:** ["timber","birch-plywood"]
 - **profession:** forest-engineer
-- **sources:** [{"title":"US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция","url":"https://research.fs.usda.gov/treesearch/37419"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
+- **sources:** [{"title":"US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo11821"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
 - **evidence:** {"verificationStatus":"source_located","verifiedClaim":"Подготовленный древесный ковёр уплотняют прессованием в плиту. Волокнистые, стружечные и ориентированно-стружечные плиты требуют разных маршрутов.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 - **reviewStatus:** source_located
 

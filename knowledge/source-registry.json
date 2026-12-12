@@ -469,9 +469,9 @@
     {
       "sourceId": "atlas-source-007",
       "title": "US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция",
-      "url": "https://research.fs.usda.gov/treesearch/37419",
+      "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo11821",
       "publisher": "USDA Forest Service",
-      "documentDate": "unspecified",
+      "documentDate": "2010",
       "checkedAt": "2026-10-22",
       "appliesTo": "Broad sector/process-family context; individual steps, defects and manufacturing parameters are not independently verified.",
       "access": "public_overview_or_source_landing",
@@ -8290,7 +8290,7 @@
     {
       "sourceId": "glossary-production-transport-transport",
       "title": "Glossary for Transport Statistics, 6th ed.",
-      "url": "https://unece.org/info/Transport/pub/411667",
+      "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/w/ks-01-25-048",
       "publisher": "UNECE, ITF, Eurostat",
       "documentDate": "2026",
       "checkedAt": "2026-12-12",

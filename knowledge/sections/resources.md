@@ -172,13 +172,13 @@
 - **desc:** Официальное сообщество Autodesk с форумами по AutoCAD, Inventor, Fusion, Revit, Civil 3D, Mechanical, CFD, CAM и другим инженерным продуктам.
 - **link:** https://forums.autodesk.com/
 
-### GrabCAD Community
+### GrabCAD Community: как войти в сообщество
 - **id:** forum-grabcad
 - **type:** Форумы
 - **topic:** САПР и конструирование
-- **name:** GrabCAD Community
-- **desc:** Вопросы по CAD, модели и группы инженеров; прямой доступ иногда ограничен антибот-защитой.
-- **link:** https://grabcad.com/community
+- **name:** GrabCAD Community: как войти в сообщество
+- **desc:** Официальная справка GrabCAD: как открыть разделы вопросов, групп и моделей. Для части функций нужна учётная запись.
+- **link:** https://help.grabcad.com/article/122-what-is-the-grabcad-community?locale=en
 
 ### SOLIDWORKS Community
 - **id:** forum-solidworks
