@@ -3714,11 +3714,11 @@
     {
       "sourceId": "dict-20261212-nist-cloud",
       "title": "NIST SP 800-145: The NIST Definition of Cloud Computing",
-      "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf#page=6",
       "publisher": "NIST",
       "documentDate": "2011-09",
       "checkedAt": "2026-12-12",
-      "appliesTo": "Abstract: сетевой доступ к общему пулу ресурсов по требованию",
+      "appliesTo": "Раздел 2, с. 2: сетевой доступ к общему пулу ресурсов по требованию",
       "access": "public_text",
       "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
     },
@@ -4632,6 +4632,94 @@
       "documentDate": "2023",
       "checkedAt": "2026-12-12",
       "appliesTo": "П. 4.4.1: детали и примеры изготовления",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-kinematic-scheme",
+      "title": "ГОСТ 2.703-2011",
+      "url": "https://www.zavodsz.ru/files/gost/gost_2_703-2011.pdf#page=3",
+      "publisher": "Росстандарт; копия официального издания",
+      "documentDate": "2011",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 3.1: механические части и связи",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-scheme-types",
+      "title": "ГОСТ 2.701-2008",
+      "url": "https://rosgosts.ru/file/gost/01/100/gost_2.701-2008.pdf#page=5",
+      "publisher": "Росстандарт; копия официального издания",
+      "documentDate": "2008",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 4.3, таблица 2: схема типа 3",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-electric-protection",
+      "title": "OpenStax University Physics, §10.6",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/10-6-household-wiring-and-electrical-safety",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Short circuit, рис. 10.41; Grounding: защитное соединение с землёй; Fuses and circuit breakers: отключение при чрезмерном токе",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-fluid-principles",
+      "title": "OpenStax University Physics, гл. 14",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/14-summary",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "§§ 14.1–14.7: статика, течение и гидравлические системы",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-thermal-equilibrium",
+      "title": "OpenStax University Physics, §1.1",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/1-1-temperature-and-thermal-equilibrium",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Температура и измеряемое свойство термометра",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-thermal-efficiency",
+      "title": "OpenStax University Physics, §4.2",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Heat engine efficiency: полезная работа / подведённая теплота",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-stress-modulus",
+      "title": "OpenStax University Physics, §12.3",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Линейная область: сила, деформация, площадь и длина образца; Внешние силы в примерах растяжения, сжатия и сдвига",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-semiconductor-resistivity",
+      "title": "OpenStax University Physics, §9.3",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Таблица 9.1 и зависимость удельного сопротивления от температуры",
       "access": "public_text",
       "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
     }
@@ -13139,7 +13227,7 @@
       "sourceId": "dict-20261212-nist-cloud",
       "claimPath": "def",
       "verificationStatus": "source_located",
-      "claimScope": "Abstract: сетевой доступ к общему пулу ресурсов по требованию; редакционное определение, без расширения на другие нормы или области."
+      "claimScope": "Раздел 2, с. 2: сетевой доступ к общему пулу ресурсов по требованию; редакционное определение, без расширения на другие нормы или области."
     },
     {
       "recordType": "dictionary",
@@ -14132,6 +14220,94 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "Flow Rate and Its Relation to Velocity: объёмный расход через сечение; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кинематическая схема",
+      "sourceId": "dict-20261212-gost-kinematic-scheme",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 3.1: механические части и связи; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Принципиальная схема",
+      "sourceId": "dict-20261212-gost-scheme-types",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 4.3, таблица 2: схема типа 3; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Жёсткость",
+      "sourceId": "dict-20261212-openstax-stress-modulus",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Линейная область: сила, деформация, площадь и длина образца; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Нагрузка",
+      "sourceId": "dict-20261212-openstax-stress-modulus",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Внешние силы в примерах растяжения, сжатия и сдвига; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Короткое замыкание",
+      "sourceId": "dict-20261212-openstax-electric-protection",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Short circuit, рис. 10.41; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Заземление",
+      "sourceId": "dict-20261212-openstax-electric-protection",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Grounding: защитное соединение с землёй; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Полупроводник",
+      "sourceId": "dict-20261212-openstax-semiconductor-resistivity",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Таблица 9.1 и зависимость удельного сопротивления от температуры; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Автоматический выключатель",
+      "sourceId": "dict-20261212-openstax-electric-protection",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Fuses and circuit breakers: отключение при чрезмерном токе; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Коэффициент полезного действия (КПД)",
+      "sourceId": "dict-20261212-openstax-thermal-efficiency",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Heat engine efficiency: полезная работа / подведённая теплота; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Термометр",
+      "sourceId": "dict-20261212-openstax-thermal-equilibrium",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Температура и измеряемое свойство термометра; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Гидравлика",
+      "sourceId": "dict-20261212-openstax-fluid-principles",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "§§ 14.1–14.7: статика, течение и гидравлические системы; редакционное определение, без расширения на другие нормы или области."
     }
   ],
   "policy": {
