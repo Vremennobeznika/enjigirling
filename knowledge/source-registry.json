@@ -4909,6 +4909,138 @@
       "appliesTo": "Механизм съёма материала абразивными зёрнами на круге",
       "access": "public_text",
       "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-worldsteel-alloy",
+      "title": "World Steel Association: The White Book of Steel",
+      "url": "https://worldsteel.org/wp-content/uploads/The-white-book-of-steel.pdf#page=48",
+      "publisher": "World Steel Association",
+      "documentDate": "2017",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Glossary: Alloy",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-worldsteel-steel",
+      "title": "World Steel Association: What is steel?",
+      "url": "https://worldsteel.org/about-steel/what-is%20steel/",
+      "publisher": "World Steel Association",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Вводное определение и перечисление элементов",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-usgs-cast-iron",
+      "title": "USGS Open-File Report 2005–1254: Iron and Steel",
+      "url": "https://pubs.usgs.gov/of/2005/1254/2005-1254.pdf#page=10",
+      "publisher": "U.S. Geological Survey",
+      "documentDate": "2005",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Iron and Steel Scrap: семейство высокоуглеродистых литейных сплавов",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-concrete-definition",
+      "title": "ГОСТ 26633-2015",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_26633-2015_mezhgosudarstvennyy_standart_betony.html",
+      "publisher": "Росстандарт; текст межгосударственного стандарта",
+      "documentDate": "ред. 21.06.2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 3.1: бетон как материал после твердения смеси",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-mortar-definition",
+      "title": "ГОСТ Р 58766-2019",
+      "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/5/gost_r_58766-2019_natsionalnyy_standart_rossiyskoy.html",
+      "publisher": "Росстандарт; текст национального стандарта",
+      "documentDate": "2019",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Пп. 3.1–3.2: растворная смесь и раствор",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-cement-definition",
+      "title": "ГОСТ 30515-2013",
+      "url": "https://meganorm.ru/mega_doc/norm/akt_forma/0/gost_30515-2013_mezhgosudarstvennyy_standart_tsementy.html",
+      "publisher": "Росстандарт; текст межгосударственного стандарта",
+      "documentDate": "текст определения в редакции от 18.05.2021",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Приложение А, таблица А.1: цемент и его назначение",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-ceramic-brick",
+      "title": "ГОСТ 530-2012",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/3/gost_530-2012_mezhgosudarstvennyy_standart_kirpich_i_kamen.html",
+      "publisher": "Росстандарт; текст межгосударственного стандарта",
+      "documentDate": "2012",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 3.1: керамический кирпич; область ГОСТ ограничена керамикой",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-iupac-polymer",
+      "title": "IUPAC Gold Book: polymer",
+      "url": "https://goldbook.iupac.org/terms/view/P04735",
+      "publisher": "IUPAC",
+      "documentDate": "5-е издание; исходное определение 1996",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Термин P04735: вещество, состоящее из макромолекул",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-ampp-corrosion-terms",
+      "title": "AMPP: Corrosion Terminology, C",
+      "url": "https://www.ampp.org/technical-research/what-is-corrosion/corrosion-terminology-glossary/corrosion-terminology-c",
+      "publisher": "AMPP",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Corrosion: химическое или электрохимическое взаимодействие со средой; Corrosion resistance: способность противостоять коррозии в заданной среде",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-bodycote-quench-hardening",
+      "title": "Bodycote: Neutral hardening",
+      "url": "https://www.bodycote.com/what-we-do/precision-heat-treatment/hardening-and-tempering-atmosphere-vacuum/neutral-hardening/",
+      "publisher": "Bodycote",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Мартенситная закалка стали: нагрев и быстрое охлаждение",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-metal-tensile-strength",
+      "title": "ГОСТ 1497-2023",
+      "url": "https://files.stroyinf.ru/Data/820/82023.pdf#page=8",
+      "publisher": "Росстандарт; копия официального издания",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Пп. 3.19–3.19.1: наибольшее усилие и начальная площадь сечения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-plasticity",
+      "title": "OpenStax University Physics, §12.4",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Раздел Elasticity and Plasticity: необратимая деформация после снятия нагрузки",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
     }
   ],
   "recordEvidence": [
@@ -14695,6 +14827,110 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "Введение и Radiation Types in RT: формирование изображения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Бетон",
+      "sourceId": "dict-20261212-gost-concrete-definition",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 3.1: бетон как материал после твердения смеси; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сталь",
+      "sourceId": "dict-20261212-worldsteel-steel",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Вводное определение и перечисление элементов; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Цемент",
+      "sourceId": "dict-20261212-gost-cement-definition",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Приложение А, таблица А.1: цемент и его назначение; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Раствор",
+      "sourceId": "dict-20261212-gost-mortar-definition",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пп. 3.1–3.2: растворная смесь и раствор; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кирпич",
+      "sourceId": "dict-20261212-gost-ceramic-brick",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 3.1: керамический кирпич; область ГОСТ ограничена керамикой; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сплав",
+      "sourceId": "dict-20261212-worldsteel-alloy",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Glossary: Alloy; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Чугун",
+      "sourceId": "dict-20261212-usgs-cast-iron",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Iron and Steel Scrap: семейство высокоуглеродистых литейных сплавов; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Закалка",
+      "sourceId": "dict-20261212-bodycote-quench-hardening",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Мартенситная закалка стали: нагрев и быстрое охлаждение; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Полимер",
+      "sourceId": "dict-20261212-iupac-polymer",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Термин P04735: вещество, состоящее из макромолекул; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Коррозия",
+      "sourceId": "dict-20261212-ampp-corrosion-terms",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Corrosion: химическое или электрохимическое взаимодействие со средой; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Пластичность",
+      "sourceId": "dict-20261212-openstax-plasticity",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Раздел Elasticity and Plasticity: необратимая деформация после снятия нагрузки; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Предел прочности",
+      "sourceId": "dict-20261212-gost-metal-tensile-strength",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пп. 3.19–3.19.1: наибольшее усилие и начальная площадь сечения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Коррозионная стойкость",
+      "sourceId": "dict-20261212-ampp-corrosion-terms",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Corrosion resistance: способность противостоять коррозии в заданной среде; редакционное определение, без расширения на другие нормы или области."
     }
   ],
   "policy": {

@@ -1858,7 +1858,13 @@
     },
     {
       "term": "Бетон",
-      "def": "Строительный материал, получаемый затвердеванием смеси вяжущего (цемента), заполнителей и воды.",
+      "def": "Искусственный камнеподобный материал, который получают после формования и твердения бетонной смеси. Свежая смесь и затвердевший бетон — разные состояния материала.",
+      "sources": [
+        {
+          "title": "ГОСТ 26633-2015 · П. 3.1: бетон как материал после твердения смеси",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_26633-2015_mezhgosudarstvennyy_standart_betony.html"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1885,7 +1891,13 @@
     },
     {
       "term": "Сталь",
-      "def": "Сплав железа с углеродом и легирующими элементами, основной конструкционный металл.",
+      "def": "Сплав на основе железа, в котором углерод влияет на свойства. В сталях могут быть и другие элементы, например марганец. Марки различаются составом и свойствами.",
+      "sources": [
+        {
+          "title": "World Steel Association: What is steel? · Вводное определение и перечисление элементов",
+          "url": "https://worldsteel.org/about-steel/what-is%20steel/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1894,7 +1906,13 @@
     },
     {
       "term": "Цемент",
-      "def": "Минеральное вяжущее вещество, связывающее заполнители в бетоне.",
+      "def": "Порошкообразное строительное вяжущее. При смешивании с водой схватывается и твердеет, в том числе во влажной среде. Цемент служит компонентом некоторых бетонов и строительных растворов, но сам по себе не бетон.",
+      "sources": [
+        {
+          "title": "ГОСТ 30515-2013 · Приложение А, таблица А.1: цемент и его назначение",
+          "url": "https://meganorm.ru/mega_doc/norm/akt_forma/0/gost_30515-2013_mezhgosudarstvennyy_standart_tsementy.html"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1903,7 +1921,13 @@
     },
     {
       "term": "Раствор",
-      "def": "Смесь вяжущего, заполнителя и воды, используемая для кладки и штукатурки.",
+      "def": "В строительстве это затвердевшая растворная смесь, например материал шва кирпичной кладки. До твердения в стандарте её называют растворной смесью. В химии у слова «раствор» другое значение.",
+      "sources": [
+        {
+          "title": "ГОСТ Р 58766-2019 · Пп. 3.1–3.2: растворная смесь и раствор",
+          "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/5/gost_r_58766-2019_natsionalnyy_standart_rossiyskoy.html"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1912,7 +1936,13 @@
     },
     {
       "term": "Кирпич",
-      "def": "Строительный блок из обожжённой глины для кладки стен.",
+      "def": "Штучное изделие для кладки. Например, ГОСТ 530-2012 определяет керамический кирпич как изделие для кладки на строительном растворе; другие виды кирпича в область этого стандарта не входят.",
+      "sources": [
+        {
+          "title": "ГОСТ 530-2012 · П. 3.1: керамический кирпич; область ГОСТ ограничена керамикой",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/3/gost_530-2012_mezhgosudarstvennyy_standart_kirpich_i_kamen.html"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2251,7 +2281,13 @@
     },
     {
       "term": "Сплав",
-      "def": "Материал, полученный сплавлением двух или более металлов или металла с неметаллом.",
+      "def": "Материал с металлическими свойствами, состоящий минимум из двух компонентов, хотя бы один из которых металл. Например, сталь содержит железо и углерод: не все компоненты сплава обязаны быть металлами.",
+      "sources": [
+        {
+          "title": "World Steel Association: The White Book of Steel · Glossary: Alloy",
+          "url": "https://worldsteel.org/wp-content/uploads/The-white-book-of-steel.pdf#page=48"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2260,7 +2296,13 @@
     },
     {
       "term": "Чугун",
-      "def": "Сплав железа с углеродом (содержание углерода свыше 2%), хрупкий, но хорошо отливается.",
+      "def": "Семейство литейных сплавов на основе железа с высоким содержанием углерода. В сером чугуне часть углерода находится в пластинчатом графите, а в белом большая его часть связана в карбидах.",
+      "sources": [
+        {
+          "title": "USGS Open-File Report 2005–1254: Iron and Steel · Iron and Steel Scrap: семейство высокоуглеродистых литейных сплавов",
+          "url": "https://pubs.usgs.gov/of/2005/1254/2005-1254.pdf#page=10"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2368,7 +2410,13 @@
     },
     {
       "term": "Закалка",
-      "def": "Нагрев стали до высокой температуры с быстрым охлаждением для повышения твёрдости.",
+      "def": "В контексте стали это термообработка, при которой после нагрева по заданному режиму сталь быстро охлаждают, чтобы изменить структуру и повысить твёрдость. Не всякое быстрое охлаждение приводит к закаливанию.",
+      "sources": [
+        {
+          "title": "Bodycote: Neutral hardening · Мартенситная закалка стали: нагрев и быстрое охлаждение",
+          "url": "https://www.bodycote.com/what-we-do/precision-heat-treatment/hardening-and-tempering-atmosphere-vacuum/neutral-hardening/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3043,7 +3091,13 @@
     },
     {
       "term": "Полимер",
-      "def": "Вещество с длинными молекулами, основа большинства пластиков.",
+      "def": "Вещество, которое состоит из макромолекул. Термин описывает строение вещества, а не только готовые изделия из пластмассы.",
+      "sources": [
+        {
+          "title": "IUPAC Gold Book: polymer · Термин P04735: вещество, состоящее из макромолекул",
+          "url": "https://goldbook.iupac.org/terms/view/P04735"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3061,7 +3115,13 @@
     },
     {
       "term": "Коррозия",
-      "def": "Разрушение металла под действием окружающей среды (ржавление).",
+      "def": "Разрушение или ухудшение свойств материала из-за химического либо электрохимического взаимодействия со средой. Ржавление железа — один из примеров коррозии, а не её единственный вид.",
+      "sources": [
+        {
+          "title": "AMPP: Corrosion Terminology, C · Corrosion: химическое или электрохимическое взаимодействие со средой",
+          "url": "https://www.ampp.org/technical-research/what-is-corrosion/corrosion-terminology-glossary/corrosion-terminology-c"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3097,7 +3157,13 @@
     },
     {
       "term": "Пластичность",
-      "def": "Свойство материала изменять форму без разрушения под нагрузкой.",
+      "def": "Способность материала необратимо менять форму под нагрузкой без немедленного разрушения. После снятия нагрузки пластическая часть деформации остаётся, в отличие от упругой.",
+      "sources": [
+        {
+          "title": "OpenStax University Physics, §12.4 · Раздел Elasticity and Plasticity: необратимая деформация после снятия нагрузки",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -4795,7 +4861,13 @@
     },
     {
       "term": "Предел прочности",
-      "def": "Максимальное условное напряжение, достигаемое материалом при испытании на прочность до разрушения.",
+      "def": "При растяжении металлического образца это наибольшее условное напряжение в испытании: максимальное усилие делят на исходную площадь сечения. У пластичного материала максимум может наступить до разрыва.",
+      "sources": [
+        {
+          "title": "ГОСТ 1497-2023 · Пп. 3.19–3.19.1: наибольшее усилие и начальная площадь сечения",
+          "url": "https://files.stroyinf.ru/Data/820/82023.pdf#page=8"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -4858,7 +4930,13 @@
     },
     {
       "term": "Коррозионная стойкость",
-      "def": "Способность материала сохранять свойства при воздействии коррозионной среды.",
+      "def": "Способность материала сопротивляться коррозии в конкретной среде. Стойкость, подтверждённая для одних условий, не означает стойкость для всех сред.",
+      "sources": [
+        {
+          "title": "AMPP: Corrosion Terminology, C · Corrosion resistance: способность противостоять коррозии в заданной среде",
+          "url": "https://www.ampp.org/technical-research/what-is-corrosion/corrosion-terminology-glossary/corrosion-terminology-c"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
