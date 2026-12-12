@@ -29,7 +29,7 @@ for(const width of [320,390,1366])for(const theme of ['dark','light']){
   await expect(menu.locator('a.eng-tab').first()).toBeVisible();
   await page.keyboard.press('Enter');
   await expect(menu.locator('nav.eng-tabs')).toBeHidden();
-  await expect(page.locator('footer').getByRole('link',{name:'Поддержать (Tribute)'})).toHaveCount(1);
+  await expect(page.locator('footer').getByRole('link',{name:'Поддержать (Tribute)'})).toHaveCount(0);
  });
 }
 for(const route of reading)test(`shared reading shell: ${route}`,async({page},info)=>{

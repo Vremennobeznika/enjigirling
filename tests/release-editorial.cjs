@@ -32,7 +32,15 @@ const home=fs.readFileSync('index.html','utf8');
 assert.match(home,/>210 процессов<\/a>/,'homepage process count outdated');
 assert.match(home,/>172 материала<\/a>/,'homepage material count outdated');
 assert.doesNotMatch(home,/>12 процессов<\/a>|>12 групп материалов<\/a>/,'legacy catalog statistics');
-assert.match(home,/t\.me\/enjigirling/,'editorial Telegram contact missing');
+const retired=/https?:\/\/(?:(?:web\.)?tribute\.tg|t\.me\/(?:s\/)?enjigirling(?=[^a-z\d_]|$))/i;
+const walk=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>{
+ if(e.name.startsWith('.')||['node_modules','vendor','tests','audit','runtime','visual-diff','test-results','playwright-report'].includes(e.name))return [];
+ const p=dir+'/'+e.name;
+ return e.isDirectory()?walk(p):e.name.endsWith('.html')?[p]:[];
+});
+for(const p of [...walk('.'),'site-shell.js'])assert.doesNotMatch(fs.readFileSync(p,'utf8'),retired,'retired destination in '+p);
+for(const label of ['Канал редакции в Telegram','Исходный код и история изменений','Предпубликационный аудит источников'])
+ assert.ok(!home.includes(label),'retired editorial link: '+label);
 assert.match(home,/cons_doc_LAW_34683\/e76d6076/,'precise labor code article link missing');
 const calc=fs.readFileSync('calculator.html','utf8');
 for(const url of ['www.modbus.org/introduction-to-modbus','docs.nvidia.com/cuda/cuda-math-api/','www.ni.com/docs/en-US/bundle/flexlogger/page/scaling-electrical-values.html','www.iso.org/standard/54497.html','web.mit.edu/2.810/'])

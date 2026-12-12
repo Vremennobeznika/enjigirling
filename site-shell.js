@@ -42,7 +42,6 @@ function init(){
     const links=document.createElement('div');
     links.className='site-footer-links';
     const destinations=[
-      ['https://t.me/enjigirling','Telegram-канал'],
       ['https://t.me/evosif','Связаться в Telegram'],
       ['mailto:eva.tselikina@ya.ru','Написать письмо'],
       ['resources.html','Дружеские каналы и ресурсы']
