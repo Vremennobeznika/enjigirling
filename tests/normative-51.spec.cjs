@@ -42,3 +42,12 @@ test('construction requirements are conditional and obsolete standards no longer
  await expect(page.locator('#modalContent')).toContainText('228н');
  await expect(page.locator('#modalContent')).not.toContainText('257н');
 });
+
+test('patent engineer shows the exact order, accessible text and stated expiry date',async({page})=>{
+ await page.goto('/index.html');
+ await page.locator('#professionsGrid .eng-card').filter({hasText:'Инженер-патентовед'}).first().click();
+ await page.locator('#modalContent summary').filter({hasText:'Профессиональные стандарты и нормативные документы'}).click();
+ const row=page.locator('#modalContent li').filter({hasText:'748н от 21.10.2021'});
+ await expect(row.getByRole('link')).toHaveAttribute('href','https://www.consultant.ru/document/cons_doc_LAW_401272/');
+ await expect(row).toContainText('Срок действия ограничен: 2028-03-01');
+});

@@ -24,4 +24,10 @@ vm.runInNewContext(fs.readFileSync('calculator-atlas-data.js','utf8'),calc,{time
 assert.ok(calc.window.calculatorAtlasGroups.length>=34,'calculator groups unexpectedly shortened');
 calc.window.calculatorAtlasGroups.forEach(r=>check(r,'calculator-atlas-data.js',atlas));
 assert.ok(atlas.size>0,'calculator source inventory is empty');
+const registryFile='knowledge/source-registry.json';
+const evidenceRegistry=JSON.parse(fs.readFileSync(registryFile,'utf8'));
+const usedIds=new Set(evidenceRegistry.recordEvidence.map(row=>row.sourceId));
+const evidence=new Set();
+for(const entry of evidenceRegistry.sources)if(usedIds.has(entry.sourceId))check(entry.url,registryFile,evidence);
+assert.ok(evidence.size>100,'referenced evidence source URLs omitted');
 console.log('PASS: '+education.size+' unique education URLs across 80 schools, '+norms.size+' normative URLs across '+registry.length+' records, and '+atlas.size+' calculator-atlas URLs. No HTTP requests made.');

@@ -36,6 +36,11 @@ for(const card of cards){
   assert.ok(doc.name&&doc.order&&doc.relationship,'incomplete official source metadata');
  }
 }
+const patent=map.get('patent-engineer').documents.find(x=>x.order==='748н от 21.10.2021');
+assert.ok(patent,'exact order and date needed to distinguish in-force text');
+assert.equal(patent.url,'https://www.consultant.ru/document/cons_doc_LAW_401272/');
+assert.equal(patent.effectiveFrom,'2022-03-01');
+assert.equal(patent.effectiveUntil,'2028-03-01');
 const knownFuture=dataset.records.flatMap(x=>x.documents).filter(d=>d.periodStatus==='not_yet_effective');
 assert.equal(knownFuture.length,2,'future sources must be labeled');
 assert.equal(dataset.records.filter(x=>x.documents.length).length,45,'coverage changed');
