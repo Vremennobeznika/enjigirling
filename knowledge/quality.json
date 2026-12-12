@@ -4,13 +4,13 @@
   "scope": "metadata_integrity_only",
   "limitations": "A located source is not a verified claim. This report does not check source contents, technical compliance, website availability or browser performance.",
   "totalRecords": 998,
-  "recordsWithEvidenceLinks": 519,
+  "recordsWithEvidenceLinks": 540,
   "recordsWithClaimCheckedLinks": 380,
-  "totalRegisteredSources": 406,
-  "totalEvidenceLinks": 897,
+  "totalRegisteredSources": 421,
+  "totalEvidenceLinks": 918,
   "evidenceStatuses": {
     "claim_checked": 387,
-    "source_located": 510
+    "source_located": 531
   },
   "byDataset": {
     "professions": {
@@ -30,7 +30,7 @@
     },
     "dictionary": {
       "records": 562,
-      "recordsWithEvidenceLinks": 137,
+      "recordsWithEvidenceLinks": 158,
       "recordsWithClaimCheckedLinks": 0
     }
   }
