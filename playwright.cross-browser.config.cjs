@@ -1,6 +1,6 @@
 const {defineConfig,devices}=require('@playwright/test');
 const base=require('./playwright.config.cjs');
-const compatibilitySpecs=/(?:cross-browser-site|site-navigation|public-style-polish|site-functionality|global-search-lazy|theme-bootstrap|calendar|accessibility|practical-calculator|measurement-lab|estimate-matrix|document-builder(?:-style)?|document-table-xlsx|document-workbook-(?:editor|reopen))\.spec\.cjs$/;
+const compatibilitySpecs=/(?:cross-browser-site|site-navigation|public-style-polish|site-functionality|global-search-lazy|source-access|theme-bootstrap|calendar|accessibility|practical-calculator|measurement-lab|estimate-matrix|document-builder(?:-style)?|document-table-xlsx|document-workbook-(?:editor|reopen))\.spec\.cjs$/;
 module.exports=defineConfig({
  ...base,
  testMatch:compatibilitySpecs,

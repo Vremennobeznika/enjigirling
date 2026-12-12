@@ -30,4 +30,21 @@ const usedIds=new Set(evidenceRegistry.recordEvidence.map(row=>row.sourceId));
 const evidence=new Set();
 for(const entry of evidenceRegistry.sources)if(usedIds.has(entry.sourceId))check(entry.url,registryFile,evidence);
 assert.ok(evidence.size>100,'referenced evidence source URLs omitted');
+const accessFile='source-access.js';
+const accessPayload=fs.readFileSync(accessFile,'utf8').match(/const rows = (\[[\s\S]*?\n\]);\s*const labels = /);
+assert.ok(accessPayload,'public access status payload is missing');
+const access=JSON.parse(accessPayload[1]);
+assert.equal(access.length,44);
+assert.equal(new Set(access.map(x=>x[3])).size,44);
+const alternatives=access.filter(x=>x[6]);
+assert.equal(alternatives.length,13);
+const auditLinks=new Set();
+for(const row of access){
+ assert.ok(['pending','limited','alternate','archive'].includes(row[4]));
+ check(row[3],accessFile,auditLinks);
+ if(row[6]){assert.ok(row[7],'an alternate must state its scope');check(row[6],accessFile,auditLinks);}
+}
+assert.ok(!access.some(x=>x[3].includes('/press/9990/')),'the replaced dictionary source is no longer unresolved');
+assert.ok(urls.get('https://epp.genproc.gov.ru/ru/proc_92/activity/protecting_children/news/e4916970/')?.includes('dictionary-data.js'));
+
 console.log('PASS: '+education.size+' unique education URLs across 80 schools, '+norms.size+' normative URLs across '+registry.length+' records, and '+atlas.size+' calculator-atlas URLs. No HTTP requests made.');
