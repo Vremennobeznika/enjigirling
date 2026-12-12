@@ -1169,7 +1169,7 @@
 ### Транспорт
 - **term:** Транспорт
 - **def:** Перемещение людей или грузов, а также средства и инфраструктура, которые его обеспечивают. Перевозка — конкретная операция; транспорт — более широкое понятие.
-- **sources:** [{"title":"Glossary for Transport Statistics, 6th ed. · Виды транспорта, пассажирские и грузовые перевозки","url":"https://unece.org/info/Transport/pub/411667"}]
+- **sources:** [{"title":"Eurostat / ЕЭК ООН / МТФ · Glossary for Transport Statistics, 6-е издание · Виды транспорта, пассажирские и грузовые перевозки","url":"https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/w/ks-01-25-048"}]
 
 ### Логистика
 - **term:** Логистика

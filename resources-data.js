@@ -32,7 +32,7 @@ const resources = [
     {id: "forum-eng-tips",type: "Форумы",topic: "Общая инженерия",name: "Eng-Tips",desc: "Большой международный инженерный форум: механика, машиностроение, электротехника, строительство, производство, CAD и смежные области.",link: "https://www.eng-tips.com/"},
 
     {id: "forum-autodesk",type: "Форумы",topic: "САПР и конструирование",name: "Autodesk Community",desc: "Официальное сообщество Autodesk с форумами по AutoCAD, Inventor, Fusion, Revit, Civil 3D, Mechanical, CFD, CAM и другим инженерным продуктам.",link: "https://forums.autodesk.com/"},
-    {id: "forum-grabcad",type: "Форумы",topic: "САПР и конструирование",name: "GrabCAD Community",desc: "Вопросы по CAD, модели и группы инженеров; прямой доступ иногда ограничен антибот-защитой.",link: "https://grabcad.com/community"},
+    {id: "forum-grabcad",type: "Форумы",topic: "САПР и конструирование",name: "GrabCAD Community: как войти в сообщество",desc: "Официальная справка GrabCAD: как открыть разделы вопросов, групп и моделей. Для части функций нужна учётная запись.",link: "https://help.grabcad.com/article/122-what-is-the-grabcad-community?locale=en"},
     {"id": "forum-solidworks", "type": "Форумы", "topic": "САПР и конструирование", "name": "SOLIDWORKS Community", "desc": "Официальная страница сообществ пользователей SOLIDWORKS: обсуждения, пользовательские группы, обучение и переходы в сообщества производителя.", "link": "https://www.solidworks.com/community"},
 
 

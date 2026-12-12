@@ -670,7 +670,7 @@ window.salarySourceAudit = [
     "id": "astronomer-engineer",
     "title": "Инженер-астроном",
     "status": "unverified",
-    "sourceTitle": "Ведущий инженер обсерватории — Институт космофизических исследований",
+    "sourceTitle": "Архивная вакансия (закрыта в 2023): ведущий инженер обсерватории — Институт космофизических исследований",
     "sourceUrl": "https://hh.ru/vacancy/79388861",
     "rangeMinRub": null,
     "rangeMaxRub": null,
