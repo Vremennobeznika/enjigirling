@@ -330,3 +330,19 @@ test('dictionary: calibration distinguishes adjustment and links the exact VIM d
   await term.getByText('Источники',{exact:true}).click();
   await expect(term.getByRole('link',{name:/2\.39/})).toHaveAttribute('href','https://jcgm.bipm.org/vim/en/2.39.html');
 });
+
+test('dictionary: power line, overhead line and cable line link their own scope',async({page})=>{
+ const checks=[
+  ['ЛЭП','не обязательно воздушная','https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_19431-2023_mezhgosudarstvennyy_standart_energetika_i.html'],
+  ['ВЛ','открытом воздухе','https://base.garant.ru/3923916/655e76370c2d1c7b34cd7953b60761c0/'],
+  ['КЛ','не означает, что линия обязательно подземная','https://base.garant.ru/3923095/9b4beb5583a0da68549c480ddd5b0837/']
+ ];
+ for(const [term,fragment,source] of checks){
+  await page.goto(base+'dictionary.html?q='+encodeURIComponent(term));
+  const card=page.locator('article').filter({has:page.getByRole('heading',{name:term,exact:true})});
+  await expect(card).toHaveCount(1);
+  await expect(card.locator('.eng-desc')).toContainText(fragment);
+  await card.getByText('Источники',{exact:true}).click();
+  await expect(card.locator('a[href="'+source+'"]')).toBeVisible();
+ }
+});

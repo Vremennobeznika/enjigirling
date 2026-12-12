@@ -1047,7 +1047,17 @@
     },
     {
       "term": "РЗА",
-      "def": "Релейная защита и автоматика — системы защиты энергетического оборудования.",
+      "def": "Релейная защита и автоматика в электроэнергетике. Защита выявляет повреждения и ненормальные режимы, а автоматика выполняет предусмотренные действия при заданных условиях.",
+      "sources": [
+        {
+          "title": "ПП РФ № 937 · раздел I: основные понятия",
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_304807/8bfe0a654b5a9576772805139258a1d81e489e1c/"
+        },
+        {
+          "title": "ПП РФ № 937 · раздел VII: РЗА в энергосистеме",
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_304807/72c8290dbef57dfbbee7ec41efa1e4fb2048bd9c/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1146,7 +1156,17 @@
     },
     {
       "term": "Кабель",
-      "def": "Проводник с изоляцией для передачи электроэнергии или сигналов.",
+      "def": "Электрический кабель состоит из одной или нескольких жил с изоляцией под общей оболочкой. Защита поверх оболочки зависит от назначения и исполнения. Оптические кабели относятся к отдельной группе.",
+      "sources": [
+        {
+          "title": "ГОСТ 15845-2024 · раздел 3, термины 1–3",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_15845-2024_mezhgosudarstvennyy_standart_izdeliya.html"
+        },
+        {
+          "title": "ГОСТ 15845-2024 · официальная карточка",
+          "url": "https://protect.gost.ru/gost/details/abd89432-3daa-4ed9-9da6-de223241a788"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1179,7 +1199,17 @@
     },
     {
       "term": "Электрическая сеть",
-      "def": "Совокупность линий и оборудования для передачи и распределения электроэнергии.",
+      "def": "Соединённые линиями электропередачи подстанции и распределительные устройства, через которые электроэнергия передаётся и распределяется.",
+      "sources": [
+        {
+          "title": "ГОСТ 19431-2023 · текст стандарта · Термин 40; состав сети",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_19431-2023_mezhgosudarstvennyy_standart_energetika_i.html"
+        },
+        {
+          "title": "ГОСТ 19431-2023 · официальная карточка · Термин 40; состав сети",
+          "url": "https://protect.gost.ru/gost/details/a53e20f1-e659-4a6e-915c-ca0933232e99"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1212,7 +1242,17 @@
     },
     {
       "term": "Теплоэлектростанция (ТЭС)",
-      "def": "Электростанция, вырабатывающая энергию за счёт сжигания органического топлива.",
+      "def": "Станция, где энергия топлива используется для выработки электричества. Некоторые ТЭС одновременно отпускают тепло.",
+      "sources": [
+        {
+          "title": "ГОСТ 19431-2023 · текст стандарта · Термин 29; электрическая и совместная выработка",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_19431-2023_mezhgosudarstvennyy_standart_energetika_i.html"
+        },
+        {
+          "title": "ГОСТ 19431-2023 · официальная карточка · Термин 29; электрическая и совместная выработка",
+          "url": "https://protect.gost.ru/gost/details/a53e20f1-e659-4a6e-915c-ca0933232e99"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1221,7 +1261,17 @@
     },
     {
       "term": "Гидроэлектростанция (ГЭС)",
-      "def": "Электростанция, использующая энергию потока воды для выработки электричества.",
+      "def": "Станция, преобразующая механическую энергию воды в электричество.",
+      "sources": [
+        {
+          "title": "ГОСТ 19431-2023 · текст стандарта · Термин 32; механическая энергия воды",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_19431-2023_mezhgosudarstvennyy_standart_energetika_i.html"
+        },
+        {
+          "title": "ГОСТ 19431-2023 · официальная карточка · Термин 32; механическая энергия воды",
+          "url": "https://protect.gost.ru/gost/details/a53e20f1-e659-4a6e-915c-ca0933232e99"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1230,7 +1280,17 @@
     },
     {
       "term": "Атомная электростанция (АЭС)",
-      "def": "Электростанция, вырабатывающая энергию за счёт ядерной реакции деления.",
+      "def": "Станция, где тепло от деления ядер используется для выработки электричества; станция может также отпускать тепло.",
+      "sources": [
+        {
+          "title": "ГОСТ 19431-2023 · текст стандарта · Термин 30; преобразование энергии деления на электростанции",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_19431-2023_mezhgosudarstvennyy_standart_energetika_i.html"
+        },
+        {
+          "title": "ГОСТ 19431-2023 · официальная карточка · Термин 30; преобразование энергии деления на электростанции",
+          "url": "https://protect.gost.ru/gost/details/a53e20f1-e659-4a6e-915c-ca0933232e99"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2649,7 +2709,13 @@
     },
     {
       "term": "Нефть",
-      "def": "Природная горючая жидкость — сырьё для топлива, масел и нефтехимии.",
+      "def": "Природная жидкая смесь углеводородов. Нефть до переработки и продукты её переработки, например бензин, не одно и то же.",
+      "sources": [
+        {
+          "title": "EIA · отличия нефти и нефтепродуктов · EIA; различие между сырой нефтью и нефтепродуктами",
+          "url": "https://www.eia.gov/tools/faqs/faq.php?id=40&t=9"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2658,7 +2724,13 @@
     },
     {
       "term": "Газ природный",
-      "def": "Горючее природное ископаемое, смесь углеводородов, используемое как топливо и сырьё.",
+      "def": "Природная газовая смесь, в которой обычно преобладает метан. До подготовки она может содержать другие углеводороды, воду и примеси.",
+      "sources": [
+        {
+          "title": "EIA · Natural gas explained · EIA; сырой и подготовленный природный газ",
+          "url": "https://www.eia.gov/energyexplained/natural-gas/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2676,7 +2748,13 @@
     },
     {
       "term": "Скважина",
-      "def": "Горная выработка круглого сечения, пробуренная для добычи полезного ископаемого.",
+      "def": "Пробуренное отверстие в недрах. В нефтегазовой отрасли скважины создают не только для добычи, но и для поиска и оценки залежей и других технологических задач.",
+      "sources": [
+        {
+          "title": "EIA · словарь нефтегазовых скважин · EIA, Well; нефтегазовый контекст, не исчерпывающий все виды скважин",
+          "url": "https://www.eia.gov/tools/glossary/index.php?id=finance"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -2685,7 +2763,17 @@
     },
     {
       "term": "НПЗ",
-      "def": "Нефтеперерабатывающий завод — предприятие по переработке нефти в топливо и продукты.",
+      "def": "Нефтеперерабатывающий завод: предприятие, где из сырой нефти и других углеводородных потоков получают топливо и другие нефтепродукты.",
+      "sources": [
+        {
+          "title": "EIA · Petroleum refinery · EIA, Petroleum refinery; назначение предприятия",
+          "url": "https://www.eia.gov/tools/glossary/?id=p"
+        },
+        {
+          "title": "EIA · отличия нефти и нефтепродуктов · EIA, Petroleum refinery; назначение предприятия",
+          "url": "https://www.eia.gov/tools/faqs/faq.php?id=40&t=9"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3703,7 +3791,13 @@
     },
     {
       "term": "Диспетчеризация",
-      "def": "Централизованное управление технологическими процессами и объектами в реальном времени.",
+      "def": "Организация централизованного наблюдения и управления работой объектов. В электроэнергетике оперативно-диспетчерское управление имеет отдельное определение в законе.",
+      "sources": [
+        {
+          "title": "35-ФЗ об электроэнергетике · статья 3 · 35-ФЗ, статья 3; специальное определение для электроэнергетики",
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_41502/71625ffeb7a7e19aab8cf4cc4632d3769a124d32/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3712,7 +3806,17 @@
     },
     {
       "term": "ПС",
-      "def": "Подстанция — электроустановка для преобразования и распределения электроэнергии.",
+      "def": "В электроэнергетике: подстанция, то есть электроустановка, которая преобразует и распределяет электрическую энергию.",
+      "sources": [
+        {
+          "title": "ГОСТ 19431-2023 · текст стандарта · Термин 39; только электроэнергетический контекст",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_19431-2023_mezhgosudarstvennyy_standart_energetika_i.html"
+        },
+        {
+          "title": "ГОСТ 19431-2023 · официальная карточка · Термин 39; только электроэнергетический контекст",
+          "url": "https://protect.gost.ru/gost/details/a53e20f1-e659-4a6e-915c-ca0933232e99"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3721,7 +3825,17 @@
     },
     {
       "term": "ЛЭП",
-      "def": "Линия электропередачи — система проводов и опор для передачи электроэнергии.",
+      "def": "Линия электропередачи между пунктами электрической сети. ЛЭП не обязательно воздушная: для передачи применяют и кабельные линии.",
+      "sources": [
+        {
+          "title": "ГОСТ 19431-2023 · текст стандарта · Термины 37–40 и ПУЭ, п. 2.3.2; линия, не только провода на опорах",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_19431-2023_mezhgosudarstvennyy_standart_energetika_i.html"
+        },
+        {
+          "title": "ПУЭ, 6-е изд., глава 2.3 · кабельные линии · Термины 37–40 и ПУЭ, п. 2.3.2; линия, не только провода на опорах",
+          "url": "https://base.garant.ru/3923095/9b4beb5583a0da68549c480ddd5b0837/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3730,7 +3844,17 @@
     },
     {
       "term": "ВЛ",
-      "def": "Воздушная линия — линия электропередачи, проложенная по воздуху на опорах.",
+      "def": "Воздушная линия электропередачи: провода проходят на открытом воздухе и закрепляются на опорах либо других предусмотренных конструкциях.",
+      "sources": [
+        {
+          "title": "ПУЭ, 7-е изд., глава 2.4 · ВЛ до 1 кВ · ПУЭ 2.4.2 и 2.5.2; разные главы для разных классов напряжения",
+          "url": "https://base.garant.ru/3923916/14422fcdc85612a80b1cc50581816329/"
+        },
+        {
+          "title": "ПУЭ, 7-е изд., глава 2.5 · ВЛ выше 1 кВ · ПУЭ 2.4.2 и 2.5.2; разные главы для разных классов напряжения",
+          "url": "https://base.garant.ru/3923916/655e76370c2d1c7b34cd7953b60761c0/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3739,7 +3863,13 @@
     },
     {
       "term": "КЛ",
-      "def": "Кабельная линия — линия электропередачи, проложенная кабелем (в земле или кабельных сооружениях).",
+      "def": "Кабельная линия электропередачи: один или несколько кабелей с необходимыми муфтами, концевыми заделками и креплениями. Название не означает, что линия обязательно подземная.",
+      "sources": [
+        {
+          "title": "ПУЭ, 6-е изд., глава 2.3 · кабельные линии · ПУЭ 2.3.2; состав кабельной линии, а не требования к выбору трассы",
+          "url": "https://base.garant.ru/3923095/9b4beb5583a0da68549c480ddd5b0837/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3748,7 +3878,13 @@
     },
     {
       "term": "ДЭС",
-      "def": "Дизельная электростанция — резервный или автономный источник электроэнергии.",
+      "def": "Дизельная электростанция: электроэнергию вырабатывает генератор с приводом от дизельного двигателя.",
+      "sources": [
+        {
+          "title": "ГОСТ 33115-2014 · установки с дизельными и газовыми двигателями · Карточка ГОСТ 33115-2014; дизельные электрогенераторные установки, а не выбор режима конкретной ДЭС",
+          "url": "https://protect.gost.ru/gost/details/2583f4fb-8c43-4c4d-882b-86daba684652"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3757,7 +3893,13 @@
     },
     {
       "term": "ТЭЦ",
-      "def": "Теплоэлектроцентраль — электростанция, вырабатывающая электричество и тепло.",
+      "def": "Теплоэлектроцентраль: тепловая электростанция, где выработка электричества связана с производством полезного тепла для потребителей.",
+      "sources": [
+        {
+          "title": "190-ФЗ о теплоснабжении · статья 2 · 190-ФЗ, статья 2, п. 25; комбинированная выработка",
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_102975/b819c620a8c698de35861ad4c9d9696ee0c3ee7a/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3766,7 +3908,13 @@
     },
     {
       "term": "ПГУ",
-      "def": "Парогазовая установка — комбинированная энергоустановка с повышенным КПД.",
+      "def": "Парогазовая установка: газовая турбина вырабатывает мощность, а тепло её выхлопа используется для получения пара, который работает в паровой части цикла.",
+      "sources": [
+        {
+          "title": "EIA · Combined cycle · EIA, Combined cycle; связь газового и парового циклов без гарантии конкретного КПД",
+          "url": "https://www.eia.gov/tools/glossary/index.php?id=Combined+Cycle"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -3775,7 +3923,17 @@
     },
     {
       "term": "АЭС",
-      "def": "Атомная электростанция — электростанция на ядерном топливе.",
+      "def": "Сокращение от «атомная электростанция».",
+      "sources": [
+        {
+          "title": "ГОСТ 19431-2023 · текст стандарта · Термин 30; сокращение",
+          "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_19431-2023_mezhgosudarstvennyy_standart_energetika_i.html"
+        },
+        {
+          "title": "ГОСТ 19431-2023 · официальная карточка · Термин 30; сокращение",
+          "url": "https://protect.gost.ru/gost/details/a53e20f1-e659-4a6e-915c-ca0933232e99"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",

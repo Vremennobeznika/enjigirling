@@ -5593,7 +5593,7 @@
       "id": "term:84",
       "type": "term",
       "title": "РЗА",
-      "description": "Релейная защита и автоматика — системы защиты энергетического оборудования.",
+      "description": "Релейная защита и автоматика в электроэнергетике. Защита выявляет повреждения и ненормальные режимы, а автоматика выполняет предусмотренные действия при заданных условиях.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%97%D0%90",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5649,7 +5649,7 @@
       "id": "term:91",
       "type": "term",
       "title": "Кабель",
-      "description": "Проводник с изоляцией для передачи электроэнергии или сигналов.",
+      "description": "Электрический кабель состоит из одной или нескольких жил с изоляцией под общей оболочкой. Защита поверх оболочки зависит от назначения и исполнения. Оптические кабели относятся к отдельной группе.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5673,7 +5673,7 @@
       "id": "term:94",
       "type": "term",
       "title": "Электрическая сеть",
-      "description": "Совокупность линий и оборудования для передачи и распределения электроэнергии.",
+      "description": "Соединённые линиями электропередачи подстанции и распределительные устройства, через которые электроэнергия передаётся и распределяется.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%81%D0%B5%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5697,7 +5697,7 @@
       "id": "term:97",
       "type": "term",
       "title": "Теплоэлектростанция (ТЭС)",
-      "description": "Электростанция, вырабатывающая энергию за счёт сжигания органического топлива.",
+      "description": "Станция, где энергия топлива используется для выработки электричества. Некоторые ТЭС одновременно отпускают тепло.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D0%BF%D0%BB%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20(%D0%A2%D0%AD%D0%A1)",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5705,7 +5705,7 @@
       "id": "term:98",
       "type": "term",
       "title": "Гидроэлектростанция (ГЭС)",
-      "description": "Электростанция, использующая энергию потока воды для выработки электричества.",
+      "description": "Станция, преобразующая механическую энергию воды в электричество.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20(%D0%93%D0%AD%D0%A1)",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5713,7 +5713,7 @@
       "id": "term:99",
       "type": "term",
       "title": "Атомная электростанция (АЭС)",
-      "description": "Электростанция, вырабатывающая энергию за счёт ядерной реакции деления.",
+      "description": "Станция, где тепло от деления ядер используется для выработки электричества; станция может также отпускать тепло.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D1%82%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F%20(%D0%90%D0%AD%D0%A1)",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6617,7 +6617,7 @@
       "id": "term:212",
       "type": "term",
       "title": "Нефть",
-      "description": "Природная горючая жидкость — сырьё для топлива, масел и нефтехимии.",
+      "description": "Природная жидкая смесь углеводородов. Нефть до переработки и продукты её переработки, например бензин, не одно и то же.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%B5%D1%84%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6625,7 +6625,7 @@
       "id": "term:213",
       "type": "term",
       "title": "Газ природный",
-      "description": "Горючее природное ископаемое, смесь углеводородов, используемое как топливо и сырьё.",
+      "description": "Природная газовая смесь, в которой обычно преобладает метан. До подготовки она может содержать другие углеводороды, воду и примеси.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%B0%D0%B7%20%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6641,7 +6641,7 @@
       "id": "term:215",
       "type": "term",
       "title": "Скважина",
-      "description": "Горная выработка круглого сечения, пробуренная для добычи полезного ископаемого.",
+      "description": "Пробуренное отверстие в недрах. В нефтегазовой отрасли скважины создают не только для добычи, но и для поиска и оценки залежей и других технологических задач.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6649,7 +6649,7 @@
       "id": "term:216",
       "type": "term",
       "title": "НПЗ",
-      "description": "Нефтеперерабатывающий завод — предприятие по переработке нефти в топливо и продукты.",
+      "description": "Нефтеперерабатывающий завод: предприятие, где из сырой нефти и других углеводородных потоков получают топливо и другие нефтепродукты.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%9F%D0%97",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7313,7 +7313,7 @@
       "id": "term:299",
       "type": "term",
       "title": "Диспетчеризация",
-      "description": "Централизованное управление технологическими процессами и объектами в реальном времени.",
+      "description": "Организация централизованного наблюдения и управления работой объектов. В электроэнергетике оперативно-диспетчерское управление имеет отдельное определение в законе.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%B8%D1%81%D0%BF%D0%B5%D1%82%D1%87%D0%B5%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7321,7 +7321,7 @@
       "id": "term:300",
       "type": "term",
       "title": "ПС",
-      "description": "Подстанция — электроустановка для преобразования и распределения электроэнергии.",
+      "description": "В электроэнергетике: подстанция, то есть электроустановка, которая преобразует и распределяет электрическую энергию.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7329,7 +7329,7 @@
       "id": "term:301",
       "type": "term",
       "title": "ЛЭП",
-      "description": "Линия электропередачи — система проводов и опор для передачи электроэнергии.",
+      "description": "Линия электропередачи между пунктами электрической сети. ЛЭП не обязательно воздушная: для передачи применяют и кабельные линии.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9B%D0%AD%D0%9F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7337,7 +7337,7 @@
       "id": "term:302",
       "type": "term",
       "title": "ВЛ",
-      "description": "Воздушная линия — линия электропередачи, проложенная по воздуху на опорах.",
+      "description": "Воздушная линия электропередачи: провода проходят на открытом воздухе и закрепляются на опорах либо других предусмотренных конструкциях.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%92%D0%9B",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7345,7 +7345,7 @@
       "id": "term:303",
       "type": "term",
       "title": "КЛ",
-      "description": "Кабельная линия — линия электропередачи, проложенная кабелем (в земле или кабельных сооружениях).",
+      "description": "Кабельная линия электропередачи: один или несколько кабелей с необходимыми муфтами, концевыми заделками и креплениями. Название не означает, что линия обязательно подземная.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%9B",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7353,7 +7353,7 @@
       "id": "term:304",
       "type": "term",
       "title": "ДЭС",
-      "description": "Дизельная электростанция — резервный или автономный источник электроэнергии.",
+      "description": "Дизельная электростанция: электроэнергию вырабатывает генератор с приводом от дизельного двигателя.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%AD%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7361,7 +7361,7 @@
       "id": "term:305",
       "type": "term",
       "title": "ТЭЦ",
-      "description": "Теплоэлектроцентраль — электростанция, вырабатывающая электричество и тепло.",
+      "description": "Теплоэлектроцентраль: тепловая электростанция, где выработка электричества связана с производством полезного тепла для потребителей.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%AD%D0%A6",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7369,7 +7369,7 @@
       "id": "term:306",
       "type": "term",
       "title": "ПГУ",
-      "description": "Парогазовая установка — комбинированная энергоустановка с повышенным КПД.",
+      "description": "Парогазовая установка: газовая турбина вырабатывает мощность, а тепло её выхлопа используется для получения пара, который работает в паровой части цикла.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%93%D0%A3",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7377,7 +7377,7 @@
       "id": "term:307",
       "type": "term",
       "title": "АЭС",
-      "description": "Атомная электростанция — электростанция на ядерном топливе.",
+      "description": "Сокращение от «атомная электростанция».",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D0%AD%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
