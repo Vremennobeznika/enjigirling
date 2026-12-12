@@ -544,7 +544,8 @@ test("SPDS lookup preserves edition and correction dates without auto-classifica
  await expect(list.getByRole("link",{name:/ГОСТ Р 21\.101-2026/})).toHaveCount(0);
 });
 
-test("changing the object invalidates old site conditions and weather without losing requisites",async({page})=>{
+test("changing the object invalidates old site conditions and weather and leaves the first click usable",async({page})=>{
+ await page.setViewportSize({width:390,height:844});
  await page.goto("/document-builder.html");
  await page.locator("#task").fill("Техкарта");
  await page.locator("#works").fill("Учебная операция");
@@ -562,7 +563,11 @@ test("changing the object invalidates old site conditions and weather without lo
  await page.locator("#generate").click();
  await expect(page.locator("#results")).toBeVisible();
  await page.locator("#workSite").fill("Объект Б");
+ await expect(page.locator("#workSite")).toBeFocused();
+ await expect(page.locator("#siteContextStatus")).toContainText("сброшены");
+ await expect(page.locator("#weatherMode")).toHaveValue("");
  await page.locator("#generate").click();
+ await expect(page.locator("#reviewStatus")).toContainText("условия и ограничения");
  await expect(page.locator("#results")).toBeHidden();
  await expect(page.locator("#workRisks")).toHaveValue("");
  await expect(page.locator("#riskReference")).toHaveValue("");
