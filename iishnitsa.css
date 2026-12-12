@@ -1,0 +1,69 @@
+/* This page only: use the same type, colors and corner radius as the public site. */
+main.iishnitsa-page.site-page{gap:20px}
+main.iishnitsa-page .iish-quick{
+ display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px;margin:12px 0;max-width:100%;
+}
+main.iishnitsa-page .iish-quick>a{flex:0 1 auto;width:auto;padding-inline:16px}
+main.iishnitsa-page .iish-quick>a:not(:hover):not(:focus-visible){
+ background:var(--card-bg);color:var(--card-text)!important;border-color:var(--card-border);
+}
+main.iishnitsa-page .iish-guide,.iishnitsa-page .qa-row{
+ border:1px solid var(--card-border);border-radius:8px;background:var(--card-bg);min-width:0;
+}
+main.iishnitsa-page .iish-guide{max-width:760px;margin-top:12px}
+.iishnitsa-page :is(.iish-guide,.qa-row)>summary{
+ position:relative;display:flex;align-items:center;gap:9px;min-height:44px;padding:8px 36px 8px 12px;
+ box-sizing:border-box;cursor:pointer;list-style:none;color:var(--card-text);
+ font:600 14px/1.45 Arial,sans-serif;overflow-wrap:anywhere;border-radius:8px;
+}
+.iishnitsa-page :is(.iish-guide,.qa-row)>summary::-webkit-details-marker{display:none}
+.iishnitsa-page :is(.iish-guide,.qa-row)>summary::after{content:'+';position:absolute;inset-inline-end:13px;font-size:16px}
+.iishnitsa-page :is(.iish-guide,.qa-row)[open]>summary::after{content:'−'}
+.iishnitsa-page .iish-guide>div{padding:0 12px 12px;min-width:0}
+.iishnitsa-page .iish-guide ol{margin:8px 0 12px}
+.iishnitsa-page .iish-guide h2{font-size:20px;line-height:1.35;margin:12px 0 6px}
+.iishnitsa-page .iish-guide p{margin:0 0 10px}
+main.iishnitsa-page .builder{min-width:0;padding:clamp(12px,2.1vw,22px);border-radius:8px}
+.iishnitsa-page .builder-fields,.iishnitsa-page .qa-row-fields{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;align-items:start;
+}
+.iishnitsa-page .builder :is(label,.qa-row-actions){display:block;font:600 14px/1.45 Arial,sans-serif;min-width:0}
+.iishnitsa-page :is(.builder-wide,.builder-task,.qa-field-item,.qa-field-evidence){grid-column:1/-1}
+.iishnitsa-page .builder-domain{grid-column:1/-1;max-width:345px}
+.iishnitsa-page .builder :is(input,select,textarea){
+ box-sizing:border-box;width:100%;min-width:0;max-width:100%;margin:5px 0 0;padding:9px;
+ border:1px solid var(--card-border);border-radius:8px;background:var(--soft-bg);color:var(--card-text);
+ font:400 16px/1.45 Arial,sans-serif;
+}
+.iishnitsa-page .builder textarea{resize:vertical}
+.iishnitsa-page .builder :is(input,select){min-height:44px}
+.iishnitsa-page .builder-output{display:block;font-family:monospace!important;min-height:100px}
+.iishnitsa-page .builder-actions{display:flex;flex-wrap:wrap;gap:8px;margin:11px 0}
+.iishnitsa-page .builder button{
+ box-sizing:border-box;min-height:44px;padding:8px 13px;border:1px solid var(--card-border);
+ border-radius:8px;background:var(--soft-bg);color:var(--card-text);font:600 13px/1.4 Arial,sans-serif;
+ white-space:normal;overflow-wrap:anywhere;cursor:pointer;
+}
+.iishnitsa-page .builder button.builder-primary{border-color:var(--text-primary)}
+.iishnitsa-page :is(button,input,select,textarea,summary):focus-visible{outline:2px solid var(--text-primary);outline-offset:2px}
+.iishnitsa-page :is(.qa-rows,.qa-row-fields,.qa-row-actions){min-width:0}
+.iishnitsa-page .qa-rows:not(:empty){display:grid;gap:8px;margin:12px 0}
+.iishnitsa-page .qa-row[open]>summary{border-bottom:1px solid var(--card-border);border-radius:8px 8px 0 0}
+.iishnitsa-page .qa-row summary strong{white-space:nowrap;flex:none;font-variant-numeric:tabular-nums}
+.iishnitsa-page .qa-row-fields{padding:12px}
+.iishnitsa-page .qa-row-actions{padding:0 12px 12px}
+.iishnitsa-page .builder [role=status]{margin:8px 0;overflow-wrap:anywhere}
+.iishnitsa-page .builder [role=status]:empty{display:none}
+.iishnitsa-page .builder,.iishnitsa-page #iishnitsa{scroll-margin-top:16px}
+@media (hover:hover) and (pointer:fine){
+ .iishnitsa-page :is(.builder button,.qa-row summary,.iish-guide summary):hover{
+   color:var(--card-bg);background:var(--text-primary);border-color:var(--text-primary);
+ }
+}
+@media(max-width:620px){
+ main.iishnitsa-page.site-page{gap:12px}
+ main.iishnitsa-page .iish-quick>a{flex:1 1 100%;width:100%;justify-content:flex-start}
+ .iishnitsa-page .builder-fields,.iishnitsa-page .qa-row-fields{grid-template-columns:minmax(0,1fr)}
+ .iishnitsa-page .builder-domain{max-width:none}
+ .iishnitsa-page .builder-actions button{flex:1 1 125px}
+}
