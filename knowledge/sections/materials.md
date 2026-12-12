@@ -194,7 +194,7 @@
 - **process:** ["cutting"]
 - **note:** Класс эмиссии, водостойкость и сорт определяются конкретным стандартом и маркировкой.
 - **industries:** ["wood","construction"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook (2021)","url":"https://research.fs.usda.gov/fpl/wood-handbook"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook (2021)","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Фанера — слоистая панель преимущественно из шпона; это определение класса, не паспорт берёзовой фанеры.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Арамидная ткань
@@ -285,7 +285,7 @@
 - **process:** ["sawmilling","wood-drying"]
 - **note:** Проверять влажность, сорт и дефекты древесины.
 - **industries:** ["wood","construction"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook (2021)","url":"https://research.fs.usda.gov/fpl/wood-handbook"},{"title":"USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood","url":"https://research.fs.usda.gov/download/treesearch/62243.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook (2021)","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood","url":"https://research.fs.usda.gov/download/treesearch/62243.pdf"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Изменение влажности влияет на свойства древесины; конкретный сорт и порода отдельно не аттестованы.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Печатная плата (основание)
@@ -532,7 +532,7 @@
 - **process:** ["fiberboard-pressing","wood-planing"]
 - **note:** Важны эмиссия связующего, влажность, толщина и условия эксплуатации.
 - **industries:** ["wood","construction"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook (2021)","url":"https://research.fs.usda.gov/fpl/wood-handbook"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook (2021)","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"MDF относится к древесноволокнистым плитам; плотность и связующее влияют на свойства.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Стекольная шихта
@@ -1312,7 +1312,7 @@
 - **process:** ["sawmilling","wood-drying"]
 - **note:** Обозначение полимера/волокна; конкретная рецептура и добавки; условия переработки; свойства партии и ограничения применения.
 - **industries:** ["wood","construction"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://research.fs.usda.gov/fpl/wood-handbook"},{"title":"USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood","url":"https://research.fs.usda.gov/download/treesearch/62243.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood","url":"https://research.fs.usda.gov/download/treesearch/62243.pdf"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Изменение влажности влияет на свойства древесины; конкретный сорт и порода отдельно не аттестованы.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Сосновые пиломатериалы
@@ -1325,7 +1325,7 @@
 - **process:** ["sawmilling","wood-drying"]
 - **note:** Обозначение полимера/волокна; конкретная рецептура и добавки; условия переработки; свойства партии и ограничения применения.
 - **industries:** ["wood","construction"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://research.fs.usda.gov/fpl/wood-handbook"},{"title":"USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood","url":"https://research.fs.usda.gov/download/treesearch/62243.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood","url":"https://research.fs.usda.gov/download/treesearch/62243.pdf"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Изменение влажности влияет на свойства древесины; конкретный сорт и порода отдельно не аттестованы.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Лущёный шпон
@@ -1338,7 +1338,7 @@
 - **process:** ["veneer-peeling","plywood-bonding"]
 - **note:** Обозначение полимера/волокна; конкретная рецептура и добавки; условия переработки; свойства партии и ограничения применения.
 - **industries:** ["wood"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://research.fs.usda.gov/fpl/wood-handbook"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Шпон используется листовыми слоями при изготовлении фанеры; конкретные толщины и сорта не подтверждены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Ориентированно-стружечная плита (OSB)
@@ -1351,7 +1351,7 @@
 - **process:** []
 - **note:** Матрица и армирование, ориентация, доля наполнителя, метод формования, условия отверждения, испытания и дефекты.
 - **industries:** ["wood","construction"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://research.fs.usda.gov/fpl/wood-handbook"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"OSB получают из ориентированных древесных элементов со связующим.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Древесно-стружечная плита (ДСП)
@@ -1364,7 +1364,7 @@
 - **process:** []
 - **note:** Матрица и армирование, ориентация, доля наполнителя, метод формования, условия отверждения, испытания и дефекты.
 - **industries:** ["wood","construction"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://research.fs.usda.gov/fpl/wood-handbook"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"ДСП получают соединением древесных частиц клеем и прессованием.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Клеёная древесина (glulam)
@@ -1377,7 +1377,7 @@
 - **process:** []
 - **note:** Матрица и армирование, ориентация, доля наполнителя, метод формования, условия отверждения, испытания и дефекты.
 - **industries:** ["wood","construction"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://research.fs.usda.gov/fpl/wood-handbook"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Клеёная древесина glulam состоит из склеенных слоёв с параллельным направлением волокон.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Перекрёстно-клеёная древесина (CLT)
@@ -1390,7 +1390,7 @@
 - **process:** []
 - **note:** Матрица и армирование, ориентация, доля наполнителя, метод формования, условия отверждения, испытания и дефекты.
 - **industries:** ["wood","construction"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://research.fs.usda.gov/fpl/wood-handbook"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials","url":"https://research.fs.usda.gov/download/treesearch/62258.pdf"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"В CLT соседние слои древесины располагаются с взаимно перпендикулярным направлением волокон.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Древесные защитные составы
@@ -1403,7 +1403,7 @@
 - **process:** ["wood-preservation"]
 - **note:** Состав рецептуры, техническая спецификация, совместимость, условия хранения и переработки, методы контроля и риски применения.
 - **industries:** ["wood","chemicals"]
-- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://research.fs.usda.gov/fpl/wood-handbook"},{"title":"Wood Handbook 2021 — Chapter 15: Wood Preservatives","url":"https://research.fs.usda.gov/treesearch/download/62259.pdf"}]
+- **sources:** [{"title":"USDA Forest Service — Wood Handbook, 2021","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"},{"title":"Wood Handbook 2021 — Chapter 15: Wood Preservatives","url":"https://research.fs.usda.gov/treesearch/download/62259.pdf"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Химические защитные составы применяют для повышения биостойкости древесины; выбор состава и условия применения требуют отдельного подбора.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Препрег для печатных плат

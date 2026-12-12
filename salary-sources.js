@@ -619,7 +619,7 @@ window.salarySourceAudit = [
     "id": "materials-engineer",
     "title": "Инженер-материаловед",
     "status": "unverified",
-    "sourceTitle": "Инженер (материаловед/химик), НПЦАП им. Н. А. Пилюгина",
+    "sourceTitle": "Архивная вакансия: инженер (материаловед/химик), НПЦАП им. Н. А. Пилюгина",
     "sourceUrl": "https://nesiditsa.ru/vacancy/138601476",
     "rangeMinRub": null,
     "rangeMaxRub": null,

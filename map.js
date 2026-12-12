@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
       '<details class="education-card-details"><summary>Источники, программы и ограничения</summary><dl>'+facts+'</dl>'+
       programDetails.filter(p=>p.source).map(p=>'<a class="education-site" href="'+escapeHtml(p.source)+'" rel="noopener noreferrer" target="_blank">Программа '+escapeHtml(p.label.replace('Программа по источнику ',''))+' — источник'+(p.source.startsWith('http:')?' (HTTP, без шифрования)':'')+' ↗</a>').join('')+
       (hasSource?'<a class="education-site" href="'+escapeHtml(source)+'" rel="noopener noreferrer" target="_blank">'+(item.sourceType==='institution_home'?'Официальный сайт (название)':'Первоисточник')+(source.startsWith('http:')?' (HTTP, без шифрования)':'')+' ↗</a>':'')+
-      (site&&site!==source?'<a class="education-site" href="'+escapeHtml(site)+'" rel="noopener noreferrer" target="_blank">Сайт из каталога ↗</a>':(!site&&!source?'<p class="education-no-link">Адрес сайта не подтверждён</p>':''))+
+      (site&&site!==source?'<a class="education-site" href="'+escapeHtml(site)+'" rel="noopener noreferrer" target="_blank">'+escapeHtml(item.siteLabel||'Сайт из каталога')+' ↗</a>':(!site&&!source?'<p class="education-no-link">Адрес сайта не подтверждён</p>':''))+
       '</details></article>';
   }
   function sortedMatches(){

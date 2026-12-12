@@ -57,8 +57,8 @@ for(const value of ['Красноярский техникум промышле�
 }
 
 const universityRows=entries.filter(x=>x.type==='uni');
-assert.equal(universityRows.filter(x=>x.item.siteFetchStatus==='fetched').length,29,'URL retrieval evidence changed');
-assert.equal(universityRows.filter(x=>x.item.siteFetchStatus==='not_retrieved').length,22,'uncertain URL failures changed');
+assert.equal(universityRows.filter(x=>x.item.siteFetchStatus==='fetched').length,31,'expected three scoped rechecks, including two newly reachable portals');
+assert.equal(universityRows.filter(x=>x.item.siteFetchStatus==='not_retrieved').length,20,'only the two newly reachable admissions portals should leave the unconfirmed group');
 assert.ok(js.includes('item.siteFetchStatus'),'network check evidence should be displayed without implying confirmation');
 
 assert.ok(!entries.some(x=>x.item.name==='Калининградский технический колледж'),'closed Kaliningrad school must not be advertised');
@@ -123,7 +123,19 @@ assert.equal(tyumen.verifiedPrograms.length,0,'a missing programme document must
 assert.ok(!raw.includes('tci72.ru/enrollees/'),'retired 404 links returned to the active catalogue');
 assert.equal(entries.filter(x=>x.item.sourceFetchStatus==='fetched').length,76,'76 historical fetch successes remain');
 assert.equal(entries.filter(x=>x.item.sourceFetchStatus==='fetch_failed').length,4,'four source links require follow-up');
-for(const row of entries.filter(x=>x.item!==tyumen))assert.equal(row.item.sourceFetchCheckedAt,'2026-10-22',row.item.name+': historical network audit date changed');
+const skfu=entries.find(x=>x.item.name==='СКФУ').item;
+assert.equal(skfu.site,'https://sveden.ncfu.ru/sveden/common/');
+assert.equal(skfu.sourceUrl,skfu.site);
+assert.equal(skfu.sourceFetchStatus,'fetched');
+assert.equal(skfu.sourceFetchCheckedAt,'2026-12-12');
+for(const row of entries.filter(x=>x.item!==tyumen&&x.item!==skfu))assert.equal(row.item.sourceFetchCheckedAt,'2026-10-22',row.item.name+': historical source audit date changed');
+for(const portal of ['https://priem.gubkin.ru/','https://abiturtogu.ru/']){
+ const card=entries.find(x=>x.item.site===portal).item;
+ assert.equal(card.siteLabel,'Официальный портал приёма');
+ assert.equal(card.siteFetchStatus,'fetched');
+ assert.equal(card.siteFetchCheckedAt,'2026-12-12');
+}
+assert.ok(js.includes("escapeHtml(item.siteLabel||'Сайт из каталога')"));
 assert.ok(js.includes('item.sourceFetchStatus'),'UI must expose URL fetch result to readers');
 assert.ok(js.includes('checkedDate(item.sourceFetchCheckedAt)'),'source audit dates must come from data');
 
