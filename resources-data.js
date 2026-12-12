@@ -65,6 +65,8 @@ const resources = [
     {"id": "dev-siemens-nxopen-course", "type": "САПР и конструирование", "name": "NX Open: программа курса Siemens", "desc": "Официальная программа курса для NX 2312: журналирование и основы NX Open API. Это описание учебного курса, не открытый учебник.", "link": "https://training.plm.automation.siemens.com/ilt/iltdescription.cfm?pID=TRCT1205______NX___2312.0_B1____en_US"},
     {"id": "dev-solidworks-beginners-guide", "type": "САПР и конструирование", "name": "SOLIDWORKS: обучение и поддержка", "desc": "Официальный каталог курсов SOLIDWORKS по проектированию, моделированию и другим разделам программы.", "link": "https://www.solidworks.com/support/training"},
     {"id": "dev-solidworks-api-fundamentals", "type": "САПР и конструирование", "name": "SOLIDWORKS API: макросы и автоматизация", "desc": "Официальное описание курса по автоматизации и настройке SOLIDWORKS через API. Это программа курса, не открытый учебник.", "link": "https://www.solidworks.com/support/training/api-fundamentals"},
+    {"id": "dev-neuroengineer", "type": "САПР и конструирование", "name": "НейроИнженер", "desc": "Страница внешнего ИИ-сервиса для 3D-моделей, чертежей и работы с КОМПАС-3D. Не является источником требований ЕСКД; перед загрузкой рабочих файлов проверьте условия сервиса.", "link": "https://neuroengineer.tech/"},
+    {"id": "tool-palatine-spectra", "type": "Инструменты и симуляторы", "name": "Palatine Spectra", "desc": "Описание промышленной системы машинного зрения для поиска дефектов на линии. Это коммерческий продукт, не бесплатный симулятор и не методика приёмки.", "link": "https://spectra.palatine.ru/"},
     {
         id: "dev-freecad",
         type: "САПР и конструирование",

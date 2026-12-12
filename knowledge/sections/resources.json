@@ -8,7 +8,7 @@
   "sourceHtml": "resources.html",
   "canonicalDataset": null,
   "staticPageText": "## Ресурсы сообщества\nИнженерный каталог: журналы, форумы, сервисы, стандарты, справочники и образовательные материалы.\nОнлайн-измерения: [учебные тренажёры в разделе «Обучение» →](https://vremennobeznika.github.io/enjigirling/map.html#education-practice) В категории «Измерения онлайн» собраны сторонние инструменты; некоторые требуют современного браузера или мощного устройства.\nПоиск по каталогу\nСортировка По алфавиту А–Я По алфавиту Я–А\nОтображение Сетка Список\nКатегории · листайте вбок\nСбросить фильтры\nПоказать ещё\nДля поиска по каталогу нужен JavaScript. [Список ресурсов в Markdown](https://vremennobeznika.github.io/enjigirling/knowledge/sections/resources.md).\n",
-  "recordsCount": 188,
+  "recordsCount": 190,
   "records": [
     {
       "id": "mag-cadmaster",
@@ -246,6 +246,20 @@
       "name": "SOLIDWORKS API: макросы и автоматизация",
       "desc": "Официальное описание курса по автоматизации и настройке SOLIDWORKS через API. Это программа курса, не открытый учебник.",
       "link": "https://www.solidworks.com/support/training/api-fundamentals"
+    },
+    {
+      "id": "dev-neuroengineer",
+      "type": "САПР и конструирование",
+      "name": "НейроИнженер",
+      "desc": "Страница внешнего ИИ-сервиса для 3D-моделей, чертежей и работы с КОМПАС-3D. Не является источником требований ЕСКД; перед загрузкой рабочих файлов проверьте условия сервиса.",
+      "link": "https://neuroengineer.tech/"
+    },
+    {
+      "id": "tool-palatine-spectra",
+      "type": "Инструменты и симуляторы",
+      "name": "Palatine Spectra",
+      "desc": "Описание промышленной системы машинного зрения для поиска дефектов на линии. Это коммерческий продукт, не бесплатный симулятор и не методика приёмки.",
+      "link": "https://spectra.palatine.ru/"
     },
     {
       "id": "dev-freecad",

@@ -40,3 +40,26 @@ test('demo theme survives reload and evidence links point to the quoted message'
  await expect(page).toHaveURL(/#m1$/);
  await expect(page.locator('#m1 blockquote')).toContainText('чуть не набрал');
 });
+
+test('public engineering tools stay in their own categories on mobile and desktop',async({page})=>{
+  const cards=page.locator('#resourcesGrid .resource-card');
+  const grid=page.locator('#resourcesGrid');
+  const search=page.locator('#resourceSearch');
+  for(const width of [320,1280]){
+    await page.setViewportSize({width,height:800});
+    await page.goto('/resources.html');
+    for(const [category,name,href,disclaimer] of [
+      ['САПР и конструирование','НейроИнженер','https://neuroengineer.tech/','Не является источником требований ЕСКД'],
+      ['Инструменты и симуляторы','Palatine Spectra','https://spectra.palatine.ru/','не бесплатный симулятор и не методика приёмки']
+    ]){
+      await search.clear();
+      await page.locator('#resourcesFilter button[title="'+category+'"]').click();
+      await search.fill(name);
+      await expect(cards).toHaveCount(1);
+      await expect(cards.first()).toHaveAttribute('href',href);
+      await expect(cards.first()).toContainText(disclaimer);
+      await expect(grid).toHaveAttribute('data-ready','true');
+      expect(await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth)).toBeLessThanOrEqual(2);
+    }
+  }
+});
