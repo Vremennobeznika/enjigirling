@@ -11,6 +11,7 @@
 <script data-theme-bootstrap>(function(){var light=false;try{light=localStorage.getItem('theme')==='light'}catch(e){}document.documentElement.classList.add(light?'theme-light':'theme-dark')})();</script>
 <link rel="stylesheet" href="style-reference.min.css">
 <link rel="stylesheet" href="header-stable.css?v=3">
+<link rel="stylesheet" href="public-interactions.css">
 <style>
 .source-access-page{max-width:76rem;margin:auto;padding:1.5rem 1rem 2rem}
 .source-access-page p{overflow-wrap:anywhere}
@@ -31,7 +32,44 @@
 <script defer src="source-access.js"></script>
 </head>
 <body>
-<main class="source-access-page">
+<a class="skip-link" href="#main-content">Перейти к содержимому</a>
+    <div class="eng-calendar-root">
+<div class="site-topbar site-topbar--shared"><a class="site-brand" href="index.html">ENJIGIRLING <span>/ ENGINEERING INDEX</span></a><button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">☾</button></div>
+        <div class="site-nav-wrap"><button type="button" class="site-nav-toggle" aria-controls="site-main-navigation" aria-expanded="false" aria-label="Открыть разделы сайта">Разделы сайта</button><nav id="site-main-navigation" class="eng-tabs" aria-label="Основная навигация">
+<div class="nav-cluster" role="group" aria-label="Карьера">
+<span class="nav-cluster-title" aria-hidden="true">Карьера</span>
+<a href="index.html" class="eng-tab">Профессии</a>
+<a href="compare.html" class="eng-tab">Сравнение</a>
+<a href="map.html" class="eng-tab">Обучение</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Технологии">
+<span class="nav-cluster-title" aria-hidden="true">Технологии</span>
+<a href="processes.html" class="eng-tab">Процессы</a>
+<a href="materials.html" class="eng-tab">Материалы</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Инструменты">
+<span class="nav-cluster-title" aria-hidden="true">Инструменты</span>
+<a href="calculator.html" class="eng-tab">Калькуляторы инженера</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="База знаний">
+<span class="nav-cluster-title" aria-hidden="true">База знаний</span>
+<a href="dictionary.html" class="eng-tab">Словарь инженера</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Сообщество">
+<span class="nav-cluster-title" aria-hidden="true">Сообщество</span>
+<a href="calendar.html" class="eng-tab">Календарь праздников</a>
+<a href="resources.html" class="eng-tab">Ресурсы сообщества<span class="age-badge">18+</span></a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Лаборатории">
+<span class="nav-cluster-title" aria-hidden="true">Лаборатории</span>
+<a href="robotics.html" class="eng-tab">Робототехника</a>
+<a href="coding.html" class="eng-tab">Кодинг</a>
+<a href="ai.html" class="eng-tab">Для ИИ</a>
+<a href="iishnitsa.html" class="eng-tab">ИИШНИЦА</a>
+</div>
+</nav><noscript><style>@media(max-width:860px){.site-nav-wrap>.eng-tabs{display:flex!important}.site-nav-wrap>.site-nav-toggle{display:none!important}}</style></noscript></div>
+
+        <main class="site-page source-access-page" id="main-content">
 <p><a href="resources.html">← Ресурсы</a> · <a href="index.html">Главная</a></p>
 <h1>Статус внешних источников</h1>
 <p>Повторная проверка от 12 декабря 2026 года. В списке <span data-source-access-count>44</span> адреса, для которых нужно учитывать ограничения доступа или архивный статус.</p>
@@ -42,5 +80,13 @@
 </table>
 <noscript><p>Чтобы увидеть список, включите JavaScript. Исходные адреса по-прежнему доступны в соответствующих разделах сайта.</p></noscript>
 </main>
+</div>
+<footer><div class="container"><div class="footer-donations">
+                <a href="https://web.tribute.tg/d/Mue" class="footer-btn footer-btn--donate" target="_blank" rel="noopener noreferrer">Поддержать (Tribute)</a>
+                <a href="https://pay.cloudtips.ru/p/72472d16" class="footer-btn footer-btn--donate" target="_blank" rel="noopener noreferrer">Поддержать (CloudTips)</a>
+            </div><p class="footer-copy">© 2026 — База данных профессий инженеров</p></div></footer>
+<script src="theme.js"></script>
+<script src="site-shell.js"></script>
+<script src="navigation.js?v=layout-1"></script>
 </body>
 </html>
