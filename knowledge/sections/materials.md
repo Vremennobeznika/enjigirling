@@ -753,7 +753,7 @@
 - **process:** ["cutting","forging"]
 - **note:** Марка и химический состав; состояние поставки; вид полуфабриката; нормативная спецификация; требуемые механические и коррозионные свойства.
 - **industries:** ["metals","electronics"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — List of copper alloys (справочный обзор)","url":"https://en.wikipedia.org/wiki/List_of_copper_alloys"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Copper Development Association — UNS Standard Designations for Wrought and Cast Copper","url":"https://queries.copper.org/resources/standards/uns-standard-designations.php"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Латунь относится к медно-цинковым сплавам; конкретные механические свойства этим не подтверждены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Бронзы
@@ -766,7 +766,7 @@
 - **process:** ["casting","cutting"]
 - **note:** Марка и химический состав; состояние поставки; вид полуфабриката; нормативная спецификация; требуемые механические и коррозионные свойства.
 - **industries:** ["metals","energy"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — List of copper alloys (справочный обзор)","url":"https://en.wikipedia.org/wiki/List_of_copper_alloys"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Copper Development Association — UNS Standard Designations for Wrought and Cast Copper","url":"https://queries.copper.org/resources/standards/uns-standard-designations.php"},{"title":"ГОСТ 18175-78 — Бронзы безоловянные, обрабатываемые давлением. Марки","url":"https://meganorm.ru/Data2/1/4294834/4294834920.htm"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Бронзы — семейство медных сплавов с различными легирующими компонентами, включая Sn, Al, Si и Be; состав каждой марки проверяют отдельно.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Титан и титановые сплавы
@@ -1533,7 +1533,7 @@
 - **process:** ["chemical-mixing"]
 - **note:** Минералогия, химический состав, примеси, гранулометрия, влажность, технический стандарт и паспорт партии.
 - **industries:** ["chemicals","mining"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — Sulfur (справочный обзор)","url":"https://en.wikipedia.org/wiki/Sulfur"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"USGS — Sulfur Statistics and Information","url":"https://www.usgs.gov/centers/national-minerals-information-center/sulfur-statistics-and-information"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Сера используется как промышленное химическое сырьё, прежде всего для получения серной кислоты. Качество и загрязнения партии не проверены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Фосфатное сырьё
@@ -1546,7 +1546,7 @@
 - **process:** ["ore-crushing"]
 - **note:** Минералогия, химический состав, примеси, гранулометрия, влажность, технический стандарт и паспорт партии.
 - **industries:** ["chemicals","mining"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — Phosphorite (справочный обзор)","url":"https://en.wikipedia.org/wiki/Phosphate_rock"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"FAO — Use of phosphate rocks for sustainable agriculture","url":"https://www.fao.org/4/y5053e/y5053e06.htm"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Фосфатные породы служат минеральным сырьём для производства фосфатных удобрений и промышленных продуктов. Минералогия и примеси конкретной партии не проверены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Калийное минеральное сырьё
@@ -1559,7 +1559,7 @@
 - **process:** ["crystallization"]
 - **note:** Минералогия, химический состав, примеси, гранулометрия, влажность, технический стандарт и паспорт партии.
 - **industries:** ["chemicals","mining"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — Potash (справочный обзор)","url":"https://en.wikipedia.org/wiki/Potash"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"USGS — Potash: A vital agricultural nutrient sourced from geologic deposits","url":"https://www.usgs.gov/publications/potash-a-vital-agricultural-nutrient-sourced-geologic-deposits"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Калийное сырьё служит источником калия для получения удобрений; конкретная минеральная смесь и качество не аттестованы.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Цеолиты технические
@@ -1598,7 +1598,7 @@
 - **process:** ["chemical-mixing"]
 - **note:** Минералогия, химический состав, примеси, гранулометрия, влажность, технический стандарт и паспорт партии.
 - **industries:** ["chemicals","water"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — Sodium chloride (справочный обзор)","url":"https://en.wikipedia.org/wiki/Sodium_chloride"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"USGS — Salt Statistics and Information","url":"https://www.usgs.gov/centers/national-minerals-information-center/salt-statistics-and-information"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Соль имеет основу NaCl и используется как химическое сырьё, например для производства хлора и едкого натра. Допуски на примеси не подтверждены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Углеродное армирующее волокно
@@ -2183,7 +2183,7 @@
 - **process:** ["ore-crushing"]
 - **note:** Минералогия, химический состав, примеси, гранулометрия, влажность, технический стандарт и паспорт партии.
 - **industries:** ["mining","metals"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — Manganese (справочный обзор)","url":"https://en.wikipedia.org/wiki/Manganese"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"USGS — Manganese Statistics and Information","url":"https://www.usgs.gov/centers/national-minerals-information-center/manganese-statistics-and-information"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Марганцевое сырьё используется в металлургической цепочке производства ферросплавов и стали. Тип руды, состав и режим подготовки не подтверждены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Литиевый минеральный концентрат

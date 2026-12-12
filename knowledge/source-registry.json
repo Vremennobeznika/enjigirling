@@ -1854,14 +1854,14 @@
     },
     {
       "sourceId": "review-ica-copper",
-      "title": "Wikipedia — List of copper alloys (справочный обзор)",
-      "url": "https://en.wikipedia.org/wiki/List_of_copper_alloys",
-      "publisher": "Wikipedia contributors",
+      "title": "Copper Development Association — UNS Standard Designations for Wrought and Cast Copper",
+      "url": "https://queries.copper.org/resources/standards/uns-standard-designations.php",
+      "publisher": "Copper Development Association",
       "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Повторно сопоставлены только следующие тезисы: Латунь относится к медно-цинковым сплавам; конкретные механические свойства этим не подтверждены. Бронзы — семейство медных сплавов с различными легирующими компонентами, включая Sn, Al, Si и Be; состав каждой марки проверяют отдельно.",
-      "access": "public_document_or_overview",
-      "notes": "Ссылка заменена после повторной проверки доступности и содержания. Вторичный справочный обзор; не нормативный документ и не паспорт конкретной марки."
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Tables, ‘Brasses’ and ‘Bronzes’: Cu-Zn brasses; tin, aluminium and silicon bronzes.",
+      "access": "public_text",
+      "notes": "Источник подтверждает только указанную часть утверждения; не удостоверяет конкретную марку, партию или нормативное соответствие."
     },
     {
       "sourceId": "review-basf-ps",
@@ -2151,14 +2151,14 @@
     },
     {
       "sourceId": "review-usgs-potash",
-      "title": "Wikipedia — Potash (справочный обзор)",
-      "url": "https://en.wikipedia.org/wiki/Potash",
-      "publisher": "Wikipedia contributors",
-      "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Повторно сопоставлены только следующие тезисы: Калийное сырьё служит источником калия для получения удобрений; конкретная минеральная смесь и качество не аттестованы.",
-      "access": "public_document_or_overview",
-      "notes": "Ссылка заменена после повторной проверки доступности и содержания. Вторичный справочный обзор; не нормативный документ и не паспорт конкретной марки."
+      "title": "USGS — Potash: A vital agricultural nutrient sourced from geologic deposits",
+      "url": "https://www.usgs.gov/publications/potash-a-vital-agricultural-nutrient-sourced-geologic-deposits",
+      "publisher": "United States Geological Survey",
+      "documentDate": "2017",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Вводное описание: водорастворимое соединение калия и использование калийного сырья в удобрениях.",
+      "access": "public_text",
+      "notes": "Источник подтверждает только указанную часть утверждения; не удостоверяет конкретную марку, партию или нормативное соответствие."
     },
     {
       "sourceId": "review-usgs-talc2002",
@@ -2317,7 +2317,7 @@
     {
       "sourceId": "review-spirax-shell",
       "title": "Spirax Sarco — Shell Boilers",
-      "url": "https://www.spiraxsarco.com/learn-about-steam/the-boiler-house/shell-boilers?sc_lang=en-GB",
+      "url": "https://www.spiraxsteam.com/learn-about-steam/the-boiler-house/shell-boilers/",
       "publisher": "Spirax Sarco",
       "documentDate": "undated",
       "checkedAt": "2026-10-25",
@@ -2811,47 +2811,47 @@
     },
     {
       "sourceId": "review-usgs-phosphate",
-      "title": "Wikipedia — Phosphorite (справочный обзор)",
-      "url": "https://en.wikipedia.org/wiki/Phosphate_rock",
-      "publisher": "Wikipedia contributors",
-      "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Повторно сопоставлены только следующие тезисы: Фосфатные породы служат минеральным сырьём для производства фосфатных удобрений и промышленных продуктов. Минералогия и примеси конкретной партии не проверены.",
-      "access": "public_document_or_overview",
-      "notes": "Ссылка заменена после повторной проверки доступности и содержания. Вторичный справочный обзор; не нормативный документ и не паспорт конкретной марки."
+      "title": "FAO — Use of phosphate rocks for sustainable agriculture",
+      "url": "https://www.fao.org/4/y5053e/y5053e06.htm",
+      "publisher": "FAO",
+      "documentDate": "2004",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Раздел Phosphate rocks as raw materials for P-fertilizer manufacturing: фосфатные породы для удобрений и химикатов, не состав конкретной партии.",
+      "access": "public_text",
+      "notes": "Источник подтверждает только указанную часть утверждения; не удостоверяет конкретную марку, партию или нормативное соответствие."
     },
     {
       "sourceId": "review-usgs-manganese",
-      "title": "Wikipedia — Manganese (справочный обзор)",
-      "url": "https://en.wikipedia.org/wiki/Manganese",
-      "publisher": "Wikipedia contributors",
-      "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Повторно сопоставлены только следующие тезисы: Марганцевое сырьё используется в металлургической цепочке производства ферросплавов и стали. Тип руды, состав и режим подготовки не подтверждены.",
-      "access": "public_document_or_overview",
-      "notes": "Ссылка заменена после повторной проверки доступности и содержания. Вторичный справочный обзор; не нормативный документ и не паспорт конкретной марки."
+      "title": "USGS — Manganese Statistics and Information",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/manganese-statistics-and-information",
+      "publisher": "United States Geological Survey",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Вводное описание: марганец в производстве железа и стали; ферромарганец и силикомарганец.",
+      "access": "public_text",
+      "notes": "Источник подтверждает только указанную часть утверждения; не удостоверяет конкретную марку, партию или нормативное соответствие."
     },
     {
       "sourceId": "review-usgs-sulfur",
-      "title": "Wikipedia — Sulfur (справочный обзор)",
-      "url": "https://en.wikipedia.org/wiki/Sulfur",
-      "publisher": "Wikipedia contributors",
-      "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Повторно сопоставлены только следующие тезисы: Сера используется как промышленное химическое сырьё, прежде всего для получения серной кислоты. Качество и загрязнения партии не проверены.",
-      "access": "public_document_or_overview",
-      "notes": "Ссылка заменена после повторной проверки доступности и содержания. Вторичный справочный обзор; не нормативный документ и не паспорт конкретной марки."
+      "title": "USGS — Sulfur Statistics and Information",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/sulfur-statistics-and-information",
+      "publisher": "United States Geological Survey",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Вводное описание: сера как сырьё для промышленности и её основной производный продукт — серная кислота.",
+      "access": "public_text",
+      "notes": "Источник подтверждает только указанную часть утверждения; не удостоверяет конкретную марку, партию или нормативное соответствие."
     },
     {
       "sourceId": "review-usgs-salt",
-      "title": "Wikipedia — Sodium chloride (справочный обзор)",
-      "url": "https://en.wikipedia.org/wiki/Sodium_chloride",
-      "publisher": "Wikipedia contributors",
-      "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Повторно сопоставлены только следующие тезисы: Соль имеет основу NaCl и используется как химическое сырьё, например для производства хлора и едкого натра. Допуски на примеси не подтверждены.",
-      "access": "public_document_or_overview",
-      "notes": "Ссылка заменена после повторной проверки доступности и содержания. Вторичный справочный обзор; не нормативный документ и не паспорт конкретной марки."
+      "title": "USGS — Salt Statistics and Information",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/salt-statistics-and-information",
+      "publisher": "United States Geological Survey",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Вводное описание: NaCl, использование для получения хлора и едкого натра.",
+      "access": "public_text",
+      "notes": "Источник подтверждает только указанную часть утверждения; не удостоверяет конкретную марку, партию или нормативное соответствие."
     },
     {
       "sourceId": "review-mp-concentrate",
@@ -4106,6 +4106,369 @@
       "appliesTo": "§1.3: изменение размеров при изменении температуры",
       "access": "public_text",
       "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-algorithm",
+      "title": "NIST CSRC Glossary: algorithm",
+      "url": "https://csrc.nist.gov/glossary/term/algorithm",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Определение Algorithm: однозначно заданная последовательность шагов",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-hardware",
+      "title": "NIST CSRC Glossary: hardware",
+      "url": "https://csrc.nist.gov/glossary/term/hardware",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Материальные физические компоненты вычислительной системы",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-software",
+      "title": "NIST CSRC Glossary: software",
+      "url": "https://csrc.nist.gov/glossary/term/software",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Программы и связанные с ними данные",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-bit",
+      "title": "NIST CSRC Glossary: bit",
+      "url": "https://csrc.nist.gov/glossary/term/bit",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Двоичная цифра: значение 0 или 1",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-byte",
+      "title": "NIST CSRC Glossary: byte",
+      "url": "https://csrc.nist.gov/glossary/term/byte",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Последовательность из восьми битов",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-operating-system",
+      "title": "NIST CSRC Glossary: operating system",
+      "url": "https://csrc.nist.gov/glossary/term/operating_system",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Управление аппаратными ресурсами и предоставление общих служб программам",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-protocol",
+      "title": "NIST CSRC Glossary: protocol",
+      "url": "https://csrc.nist.gov/glossary/term/protocol",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Правила и форматы обмена между взаимодействующими системами",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-network",
+      "title": "NIST CSRC Glossary: network",
+      "url": "https://csrc.nist.gov/glossary/term/network",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Взаимосвязанные компоненты сети",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-interface",
+      "title": "NIST CSRC Glossary: interface",
+      "url": "https://csrc.nist.gov/glossary/term/interface",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Граница, на которой взаимодействуют системы или компоненты",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-application-programming-interface",
+      "title": "NIST CSRC Glossary: application programming interface",
+      "url": "https://csrc.nist.gov/glossary/term/application_programming_interface",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Точка доступа к функциям программного компонента с определёнными правилами",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-backup",
+      "title": "NIST CSRC Glossary: backup",
+      "url": "https://csrc.nist.gov/glossary/term/backup",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Копия данных для восстановления; Создание копий, необходимых для восстановления",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-encryption",
+      "title": "NIST CSRC Glossary: encryption",
+      "url": "https://csrc.nist.gov/glossary/term/encryption",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Преобразование открытых данных в шифротекст; Преобразование открытых данных в шифротекст криптографическим алгоритмом",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-information-security",
+      "title": "NIST CSRC Glossary: information security",
+      "url": "https://csrc.nist.gov/glossary/term/information_security",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Конфиденциальность, целостность и доступность информации",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-access-control",
+      "title": "NIST CSRC Glossary: access control",
+      "url": "https://csrc.nist.gov/glossary/term/access_control",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Предоставление или ограничение доступа к ресурсам",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-antivirus-software",
+      "title": "NIST CSRC Glossary: Antivirus Software",
+      "url": "https://csrc.nist.gov/glossary/term/Antivirus_Software",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Средство обнаружения и предотвращения инцидентов с вредоносным ПО",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-term-service-level-agreement",
+      "title": "NIST CSRC Glossary: service level agreement",
+      "url": "https://csrc.nist.gov/glossary/term/service_level_agreement",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Соглашение, определяющее уровень предоставления сервиса",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-dynamics",
+      "title": "OpenStax University Physics Vol. 1, Ch. 3: Introduction",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/3-introduction",
+      "publisher": "OpenStax / Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Вводный абзац: описание движения без анализа причин; Вводный абзац: силы и причины движения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-electricity",
+      "title": "OpenStax Physics, Ch. 18: Key Terms",
+      "url": "https://openstax.org/books/physics/pages/18-key-terms",
+      "publisher": "OpenStax / Rice University",
+      "documentDate": "2020",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Key Terms: capacitor; Key Terms: dielectric, электрическое поле и поляризация; Key Terms: conductor; Key Terms: insulator (только электрический смысл)",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-15",
+      "title": "ГОСТ 1.5-2001",
+      "url": "https://meganorm.ru/Data2/1/4294846/4294846580.htm",
+      "publisher": "Текст стандарта в открытой правовой базе",
+      "documentDate": "2001",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "п. 8.1: индекс межгосударственного стандарта",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-162-fz",
+      "title": "162-ФЗ о стандартизации",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_181810/4ceedc6beeab98acfcffe6b042e41a8319e1c922/",
+      "publisher": "Российская Федерация; текст в КонсультантПлюс",
+      "documentDate": "2015",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "ст. 2, п. 15: определение технических условий",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-grk-48",
+      "title": "Градостроительный кодекс РФ, статья 48",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_51040/b884020ea7453099ba8bc9ca021b84982cadea7d/",
+      "publisher": "Российская Федерация; текст в КонсультантПлюс",
+      "documentDate": "2004",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "ч. 2.1: рабочая документация; ч. 2: проектная документация",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-estd",
+      "title": "ГОСТ Р 3.001-2023",
+      "url": "https://files.stroyinf.ru/Data/816/81643.pdf#page=4",
+      "publisher": "Текст стандарта в открытой правовой базе",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "раздел 4",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-273-qualification",
+      "title": "273-ФЗ об образовании, статья 2",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_140174/b819c620a8c698de35861ad4c9d9696ee0c3ee7a/",
+      "publisher": "Российская Федерация; текст в КонсультантПлюс",
+      "documentDate": "2012",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "п. 5: квалификация в законодательстве об образовании",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-r-15",
+      "title": "ГОСТ Р 1.5-2012",
+      "url": "https://meganorm.ru/Data2/1/4293782/4293782248.htm",
+      "publisher": "Текст стандарта в открытой правовой базе",
+      "documentDate": "2012",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "п. 7.1: обозначение национальных стандартов",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-384-fz",
+      "title": "384-ФЗ о безопасности зданий и сооружений",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_95720/3b42a7dcb451ac17fd8037d55bb6d5709a80aa36/",
+      "publisher": "Российская Федерация; текст в КонсультантПлюс",
+      "documentDate": "2009",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "ст. 42, ч. 2: признание прежних СНиП сводами правил",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-spds",
+      "title": "ГОСТ Р 21.001-2021",
+      "url": "https://files.stroyinf.ru/Data/769/76902.pdf#page=6",
+      "publisher": "Текст стандарта в открытой правовой базе",
+      "documentDate": "2021",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "п. 4.1: состав системы",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-drawings",
+      "title": "ГОСТ Р 2.102-2023",
+      "url": "https://e-ecolog.ru/docs/NGIAvc7M3U2o8JYTMIg5i/full",
+      "publisher": "Текст стандарта в открытой правовой базе",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "пп. 4.2.2–4.2.10: виды чертежей; п. 4.2.14 и приложение А.6",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-sp-48",
+      "title": "СП 48.13330.2019",
+      "url": "https://meganorm.ru/mega_doc/norm_update_05072025/akt_forma/0/sp_48_13330_2019_svod_pravil_organizatsiya_stroitelstva_snip.html",
+      "publisher": "Текст стандарта в открытой правовой базе",
+      "documentDate": "2019",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "п. 3.15 и раздел 6: назначение ППР",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-pp-87",
+      "title": "Постановление Правительства РФ № 87",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_75048/cae383069aa05e04750eb0df525a6c535460cc1a/",
+      "publisher": "Российская Федерация; текст в КонсультантПлюс",
+      "documentDate": "2008",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "п. 23: состав проекта организации строительства",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gk-753",
+      "title": "Гражданский кодекс РФ, статья 753",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_9027/6b2d751a0d605616a9a1012cb7c7fbac1b6d84b3/",
+      "publisher": "Российская Федерация; текст в КонсультантПлюс",
+      "documentDate": "1996",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "п. 4: сдача и приёмка по строительному подряду",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-tz",
+      "title": "ГОСТ 15.016-2016",
+      "url": "https://www.zavodsz.ru/files/gost/0_GOST-15-016-2016.pdf#page=5",
+      "publisher": "Текст стандарта в открытой правовой базе",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "п. 3.1: техническое задание на разработку изделия",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-edu-collegiate",
+      "title": "Минпросвещения России: колледжи и техникумы",
+      "url": "https://edu.gov.ru/press/9990/kolledzhi-i-tehnikumy-federalnogo-proekta-professionalitet-nachnut-priemnuyu-kampaniyu-20-iyunya/",
+      "publisher": "Минпросвещения России",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Вводный абзац: колледжи как организации, предлагающие СПО; Вводный абзац: техникумы как организации, предлагающие СПО",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "materials-20261212-bronze-18175",
+      "title": "ГОСТ 18175-78 — Бронзы безоловянные, обрабатываемые давлением. Марки",
+      "url": "https://meganorm.ru/Data2/1/4294834/4294834920.htm",
+      "publisher": "Госстандарт; открытая копия текста",
+      "documentDate": "1978",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Марка БрБ2, таблица и приложение 1 — бериллиевые бронзы. Открытая копия; паспорт сплава не заменяет.",
+      "access": "public_text",
+      "notes": "Таблица марок в опубликованной копии; применимость к конкретной партии не проверена."
     }
   ],
   "recordEvidence": [
@@ -13092,6 +13455,350 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "Appendix B: Human-machine interface; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кинематика",
+      "sourceId": "dict-20261212-openstax-dynamics",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Вводный абзац: описание движения без анализа причин; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Динамика",
+      "sourceId": "dict-20261212-openstax-dynamics",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Вводный абзац: силы и причины движения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Изоляция",
+      "sourceId": "dict-20261212-openstax-electricity",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Key Terms: insulator (только электрический смысл); редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Диэлектрик",
+      "sourceId": "dict-20261212-openstax-electricity",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Key Terms: dielectric, электрическое поле и поляризация; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Проводник",
+      "sourceId": "dict-20261212-openstax-electricity",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Key Terms: conductor; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Конденсатор",
+      "sourceId": "dict-20261212-openstax-electricity",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Key Terms: capacitor; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Алгоритм",
+      "sourceId": "dict-20261212-nist-term-algorithm",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Определение Algorithm: однозначно заданная последовательность шагов; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Аппаратное обеспечение",
+      "sourceId": "dict-20261212-nist-term-hardware",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Материальные физические компоненты вычислительной системы; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Программное обеспечение",
+      "sourceId": "dict-20261212-nist-term-software",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Программы и связанные с ними данные; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Бит",
+      "sourceId": "dict-20261212-nist-term-bit",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Двоичная цифра: значение 0 или 1; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Байт",
+      "sourceId": "dict-20261212-nist-term-byte",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Последовательность из восьми битов; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Операционная система",
+      "sourceId": "dict-20261212-nist-term-operating-system",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Управление аппаратными ресурсами и предоставление общих служб программам; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Протокол",
+      "sourceId": "dict-20261212-nist-term-protocol",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Правила и форматы обмена между взаимодействующими системами; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сеть",
+      "sourceId": "dict-20261212-nist-term-network",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Взаимосвязанные компоненты сети; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Интерфейс",
+      "sourceId": "dict-20261212-nist-term-interface",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Граница, на которой взаимодействуют системы или компоненты; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "API",
+      "sourceId": "dict-20261212-nist-term-application-programming-interface",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Точка доступа к функциям программного компонента с определёнными правилами; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Бэкап",
+      "sourceId": "dict-20261212-nist-term-backup",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Копия данных для восстановления; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Шифрование",
+      "sourceId": "dict-20261212-nist-term-encryption",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Преобразование открытых данных в шифротекст; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Антивирус",
+      "sourceId": "dict-20261212-nist-term-antivirus-software",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Средство обнаружения и предотвращения инцидентов с вредоносным ПО; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПО",
+      "sourceId": "dict-20261212-nist-term-software",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Программы и связанные с ними данные; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "SLA",
+      "sourceId": "dict-20261212-nist-term-service-level-agreement",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Соглашение, определяющее уровень предоставления сервиса; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Информационная безопасность",
+      "sourceId": "dict-20261212-nist-term-information-security",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Конфиденциальность, целостность и доступность информации; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Контроль доступа",
+      "sourceId": "dict-20261212-nist-term-access-control",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Предоставление или ограничение доступа к ресурсам; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Шифрование данных",
+      "sourceId": "dict-20261212-nist-term-encryption",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Преобразование открытых данных в шифротекст криптографическим алгоритмом; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Резервное копирование",
+      "sourceId": "dict-20261212-nist-term-backup",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Создание копий, необходимых для восстановления; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Квалификация",
+      "sourceId": "dict-20261212-273-qualification",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "п. 5: квалификация в законодательстве об образовании; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Техникум",
+      "sourceId": "dict-20261212-edu-collegiate",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Вводный абзац: техникумы как организации, предлагающие СПО; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Колледж",
+      "sourceId": "dict-20261212-edu-collegiate",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Вводный абзац: колледжи как организации, предлагающие СПО; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Чертёж",
+      "sourceId": "dict-20261212-gost-drawings",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "пп. 4.2.2–4.2.10: виды чертежей; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Спецификация",
+      "sourceId": "dict-20261212-gost-drawings",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "п. 4.2.14 и приложение А.6; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "СНиП",
+      "sourceId": "dict-20261212-384-fz",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ст. 42, ч. 2: признание прежних СНиП сводами правил; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "СПДС",
+      "sourceId": "dict-20261212-gost-spds",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "п. 4.1: состав системы; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ГОСТ",
+      "sourceId": "dict-20261212-gost-15",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "п. 8.1: индекс межгосударственного стандарта; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ЕСТД",
+      "sourceId": "dict-20261212-gost-estd",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "раздел 4; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ТЗ",
+      "sourceId": "dict-20261212-gost-tz",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "п. 3.1: техническое задание на разработку изделия; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ТУ",
+      "sourceId": "dict-20261212-162-fz",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ст. 2, п. 15: определение технических условий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПД",
+      "sourceId": "dict-20261212-grk-48",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ч. 2: проектная документация; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "РД",
+      "sourceId": "dict-20261212-grk-48",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ч. 2.1: рабочая документация; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ППР",
+      "sourceId": "dict-20261212-sp-48",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "п. 3.15 и раздел 6: назначение ППР; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПОС",
+      "sourceId": "dict-20261212-pp-87",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "п. 23: состав проекта организации строительства; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ГОСТ Р",
+      "sourceId": "dict-20261212-gost-r-15",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "п. 7.1: обозначение национальных стандартов; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Акт выполненных работ",
+      "sourceId": "dict-20261212-gk-753",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "п. 4: сдача и приёмка по строительному подряду; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "materials",
+      "recordId": "bronze-alloys",
+      "sourceId": "materials-20261212-bronze-18175",
+      "claimPath": "detail",
+      "verificationStatus": "source_located",
+      "claimScope": "Марка БрБ2, таблица и приложение 1 — бериллиевые бронзы. Открытая копия; паспорт сплава не заменяет."
     }
   ],
   "policy": {

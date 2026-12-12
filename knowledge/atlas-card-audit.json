@@ -4002,7 +4002,7 @@
       "primaryAuthorityLinks": 0,
       "sourceUrls": [
         "https://www.energy.gov/cmei/ito/steam-systems",
-        "https://www.spiraxsarco.com/learn-about-steam/the-boiler-house/shell-boilers?sc_lang=en-GB"
+        "https://www.spiraxsteam.com/learn-about-steam/the-boiler-house/shell-boilers/"
       ],
       "additionalRegistryUrls": [],
       "claimCheckedInRegistry": 1,
@@ -8701,7 +8701,7 @@
       "primaryAuthorityLinks": 0,
       "sourceUrls": [
         "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
-        "https://en.wikipedia.org/wiki/List_of_copper_alloys"
+        "https://queries.copper.org/resources/standards/uns-standard-designations.php"
       ],
       "additionalRegistryUrls": [],
       "claimCheckedInRegistry": 1,
@@ -8730,11 +8730,12 @@
       "page": "https://vremennobeznika.github.io/enjigirling/materials.html#bronze-alloys",
       "priority": "P2",
       "technicalVerification": "не завершена",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "primaryAuthorityLinks": 0,
       "sourceUrls": [
         "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
-        "https://en.wikipedia.org/wiki/List_of_copper_alloys"
+        "https://queries.copper.org/resources/standards/uns-standard-designations.php",
+        "https://meganorm.ru/Data2/1/4294834/4294834920.htm"
       ],
       "additionalRegistryUrls": [],
       "claimCheckedInRegistry": 1,
@@ -10641,10 +10642,10 @@
       "priority": "P2",
       "technicalVerification": "не завершена",
       "sourceCount": 2,
-      "primaryAuthorityLinks": 0,
+      "primaryAuthorityLinks": 1,
       "sourceUrls": [
         "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
-        "https://en.wikipedia.org/wiki/Sulfur"
+        "https://www.usgs.gov/centers/national-minerals-information-center/sulfur-statistics-and-information"
       ],
       "additionalRegistryUrls": [],
       "claimCheckedInRegistry": 1,
@@ -10674,10 +10675,10 @@
       "priority": "P2",
       "technicalVerification": "не завершена",
       "sourceCount": 2,
-      "primaryAuthorityLinks": 0,
+      "primaryAuthorityLinks": 1,
       "sourceUrls": [
         "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
-        "https://en.wikipedia.org/wiki/Phosphate_rock"
+        "https://www.fao.org/4/y5053e/y5053e06.htm"
       ],
       "additionalRegistryUrls": [],
       "claimCheckedInRegistry": 1,
@@ -10707,10 +10708,10 @@
       "priority": "P2",
       "technicalVerification": "не завершена",
       "sourceCount": 2,
-      "primaryAuthorityLinks": 0,
+      "primaryAuthorityLinks": 1,
       "sourceUrls": [
         "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
-        "https://en.wikipedia.org/wiki/Potash"
+        "https://www.usgs.gov/publications/potash-a-vital-agricultural-nutrient-sourced-geologic-deposits"
       ],
       "additionalRegistryUrls": [],
       "claimCheckedInRegistry": 1,
@@ -10802,10 +10803,10 @@
       "priority": "P2",
       "technicalVerification": "не завершена",
       "sourceCount": 2,
-      "primaryAuthorityLinks": 0,
+      "primaryAuthorityLinks": 1,
       "sourceUrls": [
         "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
-        "https://en.wikipedia.org/wiki/Sodium_chloride"
+        "https://www.usgs.gov/centers/national-minerals-information-center/salt-statistics-and-information"
       ],
       "additionalRegistryUrls": [],
       "claimCheckedInRegistry": 1,
@@ -12281,10 +12282,10 @@
       "priority": "P2",
       "technicalVerification": "не завершена",
       "sourceCount": 2,
-      "primaryAuthorityLinks": 0,
+      "primaryAuthorityLinks": 1,
       "sourceUrls": [
         "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
-        "https://en.wikipedia.org/wiki/Manganese"
+        "https://www.usgs.gov/centers/national-minerals-information-center/manganese-statistics-and-information"
       ],
       "additionalRegistryUrls": [],
       "claimCheckedInRegistry": 1,
