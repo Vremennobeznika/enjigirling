@@ -41,9 +41,9 @@
       "ids": [
         "materials-engineer"
       ],
-      "note": "Профессия связана с материалами, технологиями обработки и контролем качества изделий.",
+      "note": "Неофициальная профессиональная дата, которую отмечают в отрасли.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://agjr.ru/press-center/articles/31-yanvarya-mezhdunarodnyy-den-yuvelira-a-byt-li-dnyu-rossiyskogo-yuvelira"
     },
     {
       "rule": "7 февраля",
@@ -56,7 +56,7 @@
       ],
       "note": "Профильная дата для специалистов по робототехнике, автоматике и встраиваемым системам.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://92.mchs.gov.ru/deyatelnost/press-centr/novosti/4675643"
     },
     {
       "rule": "9 февраля",
@@ -87,7 +87,7 @@
       ],
       "note": "Неофициальная дата для специалистов компьютерной отрасли.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://dmi.usue.ru/ob-yavleniya/480-den-kompyutershchika"
     },
     {
       "rule": "1 марта",
@@ -98,7 +98,7 @@
       ],
       "note": "Дата посвящена гражданской защите и системам реагирования на чрезвычайные ситуации.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://mchs.gov.ru/event/civil-defanse-ww"
     },
     {
       "rule": "2@0",
@@ -120,7 +120,7 @@
       ],
       "note": "Инженерные задачи водного хозяйства, гидротехнических сооружений и управления ресурсами.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://www.meteorf.gov.ru/special/press/news/16150/"
     },
     {
       "rule": "7 апреля",
@@ -136,7 +136,7 @@
       ],
       "note": "Дата появления домена .ru и развития российского интернет-пространства.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://www.iana.org/domains/root/db/ru.html"
     },
     {
       "rule": "15 апреля",
@@ -160,7 +160,7 @@
       ],
       "note": "Дата посвящена сохранению культурного наследия и инженерным технологиям реставрации.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://www.icomos.org/agenda/18-april-celebrating-international-day-for-monuments-and-sites/"
     },
     {
       "rule": "26 апреля",
@@ -170,8 +170,8 @@
         "nuclear-engineer"
       ],
       "note": "Дата памяти и осмысления последствий радиационных аварий.",
-      "kind": "editorial",
-      "source": ""
+      "kind": "documented",
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_5978/247d10b68af90f6af20e0682d454c46231efc7d9/"
     },
     {
       "rule": "7 мая",
@@ -195,7 +195,7 @@
       ],
       "note": "Профильная дата науки и технологий света.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://www.unesco.org/en/days/light"
     },
     {
       "rule": "17 мая",
@@ -207,7 +207,7 @@
       ],
       "note": "Дата отрасли электросвязи и информационного общества.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://www.itu.int/en/history/Pages/WTISDEventsCollection.aspx"
     },
     {
       "rule": "20 мая",
@@ -220,7 +220,7 @@
       ],
       "note": "Профессиональная дата измерений, средств измерений и метрологического обеспечения.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://www.bipm.org/en/-/2023-11-21-wmd-unesco-adoption"
     },
     {
       "rule": "-1@0",
@@ -379,9 +379,9 @@
       "ids": [
         "qa-engineer"
       ],
-      "note": "Неофициальная профессиональная дата специалистов по тестированию программного обеспечения.",
+      "note": "Неофициальная профессиональная дата специалистов по тестированию ПО.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://morion.digital/en/news/den-testirovshhika-rezidenty-morion-didzhital-o-svoej-professii/"
     },
     {
       "rule": "256",
@@ -467,7 +467,7 @@
       ],
       "note": "Профессиональная дата архитектуры и проектирования.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://www.uia-architectes.org/en/about/about-the-uia/"
     },
     {
       "rule": "14 октября",
@@ -479,7 +479,7 @@
       ],
       "note": "Дата посвящена международной стандартизации и техническим нормам.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://committee.iso.org/sites/wsd/home.html"
     },
     {
       "rule": "3@0",
@@ -488,9 +488,9 @@
       "ids": [
         "food-engineer"
       ],
-      "note": "Профессиональная дата пищевой промышленности.",
+      "note": "Традиционная дата пищевой отрасли. Отмечается в третье воскресенье октября.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://infocenter.cntd.ru/news/read/konsorcium-kodeks-pozdravliaet-specialistov-s-professionalnym-prazdnikom-dnem-rabotnika-pishhevoi-promyslennosti/novosti-pischevoy-otrasli"
     },
     {
       "rule": "3@0",
@@ -513,7 +513,7 @@
       ],
       "note": "Профессиональная дата кабельной промышленности и электротехнических технологий.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://www.ruscable.ru/news/2026/10/26/Vo_VNIIKP_torzhestvenno_otmetili_Deny_kabelyschika/"
     },
     {
       "rule": "-1@0",
@@ -536,7 +536,7 @@
       ],
       "note": "Профильная дата специалистов механического оборудования и машин.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://brstu.ru/15028-30-oktyabrya-den-inzhenera-mekhanika-2"
     },
     {
       "rule": "1@0",
@@ -561,7 +561,7 @@
       ],
       "note": "Дата популяризации науки и её роли в развитии общества.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://www.unesco.org/en/days/science-peace-development?hub=686"
     },
     {
       "rule": "2@4",
@@ -574,7 +574,7 @@
       ],
       "note": "Дата посвящена качеству продукции, процессов и систем.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://zpp.rospotrebnadzor.ru/news/federal/598963"
     },
     {
       "rule": "16 ноября",
@@ -593,7 +593,7 @@
       ],
       "note": "Профессиональная дата проектирования и инженерной документации.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://spsro.ru/news/den-proektirovshchika-pozdravlenie-2026/"
     },
     {
       "rule": "4 декабря",
@@ -613,7 +613,7 @@
       ],
       "note": "Дата связана с историей отечественной вычислительной техники и информатики.",
       "kind": "editorial",
-      "source": ""
+      "source": "https://www.ras.ru/news/shownews.aspx?id=bd6ba907-7d76-4985-a0d2-7f6d593a8721"
     },
     {
       "rule": "20 декабря",
@@ -673,8 +673,8 @@
         "aerospace-engineer"
       ],
       "note": "Памятная дата развития космонавтики.",
-      "kind": "editorial",
-      "source": ""
+      "kind": "documented",
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_5978/247d10b68af90f6af20e0682d454c46231efc7d9/"
     },
     {
       "rule": "-1@5",

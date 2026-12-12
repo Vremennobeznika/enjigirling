@@ -52,7 +52,7 @@
 Инженерные калькуляторы и практика измерений.
 [Калькуляторы](https://vremennobeznika.github.io/enjigirling/calculator.html)[Измерения](https://vremennobeznika.github.io/enjigirling/measurement-lab.html)
 #### ИИ
-Инструменты, обучение и база знаний для работы с ИИ.
+Промпты, инструменты и материалы для работы с ИИ.
 [Раздел ИИ](https://vremennobeznika.github.io/enjigirling/ai.html)[ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
 ### Каталог профессий
 Поиск по профессиям
@@ -608,9 +608,9 @@
 - **month:** Январь
 - **name:** День ювелира
 - **ids:** ["materials-engineer"]
-- **note:** Профессия связана с материалами, технологиями обработки и контролем качества изделий.
+- **note:** Неофициальная профессиональная дата, которую отмечают в отрасли.
 - **kind:** editorial
-- **source:**
+- **source:** https://agjr.ru/press-center/articles/31-yanvarya-mezhdunarodnyy-den-yuvelira-a-byt-li-dnyu-rossiyskogo-yuvelira
 
 ### День робототехники
 - **rule:** 7 февраля
@@ -619,7 +619,7 @@
 - **ids:** ["robotics-engineer","embedded-engineer","electrical-engineer"]
 - **note:** Профильная дата для специалистов по робототехнике, автоматике и встраиваемым системам.
 - **kind:** editorial
-- **source:**
+- **source:** https://92.mchs.gov.ru/deyatelnost/press-centr/novosti/4675643
 
 ### День работника гражданской авиации — авиационные инженеры
 - **rule:** 9 февраля
@@ -637,7 +637,7 @@
 - **ids:** ["data-engineer","devops-engineer","ml-engineer","security-engineer","cloud-engineer","embedded-engineer","frontend-engineer","backend-engineer","qa-engineer","mobile-engineer"]
 - **note:** Неофициальная дата для специалистов компьютерной отрасли.
 - **kind:** editorial
-- **source:**
+- **source:** https://dmi.usue.ru/ob-yavleniya/480-den-kompyutershchika
 
 ### Всемирный день гражданской обороны — инженеры ГО и ЧС
 - **rule:** 1 марта
@@ -646,7 +646,7 @@
 - **ids:** ["civil-defense-engineer"]
 - **note:** Дата посвящена гражданской защите и системам реагирования на чрезвычайные ситуации.
 - **kind:** editorial
-- **source:**
+- **source:** https://mchs.gov.ru/event/civil-defanse-ww
 
 ### День геодезии и картографии — геодезические инженеры
 - **rule:** 2@0
@@ -664,7 +664,7 @@
 - **ids:** ["water-engineer"]
 - **note:** Инженерные задачи водного хозяйства, гидротехнических сооружений и управления ресурсами.
 - **kind:** editorial
-- **source:**
+- **source:** https://www.meteorf.gov.ru/special/press/news/16150/
 
 ### День рождения Рунета — инженеры связи и IT
 - **rule:** 7 апреля
@@ -673,7 +673,7 @@
 - **ids:** ["telecom-engineer","data-engineer","devops-engineer","cloud-engineer","security-engineer","backend-engineer"]
 - **note:** Дата появления домена .ru и развития российского интернет-пространства.
 - **kind:** editorial
-- **source:**
+- **source:** https://www.iana.org/domains/root/db/ru.html
 
 ### День специалиста по радиоэлектронной борьбе — радиоинженеры
 - **rule:** 15 апреля
@@ -691,7 +691,7 @@
 - **ids:** ["restoration-engineer"]
 - **note:** Дата посвящена сохранению культурного наследия и инженерным технологиям реставрации.
 - **kind:** editorial
-- **source:**
+- **source:** https://www.icomos.org/agenda/18-april-celebrating-international-day-for-monuments-and-sites/
 
 ### День памяти погибших в радиационных авариях — атомные инженеры
 - **rule:** 26 апреля
@@ -699,8 +699,8 @@
 - **name:** День памяти погибших в радиационных авариях — атомные инженеры
 - **ids:** ["nuclear-engineer"]
 - **note:** Дата памяти и осмысления последствий радиационных аварий.
-- **kind:** editorial
-- **source:**
+- **kind:** documented
+- **source:** https://www.consultant.ru/document/cons_doc_LAW_5978/247d10b68af90f6af20e0682d454c46231efc7d9/
 
 ### День радио — радиотехнические и связные инженеры
 - **rule:** 7 мая
@@ -718,7 +718,7 @@
 - **ids:** ["lighting-engineer"]
 - **note:** Профильная дата науки и технологий света.
 - **kind:** editorial
-- **source:**
+- **source:** https://www.unesco.org/en/days/light
 
 ### Всемирный день электросвязи — инженеры связи
 - **rule:** 17 мая
@@ -727,7 +727,7 @@
 - **ids:** ["telecom-engineer","data-engineer"]
 - **note:** Дата отрасли электросвязи и информационного общества.
 - **kind:** editorial
-- **source:**
+- **source:** https://www.itu.int/en/history/Pages/WTISDEventsCollection.aspx
 
 ### Всемирный день метрологии — инженеры КИПиА и метрологи
 - **rule:** 20 мая
@@ -736,7 +736,7 @@
 - **ids:** ["kipia-engineer","asu-tp-designer","standardization-engineer"]
 - **note:** Профессиональная дата измерений, средств измерений и метрологического обеспечения.
 - **kind:** editorial
-- **source:**
+- **source:** https://www.bipm.org/en/-/2023-11-21-wmd-unesco-adoption
 
 ### День химика — химические инженеры
 - **rule:** -1@0
@@ -860,9 +860,9 @@
 - **month:** Сентябрь
 - **name:** День тестировщика — QA-инженеры
 - **ids:** ["qa-engineer"]
-- **note:** Неофициальная профессиональная дата специалистов по тестированию программного обеспечения.
+- **note:** Неофициальная профессиональная дата специалистов по тестированию ПО.
 - **kind:** editorial
-- **source:**
+- **source:** https://morion.digital/en/news/den-testirovshhika-rezidenty-morion-didzhital-o-svoej-professii/
 
 ### День программиста — инженеры программного обеспечения
 - **rule:** 256
@@ -925,7 +925,7 @@
 - **ids:** ["architect-engineer"]
 - **note:** Профессиональная дата архитектуры и проектирования.
 - **kind:** editorial
-- **source:**
+- **source:** https://www.uia-architectes.org/en/about/about-the-uia/
 
 ### Всемирный день стандартов — инженеры по стандартизации
 - **rule:** 14 октября
@@ -934,16 +934,16 @@
 - **ids:** ["standardization-engineer","asu-tp-designer"]
 - **note:** Дата посвящена международной стандартизации и техническим нормам.
 - **kind:** editorial
-- **source:**
+- **source:** https://committee.iso.org/sites/wsd/home.html
 
 ### День работников пищевой промышленности — пищевые инженеры
 - **rule:** 3@0
 - **month:** Октябрь
 - **name:** День работников пищевой промышленности — пищевые инженеры
 - **ids:** ["food-engineer"]
-- **note:** Профессиональная дата пищевой промышленности.
+- **note:** Традиционная дата пищевой отрасли. Отмечается в третье воскресенье октября.
 - **kind:** editorial
-- **source:**
+- **source:** https://infocenter.cntd.ru/news/read/konsorcium-kodeks-pozdravliaet-specialistov-s-professionalnym-prazdnikom-dnem-rabotnika-pishhevoi-promyslennosti/novosti-pischevoy-otrasli
 
 ### День работников дорожного хозяйства — дорожные инженеры
 - **rule:** 3@0
@@ -961,7 +961,7 @@
 - **ids:** ["electrical-engineer"]
 - **note:** Профессиональная дата кабельной промышленности и электротехнических технологий.
 - **kind:** editorial
-- **source:**
+- **source:** https://www.ruscable.ru/news/2026/10/26/Vo_VNIIKP_torzhestvenno_otmetili_Deny_kabelyschika/
 
 ### День работников автомобильного транспорта — автомобильные инженеры
 - **rule:** -1@0
@@ -979,7 +979,7 @@
 - **ids:** ["mechanical-engineer"]
 - **note:** Профильная дата специалистов механического оборудования и машин.
 - **kind:** editorial
-- **source:**
+- **source:** https://brstu.ru/15028-30-oktyabrya-den-inzhenera-mekhanika-2
 
 ### День работников нефтяной и газовой промышленности — инженеры-нефтяники
 - **rule:** 1@0
@@ -997,7 +997,7 @@
 - **ids:** ["astronomer-engineer","materials-engineer","biomedical-engineer","ml-engineer"]
 - **note:** Дата популяризации науки и её роли в развитии общества.
 - **kind:** editorial
-- **source:**
+- **source:** https://www.unesco.org/en/days/science-peace-development?hub=686
 
 ### Всемирный день качества — инженеры по стандартизации и качеству
 - **rule:** 2@4
@@ -1006,7 +1006,7 @@
 - **ids:** ["standardization-engineer","materials-engineer","asu-tp-designer"]
 - **note:** Дата посвящена качеству продукции, процессов и систем.
 - **kind:** editorial
-- **source:**
+- **source:** https://zpp.rospotrebnadzor.ru/news/federal/598963
 
 ### День проектировщика — инженеры-конструкторы и проектировщики
 - **rule:** 16 ноября
@@ -1015,7 +1015,7 @@
 - **ids:** ["pgs-designer","road-designer","electrical-designer","architect-engineer","mechanical-engineer","automotive-engineer","aerospace-engineer","space-engineer","shipbuilding-engineer"]
 - **note:** Профессиональная дата проектирования и инженерной документации.
 - **kind:** editorial
-- **source:**
+- **source:** https://spsro.ru/news/den-proektirovshchika-pozdravlenie-2026/
 
 ### День информатики — инженеры данных и IT
 - **rule:** 4 декабря
@@ -1024,7 +1024,7 @@
 - **ids:** ["data-engineer","devops-engineer","ml-engineer","security-engineer","cloud-engineer","embedded-engineer","frontend-engineer","backend-engineer","qa-engineer","mobile-engineer"]
 - **note:** Дата связана с историей отечественной вычислительной техники и информатики.
 - **kind:** editorial
-- **source:**
+- **source:** https://www.ras.ru/news/shownews.aspx?id=bd6ba907-7d76-4985-a0d2-7f6d593a8721
 
 ### День работника органов безопасности — инженеры информационной безопасности
 - **rule:** 20 декабря
@@ -1068,8 +1068,8 @@
 - **name:** День космонавтики
 - **ids:** ["space-engineer","aerospace-engineer"]
 - **note:** Памятная дата развития космонавтики.
-- **kind:** editorial
-- **source:**
+- **kind:** documented
+- **source:** https://www.consultant.ru/document/cons_doc_LAW_5978/247d10b68af90f6af20e0682d454c46231efc7d9/
 
 ### День сварщика
 - **rule:** -1@5
@@ -10030,7 +10030,7 @@ SMV на изделие, мин
 - **checks:** Распределение гранул, пыль, однородность
 - **materials:** []
 - **profession:** chemical-engineer
-- **sources:** [{"title":"FDA — контроль твёрдых лекарственных форм — обзор; не технологическая инструкция","url":"https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/dosage-form-drug-manufacturers-cgmps-1093"},{"title":"Roller Compaction: Continuous Dry Granulation","url":"https://www.freundglobal.com/technology/roll-compaction-granulation/"}]
+- **sources:** [{"title":"FDA — контроль твёрдых лекарственных форм — обзор; не технологическая инструкция","url":"https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/dosage-form-drug-manufacturers-cgmps-1093"},{"title":"Freund — Roll Compaction (Dry Granulation)","url":"https://www.freundglobal.com/product_category/roll-compaction-granuforce/"}]
 - **evidence:** {"verificationStatus":"source_located","verifiedClaim":"При валковой сухой грануляции порошок уплотняют в ленту или брикеты, затем измельчают в гранулы; добавление жидкости не является необходимым.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 - **reviewStatus:** source_located
 

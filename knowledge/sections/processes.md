@@ -2148,7 +2148,7 @@
 - **checks:** Распределение гранул, пыль, однородность
 - **materials:** []
 - **profession:** chemical-engineer
-- **sources:** [{"title":"FDA — контроль твёрдых лекарственных форм — обзор; не технологическая инструкция","url":"https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/dosage-form-drug-manufacturers-cgmps-1093"},{"title":"Roller Compaction: Continuous Dry Granulation","url":"https://www.freundglobal.com/technology/roll-compaction-granulation/"}]
+- **sources:** [{"title":"FDA — контроль твёрдых лекарственных форм — обзор; не технологическая инструкция","url":"https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/dosage-form-drug-manufacturers-cgmps-1093"},{"title":"Freund — Roll Compaction (Dry Granulation)","url":"https://www.freundglobal.com/product_category/roll-compaction-granuforce/"}]
 - **evidence:** {"verificationStatus":"source_located","verifiedClaim":"При валковой сухой грануляции порошок уплотняют в ленту или брикеты, затем измельчают в гранулы; добавление жидкости не является необходимым.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 - **reviewStatus:** source_located
 

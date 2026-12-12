@@ -40,7 +40,15 @@ test.describe('Инженерный календарь — проверка по
   await page.goto('/calendar.html');
   await page.locator('#searchInput').fill('День робототехники');
   await expect(page.locator('.holiday-card')).toHaveCount(1);
-  await expect(page.locator('.holiday-card .holiday-status')).toContainText('требуется проверка');
+  await expect(page.locator('.holiday-card .holiday-status')).toContainText('Редакционная дата · источник указан');
+  await expect(page.locator('.holiday-card .holiday-source')).toHaveAttribute('href','https://92.mchs.gov.ru/deyatelnost/press-centr/novosti/4675643');
+  await page.locator('#searchInput').fill('День тестировщика');
+  await expect(page.locator('.holiday-card .holiday-status')).toContainText('Редакционная дата · источник указан');
+  await expect(page.locator('.holiday-card .holiday-note')).toContainText('Неофициальная');
+  await expect(page.locator('.holiday-card .holiday-source')).toHaveAttribute('href',/morion\.digital/);
+  await page.locator('#searchInput').fill('День космонавтики');
+  await expect(page.locator('.holiday-card .holiday-status')).toContainText('Дата приведена в правовом справочнике');
+  await expect(page.locator('.holiday-card .holiday-source')).toHaveCount(1);
  });
  test('год 2024 не выдаёт введённый в 2025 праздник за действовавший ранее',async({page})=>{
   await page.goto('/calendar.html');

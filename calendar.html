@@ -181,7 +181,7 @@ function render(){
  <h2 class="holiday-title">${esc(h.name)}</h2>
  <div class="holiday-professions">${h.ids.map(id=>`<a class="prof-chip" href="index.html#profession=${encodeURIComponent(id)}">${esc(pMap.get(id))}</a>`).join('')}</div>
  <p class="holiday-note">${esc(h.note)}</p>
- <span class="holiday-status">${h.kind==='documented'?'Дата приведена в правовом справочнике':'Редакционная дата · требуется проверка источника'}</span>
+ <span class="holiday-status">${h.kind==='documented'?'Дата приведена в правовом справочнике':h.source?'Редакционная дата · источник указан':'Редакционная дата · требуется проверка источника'}</span>
  ${h.source?`<a class="holiday-source" href="${esc(h.source)}" target="_blank" rel="noopener noreferrer">Источник даты ↗</a>`:''}
  </article>`).join('');
  empty.hidden=items.length!==0;grid.dataset.ready='true';

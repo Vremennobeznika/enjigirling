@@ -9,6 +9,7 @@ for(const e of records){
  assert.ok(['documented','editorial'].includes(e.kind),e.name);
  assert.ok(e.ids.length>0,e.name);
  for(const id of e.ids)assert.ok(ids.has(id),e.name+' bad ID '+id);
+ assert.match(e.source,/^https:\/\//,e.name+' has no HTTPS date source');
  if(e.kind==='documented')assert.match(e.source,/^https:\/\/www\.consultant\.ru\//,e.name);
  const key=e.month+'|'+e.name;assert.ok(!unique.has(key),'duplicate '+key);unique.add(key);
  for(const year of [2024,2025,2026,2027,2028,2035]){

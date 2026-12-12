@@ -48,7 +48,7 @@
 Инженерные калькуляторы и практика измерений.
 [Калькуляторы](https://vremennobeznika.github.io/enjigirling/calculator.html)[Измерения](https://vremennobeznika.github.io/enjigirling/measurement-lab.html)
 #### ИИ
-Инструменты, обучение и база знаний для работы с ИИ.
+Промпты, инструменты и материалы для работы с ИИ.
 [Раздел ИИ](https://vremennobeznika.github.io/enjigirling/ai.html)[ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
 ### Каталог профессий
 Поиск по профессиям
