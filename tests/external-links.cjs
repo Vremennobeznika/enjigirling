@@ -40,6 +40,15 @@ const registryFile='knowledge/source-registry.json';
 const registry=JSON.parse(fs.readFileSync(registryFile,'utf8'));
 const referenced=new Set(registry.recordEvidence.map(row=>row.sourceId));
 for(const source of registry.sources)if(referenced.has(source.sourceId))add(source.url,registryFile);
+// The public access-status directory renders its links from a declarative array.
+const accessFile='source-access.js';
+const accessText=fs.readFileSync(accessFile,'utf8');
+const accessPayload=accessText.match(/const rows = (\[[\s\S]*?\n\]);\s*const labels = /);
+if(!accessPayload)throw Error('Missing external-source access inventory');
+for(const row of JSON.parse(accessPayload[1])){
+ add(row[3],accessFile);
+ if(row[6])add(row[6],accessFile);
+}
 // Professional-standard documents live in the UI script; collect literal URLs without executing DOM code.
 const normativeScript=fs.readFileSync('script.js','utf8');
 for(const match of normativeScript.matchAll(/\burl:\s*["'](https?:\/\/[^"']+)["']/g))add(match[1],'script.js');
