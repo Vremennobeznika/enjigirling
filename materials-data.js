@@ -371,7 +371,7 @@ window.engineeringMaterials = [
     "sources": [
       {
         "title": "USDA Forest Service — Wood Handbook (2021)",
-        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"
       },
       {
         "title": "USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials",
@@ -585,11 +585,11 @@ window.engineeringMaterials = [
     "sources": [
       {
         "title": "USDA Forest Service — Wood Handbook (2021)",
-        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"
       },
       {
-        "title": "USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood",
-        "url": "https://research.fs.usda.gov/download/treesearch/62243.pdf"
+        "title": "USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood · начало на с. 95 PDF, 103 МБ",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo158673/pdf/GOVPUB-A13-PURL-gpo158673.pdf#page=95"
       }
     ],
     "evidence": {
@@ -1196,7 +1196,7 @@ window.engineeringMaterials = [
     "sources": [
       {
         "title": "USDA Forest Service — Wood Handbook (2021)",
-        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"
       },
       {
         "title": "USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials",
@@ -3115,11 +3115,11 @@ window.engineeringMaterials = [
     "sources": [
       {
         "title": "USDA Forest Service — Wood Handbook, 2021",
-        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"
       },
       {
-        "title": "USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood",
-        "url": "https://research.fs.usda.gov/download/treesearch/62243.pdf"
+        "title": "USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood · начало на с. 95 PDF, 103 МБ",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo158673/pdf/GOVPUB-A13-PURL-gpo158673.pdf#page=95"
       }
     ],
     "evidence": {
@@ -3148,11 +3148,11 @@ window.engineeringMaterials = [
     "sources": [
       {
         "title": "USDA Forest Service — Wood Handbook, 2021",
-        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"
       },
       {
-        "title": "USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood",
-        "url": "https://research.fs.usda.gov/download/treesearch/62243.pdf"
+        "title": "USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood · начало на с. 95 PDF, 103 МБ",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo158673/pdf/GOVPUB-A13-PURL-gpo158673.pdf#page=95"
       }
     ],
     "evidence": {
@@ -3180,7 +3180,7 @@ window.engineeringMaterials = [
     "sources": [
       {
         "title": "USDA Forest Service — Wood Handbook, 2021",
-        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"
       },
       {
         "title": "USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials",
@@ -3210,7 +3210,7 @@ window.engineeringMaterials = [
     "sources": [
       {
         "title": "USDA Forest Service — Wood Handbook, 2021",
-        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"
       },
       {
         "title": "USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials",
@@ -3240,7 +3240,7 @@ window.engineeringMaterials = [
     "sources": [
       {
         "title": "USDA Forest Service — Wood Handbook, 2021",
-        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"
       },
       {
         "title": "USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials",
@@ -3270,7 +3270,7 @@ window.engineeringMaterials = [
     "sources": [
       {
         "title": "USDA Forest Service — Wood Handbook, 2021",
-        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"
       },
       {
         "title": "USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials",
@@ -3300,7 +3300,7 @@ window.engineeringMaterials = [
     "sources": [
       {
         "title": "USDA Forest Service — Wood Handbook, 2021",
-        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"
       },
       {
         "title": "USDA FPL-GTR-282 — Chapter 11: Wood-Based Composite Materials",
@@ -3332,11 +3332,11 @@ window.engineeringMaterials = [
     "sources": [
       {
         "title": "USDA Forest Service — Wood Handbook, 2021",
-        "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+        "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673"
       },
       {
-        "title": "Wood Handbook 2021 — Chapter 15: Wood Preservatives",
-        "url": "https://research.fs.usda.gov/treesearch/download/62259.pdf"
+        "title": "Wood Handbook 2021 — Chapter 15: Wood Preservatives · начало на с. 365 PDF, 103 МБ",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo158673/pdf/GOVPUB-A13-PURL-gpo158673.pdf#page=365"
       }
     ],
     "evidence": {

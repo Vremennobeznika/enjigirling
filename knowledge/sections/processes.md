@@ -1500,7 +1500,7 @@
 - **checks:** Глубина пропитки, влажность и требования безопасности
 - **materials:** ["timber","birch-plywood"]
 - **profession:** forest-engineer
-- **sources:** [{"title":"US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo11821"},{"title":"Wood Handbook 2021 — Chapter 15: Wood Preservatives","url":"https://research.fs.usda.gov/treesearch/download/62259.pdf"}]
+- **sources:** [{"title":"US Forest Service — справочник о древесине как инженерном материале — обзор; не технологическая инструкция","url":"https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo11821"},{"title":"Wood Handbook 2021 — Chapter 15: Wood Preservatives · начало на с. 365 PDF, 103 МБ","url":"https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo158673/pdf/GOVPUB-A13-PURL-gpo158673.pdf#page=365"}]
 - **evidence:** {"verificationStatus":"source_located","verifiedClaim":"Защитный состав вводят в древесину; эффективность зависит от его удержания, проникновения и породы. Универсальная глубина этим не установлена.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 - **reviewStatus:** source_located
 

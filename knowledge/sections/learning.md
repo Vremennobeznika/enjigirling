@@ -509,12 +509,13 @@
 - **city:** Москва
 - **focus:** Нефтегазовое дело
 - **profile:** Нефтегазовый
-- **site:** https://www.gubkin.ru/
+- **site:** https://priem.gubkin.ru/
+- **siteLabel:** Официальный портал приёма
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://monitoring.miccedu.ru/iam/2025/_vpo/inst.php?id=219
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
-- **siteFetchStatus:** not_retrieved
-- **siteFetchCheckedAt:** 2026-10-22
+- **siteFetchStatus:** fetched
+- **siteFetchCheckedAt:** 2026-12-12
 - **sourceFetchStatus:** fetched
 - **sourceFetchCheckedAt:** 2026-10-22
 - **reviewStatus:** program_verified_with_access_limit
@@ -863,15 +864,15 @@
 - **city:** Ставрополь
 - **focus:** Нефтегаз, IT, строительство
 - **profile:** Классический
-- **site:** https://www.ncfu.ru/
+- **site:** https://sveden.ncfu.ru/sveden/common/
 - **sourceStatus:** official_source_located
-- **sourceUrl:** https://www.ncfu.ru/
-- **sourceType:** institution_home
-- **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
+- **sourceUrl:** https://sveden.ncfu.ru/sveden/common/
+- **sourceType:** institution_record
+- **verifiedScope:** Официальные сведения подтверждают название и статус университета. Условия приёма, стоимость и число мест сверяются отдельно по программе.
 - **siteFetchStatus:** fetched
-- **siteFetchCheckedAt:** 2026-10-22
+- **siteFetchCheckedAt:** 2026-12-12
 - **sourceFetchStatus:** fetched
-- **sourceFetchCheckedAt:** 2026-10-22
+- **sourceFetchCheckedAt:** 2026-12-12
 - **reviewStatus:** program_verified
 - **reviewDate:** 2026-10-22
 - **reviewMethod:** Проверка программы отдельно по официальному первичному источнику с явным ограничением объёма доказательств.
@@ -1628,12 +1629,13 @@
 - **city:** Хабаровск
 - **focus:** Строительство, транспорт
 - **profile:** Технический
-- **site:** https://pnu.edu.ru/
+- **site:** https://abiturtogu.ru/
+- **siteLabel:** Официальный портал приёма
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://monitoring.miccedu.ru/iam/2025/_vpo/inst.php?id=288
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
-- **siteFetchStatus:** not_retrieved
-- **siteFetchCheckedAt:** 2026-10-22
+- **siteFetchStatus:** fetched
+- **siteFetchCheckedAt:** 2026-12-12
 - **sourceFetchStatus:** fetched
 - **sourceFetchCheckedAt:** 2026-10-22
 - **reviewStatus:** program_verified

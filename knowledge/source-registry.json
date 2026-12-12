@@ -634,10 +634,10 @@
     {
       "sourceId": "material-evidence-6",
       "title": "USDA Forest Service — Wood Handbook (2021)",
-      "url": "https://research.fs.usda.gov/fpl/wood-handbook",
-      "publisher": "research.fs.usda.gov",
-      "documentDate": "undated",
-      "checkedAt": "2026-10-22",
+      "url": "https://www.govinfo.gov/app/details/GOVPUB-A13-PURL-gpo158673",
+      "publisher": "USDA Forest Service · U.S. Government Publishing Office (GovInfo)",
+      "documentDate": "2021",
+      "checkedAt": "2026-12-12",
       "appliesTo": "USDA описывает фанеру и древесные композиты; не подтверждены свойства берёзовой фанеры конкретного сорта.",
       "access": "public_abstract_or_overview",
       "notes": "Контекстный источник; не свидетельствует о проверке всех технических характеристик."
@@ -1293,8 +1293,8 @@
     },
     {
       "sourceId": "review-usda-moisture",
-      "title": "USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood",
-      "url": "https://research.fs.usda.gov/download/treesearch/62243.pdf",
+      "title": "USDA FPL-GTR-282 — Chapter 4: Moisture Relations and Physical Properties of Wood · начало на с. 95 PDF, 103 МБ",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo158673/pdf/GOVPUB-A13-PURL-gpo158673.pdf#page=95",
       "publisher": "USDA Forest Service",
       "documentDate": "2021",
       "checkedAt": "2026-10-25",
@@ -1766,8 +1766,8 @@
     },
     {
       "sourceId": "review-usda-preserve",
-      "title": "Wood Handbook 2021 — Chapter 15: Wood Preservatives",
-      "url": "https://research.fs.usda.gov/treesearch/download/62259.pdf",
+      "title": "Wood Handbook 2021 — Chapter 15: Wood Preservatives · начало на с. 365 PDF, 103 МБ",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo158673/pdf/GOVPUB-A13-PURL-gpo158673.pdf#page=365",
       "publisher": "USDA Forest Service",
       "documentDate": "2021",
       "checkedAt": "2026-10-25",
@@ -7156,10 +7156,10 @@
     },
     {
       "sourceId": "glossary-structural-mechanical-shaft",
-      "title": "СПбГТИ · учебный источник по валам и осям",
-      "url": "https://technolog.edu.ru/public/userfiles/files/120/Mehanika.pdf#page=185",
-      "publisher": "Санкт-Петербургский государственный технологический институт",
-      "documentDate": "undated",
+      "title": "КФУ · Детали машин и конструирование, 2021 · раздел 17 «Валы и оси», с. 77",
+      "url": "https://dspace.kpfu.ru/xmlui/bitstream/handle/net/163255/Detali_mashin_i_konstruirovanie_2021__1_.pdf?sequence=1#page=77",
+      "publisher": "Казанский федеральный университет",
+      "documentDate": "2021",
       "checkedAt": "2026-12-12",
       "appliesTo": "Понятие в указанном разделе и отрасли. Применимость к объекту и конкретным работам отдельно не устанавливается.",
       "access": "public_abstract_or_overview",
@@ -20729,8 +20729,8 @@
       "sourceId": "glossary-structural-mechanical-shaft",
       "claimPath": "def",
       "verificationStatus": "source_located",
-      "claimScope": "СПбГТИ, учебный раздел «Валы и оси», стр. 185 PDF. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
-      "reviewScope": "СПбГТИ, учебный раздел «Валы и оси», стр. 185 PDF. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+      "claimScope": "КФУ, учебное пособие «Детали машин и конструирование», 2021, раздел 17 «Валы и оси», с. 77. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "КФУ, учебное пособие «Детали машин и конструирование», 2021, раздел 17 «Валы и оси», с. 77. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
     },
     {
       "recordType": "dictionary",
@@ -20738,8 +20738,8 @@
       "sourceId": "glossary-structural-mechanical-shaft",
       "claimPath": "def",
       "verificationStatus": "source_located",
-      "claimScope": "СПбГТИ, учебный раздел «Валы и оси», стр. 185 PDF. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
-      "reviewScope": "СПбГТИ, учебный раздел «Валы и оси», стр. 185 PDF. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
+      "claimScope": "КФУ, учебное пособие «Детали машин и конструирование», 2021, раздел 17 «Валы и оси», с. 77. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись.",
+      "reviewScope": "КФУ, учебное пособие «Детали машин и конструирование», 2021, раздел 17 «Валы и оси», с. 77. Редакционное определение; состояние конкретного объекта, допуск и выбор нормы не проверялись."
     },
     {
       "recordType": "dictionary",
