@@ -169,7 +169,7 @@ console.log('OK: responsive navigation enabled once on every page with keyboard 
 
 for(const page of allPages){
  const html=fs.readFileSync(page,'utf8');
- assert.equal(html.split('src="site-shell.js"').length-1,1,page+': shared shell missing or duplicated');
+ assert.equal([...html.matchAll(/src=\"site-shell\.js(?:\?v=[a-z0-9-]+)?\"/gi)].length,1,page+': shared shell missing or duplicated');
 }
 const shell=fs.readFileSync('site-shell.js','utf8');
 assert.ok(shell.includes('site-footer-links'),'shared footer links missing');
@@ -339,7 +339,7 @@ const sharedStyles = fs.readFileSync('section-ui.css', 'utf8');
 for (const file of ['index.html','calendar.html','resources.html','dictionary.html','map.html','calculator.html','compare.html','processes.html','materials.html']) {
   const html = fs.readFileSync(file, 'utf8');
   assert.match(html, /<main\b/i, file + ': missing main landmark');
-  assert.match(html, /src="site-shell\.js"/, file + ': missing common shell');
+  assert.match(html, /src="site-shell\.js(?:\?v=[a-z0-9-]+)?"/i, file + ': missing common shell');
   assert.match(html, /src="navigation\.js(?:\?[^"]*)?"/, file + ': missing common navigation');
   assert.match(html, /href="section-ui\.css(?:\?[^"]*)?"/, file + ': missing shared responsive styles');
   const navItems = (html.match(/class="eng-tab(?: active)?"/g) || []).length;

@@ -24,6 +24,13 @@ const dictionaryData=fs.readFileSync('dictionary-data.js');
         route=>route.fulfill({status:200,contentType:'application/javascript; charset=utf-8',body:dictionaryData}));
     }
     await page.goto('http://127.0.0.1:'+port+'/'+name,{waitUntil:'networkidle'});
+    // Normalize only the explicitly retired destinations on the old baseline.
+    // The full page is still compared, including the remaining footer.
+    if(port===8766) await page.evaluate(()=>{
+      const old=Array.from(document.querySelectorAll('footer a')).find(a=>a.textContent==='Канал редакции в Telegram');
+      if(old){const p=old.closest('p');if(p)p.textContent='© 2026 ENJIGIRLING · Редакционный инженерный справочник.';}
+      document.querySelectorAll('a[href*="://web.tribute.tg/"],a[href="https://t.me/enjigirling"]').forEach(a=>a.remove());
+    });
     await page.evaluate(()=>document.fonts.ready);
     const image=PNG.sync.read(await page.screenshot({fullPage:true,animations:'disabled'}));
     await page.close();
