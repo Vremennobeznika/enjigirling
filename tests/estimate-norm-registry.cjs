@@ -64,8 +64,8 @@ assert.equal(byId("bridge").catalog.changes.length,5);
 assert.ok(registry.catalogEvidence(byId("firepower")).conflict.includes("СП 6.13130.2021"));
 assert.match(dateStatus("firepower","2026-06-28"),/раньше введения/);
 assert.match(dateStatus("firepower","2026-06-29"),/поправок — 1, более поздних — 1/);
-assert.equal(official.length,13);
-assert.equal(official.flatMap(x=>x.catalog.changes).length,22);
+assert.equal(official.length,14);
+assert.equal(official.flatMap(x=>x.catalog.changes).length,23);
 assert.ok(ids({name:"Проектирование моста"}).includes("bridge-design"));
 assert.ok(!ids({name:"Ремонт моста"}).includes("bridge-design"));
 assert.ok(ids({name:"Организация строительства"}).includes("organization"));
@@ -88,3 +88,10 @@ for(const name of ["Монтаж видеокамер","Прокладка ин�
  assert.ok(!ids({name}).includes("pue-cable-lines"),name);
 }
 assert.match(byId("pue-cable-lines").scope,/П\. 2\.3\.1/);
+
+assert.ok(ids({name:"Проверка рабочей документации"}).includes("spds-docs"));
+assert.ok(!ids({name:"Монтаж видеокамер"}).includes("spds-docs"));
+assert.ok(!ids({name:"Проект договора"}).includes("spds-docs"));
+assert.match(dateStatus("spds-docs","2026-03-31"),/раньше введения/);
+assert.match(dateStatus("spds-docs","2026-04-01"),/поправок — 0, более поздних — 1/);
+assert.match(dateStatus("spds-docs","2026-08-27"),/поправок — 1/);
