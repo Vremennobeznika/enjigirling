@@ -27,8 +27,8 @@ test('resources directory: categories, alphabetical sort, search, reset and list
   await expect(cards.first()).toBeVisible();
   await expect(page.locator('#resourcesGrid')).toContainText('КОМПАС-3D');
   await page.locator('#resourceSearch').fill('SOLIDWORKS');
-  await expect(cards.filter({hasText:'SOLIDWORKS: с чего начать'})).toHaveAttribute('href','https://blogs.solidworks.com/products/solidworks/beginners-guide-to-solidworks/');
-  await expect(cards.filter({hasText:'SOLIDWORKS API: макросы и автоматизация'})).toHaveAttribute('href','https://www.solidworks.com/sites/default/files/api_fundamentals_training_course.pdf#page=4');
+  await expect(cards.filter({hasText:'SOLIDWORKS: обучение и поддержка'})).toHaveAttribute('href','https://www.solidworks.com/support/training');
+  await expect(cards.filter({hasText:'SOLIDWORKS API: макросы и автоматизация'})).toHaveAttribute('href','https://www.solidworks.com/support/training/api-fundamentals');
   await page.locator('#resourceSearch').clear();
   await expect(page.locator('#resourcesGrid')).not.toContainText('GitVerse');
   await expect(page.locator('#resourcesFilter button[title="Разработка ПО"]')).toHaveCount(0);
