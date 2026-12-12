@@ -346,3 +346,19 @@ test('dictionary: power line, overhead line and cable line link their own scope'
   await expect(card.locator('a[href="'+source+'"]')).toBeVisible();
  }
 });
+
+test('dictionary: a standard is not an automatically mandatory technical regulation',async({page})=>{
+ const checks=[
+  ['Стандарт','Обязательность конкретного документа устанавливают отдельно','https://www.consultant.ru/document/cons_doc_LAW_181810/0b41c80a4b380c5845a29b37afa6f49390738b18/'],
+  ['Технический регламент','обязательными требованиями','https://www.consultant.ru/document/cons_doc_LAW_40241/4ceedc6beeab98acfcffe6b042e41a8319e1c922/'],
+  ['Визуально-измерительный контроль','не подтверждает отсутствие скрытых дефектов','https://protect.gost.ru/gost/details/55afa067-6474-4e7a-b158-ddfcfb254be1']
+ ];
+ for(const [term,fragment,source] of checks){
+  await page.goto(base+'dictionary.html?q='+encodeURIComponent(term));
+  const card=page.locator('article').filter({has:page.getByRole('heading',{name:term,exact:true})});
+  await expect(card).toHaveCount(1);
+  await expect(card.locator('.eng-desc')).toContainText(fragment);
+  await card.getByText('Источники',{exact:true}).click();
+  await expect(card.locator('a[href="'+source+'"]')).toBeVisible();
+ }
+});
