@@ -408,11 +408,20 @@
     link.target = '_blank';
     return link;
   };
+  let nextBadge = 0;
+  function descriptionIds(anchor) {
+    return (anchor.getAttribute('aria-describedby') || '').split(/\s+/).filter(Boolean);
+  }
   function decorate(anchor) {
     if (anchor.classList.contains('source-access-directory')) return;
     if (anchor.dataset.sourceAccess && anchor.dataset.sourceAccessHref === anchor.href) return;
     const mark = anchor.querySelector(':scope > [data-source-access-badge="true"]');
-    if (mark) mark.remove();
+    if (mark) {
+      const remaining = descriptionIds(anchor).filter(id => id !== mark.id);
+      if (remaining.length) anchor.setAttribute('aria-describedby', remaining.join(' '));
+      else anchor.removeAttribute('aria-describedby');
+      mark.remove();
+    }
     delete anchor.dataset.sourceAccess;
     delete anchor.dataset.sourceAccessHref;
     const row = index.get(anchor.href);
@@ -425,7 +434,12 @@
     const badge = create('small', ' · ' + labelsOnLink[kind]);
     badge.dataset.sourceAccessBadge = 'true';
     badge.title = row[5];
+    // Present the status as a description without changing the source link's name.
+    badge.setAttribute('aria-hidden', 'true');
+    do { badge.id = 'external-access-description-' + (++nextBadge); }
+    while (document.getElementById(badge.id));
     anchor.append(badge);
+    anchor.setAttribute('aria-describedby', [...descriptionIds(anchor), badge.id].join(' '));
   }
   function collect(root) {
     if (root instanceof HTMLAnchorElement && root.hasAttribute('href')) decorate(root);

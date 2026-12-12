@@ -22,9 +22,12 @@ test('source access: exact badges, preserved links, repeatable rendering', async
   },scoping);
   const el=page.locator('#source-access-test');
   await expect(el.locator('[data-source-access-badge]')).toHaveText(' · доступ не подтверждён');
+  await expect(el).toHaveAccessibleName('Тест ссылки');
+  await expect(el).toHaveAccessibleDescription(/доступ не подтверждён/);
   await expect(el).toHaveAttribute('href',scoping);
   await el.evaluate(a=>{a.href='https://example.test/unreviewed';});
   await expect(el.locator('[data-source-access-badge]')).toHaveCount(0);
+  await expect(el).not.toHaveAttribute('aria-describedby');
   await expect(el).toHaveAttribute('href','https://example.test/unreviewed');
 });
 
