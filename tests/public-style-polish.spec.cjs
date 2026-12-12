@@ -118,3 +118,48 @@ for(const width of [320,390,1366])for(const theme of ['dark','light']){
   }
  });
 }
+
+for(const width of [320,390,800,1366]){
+ test(`ИИШНИЦА: usable prompt and QA at ${width}px`,async({page})=>{
+  const fs=require('node:fs/promises');
+  await page.route(url=>!['127.0.0.1','localhost'].includes(url.hostname),r=>r.abort());
+  await page.setViewportSize({width,height:820});
+  await page.addInitScript(theme=>localStorage.setItem('theme',theme),width%2===0&&width!==390?'dark':'light');
+  await page.goto('/iishnitsa.html');
+  const promptLink=page.getByRole('link',{name:'Конструктор промптов',exact:true});
+  const qaLink=page.getByRole('link',{name:'Конструктор матриц QA',exact:true});
+  for(const n of [promptLink,qaLink,page.getByRole('link',{name:'Скачать ИИШНИЦУ — ZIP'})]){
+   await expect(n).toBeVisible();
+   expect(await n.boundingBox()).toMatchObject({height:expect.any(Number)});
+   const r=await n.boundingBox();expect(r.y+r.height).toBeLessThan(820);
+  }
+  await promptLink.click();
+  await expect(page).toHaveURL(/#prompt-constructor$/);
+  await page.getByRole('textbox',{name:'Задача (обязательно)'}).fill('Проверить выгрузку Excel');
+  await page.getByRole('button',{name:'Сформировать промпт'}).click();
+  await expect(page.locator('#promptResult')).toHaveValue(/Проверить выгрузку Excel/);
+  const pd=page.waitForEvent('download');await page.locator('#promptDownload').click();
+  expect(await fs.readFile(await (await pd).path(),'utf8')).toContain('Проверить выгрузку Excel');
+  await qaLink.click();
+  await expect(page).toHaveURL(/#qa-constructor$/);
+  await page.locator('#qaTask').fill('Проверить выгрузку Excel');
+  await page.getByRole('button',{name:'Сформировать матрицу'}).click();
+  await expect(page.locator('#qaRows details')).toHaveCount(4);
+  const evidence=page.getByRole('textbox',{name:'QA-01 Доказательство'});
+  await expect(evidence).toBeVisible();
+  await evidence.fill('Учебный протокол 1');
+  await page.getByRole('combobox',{name:'QA-01 Статус'}).selectOption('Пройдено');
+  await expect(page.locator('#qaResult')).toHaveValue(/Пройдено \| Учебный протокол 1/);
+  await page.locator('#qaRows summary').nth(1).click();
+  await expect(page.getByRole('textbox',{name:'QA-02 Критерий'})).toBeVisible();
+  expect(await page.locator('#qaRows').evaluate(n=>n.scrollWidth-n.clientWidth)).toBeLessThanOrEqual(1);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth)).toBeLessThanOrEqual(1);
+  const dl=page.waitForEvent('download');await page.locator('#qaCsv').click();
+  expect(await fs.readFile(await(await dl).path(),'utf8')).toContain('Учебный протокол 1');
+  await page.locator('#qaAdd').click();
+  await expect(page.getByRole('textbox',{name:'QA-05 Проверка'})).toBeFocused();
+  await page.getByRole('button',{name:'Удалить QA-05'}).click();
+  await expect(page.locator('#qaRows details')).toHaveCount(4);
+  await expect(page.locator('#qaResult')).toHaveValue(/Учебный протокол 1/);
+ });
+}

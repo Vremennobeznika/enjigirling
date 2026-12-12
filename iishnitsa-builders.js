@@ -30,10 +30,43 @@ function csv(rows){const q=x=>'"'+String(x).replace(/^(?:\s*[=+\-@]|[\t\r\n])/,"
  $('promptDownload').addEventListener('click',()=>out.value?download('prompt.md',out.value,'text/markdown;charset=utf-8'):ps.textContent='Сначала сформируйте промпт.');
  let rows=[],task='';const body=$('qaRows'),status=$('qaStatus'),result=$('qaResult');
  function refresh(){result.value=asMarkdown(rows,task);status.textContent=decision(rows);}
- function render(){body.replaceChildren();for(const r of rows){const tr=document.createElement('tr');for(const k of ['id','area','item','method','criterion','priority','status','evidence']){const td=document.createElement('td');if(k==='id'){td.textContent=r[k];}else{let el;if(k==='status'||k==='priority'){el=document.createElement('select');for(const v of (k==='status'?['Не проверено','Пройдено','Не пройдено','Заблокировано']:['Критический','Высокий','Средний','Низкий'])){const o=document.createElement('option');o.value=v;o.textContent=v;el.append(o);}}else{el=document.createElement('textarea');el.rows=3;}el.value=r[k];el.setAttribute('aria-label',r.id+' '+({area:'Область',item:'Проверка',method:'Метод',criterion:'Критерий',priority:'Приоритет',status:'Статус',evidence:'Доказательство'}[k]));el.addEventListener('input',()=>{r[k]=el.value;refresh();});td.append(el);}tr.append(td);}const td=document.createElement('td'),b=document.createElement('button');b.type='button';b.textContent='Удалить';b.setAttribute('aria-label','Удалить '+r.id);b.addEventListener('click',()=>{rows=rows.filter(x=>x!==r);render();});td.append(b);tr.append(td);body.append(tr);}refresh();}
+ const fieldLabels={area:'Область',item:'Проверка',method:'Метод',criterion:'Критерий',priority:'Приоритет',status:'Статус',evidence:'Доказательство'};
+ function render(openId,focusField,focusSummary){
+  const keep=new Set(Array.from(body.querySelectorAll('details[open]'),el=>el.dataset.id));
+  body.replaceChildren();
+  rows.forEach((r,i)=>{
+   const check=document.createElement('details');check.className='qa-row';check.dataset.id=r.id;
+   check.open=openId?r.id===openId||keep.has(r.id):keep.has(r.id)||(!keep.size&&i===0);
+   const summary=document.createElement('summary'),code=document.createElement('strong'),name=document.createElement('span');
+   code.textContent=r.id;name.textContent=r.item||'Новая проверка';summary.append(code,name);check.append(summary);
+   const fields=document.createElement('div');fields.className='qa-row-fields';
+   for(const [k,label] of Object.entries(fieldLabels)){
+    const field=document.createElement('label'), title=document.createElement('span');title.textContent=label;
+    field.className='qa-field-'+k;field.append(title);let el;
+    if(k==='status'||k==='priority'){
+     el=document.createElement('select');
+     const values=k==='status'?['Не проверено','Пройдено','Не пройдено','Заблокировано']:['Критический','Высокий','Средний','Низкий'];
+     for(const v of values){const o=document.createElement('option');o.value=v;o.textContent=v;el.append(o);}
+    }else{
+     el=document.createElement(k==='area'?'input':'textarea');
+     if(k!=='area')el.rows=3;
+    }
+    el.value=r[k];el.setAttribute('aria-label',r.id+' '+label);
+    el.addEventListener('input',()=>{r[k]=el.value;if(k==='item')name.textContent=r.item||'Новая проверка';refresh();});
+    field.append(el);fields.append(field);
+   }
+   const actions=document.createElement('div'),b=document.createElement('button');
+   actions.className='qa-row-actions';b.type='button';b.textContent='Удалить';b.setAttribute('aria-label','Удалить '+r.id);
+   b.addEventListener('click',()=>{rows=rows.filter(x=>x!==r);render(null,null,rows[i]?.id||rows[i-1]?.id||'');});
+   actions.append(b);check.append(fields,actions);body.append(check);
+  });
+  refresh();
+  if(focusField)body.querySelector('details[data-id="'+openId+'"] .qa-field-'+focusField+' textarea')?.focus();
+  if(focusSummary!==undefined)(focusSummary?body.querySelector('details[data-id="'+focusSummary+'"] summary'):$('qaAdd'))?.focus();
+ }
  $('qaTask').addEventListener('input',()=>{task=$('qaTask').value.trim();if(rows.length)refresh();});
- $('qaBuilder').addEventListener('submit',e=>{e.preventDefault();if(!$('qaTask').value.trim()){status.textContent='Введите содержательную задачу.';return;}if(rows.length&&!confirm('Заменить текущую матрицу? Несохранённые изменения будут потеряны.'))return;task=$('qaTask').value;rows=buildRows($('qaDomain').value,$('qaCustom').value);render();});
- $('qaAdd').addEventListener('click',()=>{task=$('qaTask').value.trim();if(!task){status.textContent='Введите задачу перед добавлением проверки.';return;}let n=1;while(rows.some(r=>r.id==='QA-'+String(n).padStart(2,'0')))n++;rows.push({id:'QA-'+String(n).padStart(2,'0'),area:'',item:'',method:'',criterion:'',priority:'Критический',status:'Не проверено',evidence:''});render();});
+ $('qaBuilder').addEventListener('submit',e=>{e.preventDefault();if(!$('qaTask').value.trim()){status.textContent='Введите содержательную задачу.';return;}if(rows.length&&!confirm('Заменить текущую матрицу? Несохранённые изменения будут потеряны.'))return;task=$('qaTask').value;rows=buildRows($('qaDomain').value,$('qaCustom').value);body.replaceChildren();render();});
+ $('qaAdd').addEventListener('click',()=>{task=$('qaTask').value.trim();if(!task){status.textContent='Введите задачу перед добавлением проверки.';return;}let n=1;while(rows.some(r=>r.id==='QA-'+String(n).padStart(2,'0')))n++;rows.push({id:'QA-'+String(n).padStart(2,'0'),area:'',item:'',method:'',criterion:'',priority:'Критический',status:'Не проверено',evidence:''});render(rows.at(-1).id,'item');});
  $('qaCopy').addEventListener('click',()=>rows.length?copy(result.value,status):status.textContent='Сначала создайте матрицу.');
  $('qaMd').addEventListener('click',()=>rows.length?download('qa-matrix.md',result.value,'text/markdown;charset=utf-8'):status.textContent='Сначала создайте матрицу.');
  $('qaCsv').addEventListener('click',()=>rows.length?download('qa-matrix.csv',csv(rows),'text/csv;charset=utf-8'):status.textContent='Сначала создайте матрицу.');
