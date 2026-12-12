@@ -265,7 +265,14 @@ $("backup").onclick=()=>{const data={version:1,exportedAt:new Date().toISOString
 $("restore").onclick=()=>$("backupFile").click();
 $("backupFile").onchange=async e=>{const f=e.target.files?.[0];if(!f)return;try{if(f.size>1000000)throw Error("Слишком большой файл");const raw=JSON.parse(await f.text());if(confirm(Array.isArray(raw.backups)?"Восстановить последнюю защитную копию из файла? Текущие данные будут сохранены отдельно, автосинхронизация отключится.":"Заменить ВСЕ локальные отметки и списки данными из файла? Сначала будет сохранена защитная копия, автосинхронизация отключится.")){const message=restore(raw);$("cloudStatus").textContent=message;$("autoSyncStatus").textContent="Автосинхронизация выключена после восстановления."}}catch(err){alert("Не удалось восстановить: "+err.message)}finally{e.target.value=""}};
 window.addEventListener("storage",e=>{if(Object.values(KEYS).includes(e.key))draw()});window.addEventListener("focus",draw);document.addEventListener("visibilitychange",()=>{if(!document.hidden)draw()});
-const LIFE_ENDPOINT="https://functions.yandexcloud.net/d4ed26vrlmb1uk22m3b7";
+const LIFE_ENDPOINT="https://zjdkuntjulbrijecvkqs.supabase.co/functions/v1/life-sync";
+if (localStorage.getItem("life-sync-endpoint-v1") === "https://functions.yandexcloud.net/d4ed26vrlmb1uk22m3b7") {
+  // A restored server may have an older snapshot. Keep local data until the owner opts in again.
+  localStorage.setItem("life-sync-auto-v1", "off");
+  localStorage.removeItem("life-sync-state-v2");
+  sessionStorage.removeItem("life-sync-revision-v1");
+  localStorage.setItem("life-sync-endpoint-v1", LIFE_ENDPOINT);
+}
 const LIFE_TOKEN_SHA256="d218f1b19b8297372b649695b50dd046dc0947e3372fd7a5fc420c18734c58f4";
 const SAVED_TOKEN_KEY="life-sync-secret-saved-v1";
 const savedToken=localStorage.getItem(SAVED_TOKEN_KEY)||"";
