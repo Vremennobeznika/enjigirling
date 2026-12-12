@@ -6737,7 +6737,7 @@
       "id": "term:227",
       "type": "term",
       "title": "Тахеометр",
-      "description": "Геодезический прибор для измерения расстояний, углов и координат точек.",
+      "description": "Геодезический прибор, который измеряет горизонтальные и вертикальные углы и расстояния. По ним при известном положении и ориентировании прибора вычисляют координаты точек.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B0%D1%85%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6745,7 +6745,7 @@
       "id": "term:228",
       "type": "term",
       "title": "Нивелир",
-      "description": "Геодезический прибор для определения превышений и высот точек.",
+      "description": "Геодезический прибор для определения разности высот. При геометрическом нивелировании её получают по отсчётам на рейках; чтобы получить отметку новой точки, нужна исходная отметка.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%B8%D0%B2%D0%B5%D0%BB%D0%B8%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6753,7 +6753,7 @@
       "id": "term:229",
       "type": "term",
       "title": "Координаты",
-      "description": "Величины, определяющие положение точки на местности или в пространстве.",
+      "description": "Числа, задающие положение точки в выбранной системе отсчёта. В геодезии одни и те же числа нельзя сравнивать без знания их системы координат.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%BE%D0%BE%D1%80%D0%B4%D0%B8%D0%BD%D0%B0%D1%82%D1%8B",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6793,7 +6793,7 @@
       "id": "term:234",
       "type": "term",
       "title": "Тяга",
-      "description": "Сила, создаваемая двигателем для движения транспортного средства.",
+      "description": "В аэродинамике: сила, которую создаёт движитель, например воздушный винт, чтобы перемещать аппарат. Тяга и сопротивление воздуха — разные силы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D1%8F%D0%B3%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6801,7 +6801,7 @@
       "id": "term:235",
       "type": "term",
       "title": "Аэродинамика",
-      "description": "Наука о движении воздуха и взаимодействии его с телами.",
+      "description": "Раздел механики, изучающий движение воздуха и его взаимодействие с телами. Сопротивление и подъёмная сила относятся к аэродинамическим силам.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D1%8D%D1%80%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6809,7 +6809,7 @@
       "id": "term:236",
       "type": "term",
       "title": "Обтекаемость",
-      "description": "Свойство формы тела снижать сопротивление воздуха при движении.",
+      "description": "Характеристика формы тела с точки зрения его взаимодействия с потоком. Когда сравнивают аэродинамическое сопротивление форм, сравнение проводят при одинаковых условиях потока.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%B1%D1%82%D0%B5%D0%BA%D0%B0%D0%B5%D0%BC%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6977,7 +6977,7 @@
       "id": "term:257",
       "type": "term",
       "title": "Ресурс",
-      "description": "Наработка изделия до предельного состояния, установленная нормативными документами.",
+      "description": "В теории надёжности: суммарная наработка до предельного состояния, считая от начала эксплуатации или её возобновления после ремонта. Наработку можно выражать в часах работы, циклах или пробеге; это не обязательно календарный срок службы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B5%D1%81%D1%83%D1%80%D1%81",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6985,7 +6985,7 @@
       "id": "term:258",
       "type": "term",
       "title": "Ремонт",
-      "description": "Восстановление работоспособности оборудования или конструкций.",
+      "description": "В отношении техники: комплекс действий по восстановлению исправности, работоспособности и ресурса объекта или его частей. Обслуживание в отличие от ремонта поддерживает состояние.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B5%D0%BC%D0%BE%D0%BD%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7001,7 +7001,7 @@
       "id": "term:260",
       "type": "term",
       "title": "Техническое обслуживание",
-      "description": "Плановые работы по поддержанию оборудования в исправном состоянии.",
+      "description": "В технике: работы и организационные действия, которые поддерживают работоспособность или исправность объекта. Обслуживание может требоваться не только при работе, но и при хранении или перевозке.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7481,7 +7481,7 @@
       "id": "term:320",
       "type": "term",
       "title": "ТР",
-      "description": "Текущий ремонт — плановый ремонт для поддержания оборудования в рабочем состоянии.",
+      "description": "Текущий ремонт техники: плановый ремонт для обеспечения или восстановления работоспособности. Обычно заменяют или восстанавливают отдельные легкодоступные части.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%A0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7489,7 +7489,7 @@
       "id": "term:321",
       "type": "term",
       "title": "КР",
-      "description": "Капитальный ремонт — полное восстановление ресурса оборудования или здания.",
+      "description": "Капитальный ремонт техники: плановый ремонт с восстановлением исправности и полного или близкого к полному ресурса. Может включать восстановление или замену базовых частей; это не определение капремонта здания.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%A0",
       "dataset": "knowledge/dictionary.json"
     },
