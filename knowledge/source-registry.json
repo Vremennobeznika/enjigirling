@@ -5514,6 +5514,193 @@
       "appliesTo": "Определения Quality Control и Quality Assurance",
       "access": "public_text",
       "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-estd-b12",
+      "title": "ГОСТ 3.1109-82 · Термины ЕСТД (текст с Изменением № 1)",
+      "url": "https://xn--c1ad2agd.xn--p1ai/documents/prod/gost_gosudarstvennyj-standart/18/gost_76186.html",
+      "publisher": "Госстандарт СССР; опубликованный текст",
+      "documentDate": "ред. 01.05.1984",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Пункт 1; терминология изготовления и ремонта изделий; Пункт 2; терминология изготовления и ремонта изделий; Пункт 52–53; терминология изготовления и ремонта изделий; Пункт 54; терминология изготовления и ремонта изделий; Пункт 67–69; терминология изготовления и ремонта изделий; Пункт 101–102; терминология изготовления и ремонта изделий; Пункт 95; терминология изготовления и ремонта изделий; Пункт 94–95; терминология изготовления и ремонта изделий; Пункт 72; терминология изготовления и ремонта изделий; Пункт 81; терминология изготовления и ремонта изделий; Пункт 82–83; терминология изготовления и ремонта изделий; П. 6, 8–9; технологический документ и комплектность",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-turningHtml",
+      "title": "Sandvik Coromant: Turning formulas and definitions",
+      "url": "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions/general-turning-formulas-definitions",
+      "publisher": "Sandvik Coromant",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Таблица обозначений v_c, f_n и a_p для точения; Cutting speed v_c, RPM n; Feed per revolution f_n; пример для точения; Cutting depth a_p и схема наружного точения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-asqGloss",
+      "title": "ASQ: Quality Glossary",
+      "url": "https://asq.org/quality-resources/quality-glossary",
+      "publisher": "ASQ",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Nonconformity; Defect и Nonconformity",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-isoQms",
+      "title": "ISO 9000:2026 · Quality management — Fundamentals and vocabulary",
+      "url": "https://www.iso.org/standard/9000",
+      "publisher": "ISO",
+      "documentDate": "05.2026",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "FAQ: Difference between ISO 9000 and ISO 9001",
+      "access": "public_abstract_or_overview",
+      "notes": "Проверена официальная аннотация; полный стандарт не проверялся."
+    },
+    {
+      "sourceId": "dict-20261212-step242",
+      "title": "ISO 10303-242:2025: обмен данными об изделии",
+      "url": "https://www.iso.org/standard/84300.html",
+      "publisher": "ISO",
+      "documentDate": "2025",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Официальная область приложения AP242; пример прикладного протокола STEP",
+      "access": "public_abstract_or_overview",
+      "notes": "Проверена официальная аннотация; полный стандарт не проверялся."
+    },
+    {
+      "sourceId": "dict-20261212-stlFam",
+      "title": "Library of Congress: STL File Format Family",
+      "url": "https://loc.gov/preservation/digital/formats/fdd/fdd000504.shtml",
+      "publisher": "Library of Congress",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Описание формата и двух вариантов STL",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-dxfHelp",
+      "title": "Autodesk: About Drawing Interchange File Formats (DXF)",
+      "url": "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-DXF/files/GUID-73E9E797-3BAA-4795-BBD8-4CE7A03E93CF.htm",
+      "publisher": "Autodesk",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение: ASCII и Binary DXF",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-pdmSi",
+      "title": "Siemens: Product Data Management",
+      "url": "https://www.siemens.com/en-us/technology/product-data-management-pdm/",
+      "publisher": "Siemens",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Overview и What is product data management?",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-plmSi",
+      "title": "Siemens: Product Lifecycle Management",
+      "url": "https://www.siemens.com/en-us/solutions/product-lifecycle-management-plm/",
+      "publisher": "Siemens",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Overview: функции PLM и связь подразделений",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-isoConfig",
+      "title": "ISO/TC 176: ISO 10007:2017",
+      "url": "https://committee.iso.org/sites/tc176/home/projects/published/iso-10007-2017.html",
+      "publisher": "ISO/TC 176",
+      "documentDate": "2017",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Обзор процессов configuration identification, change control, status accounting и audit",
+      "access": "public_abstract_or_overview",
+      "notes": "Проверена официальная аннотация; полный стандарт не проверялся."
+    },
+    {
+      "sourceId": "dict-20261212-autoBodies",
+      "title": "Autodesk: Fusion Models (B-Rep and Geometry)",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-360-API/files/BRepGeometry_UM.htm",
+      "publisher": "Autodesk",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Introduction: geometric description of solid or surface model; Introduction: tightly closed volume",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-autoSurface",
+      "title": "Autodesk: Solids from surfaces",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-Model/files/GUID-70C61E8C-C0B5-4381-89EF-B100DEC4149A.htm",
+      "publisher": "Autodesk",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Описание перехода от поверхности к телу",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-autoParams",
+      "title": "Autodesk: Parameters in Fusion",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-Model/files/SLD-MODIFY-PARAMETERS.htm",
+      "publisher": "Autodesk",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Параметры модели и пользователя",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-autoAssembly",
+      "title": "Autodesk: Assembly relationships",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-Assemble/files/ASM-JOINTS.htm",
+      "publisher": "Autodesk",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Assembly relationships: положение и степени свободы",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-autoWs",
+      "title": "Autodesk: Fusion Workspaces",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-GetStarted/files/GS-WORKSPACES.htm",
+      "publisher": "Autodesk",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Electronics workspace; Design и Electronics workspaces; граница задач",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-autoPost",
+      "title": "Autodesk: Post processing",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-CAM/files/MFG-POST-PROCESSING-OVERVIEW.htm",
+      "publisher": "Autodesk",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Output и назначение постпроцессора; Выходной NC-файл и выбор постпроцессора для контроллера",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-asqCritical",
+      "title": "ASQ: Quality Glossary, Letter C",
+      "url": "https://asq.org/quality-resources/quality-glossary/c",
+      "publisher": "ASQ",
+      "documentDate": "без даты",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Classification of defects: critical и необходимость критериев для изделия",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
     }
   ],
   "recordEvidence": [
@@ -15812,6 +15999,326 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "Диаграмма растяжения, максимум условного напряжения и последующий разрыв; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Токарная обработка",
+      "sourceId": "review-sandvik-turning",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Разд. What is turning?; общая схема работы; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технологический процесс",
+      "sourceId": "dict-20261212-gost-estd-b12",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пункт 1; терминология изготовления и ремонта изделий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технологическая документация",
+      "sourceId": "dict-20261212-gost-estd-b12",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 6, 8–9; технологический документ и комплектность; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технологическая операция",
+      "sourceId": "dict-20261212-gost-estd-b12",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пункт 2; терминология изготовления и ремонта изделий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технологический переход",
+      "sourceId": "dict-20261212-gost-estd-b12",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пункт 52–53; терминология изготовления и ремонта изделий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Норма времени",
+      "sourceId": "dict-20261212-gost-estd-b12",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пункт 81; терминология изготовления и ремонта изделий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Штучное время",
+      "sourceId": "dict-20261212-gost-estd-b12",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пункт 72; терминология изготовления и ремонта изделий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Подготовительно-заключительное время",
+      "sourceId": "dict-20261212-gost-estd-b12",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пункт 82–83; терминология изготовления и ремонта изделий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Дефект",
+      "sourceId": "dict-20261212-asqGloss",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Defect и Nonconformity; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Несоответствие",
+      "sourceId": "dict-20261212-asqGloss",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Nonconformity; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Критический дефект",
+      "sourceId": "dict-20261212-asqCritical",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Classification of defects: critical и необходимость критериев для изделия; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "СМК",
+      "sourceId": "dict-20261212-isoQms",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "FAQ: Difference between ISO 9000 and ISO 9001; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Установ",
+      "sourceId": "dict-20261212-gost-estd-b12",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пункт 54; терминология изготовления и ремонта изделий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Припуск",
+      "sourceId": "dict-20261212-gost-estd-b12",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пункт 67–69; терминология изготовления и ремонта изделий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Заготовка",
+      "sourceId": "dict-20261212-gost-estd-b12",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пункт 101–102; терминология изготовления и ремонта изделий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Оснастка",
+      "sourceId": "dict-20261212-gost-estd-b12",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пункт 94–95; терминология изготовления и ремонта изделий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Приспособление",
+      "sourceId": "dict-20261212-gost-estd-b12",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пункт 95; терминология изготовления и ремонта изделий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Режим резания",
+      "sourceId": "dict-20261212-turningHtml",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Таблица обозначений v_c, f_n и a_p для точения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Скорость резания",
+      "sourceId": "dict-20261212-turningHtml",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Cutting speed v_c, RPM n; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Подача",
+      "sourceId": "dict-20261212-turningHtml",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Feed per revolution f_n; пример для точения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Глубина резания",
+      "sourceId": "dict-20261212-turningHtml",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Cutting depth a_p и схема наружного точения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "3D-модель",
+      "sourceId": "dict-20261212-autoBodies",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Introduction: geometric description of solid or surface model; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Параметрическое моделирование",
+      "sourceId": "dict-20261212-autoParams",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Параметры модели и пользователя; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Твердотельное моделирование",
+      "sourceId": "dict-20261212-autoBodies",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Introduction: tightly closed volume; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Поверхностное моделирование",
+      "sourceId": "dict-20261212-autoSurface",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Описание перехода от поверхности к телу; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сборка",
+      "sourceId": "dict-20261212-autoAssembly",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Assembly relationships: положение и степени свободы; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "PDM",
+      "sourceId": "dict-20261212-pdmSi",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Overview и What is product data management?; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "PLM",
+      "sourceId": "dict-20261212-plmSi",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Overview: функции PLM и связь подразделений; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ECAD",
+      "sourceId": "dict-20261212-autoWs",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Electronics workspace; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "MCAD",
+      "sourceId": "dict-20261212-autoWs",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Design и Electronics workspaces; граница задач; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "DXF",
+      "sourceId": "dict-20261212-dxfHelp",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение: ASCII и Binary DXF; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "STEP",
+      "sourceId": "dict-20261212-step242",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Официальная область приложения AP242; пример прикладного протокола STEP; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "STL",
+      "sourceId": "dict-20261212-stlFam",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Описание формата и двух вариантов STL; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "G-код",
+      "sourceId": "dict-20261212-autoPost",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Выходной NC-файл и выбор постпроцессора для контроллера; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Постпроцессор",
+      "sourceId": "dict-20261212-autoPost",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Output и назначение постпроцессора; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Управление конфигурацией",
+      "sourceId": "dict-20261212-isoConfig",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Обзор процессов configuration identification, change control, status accounting и audit; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Надёжность",
+      "sourceId": "dict-20261212-reliability",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 5 и примечание о составляющих надёжности; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Безотказность",
+      "sourceId": "dict-20261212-reliability",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 6 и пояснение А.2; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Ремонтопригодность",
+      "sourceId": "dict-20261212-reliability",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 8 и пояснение А.4; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Ресурсные испытания",
+      "sourceId": "dict-20261212-reliability",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 139 и пояснение А.32; предел наработки — п. 28; редакционное определение, без расширения на другие нормы или области."
     }
   ],
   "policy": {

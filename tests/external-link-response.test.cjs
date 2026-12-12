@@ -1,6 +1,6 @@
 'use strict';
 const assert=require('node:assert/strict');
-const {isAccessChallenge}=require('./external-link-response.cjs');
+const {isAccessChallenge,semanticResponseIssue}=require('./external-link-response.cjs');
 const html=(text,extra={})=>new Response(text,{headers:{'content-type':'text/html; charset=utf-8',...extra}});
 (async()=>{
   assert.equal(await isAccessChallenge(html('<title>Checking your browser</title>')),true);
@@ -13,5 +13,13 @@ const html=(text,extra={})=>new Response(text,{headers:{'content-type':'text/htm
   const chunks=['<html><title>Checking ', 'your browser</title></html>'].map(x=>Buffer.from(x));
   const split=new Response(new ReadableStream({pull(c){chunks.length?c.enqueue(chunks.shift()):c.close();}}),{headers:{'content-type':'text/html'}});
   assert.equal(await isAccessChallenge(split),true);
-  console.log('8/8 link response checks passed');
+  assert.equal(await semanticResponseIssue(html('<title>Ошибка 404</title>'),'https://example.test/article'),'missing_page_title');
+  assert.equal(await semanticResponseIssue(html('<title>404 — Page not found</title>'),'https://example.test/article'),'missing_page_title');
+  assert.equal(await semanticResponseIssue(html('<title>Engineering journal: 404 reports</title>'),'https://example.test/article'),null);
+  assert.equal(await semanticResponseIssue(html('<title>Publisher generic page</title>'),'https://example.test/announcement.PDF?lang=ru#page=1'),'pdf_returned_html');
+  assert.equal(await semanticResponseIssue(html('<title>Access denied</title>'),'https://example.test/resource.pdf'),'access_challenge');
+  assert.equal(await semanticResponseIssue(new Response('%PDF-1.6',{headers:{'content-type':'application/pdf'}}),'https://example.test/resource.pdf'),null);
+  assert.equal(await semanticResponseIssue(new Response('%PDF-1.6',{headers:{'content-type':'application/octet-stream'}}),'https://example.test/resource.pdf'),null);
+  assert.equal(await semanticResponseIssue(html('<title>HTML with PDFs</title>'),'https://example.test/resource?next=one.pdf'),null);
+  console.log('16/16 link response checks passed');
 })().catch(err=>{console.error(err);process.exitCode=1;});

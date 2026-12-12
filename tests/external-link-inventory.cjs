@@ -5,12 +5,22 @@ const urls=new Map(inventory.map(row=>[row.url,row.sources]));
 const districts=vm.runInNewContext(fs.readFileSync('map-data.js','utf8')+';federalDistricts',{}, {timeout:3000});
 const schools=districts.flatMap(d=>[...(d.universities||[]),...(d.colleges||[])]);
 assert.equal(schools.length,80);
-let count=0;
-function check(value){
+function check(value,source,found){
  if(typeof value==='string'&&/^https?:\/\//.test(value)){
-  assert.ok(urls.get(value)?.includes('map-data.js'),'education URL omitted from audit: '+value);count++;
- }else if(Array.isArray(value))value.forEach(check);
- else if(value&&typeof value==='object')Object.values(value).forEach(check);
+  assert.ok(urls.get(value)?.includes(source),source+' URL omitted from audit: '+value);found.add(value);
+ }else if(Array.isArray(value))value.forEach(x=>check(x,source,found));
+ else if(value&&typeof value==='object')Object.values(value).forEach(x=>check(x,source,found));
 }
-schools.forEach(check);
-console.log('PASS: all '+count+' education URL occurrences across 80 schools are included in the external-link inventory; no HTTP requests made.');
+const education=new Set();
+schools.forEach(s=>check(s,'map-data.js',education));
+const norms=new Set();
+const registry=require('../estimate-norm-registry.js').records;
+assert.ok(registry.length>=38,'normative registry unexpectedly shortened');
+registry.forEach(r=>check(r,'estimate-norm-registry.js',norms));
+assert.ok(norms.size>=74,'normative sources unexpectedly shortened');
+const atlas=new Set(), calc={window:{}};
+vm.runInNewContext(fs.readFileSync('calculator-atlas-data.js','utf8'),calc,{timeout:3000});
+assert.ok(calc.window.calculatorAtlasGroups.length>=34,'calculator groups unexpectedly shortened');
+calc.window.calculatorAtlasGroups.forEach(r=>check(r,'calculator-atlas-data.js',atlas));
+assert.ok(atlas.size>0,'calculator source inventory is empty');
+console.log('PASS: '+education.size+' unique education URLs across 80 schools, '+norms.size+' normative URLs across '+registry.length+' records, and '+atlas.size+' calculator-atlas URLs. No HTTP requests made.');

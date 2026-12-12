@@ -1,13 +1,17 @@
 'use strict';
 
 const blockedTitles = /^(?:checking (?:your|the) browser(?: before accessing(?: .*)?)?|just a moment|access denied|attention required(?:\s*\|\s*cloudflare)?|verify (?:that )?you (?:are|['’]re) (?:human|not a robot))[\s.!…]*$/i;
+const missingTitles = /^(?:(?:error|ошибка)\s+)?(?:404|410)(?:\s*[-–—:|]\s*(?:page not found|not found|gone|страница не найдена))?$|^(?:page not found|not found|страница не найдена)[.!]?$/i;
 const byteLimit = 48 * 1024;
 
-async function isAccessChallenge(response) {
-  if (response.headers.get('cf-mitigated')?.trim().toLowerCase() === 'challenge') return true;
-  if (!/^text\/html(?:\s*;|$)/i.test(response.headers.get('content-type')?.trim() || '')) return false;
+async function semanticResponseIssue(response, requestedUrl = response.url) {
+  if (response.headers.get('cf-mitigated')?.trim().toLowerCase() === 'challenge') return 'access_challenge';
+  if (!/^(?:text\/html|application\/xhtml\+xml)(?:\s*;|$)/i.test(response.headers.get('content-type')?.trim() || '')) return null;
+  let expectsPdf = false;
+  try { expectsPdf = /\.pdf$/i.test(new URL(requestedUrl).pathname); } catch {}
+  const fallback = expectsPdf ? 'pdf_returned_html' : null;
   const reader = response.body?.getReader();
-  if (!reader) return false;
+  if (!reader) return fallback;
   const decoder = new TextDecoder();
   let examined = 0;
   let html = '';
@@ -19,14 +23,20 @@ async function isAccessChallenge(response) {
       examined += bytes.length;
       html += decoder.decode(bytes, {stream:true});
       const match = html.match(/<title\b[^>]*>([^<]{1,400})<\/title\s*>/i);
-      if (match) return blockedTitles.test(match[1].replace(/&(?:nbsp|#160);/gi,' ').trim());
+      if (match) {
+        const title = match[1].replace(/&(?:nbsp|#160);/gi,' ').trim();
+        if (blockedTitles.test(title)) return 'access_challenge';
+        if (missingTitles.test(title)) return 'missing_page_title';
+        return fallback;
+      }
       if (/<\/head\s*>/i.test(html)) break;
     }
-    return false;
+    return fallback;
   } finally {
     await reader.cancel().catch(()=>{});
     reader.releaseLock();
   }
 }
 
-module.exports={isAccessChallenge};
+const isAccessChallenge = async response => (await semanticResponseIssue(response)) === 'access_challenge';
+module.exports={semanticResponseIssue,isAccessChallenge};
