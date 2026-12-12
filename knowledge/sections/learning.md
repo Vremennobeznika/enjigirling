@@ -213,7 +213,7 @@
 - **city:** Санкт-Петербург
 - **focus:** Ракетостроение, авиация
 - **profile:** Оборонпром
-- **site:** https://www.voenmeh.ru/
+- **site:** https://voenmeh.ru/
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://priem.voenmeh.ru/napr-bak-spec
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
@@ -274,7 +274,7 @@
 - **city:** Калининград
 - **focus:** Судостроение, холодильная техника
 - **profile:** Технический
-- **site:** https://www.klgtu.ru/
+- **site:** https://klgtu.ru/
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://monitoring.miccedu.ru/iam/2025/_vpo/inst.php?id=1601
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
@@ -1683,7 +1683,7 @@
 - **city:** Хабаровск
 - **focus:** Железнодорожный транспорт, транспортные технологии
 - **profile:** Техникум
-- **site:** https://www.py16dv.ru/
+- **site:** https://py16dv.ru/
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://py16dv.ru/abiturientu/pravila-prijoma
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.

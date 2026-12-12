@@ -3240,80 +3240,80 @@
     },
     {
       "sourceId": "addition-2026-10-27-dfm",
-      "title": "DFM — проектирование с учётом изготовления",
-      "url": "https://en.wikipedia.org/wiki/Design_for_manufacturability",
-      "publisher": "Wikipedia contributors",
+      "title": "Boothroyd Dewhurst: What is DFMA?",
+      "url": "https://www.dfma.com/resources/what-is-dfma.asp",
+      "publisher": "Boothroyd Dewhurst",
       "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Редакционное определение или обзор технологического маршрута; не подтверждает применимость к конкретному изделию.",
-      "access": "public_overview",
-      "notes": "Открытый текст прочитан; полные стандарты и критерии соответствия не проверялись."
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Step two: Design for Manufacture",
+      "access": "public_text",
+      "notes": "Подтверждена только указанная часть определения."
     },
     {
       "sourceId": "addition-2026-10-27-dft",
-      "title": "DFT — проектирование с учётом тестирования",
-      "url": "https://en.wikipedia.org/wiki/Design_for_testing",
-      "publisher": "Wikipedia contributors",
-      "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Редакционное определение или обзор технологического маршрута; не подтверждает применимость к конкретному изделию.",
-      "access": "public_overview",
-      "notes": "Открытый текст прочитан; полные стандарты и критерии соответствия не проверялись."
+      "title": "Siemens EDA: Proactive Design for Test (DFT) best practices",
+      "url": "https://blogs.sw.siemens.com/electronic-systems-design/2022/05/11/proactive-design-for-test-dft-best-practices/",
+      "publisher": "Siemens EDA",
+      "documentDate": "2022-05-11",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Проектирование схемы и физический доступ к тестовым точкам",
+      "access": "public_text",
+      "notes": "Подтверждена только указанная часть определения."
     },
     {
       "sourceId": "addition-2026-10-27-dfa",
-      "title": "DFA — проектирование с учётом сборки",
-      "url": "https://en.wikipedia.org/wiki/Design_for_assembly",
-      "publisher": "Wikipedia contributors",
+      "title": "Boothroyd Dewhurst: What is DFMA?",
+      "url": "https://www.dfma.com/resources/what-is-dfma.asp",
+      "publisher": "Boothroyd Dewhurst",
       "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Редакционное определение или обзор технологического маршрута; не подтверждает применимость к конкретному изделию.",
-      "access": "public_overview",
-      "notes": "Открытый текст прочитан; полные стандарты и критерии соответствия не проверялись."
+      "checkedAt": "2026-12-12",
+      "appliesTo": "DFMA principles; Step one: Design for Assembly",
+      "access": "public_text",
+      "notes": "Подтверждена только указанная часть определения."
     },
     {
       "sourceId": "addition-2026-10-27-emc",
-      "title": "ЭМС — электромагнитная совместимость",
-      "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BC%D0%B0%D0%B3%D0%BD%D0%B8%D1%82%D0%BD%D0%B0%D1%8F_%D1%81%D0%BE%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C",
-      "publisher": "Wikipedia contributors",
-      "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Редакционное определение или обзор технологического маршрута; не подтверждает применимость к конкретному изделию.",
-      "access": "public_overview",
-      "notes": "Открытый текст прочитан; полные стандарты и критерии соответствия не проверялись."
+      "title": "IEC CISPR: Guidance on SmartGrid EMC",
+      "url": "https://assets.iec.ch/public/miscfiles/other/CISPR_1270e_INF_SG_Guide.pdf#page=8",
+      "publisher": "IEC CISPR",
+      "documentDate": "2014",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "п. 3.1, Electromagnetic compatibility",
+      "access": "public_text",
+      "notes": "Подтверждена только указанная часть определения."
     },
     {
       "sourceId": "addition-2026-10-27-fdm",
-      "title": "FDM/FFF — печать методом экструзии нити",
-      "url": "https://en.wikipedia.org/wiki/Fused_filament_fabrication",
-      "publisher": "Wikipedia contributors",
-      "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Редакционное определение или обзор технологического маршрута; не подтверждает применимость к конкретному изделию.",
-      "access": "public_overview",
-      "notes": "Открытый текст прочитан; полные стандарты и критерии соответствия не проверялись."
+      "title": "Autodesk: FFF and FDM 3D printing",
+      "url": "https://www.autodesk.com/solutions/fff-fdm-3d-printing-software",
+      "publisher": "Autodesk",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "What is FFF and FDM 3D printing, and how do they work?",
+      "access": "public_text",
+      "notes": "Подтверждена только указанная часть определения."
     },
     {
       "sourceId": "addition-2026-10-27-cleanroom",
-      "title": "Чистое помещение",
-      "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B8%D1%81%D1%82%D0%BE%D0%B5_%D0%BF%D0%BE%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5",
-      "publisher": "Wikipedia contributors",
-      "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Редакционное определение или обзор технологического маршрута; не подтверждает применимость к конкретному изделию.",
-      "access": "public_overview",
-      "notes": "Открытый текст прочитан; полные стандарты и критерии соответствия не проверялись."
+      "title": "ISO 14644-1:2015 — Classification of air cleanliness by particle concentration",
+      "url": "https://www.iso.org/standard/14644-1",
+      "publisher": "ISO",
+      "documentDate": "2015-12",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Официальная аннотация: классификация по концентрации взвешенных частиц",
+      "access": "public_abstract_or_overview",
+      "notes": "Проверена официальная аннотация; полный стандарт не проверялся."
     },
     {
       "sourceId": "addition-2026-10-27-verification",
-      "title": "Поверка",
-      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0",
-      "publisher": "Wikipedia contributors",
-      "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Редакционное определение или обзор технологического маршрута; не подтверждает применимость к конкретному изделию.",
-      "access": "public_overview",
-      "notes": "Открытый текст прочитан; полные стандарты и критерии соответствия не проверялись."
+      "title": "102-ФЗ — Основные понятия",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_77904/4ceedc6beeab98acfcffe6b042e41a8319e1c922/",
+      "publisher": "Российская Федерация; текст в КонсультантПлюс",
+      "documentDate": "2008-06-26",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "ст. 2, п. 17: определение поверки",
+      "access": "public_text",
+      "notes": "Подтверждена только указанная часть определения."
     },
     {
       "sourceId": "addition-2026-10-27-vim",
@@ -3372,25 +3372,740 @@
     },
     {
       "sourceId": "addition-2026-10-27-eskd",
-      "title": "ЕСКД",
-      "url": "https://ru.wikipedia.org/wiki/Единая_система_конструкторской_документации",
-      "publisher": "Wikipedia contributors",
-      "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Редакционное определение или обзор технологического маршрута; не подтверждает применимость к конкретному изделию.",
-      "access": "public_overview",
-      "notes": "Повторное открытие 27.10.2026: HTTP 200, определение сопоставлено с открытым текстом статьи. Первоначальная попытка вернула HTTP 403. Полные стандарты не проверялись."
+      "title": "ГОСТ Р 2.001-2023 — ЕСКД. Общие положения",
+      "url": "https://protect.gost.ru/gost/details/edfb5cc2-2d7a-4024-ab8d-233b0aeed47b",
+      "publisher": "Росстандарт",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Область применения и назначение комплекса",
+      "access": "public_abstract_or_overview",
+      "notes": "Проверена официальная аннотация; полный стандарт не проверялся."
     },
     {
       "sourceId": "addition-2026-10-27-roughness",
-      "title": "Шероховатость",
-      "url": "https://ru.wikipedia.org/wiki/Шероховатость_поверхности",
-      "publisher": "Wikipedia contributors",
+      "title": "NIST: Components of Surface Topography",
+      "url": "https://pml.nist.gov/VSC/Help/Filters/Surface_Topography.jsp",
+      "publisher": "NIST",
       "documentDate": "undated",
-      "checkedAt": "2026-10-27",
-      "appliesTo": "Редакционное определение или обзор технологического маршрута; не подтверждает применимость к конкретному изделию.",
-      "access": "public_overview",
-      "notes": "Повторное открытие 27.10.2026: HTTP 200, определение сопоставлено с открытым текстом статьи. Первоначальная попытка вернула HTTP 403. Полные стандарты не проверялись."
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Roughness, Waviness, and Form",
+      "access": "public_text",
+      "notes": "Подтверждена только указанная часть определения."
+    },
+    {
+      "sourceId": "dict-20261212-edu-273-10",
+      "title": "273-ФЗ, статья 10: уровни образования",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_140174/1a45a123ee3e2f6e74cac4d567d8881ba35fb291/",
+      "publisher": "Российская Федерация; текст в КонсультантПлюс",
+      "documentDate": "2012-12-29",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "ч. 5, п. 2; ч. 5, п. 3; ч. 5, пп. 2–4",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-edu-273-69",
+      "title": "273-ФЗ, статья 69: высшее образование",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_140174/779e21e98202dcc3c9d0dd5994c7d061e7ab1f5f/",
+      "publisher": "Российская Федерация; текст в КонсультантПлюс",
+      "documentDate": "2012-12-29",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "ч. 3: допуск при высшем образовании любого уровня",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-edu-273-76",
+      "title": "273-ФЗ, статья 76: дополнительное профессиональное образование",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_140174/18ecc06c654c0f2e1ffdf7fa3f8c1ef137f01615/",
+      "publisher": "Российская Федерация; текст в КонсультантПлюс",
+      "documentDate": "2012-12-29",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "ч. 2–5: виды программ и правила допуска",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-edu-273-68",
+      "title": "273-ФЗ, статья 68: среднее профессиональное образование",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_140174/b5aa6861b80b655407fb9f2cb31bb368546dc741/",
+      "publisher": "Российская Федерация; текст в КонсультантПлюс",
+      "documentDate": "2012-12-29",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "ч. 1: кого готовят программы СПО",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-edu-273-11",
+      "title": "273-ФЗ, статья 11: образовательные стандарты",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_140174/dfbe1cf7aa2e2acfd7b8e7ad37cdf71b759c539d/",
+      "publisher": "Российская Федерация; текст в КонсультантПлюс",
+      "documentDate": "2012-12-29",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "ч. 3: структура, условия, результаты освоения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-aws-etl",
+      "title": "AWS: Extract, Transform, Load",
+      "url": "https://aws.amazon.com/what-is/etl/",
+      "publisher": "Amazon Web Services",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "What is ETL?: три стадии; ETL vs. ELT: преобразование после загрузки; How does ETL work?: последовательность стадий",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-aws-dwh",
+      "title": "AWS: What is a Data Warehouse?",
+      "url": "https://aws.amazon.com/what-is/data-warehouse/",
+      "publisher": "Amazon Web Services",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "What is a data warehouse?: объединение данных для аналитики",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-aws-datalake",
+      "title": "AWS: What is a Data Lake?",
+      "url": "https://aws.amazon.com/what-is/data-lake/",
+      "publisher": "Amazon Web Services",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "What is a data lake?: хранение разных форматов и последующая аналитика",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-anomaly-detection",
+      "title": "Google ML Glossary: Anomaly detection",
+      "url": "https://developers.google.com/machine-learning/glossary#anomaly-detection",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Anomaly detection: выброс или нетипичное наблюдение",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-regression-model",
+      "title": "Google ML Glossary: Regression model",
+      "url": "https://developers.google.com/machine-learning/glossary#regression-model",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Regression model: предсказание количественной величины",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-classification-model",
+      "title": "Google ML Glossary: Classification model",
+      "url": "https://developers.google.com/machine-learning/glossary#classification-model",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Classification model: прогноз класса",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-clustering",
+      "title": "Google ML Glossary: Clustering",
+      "url": "https://developers.google.com/machine-learning/glossary#clustering",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Clustering: группировка похожих примеров",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-training-set",
+      "title": "Google ML Glossary: Training set",
+      "url": "https://developers.google.com/machine-learning/glossary#training-set",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Training set: подмножество для обучения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-test-set",
+      "title": "Google ML Glossary: Test set",
+      "url": "https://developers.google.com/machine-learning/glossary#test-set",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Test set: отложенные данные для проверки обученной модели",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-overfitting",
+      "title": "Google ML Glossary: Overfitting",
+      "url": "https://developers.google.com/machine-learning/glossary#overfitting",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Overfitting: хорошее соответствие обучающим данным и слабое обобщение",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-inference",
+      "title": "Google ML Glossary: Inference",
+      "url": "https://developers.google.com/machine-learning/glossary#inference",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Inference: применение обученной модели к входным данным",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-embedding-vector",
+      "title": "Google ML Glossary: Embedding vector",
+      "url": "https://developers.google.com/machine-learning/glossary#embedding-vector",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Embedding vector: числовое представление в контексте машинного обучения; Embedding vector: числовое представление признаков; семантическая близость зависит от модели",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-fine-tuning",
+      "title": "Google ML Glossary: Fine-tuning",
+      "url": "https://developers.google.com/machine-learning/glossary#fine-tuning",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Fine-tuning: дополнительное обучение готовой модели для конкретной задачи",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-prompt",
+      "title": "Google ML Glossary: Prompt",
+      "url": "https://developers.google.com/machine-learning/glossary#prompt",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Prompt: вход, направляющий ответ языковой модели",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-hallucination",
+      "title": "Google ML Glossary: Hallucination",
+      "url": "https://developers.google.com/machine-learning/glossary#hallucination",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Hallucination: правдоподобный, но фактически неверный вывод",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-retrieval-augmented-generation-rag",
+      "title": "Google ML Glossary: RAG",
+      "url": "https://developers.google.com/machine-learning/glossary#retrieval-augmented-generation-rag",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "RAG: извлечение и использование релевантных документов при генерации",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-google-ml-model",
+      "title": "Google ML Glossary: Model",
+      "url": "https://developers.google.com/machine-learning/glossary#model",
+      "publisher": "Google for Developers",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Model: структура и обучаемые параметры для обработки входных данных",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-rfc-json",
+      "title": "RFC 8259: JSON",
+      "url": "https://www.rfc-editor.org/rfc/rfc8259.html",
+      "publisher": "IETF / RFC Editor",
+      "documentDate": "2017-12",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "§1–2: текстовый формат обмена и общая грамматика",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-rfc-csv",
+      "title": "RFC 4180: CSV",
+      "url": "https://www.rfc-editor.org/rfc/rfc4180.html",
+      "publisher": "RFC Editor",
+      "documentDate": "2005-10",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "§2: записи, запятые, кавычки; RFC информационный",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-git-pro",
+      "title": "Pro Git: What is Git?",
+      "url": "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F",
+      "publisher": "Проект Git / Pro Git",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "§1.3: распределённое хранение истории и снимков",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-docker-container",
+      "title": "Docker Learn: What is a container?",
+      "url": "https://docs.docker.com/learn/content/what-is-a-container/",
+      "publisher": "Docker",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "What is a container?: запуск и упаковка приложений в контейнеры; What is a container?: изолированный процесс и файлы для его выполнения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gh-webhooks",
+      "title": "GitHub Docs: About webhooks",
+      "url": "https://docs.github.com/en/webhooks/about-webhooks",
+      "publisher": "GitHub",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "About webhooks: HTTP-уведомление по событию",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gh-actions",
+      "title": "GitHub Docs: Understanding GitHub Actions",
+      "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+      "publisher": "GitHub",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Overview: Build, Test, Deployment pipeline",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-pg-sql",
+      "title": "PostgreSQL 18: The SQL Language",
+      "url": "https://www.postgresql.org/docs/18/tutorial-sql.html",
+      "publisher": "PostgreSQL Global Development Group",
+      "documentDate": "v18",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "глава 2: запросы и операции над реляционными данными",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-cloud",
+      "title": "NIST SP 800-145: The NIST Definition of Cloud Computing",
+      "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+      "publisher": "NIST",
+      "documentDate": "2011-09",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Abstract: сетевой доступ к общему пулу ресурсов по требованию",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-authn",
+      "title": "NIST SP 800-63-4: Glossary",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63/glossary/",
+      "publisher": "NIST",
+      "documentDate": "2025-07",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Authentication: подтверждение заявленной цифровой идентичности",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nist-authz",
+      "title": "NIST CSRC Glossary: Authorization",
+      "url": "https://csrc.nist.gov/glossary/term/authorization",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Authorization: решение о разрешении или запрете доступа к ресурсам",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-nasa-se",
+      "title": "NASA Systems Engineering Handbook: Appendix B",
+      "url": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/",
+      "publisher": "NASA",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Appendix B: Failure; Appendix B: Failure Tolerance; Appendix B: Verification (of a product); Appendix B: Validation (of a product)",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-stress",
+      "title": "University Physics Vol. 1: Stress, Strain, and Elastic Modulus",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "publisher": "OpenStax / Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "§12.3: изменение размеров или формы под нагрузкой; §12.3: восстановление исходного состояния после разгрузки; §12.3: normal и shear stress; §12.3: Young’s modulus",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-friction",
+      "title": "University Physics Vol. 1: Friction",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+      "publisher": "OpenStax / Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "§6.2: статическое трение и трение скольжения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-47",
+      "title": "VIM3 §2.39, calibration",
+      "url": "https://jcgm.bipm.org/vim/en/2.39.html",
+      "publisher": "JCGM / BIPM",
+      "documentDate": "2012",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "VIM3 §2.39, calibration",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-48",
+      "title": "VIM3 §3.1, measuring instrument",
+      "url": "https://jcgm.bipm.org/vim/en/3.1.html",
+      "publisher": "JCGM / BIPM",
+      "documentDate": "2012",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "VIM3 §3.1, measuring instrument",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-49",
+      "title": "VIM3 §3.8, sensor",
+      "url": "https://jcgm.bipm.org/vim/en/3.8.html",
+      "publisher": "JCGM / BIPM",
+      "documentDate": "2012",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "VIM3 §3.8, sensor",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-50",
+      "title": "VIM3 §2.2, metrology",
+      "url": "https://jcgm.bipm.org/vim/en/2.2.html",
+      "publisher": "JCGM / BIPM",
+      "documentDate": "2012",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "VIM3 §2.2, metrology",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-51",
+      "title": "VIM3 §2.26, measurement uncertainty",
+      "url": "https://jcgm.bipm.org/vim/en/2.26.html",
+      "publisher": "JCGM / BIPM",
+      "documentDate": "2012",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "VIM3 §2.26, measurement uncertainty",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-52",
+      "title": "NIST SP 800-82r3, Appendix B: Programmable Logic Controller",
+      "url": "https://csrc.nist.gov/glossary/term/programmable_logic_controller",
+      "publisher": "NIST",
+      "documentDate": "2023-09",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "NIST SP 800-82r3, Appendix B: Programmable Logic Controller",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-53",
+      "title": "NIST SP 800-82r3, Appendix B: Supervisory Control and Data Acquisition",
+      "url": "https://csrc.nist.gov/glossary/term/supervisory_control_and_data_acquisition",
+      "publisher": "NIST",
+      "documentDate": "2023-09",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "NIST SP 800-82r3, Appendix B: Supervisory Control and Data Acquisition",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-54",
+      "title": "NIST SP 800-82r3, Appendix B: Controller",
+      "url": "https://csrc.nist.gov/glossary/term/Controller",
+      "publisher": "NIST",
+      "documentDate": "2023-09",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "NIST SP 800-82r3, Appendix B: Controller",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-55",
+      "title": "NIST SP 800-82r3, Appendix B: Actuator",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf#page=177",
+      "publisher": "NIST",
+      "documentDate": "2023-09",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "NIST SP 800-82r3, Appendix B: Actuator",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-56",
+      "title": "MathWorks: pid",
+      "url": "https://www.mathworks.com/help/control/ref/pid.html",
+      "publisher": "MathWorks",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "MathWorks: pid; Description, parallel form",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-57",
+      "title": "NIST/SEMATECH Engineering Statistics Handbook §6.3.1",
+      "url": "https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm",
+      "publisher": "NIST / SEMATECH",
+      "documentDate": "undated",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "NIST/SEMATECH Engineering Statistics Handbook §6.3.1",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-58",
+      "title": "OpenStax College Physics §20.4: Electric Power and Energy",
+      "url": "https://openstax.org/books/college-physics-2e/pages/20-section-summary",
+      "publisher": "OpenStax / Rice University",
+      "documentDate": "2022",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "OpenStax College Physics §20.4: Electric Power and Energy; OpenStax College Physics §20.1: Current; OpenStax College Physics §20.2: Resistance",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-59",
+      "title": "OpenStax University Physics Vol. 1, Ch. 15: Frequency",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-key-terms",
+      "publisher": "OpenStax / Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "OpenStax University Physics Vol. 1, Ch. 15: Frequency",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-61",
+      "title": "OpenStax University Physics Vol. 2 §7.2: Electric Potential and Potential Difference",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+      "publisher": "OpenStax / Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "OpenStax University Physics Vol. 2 §7.2: Electric Potential and Potential Difference",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-technical-63",
+      "title": "OpenStax University Physics Vol. 2 §1.6: Conduction",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+      "publisher": "OpenStax / Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "OpenStax University Physics Vol. 2 §1.6: Conduction; уравнение и таблица коэффициентов",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-iso9001",
+      "title": "ISO 9001:2026 — Quality management systems — Requirements",
+      "url": "https://committee.iso.org/standard/9001",
+      "publisher": "ISO",
+      "documentDate": "2026-09",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Официальная аннотация: требования к системе менеджмента качества",
+      "access": "public_abstract_or_overview",
+      "notes": "Проверена официальная аннотация; полный стандарт не проверялся."
+    },
+    {
+      "sourceId": "dict-20261212-iec60812",
+      "title": "IEC 60812:2018 — Failure modes and effects analysis",
+      "url": "https://webstore.iec.ch/en/publication/26359",
+      "publisher": "IEC",
+      "documentDate": "2018",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Официальная аннотация: выявление видов, причин и последствий отказов",
+      "access": "public_abstract_or_overview",
+      "notes": "Проверена официальная аннотация; полный стандарт не проверялся."
+    },
+    {
+      "sourceId": "dict-20261212-nist-am",
+      "title": "NIST: What is Additive Manufacturing?",
+      "url": "https://www.nist.gov/additive-manufacturing/what-additive-manufacturing",
+      "publisher": "NIST",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Введение: изготовление из цифровой модели последовательным добавлением материала; What is Additive Manufacturing?: послойное создание объекта из цифровой модели",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-spring",
+      "title": "OpenStax University Physics Vol. 1, Ch. 15: Key Terms",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-key-terms",
+      "publisher": "OpenStax / Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Spring potential energy: запас энергии при растяжении или сжатии",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "addition-2026-10-27-verification-support-1",
+      "title": "102-ФЗ — Поверка средств измерений",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_77904/3bfb763ea01f7fc945dd7b589037fea5b6c90643/",
+      "publisher": "Российская Федерация; текст в КонсультантПлюс",
+      "documentDate": "2008-06-26",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "ст. 13, ч. 2: кто проводит поверку",
+      "access": "public_text",
+      "notes": "Подтверждён только указанный аспект определения."
+    },
+    {
+      "sourceId": "addition-2026-10-27-dfm-support-1",
+      "title": "Eurocircuits: How do I know whether my PCB is manufacturable?",
+      "url": "https://www.eurocircuits.com/article/how-do-i-know-whether-my-pcb-is-manufacturable/",
+      "publisher": "Eurocircuits",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "What is a DFM check?: требования изготовителя платы",
+      "access": "public_text",
+      "notes": "Подтверждён только указанный аспект определения."
+    },
+    {
+      "sourceId": "addition-2026-10-27-fdm-support-1",
+      "title": "Stratasys: Legal & Terms",
+      "url": "https://www.stratasys.com/en/stratasysdirect/about-us/legal-terms/",
+      "publisher": "Stratasys",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Registered trademarks: статус FDM",
+      "access": "public_text",
+      "notes": "Подтверждён только указанный аспект определения."
+    },
+    {
+      "sourceId": "dict-20261212-gost-16504",
+      "title": "ГОСТ 16504-81 — Испытания и контроль качества продукции",
+      "url": "https://ekran-ural.ru/documents/GOST_16504-81.pdf#page=20",
+      "publisher": "Госстандарт СССР; открытая копия текста",
+      "documentDate": "1981",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "п. 100; п. 101; п. 102",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-iec-fta",
+      "title": "IEC 61025:2006 — Fault tree analysis",
+      "url": "https://webstore.iec.ch/en/publication/4311",
+      "publisher": "IEC",
+      "documentDate": "2006",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Официальная аннотация: анализ дерева отказов и его применение",
+      "access": "public_abstract_or_overview",
+      "notes": "Проверена официальная аннотация; полный стандарт не проверялся."
+    },
+    {
+      "sourceId": "dict-20261212-nist-hmi",
+      "title": "NIST SP 800-82r3 — Human-machine interface",
+      "url": "https://csrc.nist.gov/glossary/term/human_machine_interface",
+      "publisher": "NIST",
+      "documentDate": "2023-09",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Appendix B: Human-machine interface",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-lei-oee",
+      "title": "Lean Enterprise Institute: OEE",
+      "url": "https://www.lean.org/lexicon-terms/overall-equipment-effectiveness/",
+      "publisher": "Lean Enterprise Institute",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Lean Lexicon: определение и область применения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-lei-takt",
+      "title": "Lean Enterprise Institute: Такт производства",
+      "url": "https://www.lean.org/lexicon-terms/takt-time/",
+      "publisher": "Lean Enterprise Institute",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Lean Lexicon: определение и область применения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-lei-five-s",
+      "title": "Lean Enterprise Institute: 5S",
+      "url": "https://www.lean.org/lexicon-terms/five-s/",
+      "publisher": "Lean Enterprise Institute",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Lean Lexicon: определение и область применения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-lei-kaizen",
+      "title": "Lean Enterprise Institute: Кайдзен",
+      "url": "https://www.lean.org/lexicon-terms/kaizen/",
+      "publisher": "Lean Enterprise Institute",
+      "documentDate": "living",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Lean Lexicon: определение и область применения",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-expansion",
+      "title": "OpenStax University Physics Vol. 2 §1.3: Thermal Expansion",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion",
+      "publisher": "OpenStax / Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "§1.3: изменение размеров при изменении температуры",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
     }
   ],
   "recordEvidence": [
@@ -11616,7 +12331,7 @@
       "sourceId": "addition-2026-10-27-dfm",
       "claimPath": "def",
       "verificationStatus": "source_located",
-      "claimScope": "Прочитано открытое справочное описание; формулировка редакционная, нормативное соответствие отдельно не проверялось."
+      "claimScope": "Step two: Design for Manufacture; определение дано редакционно."
     },
     {
       "recordType": "dictionary",
@@ -11624,7 +12339,7 @@
       "sourceId": "addition-2026-10-27-dft",
       "claimPath": "def",
       "verificationStatus": "source_located",
-      "claimScope": "Прочитано открытое справочное описание; формулировка редакционная, нормативное соответствие отдельно не проверялось."
+      "claimScope": "Проектирование схемы и физический доступ к тестовым точкам; определение дано редакционно."
     },
     {
       "recordType": "dictionary",
@@ -11632,7 +12347,7 @@
       "sourceId": "addition-2026-10-27-dfa",
       "claimPath": "def",
       "verificationStatus": "source_located",
-      "claimScope": "Прочитано открытое справочное описание; формулировка редакционная, нормативное соответствие отдельно не проверялось."
+      "claimScope": "DFMA principles; Step one: Design for Assembly; определение дано редакционно."
     },
     {
       "recordType": "dictionary",
@@ -11640,7 +12355,7 @@
       "sourceId": "addition-2026-10-27-emc",
       "claimPath": "def",
       "verificationStatus": "source_located",
-      "claimScope": "Прочитано открытое справочное описание; формулировка редакционная, нормативное соответствие отдельно не проверялось."
+      "claimScope": "п. 3.1, Electromagnetic compatibility; определение дано редакционно."
     },
     {
       "recordType": "dictionary",
@@ -11648,7 +12363,7 @@
       "sourceId": "addition-2026-10-27-eskd",
       "claimPath": "def",
       "verificationStatus": "source_located",
-      "claimScope": "Повторное открытие источника: определение согласуется с открытым справочным описанием. Полные нормативные документы не проверялись."
+      "claimScope": "Область применения и назначение комплекса; определение дано редакционно."
     },
     {
       "recordType": "dictionary",
@@ -11656,7 +12371,7 @@
       "sourceId": "addition-2026-10-27-roughness",
       "claimPath": "def",
       "verificationStatus": "source_located",
-      "claimScope": "Повторное открытие источника: определение согласуется с открытым справочным описанием. Полные нормативные документы не проверялись."
+      "claimScope": "Roughness, Waviness, and Form; определение дано редакционно."
     },
     {
       "recordType": "dictionary",
@@ -11672,7 +12387,7 @@
       "sourceId": "addition-2026-10-27-fdm",
       "claimPath": "def",
       "verificationStatus": "source_located",
-      "claimScope": "Прочитано открытое справочное описание; формулировка редакционная, нормативное соответствие отдельно не проверялось."
+      "claimScope": "What is FFF and FDM 3D printing, and how do they work?; определение дано редакционно."
     },
     {
       "recordType": "dictionary",
@@ -11680,7 +12395,7 @@
       "sourceId": "addition-2026-10-27-cleanroom",
       "claimPath": "def",
       "verificationStatus": "source_located",
-      "claimScope": "Прочитано открытое справочное описание; формулировка редакционная, нормативное соответствие отдельно не проверялось."
+      "claimScope": "Официальная аннотация: классификация по концентрации взвешенных частиц; определение дано редакционно."
     },
     {
       "recordType": "dictionary",
@@ -11688,7 +12403,7 @@
       "sourceId": "addition-2026-10-27-verification",
       "claimPath": "def",
       "verificationStatus": "source_located",
-      "claimScope": "Прочитано открытое справочное описание; формулировка редакционная, нормативное соответствие отдельно не проверялось."
+      "claimScope": "ст. 2, п. 17: определение поверки; определение дано редакционно."
     },
     {
       "recordType": "dictionary",
@@ -11721,6 +12436,662 @@
       "claimPath": "def",
       "verificationStatus": "source_located",
       "claimScope": "Прочитано открытое справочное описание; формулировка редакционная, нормативное соответствие отдельно не проверялось."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Бакалавриат",
+      "sourceId": "dict-20261212-edu-273-10",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ч. 5, п. 2; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Специалитет",
+      "sourceId": "dict-20261212-edu-273-10",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ч. 5, п. 3; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Магистратура",
+      "sourceId": "dict-20261212-edu-273-69",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ч. 3: допуск при высшем образовании любого уровня; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ДПО",
+      "sourceId": "dict-20261212-edu-273-76",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ч. 2–5: виды программ и правила допуска; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Деформация",
+      "sourceId": "dict-20261212-openstax-stress",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "§12.3: изменение размеров или формы под нагрузкой; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Упругость",
+      "sourceId": "dict-20261212-openstax-stress",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "§12.3: восстановление исходного состояния после разгрузки; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Напряжение",
+      "sourceId": "dict-20261212-openstax-stress",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "§12.3: normal и shear stress; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Трение",
+      "sourceId": "dict-20261212-openstax-friction",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "§6.2: статическое трение и трение скольжения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Электрический ток",
+      "sourceId": "dict-20261212-technical-58",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "OpenStax College Physics §20.1: Current; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Напряжение (электрическое)",
+      "sourceId": "dict-20261212-technical-61",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "OpenStax University Physics Vol. 2 §7.2: Electric Potential and Potential Difference; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Сопротивление (электрическое)",
+      "sourceId": "dict-20261212-technical-58",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "OpenStax College Physics §20.2: Resistance; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Мощность",
+      "sourceId": "dict-20261212-technical-58",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "OpenStax College Physics §20.4: Electric Power and Energy; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Частота",
+      "sourceId": "dict-20261212-technical-59",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "OpenStax University Physics Vol. 1, Ch. 15: Frequency; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Датчик",
+      "sourceId": "dict-20261212-technical-49",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "VIM3 §3.8, sensor; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Измерительный прибор",
+      "sourceId": "dict-20261212-technical-48",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "VIM3 §3.1, measuring instrument; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПЛК",
+      "sourceId": "dict-20261212-technical-52",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NIST SP 800-82r3, Appendix B: Programmable Logic Controller; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "SCADA",
+      "sourceId": "dict-20261212-technical-53",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NIST SP 800-82r3, Appendix B: Supervisory Control and Data Acquisition; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Регулятор",
+      "sourceId": "dict-20261212-technical-54",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NIST SP 800-82r3, Appendix B: Controller; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Исполнительный механизм",
+      "sourceId": "dict-20261212-technical-55",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NIST SP 800-82r3, Appendix B: Actuator; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Калибровка",
+      "sourceId": "dict-20261212-technical-47",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "VIM3 §2.39, calibration; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "SQL",
+      "sourceId": "dict-20261212-pg-sql",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "глава 2: запросы и операции над реляционными данными; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Облачные вычисления",
+      "sourceId": "dict-20261212-nist-cloud",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Abstract: сетевой доступ к общему пулу ресурсов по требованию; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "СПО",
+      "sourceId": "dict-20261212-edu-273-68",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ч. 1: кого готовят программы СПО; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ВПО",
+      "sourceId": "dict-20261212-edu-273-10",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ч. 5, пп. 2–4; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ФГОС",
+      "sourceId": "dict-20261212-edu-273-11",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ч. 3: структура, условия, результаты освоения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Метрология",
+      "sourceId": "dict-20261212-technical-50",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "VIM3 §2.2, metrology; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Неопределённость измерения",
+      "sourceId": "dict-20261212-technical-51",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "VIM3 §2.26, measurement uncertainty; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Модуль Юнга",
+      "sourceId": "dict-20261212-openstax-stress",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "§12.3: Young’s modulus; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Теплопроводность",
+      "sourceId": "dict-20261212-technical-63",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "OpenStax University Physics Vol. 2 §1.6: Conduction; уравнение и таблица коэффициентов; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ПИД-регулятор",
+      "sourceId": "dict-20261212-technical-56",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "MathWorks: pid; Description, parallel form; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Контрольная карта",
+      "sourceId": "dict-20261212-technical-57",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "NIST/SEMATECH Engineering Statistics Handbook §6.3.1; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Отказ",
+      "sourceId": "dict-20261212-nasa-se",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Appendix B: Failure; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Валидация",
+      "sourceId": "dict-20261212-nasa-se",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Appendix B: Validation (of a product); редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Верификация",
+      "sourceId": "dict-20261212-nasa-se",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Appendix B: Verification (of a product); редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ETL",
+      "sourceId": "dict-20261212-aws-etl",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "What is ETL?: три стадии; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ELT",
+      "sourceId": "dict-20261212-aws-etl",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ETL vs. ELT: преобразование после загрузки; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Data Warehouse",
+      "sourceId": "dict-20261212-aws-dwh",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "What is a data warehouse?: объединение данных для аналитики; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Data Lake",
+      "sourceId": "dict-20261212-aws-datalake",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "What is a data lake?: хранение разных форматов и последующая аналитика; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ETL-пайплайн",
+      "sourceId": "dict-20261212-aws-etl",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "How does ETL work?: последовательность стадий; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Аномалия",
+      "sourceId": "dict-20261212-google-ml-anomaly-detection",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Anomaly detection: выброс или нетипичное наблюдение; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Регрессия",
+      "sourceId": "dict-20261212-google-ml-regression-model",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Regression model: предсказание количественной величины; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Классификация",
+      "sourceId": "dict-20261212-google-ml-classification-model",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Classification model: прогноз класса; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кластеризация",
+      "sourceId": "dict-20261212-google-ml-clustering",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Clustering: группировка похожих примеров; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Обучающая выборка",
+      "sourceId": "dict-20261212-google-ml-training-set",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Training set: подмножество для обучения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Тестовая выборка",
+      "sourceId": "dict-20261212-google-ml-test-set",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Test set: отложенные данные для проверки обученной модели; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Переобучение",
+      "sourceId": "dict-20261212-google-ml-overfitting",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Overfitting: хорошее соответствие обучающим данным и слабое обобщение; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Инференс",
+      "sourceId": "dict-20261212-google-ml-inference",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Inference: применение обученной модели к входным данным; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Векторное представление",
+      "sourceId": "dict-20261212-google-ml-embedding-vector",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Embedding vector: числовое представление в контексте машинного обучения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "RAG",
+      "sourceId": "dict-20261212-google-ml-retrieval-augmented-generation-rag",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "RAG: извлечение и использование релевантных документов при генерации; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Embeddings",
+      "sourceId": "dict-20261212-google-ml-embedding-vector",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Embedding vector: числовое представление признаков; семантическая близость зависит от модели; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Fine-tuning",
+      "sourceId": "dict-20261212-google-ml-fine-tuning",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Fine-tuning: дополнительное обучение готовой модели для конкретной задачи; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Prompt",
+      "sourceId": "dict-20261212-google-ml-prompt",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Prompt: вход, направляющий ответ языковой модели; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Галлюцинация модели",
+      "sourceId": "dict-20261212-google-ml-hallucination",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Hallucination: правдоподобный, но фактически неверный вывод; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Модель машинного обучения",
+      "sourceId": "dict-20261212-google-ml-model",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Model: структура и обучаемые параметры для обработки входных данных; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Webhook",
+      "sourceId": "dict-20261212-gh-webhooks",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "About webhooks: HTTP-уведомление по событию; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "JSON",
+      "sourceId": "dict-20261212-rfc-json",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "§1–2: текстовый формат обмена и общая грамматика; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "CSV",
+      "sourceId": "dict-20261212-rfc-csv",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "§2: записи, запятые, кавычки; RFC информационный; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Git",
+      "sourceId": "dict-20261212-git-pro",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "§1.3: распределённое хранение истории и снимков; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "CI/CD",
+      "sourceId": "dict-20261212-gh-actions",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Overview: Build, Test, Deployment pipeline; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Docker",
+      "sourceId": "dict-20261212-docker-container",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "What is a container?: запуск и упаковка приложений в контейнеры; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Контейнер",
+      "sourceId": "dict-20261212-docker-container",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "What is a container?: изолированный процесс и файлы для его выполнения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Отказоустойчивость",
+      "sourceId": "dict-20261212-nasa-se",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Appendix B: Failure Tolerance; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Аутентификация",
+      "sourceId": "dict-20261212-nist-authn",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Authentication: подтверждение заявленной цифровой идентичности; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Авторизация",
+      "sourceId": "dict-20261212-nist-authz",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Authorization: решение о разрешении или запрете доступа к ресурсам; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Пружина",
+      "sourceId": "dict-20261212-openstax-spring",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Spring potential energy: запас энергии при растяжении или сжатии; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "ISO 9001",
+      "sourceId": "dict-20261212-iso9001",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Официальная аннотация: требования к системе менеджмента качества; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "FMEA",
+      "sourceId": "dict-20261212-iec60812",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Официальная аннотация: выявление видов, причин и последствий отказов; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Аддитивное производство",
+      "sourceId": "dict-20261212-nist-am",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Введение: изготовление из цифровой модели последовательным добавлением материала; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "3D-печать",
+      "sourceId": "dict-20261212-nist-am",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "What is Additive Manufacturing?: послойное создание объекта из цифровой модели; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Поверка",
+      "sourceId": "addition-2026-10-27-verification-support-1",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "ст. 13, ч. 2: кто проводит поверку"
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "DFM — проектирование с учётом изготовления",
+      "sourceId": "addition-2026-10-27-dfm-support-1",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "What is a DFM check?: требования изготовителя платы"
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "FDM/FFF — печать методом экструзии нити",
+      "sourceId": "addition-2026-10-27-fdm-support-1",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Registered trademarks: статус FDM"
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Такт производства",
+      "sourceId": "dict-20261212-lei-takt",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Lean Lexicon: определение и область применения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "OEE",
+      "sourceId": "dict-20261212-lei-oee",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Lean Lexicon: определение и область применения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Кайдзен",
+      "sourceId": "dict-20261212-lei-kaizen",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Lean Lexicon: определение и область применения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "5S",
+      "sourceId": "dict-20261212-lei-five-s",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Lean Lexicon: определение и область применения; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Входной контроль",
+      "sourceId": "dict-20261212-gost-16504",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "п. 100; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Операционный контроль",
+      "sourceId": "dict-20261212-gost-16504",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "п. 101; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Приёмочный контроль",
+      "sourceId": "dict-20261212-gost-16504",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "п. 102; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "FTA",
+      "sourceId": "dict-20261212-iec-fta",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Официальная аннотация: анализ дерева отказов и его применение; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Тепловое расширение",
+      "sourceId": "dict-20261212-openstax-expansion",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "§1.3: изменение размеров при изменении температуры; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "HMI",
+      "sourceId": "dict-20261212-nist-hmi",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Appendix B: Human-machine interface; редакционное определение, без расширения на другие нормы или области."
     }
   ],
   "policy": {

@@ -1356,7 +1356,7 @@
 - **topic:** Машиностроение и САПР
 - **name:** САПР и графика
 - **desc:** Ежемесячный журнал об автоматизации проектирования, компьютерном анализе, технологической подготовке производства и техническом документообороте.
-- **link:** https://www.sapr.ru/
+- **link:** https://sapr.ru/
 
 ### Проблемы машиностроения и автоматизации
 - **id:** mag-problemy-mashinostroeniya-avtomatizacii
@@ -2093,7 +2093,7 @@
 - **topic:** Энергетика, строительство и транспорт
 - **name:** Судостроение
 - **desc:** Кораблестроение, корпусные конструкции, морские технологии и судоремонт.
-- **link:** https://www.sstc.spb.ru/publications/sudostroy/
+- **link:** https://sstc.spb.ru/publications/sudostroy/
 
 ### Фотоника
 - **id:** mag-photonics
@@ -2809,19 +2809,23 @@
 
 ### Бакалавриат
 - **term:** Бакалавриат
-- **def:** Первая ступень высшего образования в России, срок обучения обычно 4 года.
+- **def:** Уровень высшего образования в России. Срок обучения зависит от программы и формы обучения.
+- **sources:** [{"title":"273-ФЗ, статья 10: уровни образования · ч. 5, п. 2","url":"https://www.consultant.ru/document/cons_doc_LAW_140174/1a45a123ee3e2f6e74cac4d567d8881ba35fb291/"}]
 
 ### Специалитет
 - **term:** Специалитет
-- **def:** Ступень высшего образования (5–5.5 лет), дающая право на инженерную квалификацию.
+- **def:** Уровень высшего образования в России; закон относит специалитет и магистратуру к одному уровню. Квалификация и срок обучения зависят от конкретной программы.
+- **sources:** [{"title":"273-ФЗ, статья 10: уровни образования · ч. 5, п. 3","url":"https://www.consultant.ru/document/cons_doc_LAW_140174/1a45a123ee3e2f6e74cac4d567d8881ba35fb291/"}]
 
 ### Магистратура
 - **term:** Магистратура
-- **def:** Вторая ступень высшего образования (2 года) после бакалавриата, для углубления специализации.
+- **def:** Программа высшего образования. Для поступления требуется уже полученное высшее образование, не обязательно бакалавриат.
+- **sources:** [{"title":"273-ФЗ, статья 69: высшее образование · ч. 3: допуск при высшем образовании любого уровня","url":"https://www.consultant.ru/document/cons_doc_LAW_140174/779e21e98202dcc3c9d0dd5994c7d061e7ab1f5f/"}]
 
 ### ДПО
 - **term:** ДПО
-- **def:** Дополнительное профессиональное образование — курсы повышения квалификации и переподготовки для работающих специалистов.
+- **def:** Дополнительное профессиональное образование: повышение квалификации или профессиональная переподготовка. На программы допускают имеющих или получающих среднее профессиональное либо высшее образование.
+- **sources:** [{"title":"273-ФЗ, статья 76: дополнительное профессиональное образование · ч. 2–5: виды программ и правила допуска","url":"https://www.consultant.ru/document/cons_doc_LAW_140174/18ecc06c654c0f2e1ffdf7fa3f8c1ef137f01615/"}]
 
 ### Техникум
 - **term:** Техникум
@@ -2901,9 +2905,9 @@
 
 ### Шероховатость
 - **term:** Шероховатость
-- **def:** Совокупность неровностей поверхности с относительно малыми шагами, выделяемых на установленной длине или площади оценки. Шероховатость описывают параметрами профиля или поверхности; её следует отличать от волнистости и отклонения формы.
+- **def:** Шероховатость — наиболее мелкие неровности поверхности, которые учитывают отдельно от волнистости и отклонения формы. Её описывают измеряемыми параметрами профиля или поверхности.
 - **aliases:** []
-- **sources:** [{"title":"Wikipedia — Шероховатость","url":"https://ru.wikipedia.org/wiki/Шероховатость_поверхности"}]
+- **sources:** [{"title":"NIST: Components of Surface Topography · Roughness, Waviness, and Form","url":"https://pml.nist.gov/VSC/Help/Filters/Surface_Topography.jsp"}]
 
 ### Лекало
 - **term:** Лекало
@@ -2968,14 +2972,17 @@
 ### Деформация
 - **term:** Деформация
 - **def:** Изменение формы и размеров тела под действием внешних нагрузок.
+- **sources:** [{"title":"University Physics Vol. 1: Stress, Strain, and Elastic Modulus · §12.3: изменение размеров или формы под нагрузкой","url":"https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"}]
 
 ### Упругость
 - **term:** Упругость
 - **def:** Свойство тела восстанавливать форму после снятия нагрузки.
+- **sources:** [{"title":"University Physics Vol. 1: Stress, Strain, and Elastic Modulus · §12.3: восстановление исходного состояния после разгрузки","url":"https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"}]
 
 ### Напряжение
 - **term:** Напряжение
-- **def:** Величина внутренних сил в сечении конструкции, отнесённая к площади сечения.
+- **def:** Механическое напряжение — мера интенсивности внутренних сил. Среднее нормальное напряжение на сечении равно нормальной силе, делённой на площадь сечения.
+- **sources:** [{"title":"University Physics Vol. 1: Stress, Strain, and Elastic Modulus · §12.3: normal и shear stress","url":"https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"}]
 
 ### Нагрузка
 - **term:** Нагрузка
@@ -2983,7 +2990,8 @@
 
 ### Трение
 - **term:** Трение
-- **def:** Сила сопротивления при относительном движении соприкасающихся тел.
+- **def:** Сила, препятствующая относительному скольжению соприкасающихся поверхностей или его началу. Трение действует и тогда, когда поверхности ещё не скользят.
+- **sources:** [{"title":"University Physics Vol. 1: Friction · §6.2: статическое трение и трение скольжения","url":"https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"}]
 
 ### Износ
 - **term:** Износ
@@ -3044,6 +3052,7 @@
 ### Пружина
 - **term:** Пружина
 - **def:** Упругий элемент, накапливающий энергию при деформации.
+- **sources:** [{"title":"OpenStax University Physics Vol. 1, Ch. 15: Key Terms · Spring potential energy: запас энергии при растяжении или сжатии","url":"https://openstax.org/books/university-physics-volume-1/pages/15-key-terms"}]
 
 ### Кривошип
 - **term:** Кривошип
@@ -3087,23 +3096,28 @@
 
 ### Электрический ток
 - **term:** Электрический ток
-- **def:** Упорядоченное направленное движение электрических зарядов в проводнике.
+- **def:** Направленный перенос электрического заряда. Сила тока показывает, какой заряд проходит через сечение за единицу времени.
+- **sources:** [{"title":"OpenStax College Physics §20.4: Electric Power and Energy · OpenStax College Physics §20.1: Current","url":"https://openstax.org/books/college-physics-2e/pages/20-section-summary"}]
 
 ### Напряжение (электрическое)
 - **term:** Напряжение (электрическое)
 - **def:** Разность электрических потенциалов между двумя точками цепи, измеряемая в вольтах.
+- **sources:** [{"title":"OpenStax University Physics Vol. 2 §7.2: Electric Potential and Potential Difference","url":"https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference"}]
 
 ### Сопротивление (электрическое)
 - **term:** Сопротивление (электрическое)
 - **def:** Физическая величина, характеризующая противодействие проводника прохождению тока.
+- **sources:** [{"title":"OpenStax College Physics §20.4: Electric Power and Energy · OpenStax College Physics §20.2: Resistance","url":"https://openstax.org/books/college-physics-2e/pages/20-section-summary"}]
 
 ### Мощность
 - **term:** Мощность
-- **def:** Скорость потребления или выработки энергии, измеряемая в ваттах.
+- **def:** Скорость передачи или преобразования энергии. Единица СИ — ватт (Вт), равный одному джоулю в секунду.
+- **sources:** [{"title":"OpenStax College Physics §20.4: Electric Power and Energy","url":"https://openstax.org/books/college-physics-2e/pages/20-section-summary"}]
 
 ### Частота
 - **term:** Частота
-- **def:** Число полных колебаний переменного тока за секунду, измеряется в герцах.
+- **def:** Число циклов периодического процесса в единицу времени. Единица СИ — герц (Гц): один цикл в секунду.
+- **sources:** [{"title":"OpenStax University Physics Vol. 1, Ch. 15: Frequency","url":"https://openstax.org/books/university-physics-volume-1/pages/15-key-terms"}]
 
 ### Трансформатор
 - **term:** Трансформатор
@@ -3219,11 +3233,13 @@
 
 ### Датчик
 - **term:** Датчик
-- **def:** Устройство, преобразующее физическую величину в сигнал, удобный для измерения и обработки.
+- **def:** Элемент измерительной системы, на который непосредственно воздействует объект, явление или вещество, несущее измеряемую величину.
+- **sources:** [{"title":"VIM3 §3.8, sensor","url":"https://jcgm.bipm.org/vim/en/3.8.html"}]
 
 ### Измерительный прибор
 - **term:** Измерительный прибор
-- **def:** Устройство для определения численного значения физической величины.
+- **def:** Устройство для выполнения измерений самостоятельно либо вместе со вспомогательными устройствами.
+- **sources:** [{"title":"VIM3 §3.1, measuring instrument","url":"https://jcgm.bipm.org/vim/en/3.1.html"}]
 
 ### Манометр
 - **term:** Манометр
@@ -3247,7 +3263,8 @@
 
 ### ПЛК
 - **term:** ПЛК
-- **def:** Программируемый логический контроллер — промышленный компьютер для автоматизации.
+- **def:** Программируемый логический контроллер: промышленное устройство, выполняющее загруженную программу для обработки сигналов, логических операций и управления выходами.
+- **sources:** [{"title":"NIST SP 800-82r3, Appendix B: Programmable Logic Controller","url":"https://csrc.nist.gov/glossary/term/programmable_logic_controller"}]
 
 ### Микроконтроллер
 - **term:** Микроконтроллер
@@ -3255,11 +3272,13 @@
 
 ### SCADA
 - **term:** SCADA
-- **def:** Система диспетчерского управления и сбора данных для контроля технологического процесса.
+- **def:** Компьютерная система диспетчерского управления и сбора данных, позволяющая наблюдать и управлять технологическими объектами на расстоянии.
+- **sources:** [{"title":"NIST SP 800-82r3, Appendix B: Supervisory Control and Data Acquisition","url":"https://csrc.nist.gov/glossary/term/supervisory_control_and_data_acquisition"}]
 
 ### Регулятор
 - **term:** Регулятор
-- **def:** Устройство, поддерживающее заданное значение параметра системы.
+- **def:** Устройство или программа, автоматически управляющие регулируемой величиной.
+- **sources:** [{"title":"NIST SP 800-82r3, Appendix B: Controller","url":"https://csrc.nist.gov/glossary/term/Controller"}]
 
 ### Сервопривод
 - **term:** Сервопривод
@@ -3271,7 +3290,8 @@
 
 ### Исполнительный механизм
 - **term:** Исполнительный механизм
-- **def:** Устройство, преобразующее управляющий сигнал в механическое действие.
+- **def:** Устройство, через которое система управления физически воздействует на объект, например преобразуя энергию в движение.
+- **sources:** [{"title":"NIST SP 800-82r3, Appendix B: Actuator","url":"https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf#page=177"}]
 
 ### Сигнализация
 - **term:** Сигнализация
@@ -3283,7 +3303,8 @@
 
 ### Калибровка
 - **term:** Калибровка
-- **def:** Проверка и настройка прибора для приведения его показаний к эталону.
+- **def:** Калибровка устанавливает связь между показаниями прибора и значениями, воспроизводимыми эталонами, с учётом их неопределённостей. Эта связь позволяет получить результат измерения по показанию. Калибровка не означает настройку прибора.
+- **sources:** [{"title":"VIM3 §2.39, calibration","url":"https://jcgm.bipm.org/vim/en/2.39.html"}]
 
 ### Алгоритм
 - **term:** Алгоритм
@@ -3320,6 +3341,7 @@
 ### SQL
 - **term:** SQL
 - **def:** Язык структурированных запросов для управления базами данных.
+- **sources:** [{"title":"PostgreSQL 18: The SQL Language · глава 2: запросы и операции над реляционными данными","url":"https://www.postgresql.org/docs/18/tutorial-sql.html"}]
 
 ### Протокол
 - **term:** Протокол
@@ -3343,7 +3365,8 @@
 
 ### Облачные вычисления
 - **term:** Облачные вычисления
-- **def:** Предоставление вычислительных ресурсов и хранения через интернет по требованию.
+- **def:** Предоставление по сети доступа к общему пулу настраиваемых вычислительных ресурсов по требованию, например к серверам, приложениям или хранилищам.
+- **sources:** [{"title":"NIST SP 800-145: The NIST Definition of Cloud Computing · Abstract: сетевой доступ к общему пулу ресурсов по требованию","url":"https://csrc.nist.gov/pubs/sp/800/145/final"}]
 
 ### Бэкап
 - **term:** Бэкап
@@ -3905,7 +3928,7 @@
 - **term:** ЕСКД
 - **def:** Единая система конструкторской документации — комплекс взаимосвязанных стандартов, устанавливающих правила разработки, оформления и обращения конструкторской документации. Конкретные требования зависят от вида документа и применяемой редакции стандарта.
 - **aliases:** []
-- **sources:** [{"title":"Wikipedia — ЕСКД","url":"https://ru.wikipedia.org/wiki/Единая_система_конструкторской_документации"}]
+- **sources:** [{"title":"ГОСТ Р 2.001-2023 — ЕСКД. Общие положения · Область применения и назначение комплекса","url":"https://protect.gost.ru/gost/details/edfb5cc2-2d7a-4024-ab8d-233b0aeed47b"}]
 
 ### ЕСТД
 - **term:** ЕСТД
@@ -4037,15 +4060,18 @@
 
 ### СПО
 - **term:** СПО
-- **def:** Среднее профессиональное образование — обучение в техникумах и колледжах.
+- **def:** Среднее профессиональное образование: подготовка квалифицированных рабочих, служащих и специалистов среднего звена.
+- **sources:** [{"title":"273-ФЗ, статья 68: среднее профессиональное образование · ч. 1: кого готовят программы СПО","url":"https://www.consultant.ru/document/cons_doc_LAW_140174/b5aa6861b80b655407fb9f2cb31bb368546dc741/"}]
 
 ### ВПО
 - **term:** ВПО
-- **def:** Высшее профессиональное образование — обучение в вузах (бакалавриат, специалитет, магистратура).
+- **def:** Высшее профессиональное образование — термин прежней системы. Сейчас закон использует «высшее образование» и перечисляет его уровни в статье 10.
+- **sources:** [{"title":"273-ФЗ, статья 10: уровни образования · ч. 5, пп. 2–4","url":"https://www.consultant.ru/document/cons_doc_LAW_140174/1a45a123ee3e2f6e74cac4d567d8881ba35fb291/"}]
 
 ### ФГОС
 - **term:** ФГОС
-- **def:** Федеральный государственный образовательный стандарт — стандарт требований к программам образования.
+- **def:** Федеральный государственный образовательный стандарт устанавливает требования к структуре основных образовательных программ, условиям их реализации и результатам освоения.
+- **sources:** [{"title":"273-ФЗ, статья 11: образовательные стандарты · ч. 3: структура, условия, результаты освоения","url":"https://www.consultant.ru/document/cons_doc_LAW_140174/dfbe1cf7aa2e2acfd7b8e7ad37cdf71b759c539d/"}]
 
 ### УГС
 - **term:** УГС
@@ -4305,7 +4331,8 @@
 
 ### Такт производства
 - **term:** Такт производства
-- **def:** Интервал времени между последовательным выпуском изделий, необходимый для выполнения плана при заданном спросе.
+- **def:** Доступное время производства за период, делённое на спрос за тот же период. Показывает, как часто нужно выпускать одну единицу, чтобы успевать за спросом.
+- **sources:** [{"title":"Lean Enterprise Institute: Такт производства · Lean Lexicon: определение и область применения","url":"https://www.lean.org/lexicon-terms/takt-time/"}]
 
 ### Поток производства
 - **term:** Поток производства
@@ -4318,6 +4345,7 @@
 ### OEE
 - **term:** OEE
 - **def:** Overall Equipment Effectiveness — интегральный показатель эффективности оборудования по доступности, производительности и качеству.
+- **sources:** [{"title":"Lean Enterprise Institute: OEE · Lean Lexicon: определение и область применения","url":"https://www.lean.org/lexicon-terms/overall-equipment-effectiveness/"}]
 
 ### TPM
 - **term:** TPM
@@ -4330,10 +4358,12 @@
 ### Кайдзен
 - **term:** Кайдзен
 - **def:** Подход к непрерывным небольшим улучшениям процессов с вовлечением работников.
+- **sources:** [{"title":"Lean Enterprise Institute: Кайдзен · Lean Lexicon: определение и область применения","url":"https://www.lean.org/lexicon-terms/kaizen/"}]
 
 ### 5S
 - **term:** 5S
-- **def:** Метод организации рабочего места: сортировка, самоорганизация, содержание в чистоте, стандартизация и совершенствование.
+- **def:** Организация рабочего места в пять шагов: сортировка, упорядочивание, уборка, стандартизация и поддержание установленного порядка.
+- **sources:** [{"title":"Lean Enterprise Institute: 5S · Lean Lexicon: определение и область применения","url":"https://www.lean.org/lexicon-terms/five-s/"}]
 
 ### Качество
 - **term:** Качество
@@ -4353,15 +4383,18 @@
 
 ### Входной контроль
 - **term:** Входной контроль
-- **def:** Контроль материалов, комплектующих и заготовок до их передачи в производство.
+- **def:** Контроль поступившей от поставщика продукции, предназначенной для изготовления, ремонта или эксплуатации.
+- **sources:** [{"title":"ГОСТ 16504-81 — Испытания и контроль качества продукции · п. 100","url":"https://ekran-ural.ru/documents/GOST_16504-81.pdf#page=20"}]
 
 ### Операционный контроль
 - **term:** Операционный контроль
-- **def:** Контроль продукции и параметров процесса непосредственно в ходе производства.
+- **def:** Контроль продукции или процесса во время либо после технологической операции.
+- **sources:** [{"title":"ГОСТ 16504-81 — Испытания и контроль качества продукции · п. 101","url":"https://ekran-ural.ru/documents/GOST_16504-81.pdf#page=20"}]
 
 ### Приёмочный контроль
 - **term:** Приёмочный контроль
-- **def:** Контроль готовой продукции перед её передачей заказчику или в эксплуатацию.
+- **def:** Контроль продукции, по результатам которого решают, пригодна ли она к поставке или использованию.
+- **sources:** [{"title":"ГОСТ 16504-81 — Испытания и контроль качества продукции · п. 102","url":"https://ekran-ural.ru/documents/GOST_16504-81.pdf#page=20"}]
 
 ### СМК
 - **term:** СМК
@@ -4370,14 +4403,17 @@
 ### ISO 9001
 - **term:** ISO 9001
 - **def:** Международный стандарт, устанавливающий требования к системе менеджмента качества.
+- **sources:** [{"title":"ISO 9001:2026 — Quality management systems — Requirements · Официальная аннотация: требования к системе менеджмента качества","url":"https://committee.iso.org/standard/9001"}]
 
 ### FMEA
 - **term:** FMEA
 - **def:** Failure Mode and Effects Analysis — анализ видов и последствий потенциальных отказов.
+- **sources:** [{"title":"IEC 60812:2018 — Failure modes and effects analysis · Официальная аннотация: выявление видов, причин и последствий отказов","url":"https://webstore.iec.ch/en/publication/26359"}]
 
 ### FTA
 - **term:** FTA
 - **def:** Fault Tree Analysis — анализ дерева отказов для поиска причин нежелательного события.
+- **sources:** [{"title":"IEC 61025:2006 — Fault tree analysis · Официальная аннотация: анализ дерева отказов и его применение","url":"https://webstore.iec.ch/en/publication/4311"}]
 
 ### CAPA
 - **term:** CAPA
@@ -4385,7 +4421,8 @@
 
 ### Метрология
 - **term:** Метрология
-- **def:** Наука об измерениях, методах обеспечения их единства и требуемой точности.
+- **def:** Наука об измерениях и их применении, охватывающая теоретические и практические аспекты измерений.
+- **sources:** [{"title":"VIM3 §2.2, metrology","url":"https://jcgm.bipm.org/vim/en/2.2.html"}]
 
 ### Средство измерений
 - **term:** Средство измерений
@@ -4395,9 +4432,9 @@
 
 ### Поверка
 - **term:** Поверка
-- **def:** Совокупность операций, выполняемых для подтверждения соответствия средства измерений метрологическим требованиям. В российской регулируемой сфере выполняется в установленном порядке уполномоченными организациями; поверка и калибровка имеют разные цели и правовой статус.
+- **def:** Операции, которыми подтверждают соответствие средства измерений метрологическим требованиям. В российской сфере госрегулирования поверку проводят в установленном порядке аккредитованные юридические лица и ИП.
 - **aliases:** []
-- **sources:** [{"title":"Wikipedia — Поверка","url":"https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0"}]
+- **sources:** [{"title":"102-ФЗ — Основные понятия · ст. 2, п. 17: определение поверки","url":"https://www.consultant.ru/document/cons_doc_LAW_77904/4ceedc6beeab98acfcffe6b042e41a8319e1c922/"},{"title":"102-ФЗ — Поверка средств измерений · ст. 13, ч. 2: кто проводит поверку","url":"https://www.consultant.ru/document/cons_doc_LAW_77904/3bfb763ea01f7fc945dd7b589037fea5b6c90643/"}]
 
 ### Погрешность измерения
 - **term:** Погрешность измерения
@@ -4407,7 +4444,8 @@
 
 ### Неопределённость измерения
 - **term:** Неопределённость измерения
-- **def:** Параметр, характеризующий разброс значений, которые могут быть обоснованно приписаны измеряемой величине.
+- **def:** Неотрицательный параметр, характеризующий разброс значений, которые можно приписать измеряемой величине на основании использованной информации.
+- **sources:** [{"title":"VIM3 §2.26, measurement uncertainty","url":"https://jcgm.bipm.org/vim/en/2.26.html"}]
 
 ### Допуск формы
 - **term:** Допуск формы
@@ -4575,7 +4613,8 @@
 
 ### Модуль Юнга
 - **term:** Модуль Юнга
-- **def:** Мера упругой жёсткости материала, равная отношению нормального напряжения к соответствующей относительной деформации в области упругости.
+- **def:** Отношение нормального напряжения к относительной продольной деформации в линейно-упругой области при одноосном нагружении.
+- **sources:** [{"title":"University Physics Vol. 1: Stress, Strain, and Elastic Modulus · §12.3: Young’s modulus","url":"https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"}]
 
 ### Коэффициент Пуассона
 - **term:** Коэффициент Пуассона
@@ -4583,11 +4622,13 @@
 
 ### Теплопроводность
 - **term:** Теплопроводность
-- **def:** Способность материала передавать теплоту за счёт теплопроводности.
+- **def:** Перенос теплоты внутри вещества или между соприкасающимися телами без переноса вещества в целом. Тем же словом называют коэффициент, характеризующий этот перенос; единица СИ — Вт/(м·К).
+- **sources:** [{"title":"OpenStax University Physics Vol. 2 §1.6: Conduction · OpenStax University Physics Vol. 2 §1.6: Conduction; уравнение и таблица коэффициентов","url":"https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer"}]
 
 ### Тепловое расширение
 - **term:** Тепловое расширение
 - **def:** Изменение размеров тела при изменении температуры.
+- **sources:** [{"title":"OpenStax University Physics Vol. 2 §1.3: Thermal Expansion · §1.3: изменение размеров при изменении температуры","url":"https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion"}]
 
 ### Коррозионная стойкость
 - **term:** Коррозионная стойкость
@@ -4600,10 +4641,12 @@
 ### Аддитивное производство
 - **term:** Аддитивное производство
 - **def:** Изготовление объекта последовательным добавлением материала по цифровой модели, обычно послойно.
+- **sources:** [{"title":"NIST: What is Additive Manufacturing? · Введение: изготовление из цифровой модели последовательным добавлением материала","url":"https://www.nist.gov/additive-manufacturing/what-additive-manufacturing"}]
 
 ### 3D-печать
 - **term:** 3D-печать
 - **def:** Аддитивный способ изготовления изделий с использованием цифровой модели и последовательного формирования слоёв.
+- **sources:** [{"title":"NIST: What is Additive Manufacturing? · What is Additive Manufacturing?: послойное создание объекта из цифровой модели","url":"https://www.nist.gov/additive-manufacturing/what-additive-manufacturing"}]
 
 ### САПР
 - **term:** САПР
@@ -4611,11 +4654,13 @@
 
 ### HMI
 - **term:** HMI
-- **def:** Human-Machine Interface — интерфейс взаимодействия оператора с машиной или автоматизированной системой.
+- **def:** Аппаратный или программный интерфейс, через который оператор взаимодействует с контроллером автоматизированной системы.
+- **sources:** [{"title":"NIST SP 800-82r3 — Human-machine interface · Appendix B: Human-machine interface","url":"https://csrc.nist.gov/glossary/term/human_machine_interface"}]
 
 ### ПИД-регулятор
 - **term:** ПИД-регулятор
-- **def:** Регулятор, формирующий управляющее воздействие на основе пропорциональной, интегральной и дифференциальной составляющих ошибки.
+- **def:** Регулятор с пропорциональной, интегральной и дифференциальной составляющими управляющего воздействия.
+- **sources:** [{"title":"MathWorks: pid · MathWorks: pid; Description, parallel form","url":"https://www.mathworks.com/help/control/ref/pid.html"}]
 
 ### Телеметрия
 - **term:** Телеметрия
@@ -4663,7 +4708,8 @@
 
 ### Контрольная карта
 - **term:** Контрольная карта
-- **def:** График статистического контроля процесса с центральной линией и контрольными границами.
+- **def:** График статистического наблюдения за процессом во времени или по номерам выборок, обычно с центральной линией и контрольными границами.
+- **sources:** [{"title":"NIST/SEMATECH Engineering Statistics Handbook §6.3.1","url":"https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm"}]
 
 ### Трассируемость
 - **term:** Трассируемость
@@ -4696,6 +4742,7 @@
 ### Отказ
 - **term:** Отказ
 - **def:** Событие, при котором объект перестаёт выполнять требуемую функцию или его параметры выходят за допустимые пределы.
+- **sources:** [{"title":"NASA Systems Engineering Handbook: Appendix B · Appendix B: Failure","url":"https://www.nasa.gov/reference/system-engineering-handbook-appendix/"}]
 
 ### Надёжность
 - **term:** Надёжность
@@ -4716,10 +4763,12 @@
 ### Валидация
 - **term:** Валидация
 - **def:** Подтверждение на основе объективных свидетельств того, что процесс или решение пригодны для предполагаемого применения.
+- **sources:** [{"title":"NASA Systems Engineering Handbook: Appendix B · Appendix B: Validation (of a product)","url":"https://www.nasa.gov/reference/system-engineering-handbook-appendix/"}]
 
 ### Верификация
 - **term:** Верификация
 - **def:** Подтверждение того, что установленные требования выполнены.
+- **sources:** [{"title":"NASA Systems Engineering Handbook: Appendix B · Appendix B: Verification (of a product)","url":"https://www.nasa.gov/reference/system-engineering-handbook-appendix/"}]
 
 ### Приёмочные испытания
 - **term:** Приёмочные испытания
@@ -4816,22 +4865,27 @@
 ### ETL
 - **term:** ETL
 - **def:** Extract, Transform, Load — извлечение данных, их преобразование и загрузка в целевую систему.
+- **sources:** [{"title":"AWS: Extract, Transform, Load · What is ETL?: три стадии","url":"https://aws.amazon.com/what-is/etl/"}]
 
 ### ELT
 - **term:** ELT
 - **def:** Extract, Load, Transform — извлечение и загрузка данных с последующим преобразованием в целевой системе.
+- **sources:** [{"title":"AWS: Extract, Transform, Load · ETL vs. ELT: преобразование после загрузки","url":"https://aws.amazon.com/what-is/etl/"}]
 
 ### Data Warehouse
 - **term:** Data Warehouse
 - **def:** Хранилище данных, предназначенное для аналитической обработки объединённых структурированных данных.
+- **sources:** [{"title":"AWS: What is a Data Warehouse? · What is a data warehouse?: объединение данных для аналитики","url":"https://aws.amazon.com/what-is/data-warehouse/"}]
 
 ### Data Lake
 - **term:** Data Lake
 - **def:** Хранилище, в котором исходные данные сохраняются в различных форматах для последующей обработки и анализа.
+- **sources:** [{"title":"AWS: What is a Data Lake? · What is a data lake?: хранение разных форматов и последующая аналитика","url":"https://aws.amazon.com/what-is/data-lake/"}]
 
 ### ETL-пайплайн
 - **term:** ETL-пайплайн
 - **def:** Автоматизированная последовательность извлечения, преобразования и загрузки данных между системами.
+- **sources:** [{"title":"AWS: Extract, Transform, Load · How does ETL work?: последовательность стадий","url":"https://aws.amazon.com/what-is/etl/"}]
 
 ### Data Quality
 - **term:** Data Quality
@@ -4848,54 +4902,67 @@
 ### Аномалия
 - **term:** Аномалия
 - **def:** Наблюдение или значение, существенно отличающееся от ожидаемого поведения или основной структуры данных.
+- **sources:** [{"title":"Google ML Glossary: Anomaly detection · Anomaly detection: выброс или нетипичное наблюдение","url":"https://developers.google.com/machine-learning/glossary#anomaly-detection"}]
 
 ### Регрессия
 - **term:** Регрессия
 - **def:** Метод моделирования зависимости целевой количественной величины от набора факторов.
+- **sources:** [{"title":"Google ML Glossary: Regression model · Regression model: предсказание количественной величины","url":"https://developers.google.com/machine-learning/glossary#regression-model"}]
 
 ### Классификация
 - **term:** Классификация
 - **def:** Задача отнесения объекта или наблюдения к одному из заранее определённых классов.
+- **sources:** [{"title":"Google ML Glossary: Classification model · Classification model: прогноз класса","url":"https://developers.google.com/machine-learning/glossary#classification-model"}]
 
 ### Кластеризация
 - **term:** Кластеризация
 - **def:** Группировка объектов по сходству без заранее заданных классов.
+- **sources:** [{"title":"Google ML Glossary: Clustering · Clustering: группировка похожих примеров","url":"https://developers.google.com/machine-learning/glossary#clustering"}]
 
 ### Обучающая выборка
 - **term:** Обучающая выборка
 - **def:** Данные, используемые для настройки параметров модели машинного обучения.
+- **sources:** [{"title":"Google ML Glossary: Training set · Training set: подмножество для обучения","url":"https://developers.google.com/machine-learning/glossary#training-set"}]
 
 ### Тестовая выборка
 - **term:** Тестовая выборка
 - **def:** Данные, используемые для независимой оценки качества обученной модели.
+- **sources:** [{"title":"Google ML Glossary: Test set · Test set: отложенные данные для проверки обученной модели","url":"https://developers.google.com/machine-learning/glossary#test-set"}]
 
 ### Переобучение
 - **term:** Переобучение
 - **def:** Ситуация, когда модель хорошо описывает обучающие данные, но хуже работает на новых данных.
+- **sources:** [{"title":"Google ML Glossary: Overfitting · Overfitting: хорошее соответствие обучающим данным и слабое обобщение","url":"https://developers.google.com/machine-learning/glossary#overfitting"}]
 
 ### Инференс
 - **term:** Инференс
 - **def:** Получение предсказания или другого результата от уже обученной модели на новых входных данных.
+- **sources:** [{"title":"Google ML Glossary: Inference · Inference: применение обученной модели к входным данным","url":"https://developers.google.com/machine-learning/glossary#inference"}]
 
 ### Векторное представление
 - **term:** Векторное представление
 - **def:** Числовой вектор, кодирующий свойства объекта для вычислительной обработки и сравнения.
+- **sources:** [{"title":"Google ML Glossary: Embedding vector · Embedding vector: числовое представление в контексте машинного обучения","url":"https://developers.google.com/machine-learning/glossary#embedding-vector"}]
 
 ### RAG
 - **term:** RAG
 - **def:** Retrieval-Augmented Generation — генерация ответа с предварительным извлечением релевантной информации из внешнего источника.
+- **sources:** [{"title":"Google ML Glossary: RAG · RAG: извлечение и использование релевантных документов при генерации","url":"https://developers.google.com/machine-learning/glossary#retrieval-augmented-generation-rag"}]
 
 ### Embeddings
 - **term:** Embeddings
-- **def:** Числовые векторные представления объектов, позволяющие сравнивать их по семантической близости.
+- **def:** Числовые векторные представления объектов. Подходящая модель позволяет использовать расстояние между такими векторами для сравнения объектов.
+- **sources:** [{"title":"Google ML Glossary: Embedding vector · Embedding vector: числовое представление признаков; семантическая близость зависит от модели","url":"https://developers.google.com/machine-learning/glossary#embedding-vector"}]
 
 ### Fine-tuning
 - **term:** Fine-tuning
 - **def:** Дополнительное обучение предварительно обученной модели на специализированном наборе данных.
+- **sources:** [{"title":"Google ML Glossary: Fine-tuning · Fine-tuning: дополнительное обучение готовой модели для конкретной задачи","url":"https://developers.google.com/machine-learning/glossary#fine-tuning"}]
 
 ### Prompt
 - **term:** Prompt
-- **def:** Текстовая или структурированная инструкция, задающая модели задачу, контекст, ограничения и ожидаемый формат результата.
+- **def:** Вход для языковой модели, который направляет её ответ. Может содержать задачу, контекст, примеры, ограничения и желаемый формат.
+- **sources:** [{"title":"Google ML Glossary: Prompt · Prompt: вход, направляющий ответ языковой модели","url":"https://developers.google.com/machine-learning/glossary#prompt"}]
 
 ### Prompt injection
 - **term:** Prompt injection
@@ -4903,7 +4970,8 @@
 
 ### Галлюцинация модели
 - **term:** Галлюцинация модели
-- **def:** Правдоподобно сформулированный, но фактически неверный или неподтверждённый результат генеративной модели.
+- **def:** Правдоподобно звучащий вывод генеративной модели, который содержит фактическую ошибку. Не всякое неподтверждённое утверждение уже доказано как ошибочное.
+- **sources:** [{"title":"Google ML Glossary: Hallucination · Hallucination: правдоподобный, но фактически неверный вывод","url":"https://developers.google.com/machine-learning/glossary#hallucination"}]
 
 ### Evaluation
 - **term:** Evaluation
@@ -4916,6 +4984,7 @@
 ### Модель машинного обучения
 - **term:** Модель машинного обучения
 - **def:** Математическая или вычислительная модель, настроенная по данным для выполнения задачи прогнозирования, классификации или другой обработки.
+- **sources:** [{"title":"Google ML Glossary: Model · Model: структура и обучаемые параметры для обработки входных данных","url":"https://developers.google.com/machine-learning/glossary#model"}]
 
 ### Модельный дрейф
 - **term:** Модельный дрейф
@@ -4928,30 +4997,37 @@
 ### Webhook
 - **term:** Webhook
 - **def:** Механизм, при котором одна система автоматически отправляет HTTP-запрос другой системе при наступлении события.
+- **sources:** [{"title":"GitHub Docs: About webhooks · About webhooks: HTTP-уведомление по событию","url":"https://docs.github.com/en/webhooks/about-webhooks"}]
 
 ### JSON
 - **term:** JSON
 - **def:** Текстовый формат представления структурированных данных, часто используемый для обмена между программами и API.
+- **sources:** [{"title":"RFC 8259: JSON · §1–2: текстовый формат обмена и общая грамматика","url":"https://www.rfc-editor.org/rfc/rfc8259.html"}]
 
 ### CSV
 - **term:** CSV
-- **def:** Табличный текстовый формат хранения данных, где значения разделяются специальными символами, например запятыми или точками с запятой.
+- **def:** Текстовый формат табличных данных. В описании RFC 4180 поля разделяются запятыми. Варианты с точкой с запятой существуют, но ожидаемый разделитель при обмене лучше указать явно.
+- **sources:** [{"title":"RFC 4180: CSV · §2: записи, запятые, кавычки; RFC информационный","url":"https://www.rfc-editor.org/rfc/rfc4180.html"}]
 
 ### Git
 - **term:** Git
 - **def:** Распределённая система контроля версий для отслеживания изменений в файлах и совместной разработки.
+- **sources:** [{"title":"Pro Git: What is Git? · §1.3: распределённое хранение истории и снимков","url":"https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F"}]
 
 ### CI/CD
 - **term:** CI/CD
 - **def:** Практики непрерывной интеграции и доставки или развёртывания изменений программного обеспечения.
+- **sources:** [{"title":"GitHub Docs: Understanding GitHub Actions · Overview: Build, Test, Deployment pipeline","url":"https://docs.github.com/en/actions/get-started/understand-github-actions"}]
 
 ### Docker
 - **term:** Docker
 - **def:** Платформа контейнеризации, позволяющая упаковывать приложение и его зависимости в переносимые контейнеры.
+- **sources:** [{"title":"Docker Learn: What is a container? · What is a container?: запуск и упаковка приложений в контейнеры","url":"https://docs.docker.com/learn/content/what-is-a-container/"}]
 
 ### Контейнер
 - **term:** Контейнер
 - **def:** Изолированная среда запуска приложения с его зависимостями, использующая средства виртуализации на уровне операционной системы.
+- **sources:** [{"title":"Docker Learn: What is a container? · What is a container?: изолированный процесс и файлы для его выполнения","url":"https://docs.docker.com/learn/content/what-is-a-container/"}]
 
 ### Микросервис
 - **term:** Микросервис
@@ -4980,6 +5056,7 @@
 ### Отказоустойчивость
 - **term:** Отказоустойчивость
 - **def:** Способность системы продолжать выполнение функций при отказах отдельных компонентов.
+- **sources:** [{"title":"NASA Systems Engineering Handbook: Appendix B · Appendix B: Failure Tolerance","url":"https://www.nasa.gov/reference/system-engineering-handbook-appendix/"}]
 
 ### Информационная безопасность
 - **term:** Информационная безопасность
@@ -4992,10 +5069,12 @@
 ### Аутентификация
 - **term:** Аутентификация
 - **def:** Проверка того, что пользователь или система действительно являются тем субъектом, за которого себя выдают.
+- **sources:** [{"title":"NIST SP 800-63-4: Glossary · Authentication: подтверждение заявленной цифровой идентичности","url":"https://pages.nist.gov/800-63-4/sp800-63/glossary/"}]
 
 ### Авторизация
 - **term:** Авторизация
-- **def:** Определение разрешённых действий и ресурсов для уже аутентифицированного пользователя или системы.
+- **def:** Определение того, какие действия разрешены субъекту и к каким ресурсам он может получить доступ. Аутентификация, в отличие от авторизации, подтверждает заявленную идентичность.
+- **sources:** [{"title":"NIST CSRC Glossary: Authorization · Authorization: решение о разрешении или запрете доступа к ресурсам","url":"https://csrc.nist.gov/glossary/term/authorization"}]
 
 ### Шифрование данных
 - **term:** Шифрование данных
@@ -5021,37 +5100,37 @@
 - **term:** DFM — проектирование с учётом изготовления
 - **def:** Design for Manufacturability: подход к проектированию, при котором конструкцию проверяют и адаптируют под возможности выбранного производства, чтобы обеспечить воспроизводимое изготовление с требуемым качеством и затратами. Для платы учитывают ограничения изготовителя по слоям, проводникам, зазорам и отверстиям.
 - **aliases:** []
-- **sources:** [{"title":"Wikipedia — DFM — проектирование с учётом изготовления","url":"https://en.wikipedia.org/wiki/Design_for_manufacturability"}]
+- **sources:** [{"title":"Boothroyd Dewhurst: What is DFMA? · Step two: Design for Manufacture","url":"https://www.dfma.com/resources/what-is-dfma.asp"},{"title":"Eurocircuits: How do I know whether my PCB is manufacturable? · What is a DFM check?: требования изготовителя платы","url":"https://www.eurocircuits.com/article/how-do-i-know-whether-my-pcb-is-manufacturable/"}]
 
 ### DFT — проектирование с учётом тестирования
 - **term:** DFT — проектирование с учётом тестирования
-- **def:** Design for Test / Testing: включение в конструкцию средств и условий для проверки изделия и выявления дефектов, например тестовых точек, доступа к сигналам и встроенного самотестирования. DFT облегчает испытания, но не заменяет их проведение.
+- **def:** Design for Test / Testing: заранее предусмотренные средства и условия для проверки изделия и выявления дефектов. В электронике это, например, доступ к сигналам посредством тестовых точек. DFT облегчает испытания, но не заменяет их.
 - **aliases:** []
-- **sources:** [{"title":"Wikipedia — DFT — проектирование с учётом тестирования","url":"https://en.wikipedia.org/wiki/Design_for_testing"}]
+- **sources:** [{"title":"Siemens EDA: Proactive Design for Test (DFT) best practices · Проектирование схемы и физический доступ к тестовым точкам","url":"https://blogs.sw.siemens.com/electronic-systems-design/2022/05/11/proactive-design-for-test-dft-best-practices/"}]
 
 ### DFA — проектирование с учётом сборки
 - **term:** DFA — проектирование с учётом сборки
 - **def:** Design for Assembly: подход к проектированию, упрощающий сборку изделия — за счёт рационального числа деталей, удобства их подачи, ориентации, установки и соединения. DFA относится к сборке и дополняет DFM.
 - **aliases:** []
-- **sources:** [{"title":"Wikipedia — DFA — проектирование с учётом сборки","url":"https://en.wikipedia.org/wiki/Design_for_assembly"}]
+- **sources:** [{"title":"Boothroyd Dewhurst: What is DFMA? · DFMA principles; Step one: Design for Assembly","url":"https://www.dfma.com/resources/what-is-dfma.asp"}]
 
 ### ЭМС — электромагнитная совместимость
 - **term:** ЭМС — электромагнитная совместимость
 - **def:** Способность технического средства функционировать с требуемым качеством в заданной электромагнитной обстановке и не создавать недопустимых помех другим средствам. Включает ограничение создаваемых помех и устойчивость к внешним воздействиям.
 - **aliases:** []
-- **sources:** [{"title":"Wikipedia — ЭМС — электромагнитная совместимость","url":"https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BC%D0%B0%D0%B3%D0%BD%D0%B8%D1%82%D0%BD%D0%B0%D1%8F_%D1%81%D0%BE%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C"}]
+- **sources:** [{"title":"IEC CISPR: Guidance on SmartGrid EMC · п. 3.1, Electromagnetic compatibility","url":"https://assets.iec.ch/public/miscfiles/other/CISPR_1270e_INF_SG_Guide.pdf#page=8"}]
 
 ### FDM/FFF — печать методом экструзии нити
 - **term:** FDM/FFF — печать методом экструзии нити
-- **def:** Послойное изготовление детали путём подачи термопластичной нити через нагретое сопло и укладки расплавленного материала по заданной траектории. FFF (Fused Filament Fabrication) и FDM (Fused Deposition Modeling) обозначают близкую технологию; FDM — товарное обозначение Stratasys. Свойства детали зависят от материала, ориентации слоёв и режима печати.
+- **def:** Послойное изготовление детали из термопластичной нити: материал плавится, проходит через нагретое сопло и укладывается по заданной траектории. FFF (Fused Filament Fabrication) — общее название подхода; FDM (Fused Deposition Modeling) — зарегистрированный товарный знак Stratasys.
 - **aliases:** ["Fused filament fabrication"]
-- **sources:** [{"title":"Wikipedia — FDM/FFF — печать методом экструзии нити","url":"https://en.wikipedia.org/wiki/Fused_filament_fabrication"}]
+- **sources:** [{"title":"Autodesk: FFF and FDM 3D printing · What is FFF and FDM 3D printing, and how do they work?","url":"https://www.autodesk.com/solutions/fff-fdm-3d-printing-software"},{"title":"Stratasys: Legal & Terms · Registered trademarks: статус FDM","url":"https://www.stratasys.com/en/stratasysdirect/about-us/legal-terms/"}]
 
 ### Чистое помещение
 - **term:** Чистое помещение
-- **def:** Помещение с контролируемой концентрацией взвешенных в воздухе частиц, спроектированное и эксплуатируемое для ограничения их поступления, образования и накопления. При необходимости контролируются и другие параметры. Класс чистоты по частицам не означает автоматически стерильность помещения.
+- **def:** Помещение, где контролируют концентрацию взвешенных частиц. В ISO 14644-1 классы чистоты воздуха определяются по числу частиц заданных размеров; такой класс сам по себе не подтверждает стерильность.
 - **aliases:** ["Чистая комната"]
-- **sources:** [{"title":"Wikipedia — Чистое помещение","url":"https://ru.wikipedia.org/wiki/%D0%A7%D0%B8%D1%81%D1%82%D0%BE%D0%B5_%D0%BF%D0%BE%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5"}]
+- **sources:** [{"title":"ISO 14644-1:2015 — Classification of air cleanliness by particle concentration · Официальная аннотация: классификация по концентрации взвешенных частиц","url":"https://www.iso.org/standard/14644-1"}]
 
 ### Точность результата измерений
 - **term:** Точность результата измерений
@@ -5296,7 +5375,7 @@
 - **city:** Санкт-Петербург
 - **focus:** Ракетостроение, авиация
 - **profile:** Оборонпром
-- **site:** https://www.voenmeh.ru/
+- **site:** https://voenmeh.ru/
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://priem.voenmeh.ru/napr-bak-spec
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
@@ -5357,7 +5436,7 @@
 - **city:** Калининград
 - **focus:** Судостроение, холодильная техника
 - **profile:** Технический
-- **site:** https://www.klgtu.ru/
+- **site:** https://klgtu.ru/
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://monitoring.miccedu.ru/iam/2025/_vpo/inst.php?id=1601
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
@@ -6766,7 +6845,7 @@
 - **city:** Хабаровск
 - **focus:** Железнодорожный транспорт, транспортные технологии
 - **profile:** Техникум
-- **site:** https://www.py16dv.ru/
+- **site:** https://py16dv.ru/
 - **sourceStatus:** official_source_located
 - **sourceUrl:** https://py16dv.ru/abiturientu/pravila-prijoma
 - **verifiedScope:** Указан источник организации или программы. Он не подтверждает автоматически все условия поступления, стоимость и количество мест; сверяйте конкретные строки документа.
@@ -6922,7 +7001,7 @@ TF32 здесь отображён как учебный 19-битный наб�
 Результат
 —
 ### Пример: из тока 4–20 мА в значение шкалы
-Для линейно настроенного передатчика используйте долю диапазона: X = Xmin + (I − 4) × (Xmax − Xmin) / 16 , где I — ток в мА, а Xmin и Xmax — значения начала и конца шкалы. Первоисточник: [NI — масштабирование 4–20 мА](https://knowledge.ni.com/KnowledgeArticleDetails?id=kA00Z000000PASfSAO). Для нелинейных и аварийных сигналов нужна документация передатчика.
+Для линейно настроенного передатчика используйте долю диапазона: X = Xmin + (I − 4) × (Xmax − Xmin) / 16 , где I — ток в мА, а Xmin и Xmax — значения начала и конца шкалы. Первоисточник: [NI — масштабирование 4–20 мА](https://www.ni.com/docs/en-US/bundle/flexlogger/page/scaling-electrical-values.html). Для нелинейных и аварийных сигналов нужна документация передатчика.
 Проверка: шкала 0–10 условных единиц, измеренный ток 12 мА. Доля диапазона — (12 − 4) / 16 = 0,5; расчётное значение — 5 единиц . Эти значения уже установлены в калькуляторе выше по умолчанию.
 Формула применима к линейной шкале и не определяет состояние датчика при аварийном сигнале. Настройки диапазона, допустимые токи неисправности, единицы и алгоритм обработки проверяйте по документации конкретного прибора.
 ### Производственные расчёты
@@ -7266,7 +7345,7 @@ SMV на изделие, мин
 ### Энергетика и возобновляемые
 - **id:** g23
 - **title:** Энергетика и возобновляемые
-- **source:** https://pvwatts.nrel.gov/
+- **source:** https://pvwatts.nlr.gov/
 - **calculatorTopics:** ["Энергопотребление оборудования кВт·ч","Сменный профиль нагрузки","Коэффициент использования мощности","Расчёт мощности солнечной станции","Генерация PV по инсоляции","Оценка потерь от наклона панели","Мощность инвертора","Размер АКБ по суточной нагрузке","Время автономности батарей","Глубина разряда DoD","Средняя мощность ветропотока","Энергия ветровой установки по Cp","Конверсия BTU↔кВт·ч","Коэффициент мощности электростанции","Расход топлива генератора","Энергия пара по энтальпии","КПД котельной установки","Тепловая нагрузка горячей воды","Условный коэффициент выбросов","Стоимость энергии смены","Срок окупаемости по заданным потокам","Сравнение тарифов"]
 
 ### Метрология качества и SPC

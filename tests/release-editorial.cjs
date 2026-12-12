@@ -35,7 +35,7 @@ assert.doesNotMatch(home,/>12 процессов<\/a>|>12 групп матер�
 assert.match(home,/t\.me\/enjigirling/,'editorial Telegram contact missing');
 assert.match(home,/cons_doc_LAW_34683\/e76d6076/,'precise labor code article link missing');
 const calc=fs.readFileSync('calculator.html','utf8');
-for(const url of ['www.modbus.org/introduction-to-modbus','docs.nvidia.com/cuda/cuda-math-api/','knowledge.ni.com/KnowledgeArticleDetails','www.iso.org/standard/54497.html','web.mit.edu/2.810/'])
+for(const url of ['www.modbus.org/introduction-to-modbus','docs.nvidia.com/cuda/cuda-math-api/','www.ni.com/docs/en-US/bundle/flexlogger/page/scaling-electrical-values.html','www.iso.org/standard/54497.html','web.mit.edu/2.810/'])
  assert.ok(calc.includes(url),'missing source adjacent to calculator '+url);
 assert.ok(fs.existsSync('audit/release-engineering-and-links-2026-10-25.md'),'release evidence matrix missing');
 console.log('PASS release editorial: 9 social/author heads, screenshot, current counts, calculator sources and audit');
