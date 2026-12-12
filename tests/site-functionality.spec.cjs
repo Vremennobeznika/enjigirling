@@ -330,3 +330,46 @@ test('dictionary: calibration distinguishes adjustment and links the exact VIM d
   await term.getByText('Источники',{exact:true}).click();
   await expect(term.getByRole('link',{name:/2\.39/})).toHaveAttribute('href','https://jcgm.bipm.org/vim/en/2.39.html');
 });
+
+test('dictionary: power line, overhead line and cable line link their own scope',async({page})=>{
+ const checks=[
+  ['ЛЭП','не обязательно воздушная','https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/0/gost_19431-2023_mezhgosudarstvennyy_standart_energetika_i.html'],
+  ['ВЛ','открытом воздухе','https://base.garant.ru/3923916/655e76370c2d1c7b34cd7953b60761c0/'],
+  ['КЛ','не означает, что линия обязательно подземная','https://base.garant.ru/3923095/9b4beb5583a0da68549c480ddd5b0837/']
+ ];
+ for(const [term,fragment,source] of checks){
+  await page.goto(base+'dictionary.html?q='+encodeURIComponent(term));
+  const card=page.locator('article').filter({has:page.getByRole('heading',{name:term,exact:true})});
+  await expect(card).toHaveCount(1);
+  await expect(card.locator('.eng-desc')).toContainText(fragment);
+  await card.getByText('Источники',{exact:true}).click();
+  await expect(card.locator('a[href="'+source+'"]')).toBeVisible();
+ }
+});
+
+test('dictionary: a standard is not an automatically mandatory technical regulation',async({page})=>{
+ const checks=[
+  ['Стандарт','Обязательность конкретного документа устанавливают отдельно','https://www.consultant.ru/document/cons_doc_LAW_181810/0b41c80a4b380c5845a29b37afa6f49390738b18/'],
+  ['Технический регламент','обязательными требованиями','https://www.consultant.ru/document/cons_doc_LAW_40241/4ceedc6beeab98acfcffe6b042e41a8319e1c922/'],
+  ['Визуально-измерительный контроль','не подтверждает отсутствие скрытых дефектов','https://protect.gost.ru/gost/details/55afa067-6474-4e7a-b158-ddfcfb254be1']
+ ];
+ for(const [term,fragment,source] of checks){
+  await page.goto(base+'dictionary.html?q='+encodeURIComponent(term));
+  const card=page.locator('article').filter({has:page.getByRole('heading',{name:term,exact:true})});
+  await expect(card).toHaveCount(1);
+  await expect(card.locator('.eng-desc')).toContainText(fragment);
+  await card.getByText('Источники',{exact:true}).click();
+  await expect(card.locator('a[href="'+source+'"]')).toBeVisible();
+ }
+});
+
+test('dictionary: VAT and discharge limits are distinct meanings of НДС',async({page})=>{
+ await page.goto(base+'dictionary.html?q='+encodeURIComponent('НДС'));
+ const card=page.locator('article').filter({has:page.getByRole('heading',{name:'НДС',exact:true})});
+ await expect(card).toHaveCount(1);
+ await expect(card.locator('.eng-desc')).toContainText('налог на добавленную стоимость');
+ await expect(card.locator('.eng-desc')).toContainText('нормативы допустимых сбросов');
+ await card.getByText('Источники',{exact:true}).click();
+ await expect(card.locator('a[href*="cons_doc_LAW_28165"]')).toBeVisible();
+ await expect(card.locator('a[href*="cons_doc_LAW_34823"]')).toBeVisible();
+});

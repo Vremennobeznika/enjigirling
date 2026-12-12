@@ -145,5 +145,11 @@ const actualTextNums=entries.flatMap(({item})=>{
 });
 const canonicalText=row=>JSON.stringify([row.organization,row.field,row.statement,row.sourceUrl]);
 assert.equal(textGate.sampledFields,238,'numeric-text baseline must include 238 source fields');
-assert.deepEqual(Array.from(actualTextNums,canonicalText).sort(),Array.from(textGate.records,canonicalText).sort(),'Unreviewed numeric detail appeared or changed in map card prose: audit primary source and refresh frozen gate');
+const addenda=JSON.parse(fs.readFileSync('audit/map-visible-text-source-addenda.json','utf8'));
+assert.match(addenda.reviewedAt,/^\d{4}-\d{2}-\d{2}$/);
+for(const row of addenda.records){
+ assert.match(row.sourceDocumentSha256,/^[a-f0-9]{64}$/,'new dated text needs exact document evidence');
+ assert.ok(row.evidenceLocator&&row.evidenceLocator.length>35,'new dated text needs a source locator');
+}
+assert.deepEqual(Array.from(actualTextNums,canonicalText).sort(),Array.from([...textGate.records,...addenda.records],canonicalText).sort(),'Unreviewed numeric detail appeared or changed in map card prose: audit primary source and record a scoped addendum');
 console.log('PASS: '+actualTextNums.length+' retained numeric text fields match 238-item final adjudication gate');
