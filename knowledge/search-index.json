@@ -5001,7 +5001,7 @@
       "id": "term:10",
       "type": "term",
       "title": "Практика",
-      "description": "Часть учебного процесса, во время которой студент закрепляет теорию, работая на реальном производстве или в организации.",
+      "description": "Часть образовательной программы, на которой обучающиеся выполняют работы, связанные с будущей профессией. Практика не обязательно означает трудоустройство на предприятие.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5049,7 +5049,7 @@
       "id": "term:16",
       "type": "term",
       "title": "Масштаб",
-      "description": "Отношение размеров изображения на чертеже к действительным размерам объекта.",
+      "description": "На чертеже это отношение длины отрезка на изображении к длине того же отрезка в натуре. При масштабе 1:2 изображение вдвое меньше реального объекта по длине.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%B0%D1%81%D1%88%D1%82%D0%B0%D0%B1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5065,7 +5065,7 @@
       "id": "term:18",
       "type": "term",
       "title": "СБ (сборочный чертёж)",
-      "description": "Чертёж, показывающий, как отдельные детали соединяются в узел или готовое изделие.",
+      "description": "Чертёж сборочной единицы с данными, по которым её собирают, изготавливают и проверяют. СБ — код этого вида конструкторского документа.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%91%20(%D1%81%D0%B1%D0%BE%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D1%87%D0%B5%D1%80%D1%82%D1%91%D0%B6)",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5073,7 +5073,7 @@
       "id": "term:19",
       "type": "term",
       "title": "Деталь",
-      "description": "Изделие, изготовленное из однородного материала без применения сборочных операций.",
+      "description": "В ЕСКД это вид изделия, которое, как правило, получают без сборочных операций. Например, литой корпус или валик из одного куска металла. Материал детали не обязательно однороден: стандарт приводит в пример пластину из биметаллического листа.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%B5%D1%82%D0%B0%D0%BB%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5105,7 +5105,7 @@
       "id": "term:23",
       "type": "term",
       "title": "Допуск",
-      "description": "Допустимое отклонение фактического размера детали от номинального.",
+      "description": "Разность между наибольшим и наименьшим допустимыми линейными размерами. Например, для интервала от 19,98 до 20,02 мм допуск составляет 0,04 мм, а не ±0,02 мм.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%BE%D0%BF%D1%83%D1%81%D0%BA",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5113,7 +5113,7 @@
       "id": "term:24",
       "type": "term",
       "title": "Посадка",
-      "description": "Характер соединения двух сопрягаемых деталей, определяемый разностью их размеров (с зазором или натягом).",
+      "description": "Размерное сопряжение вала и отверстия. По сочетанию их предельных размеров различают посадки с зазором, с натягом и переходные посадки.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%BE%D1%81%D0%B0%D0%B4%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5121,7 +5121,7 @@
       "id": "term:25",
       "type": "term",
       "title": "Зазор",
-      "description": "Положительная разность размеров отверстия и вала, обеспечивающая их свободное соединение.",
+      "description": "В сопряжении отверстия и вала это положительная разность между диаметром отверстия и меньшим диаметром вала.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%97%D0%B0%D0%B7%D0%BE%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5129,7 +5129,7 @@
       "id": "term:26",
       "type": "term",
       "title": "Натяг",
-      "description": "Отрицательная разность размеров отверстия и вала, создающая неподвижное соединение.",
+      "description": "Случай, когда до сборки вал больше отверстия. В обозначениях ГОСТ 25346 натяг считают как размер отверстия минус размер вала, поэтому результат отрицательный.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%B0%D1%82%D1%8F%D0%B3",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5177,7 +5177,7 @@
       "id": "term:32",
       "type": "term",
       "title": "Схема",
-      "description": "Графическое изображение устройства, соединений или процесса с помощью условных обозначений.",
+      "description": "В конструкторской документации это изображение составных частей изделия и связей между ними с помощью условных обозначений.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D1%85%D0%B5%D0%BC%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5209,7 +5209,7 @@
       "id": "term:36",
       "type": "term",
       "title": "Статика",
-      "description": "Раздел механики, изучающий условия равновесия тел под действием сил.",
+      "description": "Раздел механики о равновесии тел. Для покоя твёрдого тела суммы внешних сил и их моментов должны быть равны нулю.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D1%82%D0%B0%D1%82%D0%B8%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5545,7 +5545,7 @@
       "id": "term:78",
       "type": "term",
       "title": "Трансформатор",
-      "description": "Устройство для изменения напряжения переменного тока.",
+      "description": "Электромагнитное устройство, которое передаёт энергию переменного тока между обмотками. Их число витков определяет, повысится, понизится или сохранится напряжение в идеальной модели.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%BE%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5553,7 +5553,7 @@
       "id": "term:79",
       "type": "term",
       "title": "Генератор",
-      "description": "Машина, преобразующая механическую энергию в электрическую.",
+      "description": "Электрическая машина, в которой механическая энергия превращается в электрическую. Например, вращение от турбины вызывает ЭДС в обмотках генератора.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5561,7 +5561,7 @@
       "id": "term:80",
       "type": "term",
       "title": "Электродвигатель",
-      "description": "Машина, преобразующая электрическую энергию в механическую.",
+      "description": "Машина, превращающая электрическую энергию в механическую. У обычного вращательного двигателя электромагнитные силы создают крутящий момент на валу.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5785,7 +5785,7 @@
       "id": "term:108",
       "type": "term",
       "title": "Манометр",
-      "description": "Прибор для измерения избыточного давления жидкости или газа.",
+      "description": "Прибор для измерения давления. Например, открытый жидкостный манометр показывает разность между давлением в системе и атмосферным давлением. Точку отсчёта указывают по типу прибора.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%B0%D0%BD%D0%BE%D0%BC%D0%B5%D1%82%D1%80",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6257,7 +6257,7 @@
       "id": "term:167",
       "type": "term",
       "title": "Исполнительная документация",
-      "description": "Комплект документов, фиксирующих фактически выполненные строительные работы.",
+      "description": "Комплект актов, исполнительных схем и других документов о выполнении работ при строительстве, реконструкции или капитальном ремонте объекта. Конкретный состав определяют по применимым требованиям к объекту.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6289,7 +6289,7 @@
       "id": "term:171",
       "type": "term",
       "title": "Гидродинамика",
-      "description": "Раздел гидромеханики, изучающий движение жидкостей и взаимодействие их с телами.",
+      "description": "Раздел механики о движении жидкостей: как меняются скорость, расход и характер потока. Неподвижные жидкости изучает гидростатика.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6313,7 +6313,7 @@
       "id": "term:174",
       "type": "term",
       "title": "Расход",
-      "description": "Объём жидкости или газа, проходящий через сечение трубопровода за единицу времени.",
+      "description": "Количество среды, проходящее через выбранное сечение за единицу времени. Объёмный расход измеряют, например, в м³/с. Когда важна масса среды, отдельно указывают массовый расход, например в кг/с.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%B0%D1%81%D1%85%D0%BE%D0%B4",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6857,7 +6857,7 @@
       "id": "term:242",
       "type": "term",
       "title": "Нормоконтроль",
-      "description": "Проверка технической документации на соответствие стандартам и нормам.",
+      "description": "Проверка конструкторской документации на соблюдение применимых стандартов, правил и требований, указанных в самой документации. Одна из целей — чтобы эти требования понимали и применяли однозначно.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9D%D0%BE%D1%80%D0%BC%D0%BE%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6961,7 +6961,7 @@
       "id": "term:255",
       "type": "term",
       "title": "Технологическая карта",
-      "description": "Документ, описывающий порядок выполнения технологических операций и нормы.",
+      "description": "В строительстве это документ для конкретного процесса или вида работ. Он описывает порядок выполнения операций, необходимые ресурсы, контроль качества и меры безопасности.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7873,7 +7873,7 @@
       "id": "term:369",
       "type": "term",
       "title": "Маршрутная карта",
-      "description": "Документ, задающий последовательность прохождения изделия по операциям производства.",
+      "description": "В машиностроении описывает последовательность изготовления или ремонта изделия: операции, контроль и перемещения, а также оснащение и затраты. Отдельные переходы и режимы обычно раскрывают в других технологических документах.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9C%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7881,7 +7881,7 @@
       "id": "term:370",
       "type": "term",
       "title": "Операционная карта",
-      "description": "Документ с подробным описанием выполнения отдельной технологической операции.",
+      "description": "В машиностроении описывает одну технологическую операцию: порядок переходов, режимы, оснащение и затраты. В отличие от маршрутной карты, подробно раскрывает выполнение операции, а не весь маршрут.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },

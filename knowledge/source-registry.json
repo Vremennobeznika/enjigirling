@@ -4469,6 +4469,171 @@
       "appliesTo": "Марка БрБ2, таблица и приложение 1 — бериллиевые бронзы. Открытая копия; паспорт сплава не заменяет.",
       "access": "public_text",
       "notes": "Таблица марок в опубликованной копии; применимость к конкретной партии не проверена."
+    },
+    {
+      "sourceId": "dict-20261212-rus-executive-docs-344",
+      "title": "Приказ Минстроя России от 16.05.2023 № 344/пр (ред. 23.06.2025)",
+      "url": "https://www.mos.ru/upload/documents/files/5546/4Prikazot16_05_2023N344prObytverjdeniisostavaiporyadkavedeniyaispdokymentacii.pdf#page=2",
+      "publisher": "Минстрой России; текст в библиотеке mos.ru",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Приложение 1, п. 1–9: состав документации",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-mds-process-map",
+      "title": "МДС 12-29.2006: методические рекомендации по технологическим картам",
+      "url": "https://www.tehnorma.ru/normativbase/49/49286/index.htm",
+      "publisher": "ЦНИИОМТП; текст рекомендаций",
+      "documentDate": "2006",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Строительные технологические карты: пп. 4.1–4.4, 4.6",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-r-route-card",
+      "title": "ГОСТ Р 3.102-2024",
+      "url": "https://files.stroyinf.ru/Data/840/84018.pdf#page=6",
+      "publisher": "Росстандарт; копия официального издания",
+      "documentDate": "2024",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 5.2, табл. 3, строка «Маршрутная карта» (МК)",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-r-operation-card",
+      "title": "ГОСТ Р 3.102-2024",
+      "url": "https://files.stroyinf.ru/Data/840/84018.pdf#page=7",
+      "publisher": "Росстандарт; копия официального издания",
+      "documentDate": "2024",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 5.2, табл. 3, строка «Операционная карта» (ОК)",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-design-control",
+      "title": "ГОСТ 2.111-2013",
+      "url": "https://files.stroyinf.ru/Data2/1/4293775/4293775536.pdf#page=5",
+      "publisher": "Росстандарт; копия официального издания",
+      "documentDate": "2013",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Пп. 4.1–4.2: цели и задачи нормоконтроля КД",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-ru-learning-practice",
+      "title": "Приказ Минобрнауки № 885, Минпросвещения № 390 от 05.08.2020",
+      "url": "https://www.spbstu.ru/upload/dmo/order-05-08-2020-885-390.pdf#page=5",
+      "publisher": "Минобрнауки и Минпросвещения России; текст на сайте СПбПУ",
+      "documentDate": "2020",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Положение о практической подготовке, п. 5",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-fit-tolerances",
+      "title": "ГОСТ 25346-2013 (ISO 286-1:2010)",
+      "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/3/gost_25346-2013_ISO_286-1_2010_mezhgosudarstvennyy_standart.html",
+      "publisher": "Росстандарт; текст действующего стандарта",
+      "documentDate": "2013",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 3.2.8: допуск на линейный размер; П. 3.3.3 и подпункты: виды посадок; П. 3.3.1: зазор в сопряжении отверстия и вала; П. 3.3.2: натяг до сборки",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-statics",
+      "title": "OpenStax University Physics, §12.1",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Conditions for Static Equilibrium: равновесие сил и моментов",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-transformer",
+      "title": "OpenStax University Physics, §15.6",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Модель трансформатора и соотношение числа витков и напряжений",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-electric-machine",
+      "title": "OpenStax University Physics, §13.6",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/13-6-electric-generators-and-back-emf",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Electric Generators: преобразование энергии и пример турбогенератора; Back Emf: работа двигателя и направление преобразования энергии",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-flow-rate",
+      "title": "OpenStax University Physics, §14.5",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Flow Rate and Its Relation to Velocity: объёмный расход через сечение; Вводная часть и характеристики потока жидкости",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-openstax-pressure",
+      "title": "OpenStax University Physics, §14.2",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/14-2-measuring-pressure",
+      "publisher": "OpenStax, Rice University",
+      "documentDate": "2016",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "Manometers: отсчёт по высоте столба, открытая и замкнутая схемы",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-drawing-scale",
+      "title": "ГОСТ 2.302-68, действующая редакция",
+      "url": "https://kd.vnesenie-v-reestr.ru/uploads/norms/gost-2-302-68.pdf#page=3",
+      "publisher": "Госстандарт; копия текста стандарта",
+      "documentDate": "1968",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 2а: натуральный размер, увеличение и уменьшение",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-assembly-drawings",
+      "title": "ГОСТ Р 2.102-2023",
+      "url": "https://e-ecolog.ru/docs/NGIAvc7M3U2o8JYTMIg5i/full",
+      "publisher": "Росстандарт; текст национального стандарта",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 4.2.5 и таблица 1, код СБ; П. 4.2.12: схемы в ЕСКД",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
+    },
+    {
+      "sourceId": "dict-20261212-gost-product-kinds",
+      "title": "ГОСТ Р 2.101-2023",
+      "url": "https://files.stroyinf.ru/Data/816/81640.pdf#page=4",
+      "publisher": "Росстандарт; копия официального издания",
+      "documentDate": "2023",
+      "checkedAt": "2026-12-12",
+      "appliesTo": "П. 4.4.1: детали и примеры изготовления",
+      "access": "public_text",
+      "notes": "Источник подтверждает указанный смысл определения. Формулировка редакционная; не инструкция и не заключение о соответствии нормам."
     }
   ],
   "recordEvidence": [
@@ -13799,6 +13964,174 @@
       "claimPath": "detail",
       "verificationStatus": "source_located",
       "claimScope": "Марка БрБ2, таблица и приложение 1 — бериллиевые бронзы. Открытая копия; паспорт сплава не заменяет."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Практика",
+      "sourceId": "dict-20261212-ru-learning-practice",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Положение о практической подготовке, п. 5; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Исполнительная документация",
+      "sourceId": "dict-20261212-rus-executive-docs-344",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Приложение 1, п. 1–9: состав документации; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Нормоконтроль",
+      "sourceId": "dict-20261212-gost-design-control",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Пп. 4.1–4.2: цели и задачи нормоконтроля КД; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Технологическая карта",
+      "sourceId": "dict-20261212-mds-process-map",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Строительные технологические карты: пп. 4.1–4.4, 4.6; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Маршрутная карта",
+      "sourceId": "dict-20261212-gost-r-route-card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 5.2, табл. 3, строка «Маршрутная карта» (МК); редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Операционная карта",
+      "sourceId": "dict-20261212-gost-r-operation-card",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 5.2, табл. 3, строка «Операционная карта» (ОК); редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Допуск",
+      "sourceId": "dict-20261212-gost-fit-tolerances",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 3.2.8: допуск на линейный размер; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Посадка",
+      "sourceId": "dict-20261212-gost-fit-tolerances",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 3.3.3 и подпункты: виды посадок; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Зазор",
+      "sourceId": "dict-20261212-gost-fit-tolerances",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 3.3.1: зазор в сопряжении отверстия и вала; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Натяг",
+      "sourceId": "dict-20261212-gost-fit-tolerances",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 3.3.2: натяг до сборки; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Статика",
+      "sourceId": "dict-20261212-openstax-statics",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Conditions for Static Equilibrium: равновесие сил и моментов; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Масштаб",
+      "sourceId": "dict-20261212-gost-drawing-scale",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 2а: натуральный размер, увеличение и уменьшение; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "СБ (сборочный чертёж)",
+      "sourceId": "dict-20261212-gost-assembly-drawings",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 4.2.5 и таблица 1, код СБ; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Деталь",
+      "sourceId": "dict-20261212-gost-product-kinds",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 4.4.1: детали и примеры изготовления; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Схема",
+      "sourceId": "dict-20261212-gost-assembly-drawings",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "П. 4.2.12: схемы в ЕСКД; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Трансформатор",
+      "sourceId": "dict-20261212-openstax-transformer",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Модель трансформатора и соотношение числа витков и напряжений; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Генератор",
+      "sourceId": "dict-20261212-openstax-electric-machine",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Electric Generators: преобразование энергии и пример турбогенератора; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Электродвигатель",
+      "sourceId": "dict-20261212-openstax-electric-machine",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Back Emf: работа двигателя и направление преобразования энергии; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Манометр",
+      "sourceId": "dict-20261212-openstax-pressure",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Manometers: отсчёт по высоте столба, открытая и замкнутая схемы; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Гидродинамика",
+      "sourceId": "dict-20261212-openstax-flow-rate",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Вводная часть и характеристики потока жидкости; редакционное определение, без расширения на другие нормы или области."
+    },
+    {
+      "recordType": "dictionary",
+      "recordId": "Расход",
+      "sourceId": "dict-20261212-openstax-flow-rate",
+      "claimPath": "def",
+      "verificationStatus": "source_located",
+      "claimScope": "Flow Rate and Its Relation to Velocity: объёмный расход через сечение; редакционное определение, без расширения на другие нормы или области."
     }
   ],
   "policy": {
