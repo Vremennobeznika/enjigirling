@@ -17,6 +17,7 @@ function refreshWeather(){
 for(const id of Object.values(weatherField))$(id).addEventListener("input",()=>{refreshWeather();invalidateFiles();});
 refreshWeather();
 $("weatherCheck").addEventListener("click",()=>{
+ syncSiteContext();
  const result=weatherApi.review(weatherInput()),box=$("weatherStatus");
  box.replaceChildren(e("p",({
   exceeded:"За пределами введённых порогов. Требуется сверка с ответственным.",
@@ -84,7 +85,25 @@ task.addEventListener("keydown",ev=>{
  ev.preventDefault();if(excelQuery(task.value)){openTable();return;}const hits=searchMatches();
  if(task.value.trim()&&hits.length===1)$("docTypeChoices").querySelector("button")?.click();
 });
-for(const id of ["workSite","workConditions","workRisks","riskReference"])$(id).addEventListener("input",invalidateFiles);
+const siteFields=["workConditions","workRisks","riskReference"];
+const siteKey=()=> $("workSite").value.normalize("NFC").trim().replace(/\s+/gu," ");
+let reviewedSite=siteKey();
+function syncSiteContext(){
+ const next=siteKey();
+ if(next===reviewedSite)return;
+ const previous=reviewedSite;
+ reviewedSite=next;
+ invalidateFiles();
+ if(!previous)return;
+ const scoped=[...siteFields,...Object.values(weatherField)];
+ if(!scoped.some(id=>$(id).value))return;
+ for(const id of scoped)$(id).value="";
+ refreshWeather();
+ $("siteContextStatus").textContent="Объект изменён. Условия, оценка рисков и погода для прежнего объекта сброшены. Заполните их для нового объекта.";
+}
+$("workSite").addEventListener("input",invalidateFiles);
+$("workSite").addEventListener("change",syncSiteContext);
+for(const id of siteFields)$(id).addEventListener("input",invalidateFiles);
 $("works").addEventListener("input",()=>{if(cardReview)delete cardReview.subject;reset();});$("source").addEventListener("input",()=>{cardReview=null;cardSource=null;reset();});$("task").addEventListener("input",reset);$("files").addEventListener("change",reset);
 $("includeEstimate").addEventListener("change",reset);
 document.addEventListener("estimate:changed",()=>{if($("includeEstimate").checked)reset();});
@@ -127,6 +146,7 @@ function editor(parent,key,value,required){
  input.value=value||"";input.maxLength=20000;input.required=required;input.addEventListener("input",()=>{invalidateFiles();data[key]=input.value;});box.append(label,input);parent.append(box);
 }
 async function prepare(){
+ syncSiteContext();
  reset();const token=generation;$("fileStatus").textContent="";$("prepareStatus").textContent="";$("reviewStatus").textContent="";$("prepare").disabled=true;
  try{
   api.checkTask($("task").value);
@@ -228,6 +248,7 @@ $("forgetParties").addEventListener("click",()=>{
 });
 $("reuseParties").addEventListener("change",reset);
 $("generate").addEventListener("click",async()=>{
+ syncSiteContext();
  $("reviewStatus").textContent="";invalidateFiles();
  const token=fileEpoch;
  try{
@@ -273,6 +294,7 @@ $("generate").addEventListener("click",async()=>{
 $("downloadAll").addEventListener("click",()=>{if(!$("results").hidden&&Object.keys(downloads).length)download("Документы для согласования.zip",api.zip(downloads));});
 const cardStatus=$("cardStatus");
 $("saveCard").addEventListener("click",()=>{
+ syncSiteContext();
  cardStatus.textContent="";
  try{
   const input=Object.fromEntries(Object.keys(api.cardLimits).map(id=>[id,$(id).value]));
@@ -297,6 +319,7 @@ $("loadCard").addEventListener("change",async()=>{
   if(hasInput&&!confirm("Открытие карточки заменит текущие поля и очистит прикреплённые файлы и смету. Открыть?"))return;
   for(const [id,value] of Object.entries(card.input))$(id).value=value;
   for(const id of Object.values(weatherField))if(!Object.hasOwn(card.input,id))$(id).value="";
+  reviewedSite=siteKey();$("siteContextStatus").textContent="";
   refreshWeather();
   savedParties=null;$("reuseParties").checked=false;$("savedParties").hidden=true;$("partyStatus").textContent="";
   picked.clear();renderChoices();
