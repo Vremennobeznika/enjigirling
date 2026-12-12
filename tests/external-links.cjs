@@ -4,6 +4,7 @@
 const fs=require('node:fs');
 const vm=require('node:vm');
 const path=require('node:path');
+const {isAccessChallenge}=require('./external-link-response.cjs');
 const sources=['resources-data.js','data.js','map-data.js','salary-sources.js','materials-data.js','processes-data.js','career-standards-data.js','calendar-data.js','dictionary-data.js','coding-data.js'];
 const links=new Map();
 function add(url,source){
@@ -67,7 +68,10 @@ async function check(url){
  try{
    const response=await fetch(url,{method:'GET',redirect:'follow',signal:controller.signal,headers:{'User-Agent':'ENJIGIRLING-link-audit/1.0'}});
    const status=response.status;
-   if(response.body)await response.body.cancel().catch(()=>{});
+   const successful=status>=200&&status<400;
+   const challenge=successful&&await isAccessChallenge(response);
+   if(response.body&&!response.body.locked)await response.body.cancel().catch(()=>{});
+   if(challenge)return {url,status,result:'unverified',reason:'Browser verification or access challenge, not the requested page',sources:[...(links.get(url)||[])]};
    const siteAccessRestricted=manualBrowserChecked.has(url)&&(status===404||status===410);
    return {url,status,result:siteAccessRestricted?'unverified':status>=200&&status<400?'ok':status===404||status===410?'broken':'unverified',reason:siteAccessRestricted?'HTTP 404 from CI client; publisher page opened independently (not validated by CI; see audit records)':'',sources:[...(links.get(url)||[])]};
  }catch(e){return {url,status:null,result:'unverified',reason:String(e.message||e).slice(0,140),sources:[...(links.get(url)||[])]};}
