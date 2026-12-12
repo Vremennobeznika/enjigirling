@@ -101,8 +101,8 @@ function syncSiteContext(){
  refreshWeather();
  $("siteContextStatus").textContent="Объект изменён. Условия, оценка рисков и погода для прежнего объекта сброшены. Заполните их для нового объекта.";
 }
-$("workSite").addEventListener("input",invalidateFiles);
-$("workSite").addEventListener("change",syncSiteContext);
+// Reset while the field is being edited: a reset on blur can move the next click target.
+$("workSite").addEventListener("input",()=>{invalidateFiles();syncSiteContext();});
 for(const id of siteFields)$(id).addEventListener("input",invalidateFiles);
 $("works").addEventListener("input",()=>{if(cardReview)delete cardReview.subject;reset();});$("source").addEventListener("input",()=>{cardReview=null;cardSource=null;reset();});$("task").addEventListener("input",reset);$("files").addEventListener("change",reset);
 $("includeEstimate").addEventListener("change",reset);
