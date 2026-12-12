@@ -8,7 +8,7 @@ test('the 404 recovery works at phone width without nested relative URLs',async(
  await expect(page.locator('html')).toHaveAttribute('data-theme','light');
  await expect(page.locator('meta[name=robots]')).toHaveAttribute('content','noindex,follow');
  const nav=page.getByRole('navigation',{name:'Вернуться на сайт'});
- await expect(nav.getByRole('link',{name:'Главная и поиск'})).toHaveAttribute('href',origin);
+ await expect(nav.getByRole('link',{name:'Главная и поиск'})).toHaveAttribute('href',origin+'index.html');
  await expect(nav.getByRole('link',{name:'Процессы'})).toHaveAttribute('href',origin+'processes.html');
  await expect(nav.getByRole('link',{name:'Документы и сметы'})).toHaveAttribute('href',origin+'document-builder.html');
  const toggle=page.getByRole('button',{name:'Включить тёмную тему'});
