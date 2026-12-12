@@ -1780,7 +1780,7 @@
 - **checks:** Качество воды, давление, паропроизводительность
 - **materials:** []
 - **profession:** power-engineer
-- **sources:** [{"title":"DOE — промышленные паровые системы — обзор; не технологическая инструкция","url":"https://www.energy.gov/cmei/ito/steam-systems"},{"title":"Spirax Sarco — Shell Boilers","url":"https://www.spiraxsarco.com/learn-about-steam/the-boiler-house/shell-boilers?sc_lang=en-GB"}]
+- **sources:** [{"title":"DOE — промышленные паровые системы — обзор; не технологическая инструкция","url":"https://www.energy.gov/cmei/ito/steam-systems"},{"title":"Spirax Sarco — Shell Boilers","url":"https://www.spiraxsteam.com/learn-about-steam/the-boiler-house/shell-boilers/"}]
 - **evidence:** {"verificationStatus":"source_located","verifiedClaim":"Пар может производиться в котле путём передачи тепла воде через поверхности нагрева. Проверен принцип на примере жаротрубного котла, не схема конкретной установки.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 - **reviewStatus:** source_located
 

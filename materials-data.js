@@ -1740,8 +1740,8 @@ window.engineeringMaterials = [
         "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"
       },
       {
-        "title": "Wikipedia — List of copper alloys (справочный обзор)",
-        "url": "https://en.wikipedia.org/wiki/List_of_copper_alloys"
+        "title": "Copper Development Association — UNS Standard Designations for Wrought and Cast Copper",
+        "url": "https://queries.copper.org/resources/standards/uns-standard-designations.php"
       }
     ],
     "evidence": {
@@ -1773,8 +1773,12 @@ window.engineeringMaterials = [
         "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"
       },
       {
-        "title": "Wikipedia — List of copper alloys (справочный обзор)",
-        "url": "https://en.wikipedia.org/wiki/List_of_copper_alloys"
+        "title": "Copper Development Association — UNS Standard Designations for Wrought and Cast Copper",
+        "url": "https://queries.copper.org/resources/standards/uns-standard-designations.php"
+      },
+      {
+        "title": "ГОСТ 18175-78 — Бронзы безоловянные, обрабатываемые давлением. Марки",
+        "url": "https://meganorm.ru/Data2/1/4294834/4294834920.htm"
       }
     ],
     "evidence": {
@@ -3662,8 +3666,8 @@ window.engineeringMaterials = [
         "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"
       },
       {
-        "title": "Wikipedia — Sulfur (справочный обзор)",
-        "url": "https://en.wikipedia.org/wiki/Sulfur"
+        "title": "USGS — Sulfur Statistics and Information",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/sulfur-statistics-and-information"
       }
     ],
     "evidence": {
@@ -3694,8 +3698,8 @@ window.engineeringMaterials = [
         "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"
       },
       {
-        "title": "Wikipedia — Phosphorite (справочный обзор)",
-        "url": "https://en.wikipedia.org/wiki/Phosphate_rock"
+        "title": "FAO — Use of phosphate rocks for sustainable agriculture",
+        "url": "https://www.fao.org/4/y5053e/y5053e06.htm"
       }
     ],
     "evidence": {
@@ -3726,8 +3730,8 @@ window.engineeringMaterials = [
         "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"
       },
       {
-        "title": "Wikipedia — Potash (справочный обзор)",
-        "url": "https://en.wikipedia.org/wiki/Potash"
+        "title": "USGS — Potash: A vital agricultural nutrient sourced from geologic deposits",
+        "url": "https://www.usgs.gov/publications/potash-a-vital-agricultural-nutrient-sourced-geologic-deposits"
       }
     ],
     "evidence": {
@@ -3823,8 +3827,8 @@ window.engineeringMaterials = [
         "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"
       },
       {
-        "title": "Wikipedia — Sodium chloride (справочный обзор)",
-        "url": "https://en.wikipedia.org/wiki/Sodium_chloride"
+        "title": "USGS — Salt Statistics and Information",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/salt-statistics-and-information"
       }
     ],
     "evidence": {
@@ -5261,8 +5265,8 @@ window.engineeringMaterials = [
         "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"
       },
       {
-        "title": "Wikipedia — Manganese (справочный обзор)",
-        "url": "https://en.wikipedia.org/wiki/Manganese"
+        "title": "USGS — Manganese Statistics and Information",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/manganese-statistics-and-information"
       }
     ],
     "evidence": {

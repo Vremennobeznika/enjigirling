@@ -4937,7 +4937,7 @@
       "id": "term:2",
       "type": "term",
       "title": "Квалификация",
-      "description": "Уровень профессиональной подготовки и навыков специалиста.",
+      "description": "В законодательстве об образовании это уровень знаний, умений, навыков и компетенции, показывающий подготовленность к определённому виду профессиональной деятельности.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%B2%D0%B0%D0%BB%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -4985,7 +4985,7 @@
       "id": "term:8",
       "type": "term",
       "title": "Техникум",
-      "description": "Учебное заведение среднего профессионального образования (СПО), готовящее рабочих и техников, срок обучения 2–4 года.",
+      "description": "Одно из распространённых названий образовательных организаций, где можно получить среднее профессиональное образование. Название само по себе не задаёт срок обучения или присваиваемую квалификацию.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D1%83%D0%BC",
       "dataset": "knowledge/dictionary.json"
     },
@@ -4993,7 +4993,7 @@
       "id": "term:9",
       "type": "term",
       "title": "Колледж",
-      "description": "Учебное заведение СПО, дающее среднее профессиональное образование по прикладным специальностям.",
+      "description": "Одно из распространённых названий образовательных организаций, где можно получить среднее профессиональное образование. Содержание и срок обучения зависят от программы.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9A%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5033,7 +5033,7 @@
       "id": "term:14",
       "type": "term",
       "title": "Чертёж",
-      "description": "Графический документ, содержащий изображение изделия и данные для его изготовления.",
+      "description": "Графический документ об изделии. Чертёж детали задаёт её форму, размеры и требования к изготовлению и контролю; другие виды чертежей имеют своё назначение.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A7%D0%B5%D1%80%D1%82%D1%91%D0%B6",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5057,7 +5057,7 @@
       "id": "term:17",
       "type": "term",
       "title": "Спецификация",
-      "description": "Текстовый документ, перечисляющий состав изделия: детали, узлы, материалы и их количество.",
+      "description": "В ЕСКД это текстовый конструкторский документ, определяющий состав сборочной единицы, комплекса или комплекта.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5617,7 +5617,7 @@
       "id": "term:87",
       "type": "term",
       "title": "Изоляция",
-      "description": "Материалы и конструкции, предотвращающие передачу тока, тепла, звука или влаги.",
+      "description": "Электрическая изоляция: применение материала с низкой электропроводностью, чтобы ограничить протекание тока между проводящими частями.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D0%B7%D0%BE%D0%BB%D1%8F%D1%86%D0%B8%D1%8F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5625,7 +5625,7 @@
       "id": "term:88",
       "type": "term",
       "title": "Диэлектрик",
-      "description": "Материал, плохо проводящий электрический ток (изолятор).",
+      "description": "Электроизоляционный материал, который поляризуется в электрическом поле.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%94%D0%B8%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5937,7 +5937,7 @@
       "id": "term:127",
       "type": "term",
       "title": "Бит",
-      "description": "Минимальная единица информации, принимающая значение 0 или 1.",
+      "description": "Двоичная цифра, принимающая значение 0 или 1.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%91%D0%B8%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5945,7 +5945,7 @@
       "id": "term:128",
       "type": "term",
       "title": "Байт",
-      "description": "Единица объёма информации, обычно равная 8 битам.",
+      "description": "Единица представления данных, в современных системах состоящая из восьми битов.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%91%D0%B0%D0%B9%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -5953,7 +5953,7 @@
       "id": "term:129",
       "type": "term",
       "title": "Операционная система",
-      "description": "Программа, управляющая ресурсами компьютера и обеспечивающая работу приложений.",
+      "description": "Системное программное обеспечение, управляющее ресурсами компьютера и предоставляющее общие службы другим программам.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6001,7 +6001,7 @@
       "id": "term:135",
       "type": "term",
       "title": "Интерфейс",
-      "description": "Граница взаимодействия между системами или человеком и устройством.",
+      "description": "Граница или способ взаимодействия между компонентами, системами либо пользователем и устройством.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6033,7 +6033,7 @@
       "id": "term:139",
       "type": "term",
       "title": "Шифрование",
-      "description": "Преобразование данных для защиты от несанкционированного доступа.",
+      "description": "Криптографическое преобразование открытых данных в шифротекст, скрывающий их содержание от неавторизованного чтения.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A8%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6225,7 +6225,7 @@
       "id": "term:163",
       "type": "term",
       "title": "СНиП",
-      "description": "Строительные нормы и правила — нормативные документы, обязательные при строительстве.",
+      "description": "Строительные нормы и правила. Для целей российского техрегламента по безопасности зданий и сооружений старые СНиП, утверждённые до его вступления в силу, признаны сводами правил. Статус проверяют для конкретного документа.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%9D%D0%B8%D0%9F",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6233,7 +6233,7 @@
       "id": "term:164",
       "type": "term",
       "title": "СПДС",
-      "description": "Система проектной документации для строительства — совокупность ГОСТ по оформлению чертежей.",
+      "description": "Система проектной документации для строительства: комплекс межгосударственных и национальных стандартов о разработке, оформлении и обращении проектной и рабочей документации.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A1%D0%9F%D0%94%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -6241,7 +6241,7 @@
       "id": "term:165",
       "type": "term",
       "title": "ГОСТ",
-      "description": "Государственный стандарт России, устанавливающий требования к продукции и процессам.",
+      "description": "Индекс межгосударственного стандарта. ГОСТ Р обозначает национальный стандарт России.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%9E%D0%A1%D0%A2",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7145,7 +7145,7 @@
       "id": "term:278",
       "type": "term",
       "title": "ЕСТД",
-      "description": "Единая система технологической документации — комплекс стандартов по оформлению технологической документации.",
+      "description": "Единая система технологической документации: комплекс документов по стандартизации с правилами разработки, комплектации, оформления и обращения технологической документации.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%95%D0%A1%D0%A2%D0%94",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7233,7 +7233,7 @@
       "id": "term:289",
       "type": "term",
       "title": "ТЗ",
-      "description": "Техническое задание — документ, определяющий требования к разрабатываемому изделию или проекту.",
+      "description": "Техническое задание: исходный документ, который задаёт требования к разрабатываемому изделию и его технической документации.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%97",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7241,7 +7241,7 @@
       "id": "term:290",
       "type": "term",
       "title": "ТУ",
-      "description": "Технические условия — документ, устанавливающий требования к конкретному виду продукции.",
+      "description": "Технические условия — вид стандарта организации, который утверждает изготовитель продукции или исполнитель работы либо услуги.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A2%D0%A3",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7265,7 +7265,7 @@
       "id": "term:293",
       "type": "term",
       "title": "ПД",
-      "description": "Проектная документация — комплект документов, обосновывающих строительство объекта.",
+      "description": "Проектная документация: текстовые и графические материалы и (или) информационная модель, определяющие архитектурные, технологические, конструктивные и инженерные решения для строительства, реконструкции или капитального ремонта.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%94",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7273,7 +7273,7 @@
       "id": "term:294",
       "type": "term",
       "title": "РД",
-      "description": "Рабочая документация — чертежи и документы для непосредственного производства работ.",
+      "description": "Рабочая документация: текстовые и графические материалы и (или) информационная модель, по которым ведут строительство или реконструкцию объекта капитального строительства. Разрабатывается на основе проектной документации.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%A0%D0%94",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7281,7 +7281,7 @@
       "id": "term:295",
       "type": "term",
       "title": "ППР",
-      "description": "Проект производства работ — документ, определяющий технологию и организацию строительных работ.",
+      "description": "Проект производства работ: организационно-технологический документ, в котором обосновывают способы организации и выполнения строительных работ с учётом технологии и безопасности.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%9F%D0%A0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7289,7 +7289,7 @@
       "id": "term:296",
       "type": "term",
       "title": "ПОС",
-      "description": "Проект организации строительства — документ, определяющий порядок строительства в целом.",
+      "description": "Проект организации строительства: раздел проектной документации об организации строительства, реконструкции или капитального ремонта. Для производственных и непроизводственных объектов включает, в частности, организационно-технологическую схему и календарный план.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%9E%D0%A1",
       "dataset": "knowledge/dictionary.json"
     },
@@ -7553,7 +7553,7 @@
       "id": "term:329",
       "type": "term",
       "title": "ПО",
-      "description": "Программное обеспечение — совокупность программ и данных для работы компьютера.",
+      "description": "Программное обеспечение: программы и связанные с ними данные, с которыми работает вычислительная система.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%9F%D0%9E",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8833,7 +8833,7 @@
       "id": "term:489",
       "type": "term",
       "title": "ГОСТ Р",
-      "description": "Национальный стандарт Российской Федерации, обозначаемый индексом ГОСТ Р.",
+      "description": "Индекс национального стандарта Российской Федерации. Обычное обозначение включает индекс, регистрационный номер и год утверждения.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%93%D0%9E%D0%A1%D0%A2%20%D0%A0",
       "dataset": "knowledge/dictionary.json"
     },
@@ -8857,7 +8857,7 @@
       "id": "term:492",
       "type": "term",
       "title": "Акт выполненных работ",
-      "description": "Документ, фиксирующий факт выполнения работ и их принятия в установленном порядке.",
+      "description": "Документ, которым оформляют сдачу результата работ исполнителем и его приёмку заказчиком. Для строительного подряда порядок оформления устанавливает ГК РФ.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%90%D0%BA%D1%82%20%D0%B2%D1%8B%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82",
       "dataset": "knowledge/dictionary.json"
     },
@@ -9281,7 +9281,7 @@
       "id": "term:545",
       "type": "term",
       "title": "Информационная безопасность",
-      "description": "Защита информации и информационных систем от несанкционированного доступа, изменения, уничтожения или раскрытия.",
+      "description": "Защита информации и информационных систем от несанкционированных доступа, изменения, раскрытия, нарушения работы или уничтожения. Цели защиты включают конфиденциальность, целостность и доступность.",
       "url": "https://vremennobeznika.github.io/enjigirling/dictionary.html?q=%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
       "dataset": "knowledge/dictionary.json"
     },

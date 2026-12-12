@@ -1,0 +1,77 @@
+{
+  "scope": "Source-link replacements only; original reviewed definitions and hashes preserved.",
+  "replacements": [
+    {
+      "sourceId": "review-ica-copper",
+      "previousUrl": "https://en.wikipedia.org/wiki/List_of_copper_alloys",
+      "currentUrl": "https://queries.copper.org/resources/standards/uns-standard-designations.php",
+      "checkedAt": "2026-12-12",
+      "sourceSection": "Tables, ‘Brasses’ and ‘Bronzes’: Cu-Zn brasses; tin, aluminium and silicon bronzes.",
+      "records": [
+        "brass-alloys",
+        "bronze-alloys"
+      ]
+    },
+    {
+      "sourceId": "review-usgs-potash",
+      "previousUrl": "https://en.wikipedia.org/wiki/Potash",
+      "currentUrl": "https://www.usgs.gov/publications/potash-a-vital-agricultural-nutrient-sourced-geologic-deposits",
+      "checkedAt": "2026-12-12",
+      "sourceSection": "Вводное описание: водорастворимое соединение калия и использование калийного сырья в удобрениях.",
+      "records": [
+        "potash-raw"
+      ]
+    },
+    {
+      "sourceId": "review-usgs-phosphate",
+      "previousUrl": "https://en.wikipedia.org/wiki/Phosphate_rock",
+      "currentUrl": "https://www.fao.org/4/y5053e/y5053e06.htm",
+      "checkedAt": "2026-12-12",
+      "sourceSection": "Раздел Phosphate rocks as raw materials for P-fertilizer manufacturing: фосфатные породы для удобрений и химикатов, не состав конкретной партии.",
+      "records": [
+        "phosphate-rock"
+      ]
+    },
+    {
+      "sourceId": "review-usgs-manganese",
+      "previousUrl": "https://en.wikipedia.org/wiki/Manganese",
+      "currentUrl": "https://www.usgs.gov/centers/national-minerals-information-center/manganese-statistics-and-information",
+      "checkedAt": "2026-12-12",
+      "sourceSection": "Вводное описание: марганец в производстве железа и стали; ферромарганец и силикомарганец.",
+      "records": [
+        "manganese-ore"
+      ]
+    },
+    {
+      "sourceId": "review-usgs-sulfur",
+      "previousUrl": "https://en.wikipedia.org/wiki/Sulfur",
+      "currentUrl": "https://www.usgs.gov/centers/national-minerals-information-center/sulfur-statistics-and-information",
+      "checkedAt": "2026-12-12",
+      "sourceSection": "Вводное описание: сера как сырьё для промышленности и её основной производный продукт — серная кислота.",
+      "records": [
+        "industrial-sulfur"
+      ]
+    },
+    {
+      "sourceId": "review-usgs-salt",
+      "previousUrl": "https://en.wikipedia.org/wiki/Sodium_chloride",
+      "currentUrl": "https://www.usgs.gov/centers/national-minerals-information-center/salt-statistics-and-information",
+      "checkedAt": "2026-12-12",
+      "sourceSection": "Вводное описание: NaCl, использование для получения хлора и едкого натра.",
+      "records": [
+        "industrial-salt"
+      ]
+    },
+    {
+      "sourceId": "review-spirax-shell",
+      "previousUrl": "https://www.spiraxsarco.com/learn-about-steam/the-boiler-house/shell-boilers?sc_lang=en-GB",
+      "currentUrl": "https://www.spiraxsteam.com/learn-about-steam/the-boiler-house/shell-boilers/",
+      "checkedAt": "2026-12-12",
+      "sourceSection": "Shell boilers: теплопередача от дымовых газов воде через трубы на примере жаротрубного котла.",
+      "records": [
+        "steam-generation"
+      ],
+      "recordType": "processes"
+    }
+  ]
+}

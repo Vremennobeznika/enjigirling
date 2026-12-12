@@ -2801,7 +2801,8 @@
 
 ### Квалификация
 - **term:** Квалификация
-- **def:** Уровень профессиональной подготовки и навыков специалиста.
+- **def:** В законодательстве об образовании это уровень знаний, умений, навыков и компетенции, показывающий подготовленность к определённому виду профессиональной деятельности.
+- **sources:** [{"title":"273-ФЗ об образовании, статья 2 · п. 5: квалификация в законодательстве об образовании","url":"https://www.consultant.ru/document/cons_doc_LAW_140174/b819c620a8c698de35861ad4c9d9696ee0c3ee7a/"}]
 
 ### Компетенция
 - **term:** Компетенция
@@ -2829,11 +2830,13 @@
 
 ### Техникум
 - **term:** Техникум
-- **def:** Учебное заведение среднего профессионального образования (СПО), готовящее рабочих и техников, срок обучения 2–4 года.
+- **def:** Одно из распространённых названий образовательных организаций, где можно получить среднее профессиональное образование. Название само по себе не задаёт срок обучения или присваиваемую квалификацию.
+- **sources:** [{"title":"Минпросвещения России: колледжи и техникумы · Вводный абзац: техникумы как организации, предлагающие СПО","url":"https://edu.gov.ru/press/9990/kolledzhi-i-tehnikumy-federalnogo-proekta-professionalitet-nachnut-priemnuyu-kampaniyu-20-iyunya/"}]
 
 ### Колледж
 - **term:** Колледж
-- **def:** Учебное заведение СПО, дающее среднее профессиональное образование по прикладным специальностям.
+- **def:** Одно из распространённых названий образовательных организаций, где можно получить среднее профессиональное образование. Содержание и срок обучения зависят от программы.
+- **sources:** [{"title":"Минпросвещения России: колледжи и техникумы · Вводный абзац: колледжи как организации, предлагающие СПО","url":"https://edu.gov.ru/press/9990/kolledzhi-i-tehnikumy-federalnogo-proekta-professionalitet-nachnut-priemnuyu-kampaniyu-20-iyunya/"}]
 
 ### Практика
 - **term:** Практика
@@ -2853,7 +2856,8 @@
 
 ### Чертёж
 - **term:** Чертёж
-- **def:** Графический документ, содержащий изображение изделия и данные для его изготовления.
+- **def:** Графический документ об изделии. Чертёж детали задаёт её форму, размеры и требования к изготовлению и контролю; другие виды чертежей имеют своё назначение.
+- **sources:** [{"title":"ГОСТ Р 2.102-2023 · пп. 4.2.2–4.2.10: виды чертежей","url":"https://e-ecolog.ru/docs/NGIAvc7M3U2o8JYTMIg5i/full"}]
 
 ### Эскиз
 - **term:** Эскиз
@@ -2865,7 +2869,8 @@
 
 ### Спецификация
 - **term:** Спецификация
-- **def:** Текстовый документ, перечисляющий состав изделия: детали, узлы, материалы и их количество.
+- **def:** В ЕСКД это текстовый конструкторский документ, определяющий состав сборочной единицы, комплекса или комплекта.
+- **sources:** [{"title":"ГОСТ Р 2.102-2023 · п. 4.2.14 и приложение А.6","url":"https://e-ecolog.ru/docs/NGIAvc7M3U2o8JYTMIg5i/full"}]
 
 ### СБ (сборочный чертёж)
 - **term:** СБ (сборочный чертёж)
@@ -2948,10 +2953,12 @@
 ### Кинематика
 - **term:** Кинематика
 - **def:** Раздел механики, изучающий движение тел без учёта вызывающих его сил.
+- **sources:** [{"title":"OpenStax University Physics Vol. 1, Ch. 3: Introduction · Вводный абзац: описание движения без анализа причин","url":"https://openstax.org/books/university-physics-volume-1/pages/3-introduction"}]
 
 ### Динамика
 - **term:** Динамика
 - **def:** Раздел механики, изучающий движение тел с учётом действующих сил.
+- **sources:** [{"title":"OpenStax University Physics Vol. 1, Ch. 3: Introduction · Вводный абзац: силы и причины движения","url":"https://openstax.org/books/university-physics-volume-1/pages/3-introduction"}]
 
 ### Сопротивление материалов
 - **term:** Сопротивление материалов
@@ -3157,15 +3164,18 @@
 
 ### Изоляция
 - **term:** Изоляция
-- **def:** Материалы и конструкции, предотвращающие передачу тока, тепла, звука или влаги.
+- **def:** Электрическая изоляция: применение материала с низкой электропроводностью, чтобы ограничить протекание тока между проводящими частями.
+- **sources:** [{"title":"OpenStax Physics, Ch. 18: Key Terms · Key Terms: insulator (только электрический смысл)","url":"https://openstax.org/books/physics/pages/18-key-terms"}]
 
 ### Диэлектрик
 - **term:** Диэлектрик
-- **def:** Материал, плохо проводящий электрический ток (изолятор).
+- **def:** Электроизоляционный материал, который поляризуется в электрическом поле.
+- **sources:** [{"title":"OpenStax Physics, Ch. 18: Key Terms · Key Terms: dielectric, электрическое поле и поляризация","url":"https://openstax.org/books/physics/pages/18-key-terms"}]
 
 ### Проводник
 - **term:** Проводник
 - **def:** Материал с малым сопротивлением, хорошо проводящий электрический ток.
+- **sources:** [{"title":"OpenStax Physics, Ch. 18: Key Terms · Key Terms: conductor","url":"https://openstax.org/books/physics/pages/18-key-terms"}]
 
 ### Полупроводник
 - **term:** Полупроводник
@@ -3182,6 +3192,7 @@
 ### Конденсатор
 - **term:** Конденсатор
 - **def:** Теплообменник для конденсации пара или устройство для накопления заряда в электронике.
+- **sources:** [{"title":"OpenStax Physics, Ch. 18: Key Terms · Key Terms: capacitor","url":"https://openstax.org/books/physics/pages/18-key-terms"}]
 
 ### Электрическая сеть
 - **term:** Электрическая сеть
@@ -3309,6 +3320,7 @@
 ### Алгоритм
 - **term:** Алгоритм
 - **def:** Последовательность действий, ведущая к решению поставленной задачи.
+- **sources:** [{"title":"NIST CSRC Glossary: algorithm · Определение Algorithm: однозначно заданная последовательность шагов","url":"https://csrc.nist.gov/glossary/term/algorithm"}]
 
 ### Программа
 - **term:** Программа
@@ -3317,22 +3329,27 @@
 ### Аппаратное обеспечение
 - **term:** Аппаратное обеспечение
 - **def:** Физические компоненты компьютера: процессор, память, платы, периферия.
+- **sources:** [{"title":"NIST CSRC Glossary: hardware · Материальные физические компоненты вычислительной системы","url":"https://csrc.nist.gov/glossary/term/hardware"}]
 
 ### Программное обеспечение
 - **term:** Программное обеспечение
 - **def:** Совокупность программ и данных, управляющих работой компьютера.
+- **sources:** [{"title":"NIST CSRC Glossary: software · Программы и связанные с ними данные","url":"https://csrc.nist.gov/glossary/term/software"}]
 
 ### Бит
 - **term:** Бит
-- **def:** Минимальная единица информации, принимающая значение 0 или 1.
+- **def:** Двоичная цифра, принимающая значение 0 или 1.
+- **sources:** [{"title":"NIST CSRC Glossary: bit · Двоичная цифра: значение 0 или 1","url":"https://csrc.nist.gov/glossary/term/bit"}]
 
 ### Байт
 - **term:** Байт
-- **def:** Единица объёма информации, обычно равная 8 битам.
+- **def:** Единица представления данных, в современных системах состоящая из восьми битов.
+- **sources:** [{"title":"NIST CSRC Glossary: byte · Последовательность из восьми битов","url":"https://csrc.nist.gov/glossary/term/byte"}]
 
 ### Операционная система
 - **term:** Операционная система
-- **def:** Программа, управляющая ресурсами компьютера и обеспечивающая работу приложений.
+- **def:** Системное программное обеспечение, управляющее ресурсами компьютера и предоставляющее общие службы другим программам.
+- **sources:** [{"title":"NIST CSRC Glossary: operating system · Управление аппаратными ресурсами и предоставление общих служб программам","url":"https://csrc.nist.gov/glossary/term/operating_system"}]
 
 ### База данных
 - **term:** База данных
@@ -3346,10 +3363,12 @@
 ### Протокол
 - **term:** Протокол
 - **def:** Совокупность правил, определяющих порядок обмена данными между устройствами.
+- **sources:** [{"title":"NIST CSRC Glossary: protocol · Правила и форматы обмена между взаимодействующими системами","url":"https://csrc.nist.gov/glossary/term/protocol"}]
 
 ### Сеть
 - **term:** Сеть
 - **def:** Совокупность соединённых между собой устройств, обменивающихся данными.
+- **sources:** [{"title":"NIST CSRC Glossary: network · Взаимосвязанные компоненты сети","url":"https://csrc.nist.gov/glossary/term/network"}]
 
 ### Сервер
 - **term:** Сервер
@@ -3357,11 +3376,13 @@
 
 ### Интерфейс
 - **term:** Интерфейс
-- **def:** Граница взаимодействия между системами или человеком и устройством.
+- **def:** Граница или способ взаимодействия между компонентами, системами либо пользователем и устройством.
+- **sources:** [{"title":"NIST CSRC Glossary: interface · Граница, на которой взаимодействуют системы или компоненты","url":"https://csrc.nist.gov/glossary/term/interface"}]
 
 ### API
 - **term:** API
 - **def:** Программный интерфейс приложения для взаимодействия между программами.
+- **sources:** [{"title":"NIST CSRC Glossary: application programming interface · Точка доступа к функциям программного компонента с определёнными правилами","url":"https://csrc.nist.gov/glossary/term/application_programming_interface"}]
 
 ### Облачные вычисления
 - **term:** Облачные вычисления
@@ -3371,14 +3392,17 @@
 ### Бэкап
 - **term:** Бэкап
 - **def:** Резервная копия данных для восстановления при их потере или повреждении.
+- **sources:** [{"title":"NIST CSRC Glossary: backup · Копия данных для восстановления","url":"https://csrc.nist.gov/glossary/term/backup"}]
 
 ### Шифрование
 - **term:** Шифрование
-- **def:** Преобразование данных для защиты от несанкционированного доступа.
+- **def:** Криптографическое преобразование открытых данных в шифротекст, скрывающий их содержание от неавторизованного чтения.
+- **sources:** [{"title":"NIST CSRC Glossary: encryption · Преобразование открытых данных в шифротекст","url":"https://csrc.nist.gov/glossary/term/encryption"}]
 
 ### Антивирус
 - **term:** Антивирус
 - **def:** Программа для обнаружения и нейтрализации вредоносного ПО.
+- **sources:** [{"title":"NIST CSRC Glossary: Antivirus Software · Средство обнаружения и предотвращения инцидентов с вредоносным ПО","url":"https://csrc.nist.gov/glossary/term/Antivirus_Software"}]
 
 ### Отладка
 - **term:** Отладка
@@ -3470,15 +3494,18 @@
 
 ### СНиП
 - **term:** СНиП
-- **def:** Строительные нормы и правила — нормативные документы, обязательные при строительстве.
+- **def:** Строительные нормы и правила. Для целей российского техрегламента по безопасности зданий и сооружений старые СНиП, утверждённые до его вступления в силу, признаны сводами правил. Статус проверяют для конкретного документа.
+- **sources:** [{"title":"384-ФЗ о безопасности зданий и сооружений · ст. 42, ч. 2: признание прежних СНиП сводами правил","url":"https://www.consultant.ru/document/cons_doc_LAW_95720/3b42a7dcb451ac17fd8037d55bb6d5709a80aa36/"}]
 
 ### СПДС
 - **term:** СПДС
-- **def:** Система проектной документации для строительства — совокупность ГОСТ по оформлению чертежей.
+- **def:** Система проектной документации для строительства: комплекс межгосударственных и национальных стандартов о разработке, оформлении и обращении проектной и рабочей документации.
+- **sources:** [{"title":"ГОСТ Р 21.001-2021 · п. 4.1: состав системы","url":"https://files.stroyinf.ru/Data/769/76902.pdf#page=6"}]
 
 ### ГОСТ
 - **term:** ГОСТ
-- **def:** Государственный стандарт России, устанавливающий требования к продукции и процессам.
+- **def:** Индекс межгосударственного стандарта. ГОСТ Р обозначает национальный стандарт России.
+- **sources:** [{"title":"ГОСТ 1.5-2001 · п. 8.1: индекс межгосударственного стандарта","url":"https://meganorm.ru/Data2/1/4294846/4294846580.htm"}]
 
 ### Технадзор
 - **term:** Технадзор
@@ -3932,7 +3959,8 @@
 
 ### ЕСТД
 - **term:** ЕСТД
-- **def:** Единая система технологической документации — комплекс стандартов по оформлению технологической документации.
+- **def:** Единая система технологической документации: комплекс документов по стандартизации с правилами разработки, комплектации, оформления и обращения технологической документации.
+- **sources:** [{"title":"ГОСТ Р 3.001-2023 · раздел 4","url":"https://files.stroyinf.ru/Data/816/81643.pdf#page=4"}]
 
 ### ОТК
 - **term:** ОТК
@@ -3976,11 +4004,13 @@
 
 ### ТЗ
 - **term:** ТЗ
-- **def:** Техническое задание — документ, определяющий требования к разрабатываемому изделию или проекту.
+- **def:** Техническое задание: исходный документ, который задаёт требования к разрабатываемому изделию и его технической документации.
+- **sources:** [{"title":"ГОСТ 15.016-2016 · п. 3.1: техническое задание на разработку изделия","url":"https://www.zavodsz.ru/files/gost/0_GOST-15-016-2016.pdf#page=5"}]
 
 ### ТУ
 - **term:** ТУ
-- **def:** Технические условия — документ, устанавливающий требования к конкретному виду продукции.
+- **def:** Технические условия — вид стандарта организации, который утверждает изготовитель продукции или исполнитель работы либо услуги.
+- **sources:** [{"title":"162-ФЗ о стандартизации · ст. 2, п. 15: определение технических условий","url":"https://www.consultant.ru/document/cons_doc_LAW_181810/4ceedc6beeab98acfcffe6b042e41a8319e1c922/"}]
 
 ### ТП
 - **term:** ТП
@@ -3992,19 +4022,23 @@
 
 ### ПД
 - **term:** ПД
-- **def:** Проектная документация — комплект документов, обосновывающих строительство объекта.
+- **def:** Проектная документация: текстовые и графические материалы и (или) информационная модель, определяющие архитектурные, технологические, конструктивные и инженерные решения для строительства, реконструкции или капитального ремонта.
+- **sources:** [{"title":"Градостроительный кодекс РФ, статья 48 · ч. 2: проектная документация","url":"https://www.consultant.ru/document/cons_doc_LAW_51040/b884020ea7453099ba8bc9ca021b84982cadea7d/"}]
 
 ### РД
 - **term:** РД
-- **def:** Рабочая документация — чертежи и документы для непосредственного производства работ.
+- **def:** Рабочая документация: текстовые и графические материалы и (или) информационная модель, по которым ведут строительство или реконструкцию объекта капитального строительства. Разрабатывается на основе проектной документации.
+- **sources:** [{"title":"Градостроительный кодекс РФ, статья 48 · ч. 2.1: рабочая документация","url":"https://www.consultant.ru/document/cons_doc_LAW_51040/b884020ea7453099ba8bc9ca021b84982cadea7d/"}]
 
 ### ППР
 - **term:** ППР
-- **def:** Проект производства работ — документ, определяющий технологию и организацию строительных работ.
+- **def:** Проект производства работ: организационно-технологический документ, в котором обосновывают способы организации и выполнения строительных работ с учётом технологии и безопасности.
+- **sources:** [{"title":"СП 48.13330.2019 · п. 3.15 и раздел 6: назначение ППР","url":"https://meganorm.ru/mega_doc/norm_update_05072025/akt_forma/0/sp_48_13330_2019_svod_pravil_organizatsiya_stroitelstva_snip.html"}]
 
 ### ПОС
 - **term:** ПОС
-- **def:** Проект организации строительства — документ, определяющий порядок строительства в целом.
+- **def:** Проект организации строительства: раздел проектной документации об организации строительства, реконструкции или капитального ремонта. Для производственных и непроизводственных объектов включает, в частности, организационно-технологическую схему и календарный план.
+- **sources:** [{"title":"Постановление Правительства РФ № 87 · п. 23: состав проекта организации строительства","url":"https://www.consultant.ru/document/cons_doc_LAW_75048/cae383069aa05e04750eb0df525a6c535460cc1a/"}]
 
 ### АСУ
 - **term:** АСУ
@@ -4139,7 +4173,8 @@
 
 ### ПО
 - **term:** ПО
-- **def:** Программное обеспечение — совокупность программ и данных для работы компьютера.
+- **def:** Программное обеспечение: программы и связанные с ними данные, с которыми работает вычислительная система.
+- **sources:** [{"title":"NIST CSRC Glossary: software · Программы и связанные с ними данные","url":"https://csrc.nist.gov/glossary/term/software"}]
 
 ### IT / ИТ
 - **term:** IT / ИТ
@@ -4808,7 +4843,8 @@
 
 ### ГОСТ Р
 - **term:** ГОСТ Р
-- **def:** Национальный стандарт Российской Федерации, обозначаемый индексом ГОСТ Р.
+- **def:** Индекс национального стандарта Российской Федерации. Обычное обозначение включает индекс, регистрационный номер и год утверждения.
+- **sources:** [{"title":"ГОСТ Р 1.5-2012 · п. 7.1: обозначение национальных стандартов","url":"https://meganorm.ru/Data2/1/4293782/4293782248.htm"}]
 
 ### ОТиПБ
 - **term:** ОТиПБ
@@ -4820,7 +4856,8 @@
 
 ### Акт выполненных работ
 - **term:** Акт выполненных работ
-- **def:** Документ, фиксирующий факт выполнения работ и их принятия в установленном порядке.
+- **def:** Документ, которым оформляют сдачу результата работ исполнителем и его приёмку заказчиком. Для строительного подряда порядок оформления устанавливает ГК РФ.
+- **sources:** [{"title":"Гражданский кодекс РФ, статья 753 · п. 4: сдача и приёмка по строительному подряду","url":"https://www.consultant.ru/document/cons_doc_LAW_9027/6b2d751a0d605616a9a1012cb7c7fbac1b6d84b3/"}]
 
 ### Технический аудит
 - **term:** Технический аудит
@@ -5048,6 +5085,7 @@
 ### SLA
 - **term:** SLA
 - **def:** Service Level Agreement — соглашение об уровне предоставления услуги с определёнными показателями качества и доступности.
+- **sources:** [{"title":"NIST CSRC Glossary: service level agreement · Соглашение, определяющее уровень предоставления сервиса","url":"https://csrc.nist.gov/glossary/term/service_level_agreement"}]
 
 ### Резервирование
 - **term:** Резервирование
@@ -5060,11 +5098,13 @@
 
 ### Информационная безопасность
 - **term:** Информационная безопасность
-- **def:** Защита информации и информационных систем от несанкционированного доступа, изменения, уничтожения или раскрытия.
+- **def:** Защита информации и информационных систем от несанкционированных доступа, изменения, раскрытия, нарушения работы или уничтожения. Цели защиты включают конфиденциальность, целостность и доступность.
+- **sources:** [{"title":"NIST CSRC Glossary: information security · Конфиденциальность, целостность и доступность информации","url":"https://csrc.nist.gov/glossary/term/information_security"}]
 
 ### Контроль доступа
 - **term:** Контроль доступа
 - **def:** Механизм ограничения прав пользователей и систем на просмотр, изменение или выполнение операций с ресурсами.
+- **sources:** [{"title":"NIST CSRC Glossary: access control · Предоставление или ограничение доступа к ресурсам","url":"https://csrc.nist.gov/glossary/term/access_control"}]
 
 ### Аутентификация
 - **term:** Аутентификация
@@ -5079,10 +5119,12 @@
 ### Шифрование данных
 - **term:** Шифрование данных
 - **def:** Преобразование данных с использованием криптографического алгоритма для защиты их содержания от несанкционированного прочтения.
+- **sources:** [{"title":"NIST CSRC Glossary: encryption · Преобразование открытых данных в шифротекст криптографическим алгоритмом","url":"https://csrc.nist.gov/glossary/term/encryption"}]
 
 ### Резервное копирование
 - **term:** Резервное копирование
 - **def:** Создание копий данных для восстановления после потери, повреждения или недоступности исходной информации.
+- **sources:** [{"title":"NIST CSRC Glossary: backup · Создание копий, необходимых для восстановления","url":"https://csrc.nist.gov/glossary/term/backup"}]
 
 ### HDI-печатные платы
 - **term:** HDI-печатные платы
@@ -6111,7 +6153,7 @@
 - **reviewStatus:** program_verified_with_access_limit
 - **reviewDate:** 2026-10-22
 - **reviewMethod:** Подтверждены код и название по официальному индексируемому источнику. Ограничения доступности и точности условий явно указаны.
-- **verifiedPrograms:** [{"code":"08.02.01","name":"Строительство и эксплуатация зданий и сооружений","year":"Программа указана в источнике; актуальный год набора не подтверждён","sourceUrl":"https://www.chgsk.prof95.ru/index.php?component=public_custom_pages&page_id=30030584"}]
+- **verifiedPrograms:** [{"code":"08.02.01","name":"Строительство и эксплуатация зданий и сооружений","year":"Программа указана в источнике; актуальный год набора не подтверждён","sourceUrl":"https://chgsk.prof95.ru/index.php?component=public_custom_pages&page_id=30030584"}]
 - **type:** college
 - **district:** Северо-Кавказский ФО
 
@@ -6605,7 +6647,7 @@
 - **reviewStatus:** program_verified
 - **reviewDate:** 2026-10-22
 - **reviewMethod:** Предметный аудит по источнику этой программы; прочие свойства и программы не обобщаются.
-- **verifiedPrograms:** [{"code":"15.03.01","name":"Машиностроение — оборудование и технологии сварочного производства","year":"Программа указана в источнике; актуальный год набора не подтверждён","basis":"Очная форма","duration":"4 года","sourceUrl":"https://www.omgtu.ru/general_information/institutes/engineering_institute/department_quot_equipment_and_technology_of_welding_quot/OiTSP/the-applicant.php","note":"Официальная страница кафедры ОмГТУ подтверждает направление и четыре года для очного бакалавриата, 5 лет для заочного."}]
+- **verifiedPrograms:** [{"code":"15.03.01","name":"Машиностроение — оборудование и технологии сварочного производства","year":"Программа указана в источнике; актуальный год набора не подтверждён","basis":"Очная форма","duration":"4 года","sourceUrl":"https://abit.omgtu.ru/educationn/?eid=99687","note":"Карточка программы ОмГТУ подтверждает профиль и четыре года для очного бакалавриата. Заочная форма и её срок по этой ссылке не подтверждены."}]
 - **type:** university
 - **district:** Сибирский ФО
 
@@ -6795,10 +6837,10 @@
 - **siteFetchCheckedAt:** 2026-10-22
 - **sourceFetchStatus:** fetched
 - **sourceFetchCheckedAt:** 2026-10-22
-- **reviewStatus:** program_source_recorded
-- **reviewDate:** 2026-10-22
-- **verifiedPrograms:** [{"code":"08.03.01","name":"Строительство — промышленное и гражданское строительство","year":"Программа указана в источнике; актуальный год набора не подтверждён","sourceUrl":"https://togudv.ru/ru/applicant/count-reception-places/","note":"Источник найден поиском, но первичная страница при попытке чтения была недоступна. Данные об условиях набора не подтверждены."}]
-- **reviewMethod:** Наличие программы по индексу официального ресурса; HTTP-проверка текста не удалась. Подтверждения условий приёма нет.
+- **reviewStatus:** program_verified
+- **reviewDate:** 2026-12-12
+- **verifiedPrograms:** [{"code":"08.03.01","name":"Строительство — промышленное и гражданское строительство","year":"Программа указана в источнике; актуальный год набора не подтверждён","sourceUrl":"https://abiturtogu.ru/plan-and-admission-rules","note":"В правилах приёма ТОГУ на 2026/27 учебный год указан профиль «Промышленное и гражданское строительство». Квоты, стоимость, доступные формы и следующий набор этой строкой не подтверждены."}]
+- **reviewMethod:** Код и профиль проверены по опубликованным правилам приёма на 2026/27 учебный год. Другие условия отдельно не проверены.
 - **type:** university
 - **district:** Дальневосточный ФО
 
@@ -9741,7 +9783,7 @@ SMV на изделие, мин
 - **checks:** Качество воды, давление, паропроизводительность
 - **materials:** []
 - **profession:** power-engineer
-- **sources:** [{"title":"DOE — промышленные паровые системы — обзор; не технологическая инструкция","url":"https://www.energy.gov/cmei/ito/steam-systems"},{"title":"Spirax Sarco — Shell Boilers","url":"https://www.spiraxsarco.com/learn-about-steam/the-boiler-house/shell-boilers?sc_lang=en-GB"}]
+- **sources:** [{"title":"DOE — промышленные паровые системы — обзор; не технологическая инструкция","url":"https://www.energy.gov/cmei/ito/steam-systems"},{"title":"Spirax Sarco — Shell Boilers","url":"https://www.spiraxsteam.com/learn-about-steam/the-boiler-house/shell-boilers/"}]
 - **evidence:** {"verificationStatus":"source_located","verifiedClaim":"Пар может производиться в котле путём передачи тепла воде через поверхности нагрева. Проверен принцип на примере жаротрубного котла, не схема конкретной установки.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 - **reviewStatus:** source_located
 
@@ -11754,7 +11796,7 @@ SMV на изделие, мин
 - **process:** ["cutting","forging"]
 - **note:** Марка и химический состав; состояние поставки; вид полуфабриката; нормативная спецификация; требуемые механические и коррозионные свойства.
 - **industries:** ["metals","electronics"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — List of copper alloys (справочный обзор)","url":"https://en.wikipedia.org/wiki/List_of_copper_alloys"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Copper Development Association — UNS Standard Designations for Wrought and Cast Copper","url":"https://queries.copper.org/resources/standards/uns-standard-designations.php"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Латунь относится к медно-цинковым сплавам; конкретные механические свойства этим не подтверждены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Бронзы
@@ -11767,7 +11809,7 @@ SMV на изделие, мин
 - **process:** ["casting","cutting"]
 - **note:** Марка и химический состав; состояние поставки; вид полуфабриката; нормативная спецификация; требуемые механические и коррозионные свойства.
 - **industries:** ["metals","energy"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — List of copper alloys (справочный обзор)","url":"https://en.wikipedia.org/wiki/List_of_copper_alloys"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Copper Development Association — UNS Standard Designations for Wrought and Cast Copper","url":"https://queries.copper.org/resources/standards/uns-standard-designations.php"},{"title":"ГОСТ 18175-78 — Бронзы безоловянные, обрабатываемые давлением. Марки","url":"https://meganorm.ru/Data2/1/4294834/4294834920.htm"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Бронзы — семейство медных сплавов с различными легирующими компонентами, включая Sn, Al, Si и Be; состав каждой марки проверяют отдельно.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Титан и титановые сплавы
@@ -12534,7 +12576,7 @@ SMV на изделие, мин
 - **process:** ["chemical-mixing"]
 - **note:** Минералогия, химический состав, примеси, гранулометрия, влажность, технический стандарт и паспорт партии.
 - **industries:** ["chemicals","mining"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — Sulfur (справочный обзор)","url":"https://en.wikipedia.org/wiki/Sulfur"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"USGS — Sulfur Statistics and Information","url":"https://www.usgs.gov/centers/national-minerals-information-center/sulfur-statistics-and-information"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Сера используется как промышленное химическое сырьё, прежде всего для получения серной кислоты. Качество и загрязнения партии не проверены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Фосфатное сырьё
@@ -12547,7 +12589,7 @@ SMV на изделие, мин
 - **process:** ["ore-crushing"]
 - **note:** Минералогия, химический состав, примеси, гранулометрия, влажность, технический стандарт и паспорт партии.
 - **industries:** ["chemicals","mining"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — Phosphorite (справочный обзор)","url":"https://en.wikipedia.org/wiki/Phosphate_rock"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"FAO — Use of phosphate rocks for sustainable agriculture","url":"https://www.fao.org/4/y5053e/y5053e06.htm"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Фосфатные породы служат минеральным сырьём для производства фосфатных удобрений и промышленных продуктов. Минералогия и примеси конкретной партии не проверены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Калийное минеральное сырьё
@@ -12560,7 +12602,7 @@ SMV на изделие, мин
 - **process:** ["crystallization"]
 - **note:** Минералогия, химический состав, примеси, гранулометрия, влажность, технический стандарт и паспорт партии.
 - **industries:** ["chemicals","mining"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — Potash (справочный обзор)","url":"https://en.wikipedia.org/wiki/Potash"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"USGS — Potash: A vital agricultural nutrient sourced from geologic deposits","url":"https://www.usgs.gov/publications/potash-a-vital-agricultural-nutrient-sourced-geologic-deposits"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Калийное сырьё служит источником калия для получения удобрений; конкретная минеральная смесь и качество не аттестованы.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Цеолиты технические
@@ -12599,7 +12641,7 @@ SMV на изделие, мин
 - **process:** ["chemical-mixing"]
 - **note:** Минералогия, химический состав, примеси, гранулометрия, влажность, технический стандарт и паспорт партии.
 - **industries:** ["chemicals","water"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — Sodium chloride (справочный обзор)","url":"https://en.wikipedia.org/wiki/Sodium_chloride"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"USGS — Salt Statistics and Information","url":"https://www.usgs.gov/centers/national-minerals-information-center/salt-statistics-and-information"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Соль имеет основу NaCl и используется как химическое сырьё, например для производства хлора и едкого натра. Допуски на примеси не подтверждены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Углеродное армирующее волокно
@@ -13184,7 +13226,7 @@ SMV на изделие, мин
 - **process:** ["ore-crushing"]
 - **note:** Минералогия, химический состав, примеси, гранулометрия, влажность, технический стандарт и паспорт партии.
 - **industries:** ["mining","metals"]
-- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"Wikipedia — Manganese (справочный обзор)","url":"https://en.wikipedia.org/wiki/Manganese"}]
+- **sources:** [{"title":"BGS — World mineral statistics (обзор статистики сырья)","url":"https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/"},{"title":"USGS — Manganese Statistics and Information","url":"https://www.usgs.gov/centers/national-minerals-information-center/manganese-statistics-and-information"}]
 - **evidence:** {"verificationStatus":"partial_claim","verifiedClaim":"Марганцевое сырьё используется в металлургической цепочке производства ферросплавов и стали. Тип руды, состав и режим подготовки не подтверждены.","reviewScope":"Проверен только сформулированный тезис. Остальные поля, режимы, марки и критерии приёмки не подтверждены.","checkedAt":"2026-10-25"}
 
 ### Литиевый минеральный концентрат

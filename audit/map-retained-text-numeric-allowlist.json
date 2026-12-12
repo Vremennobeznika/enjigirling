@@ -285,12 +285,6 @@
       "sourceUrl": "https://www.istu.edu/abiturientu/ege_2026"
     },
     {
-      "organization": "Омский государственный технический университет (ОмГТУ)",
-      "field": "note",
-      "statement": "Официальная страница кафедры ОмГТУ подтверждает направление и четыре года для очного бакалавриата, 5 лет для заочного.",
-      "sourceUrl": "https://www.omgtu.ru/general_information/institutes/engineering_institute/department_quot_equipment_and_technology_of_welding_quot/OiTSP/the-applicant.php"
-    },
-    {
       "organization": "Сибирский государственный университет телекоммуникаций и информатики (СибГУТИ)",
       "field": "year",
       "statement": "Вступительные испытания 2026",
@@ -397,6 +391,18 @@
       "field": "year",
       "statement": "План приёма 2026/27",
       "sourceUrl": "http://gaskk-mck.ru/index.php/abiturientu/itemlist/category/24-professii-i-spetsialnosti"
+    },
+    {
+      "organization": "Тихоокеанский государственный университет (ТОГУ)",
+      "field": "reviewMethod",
+      "statement": "Код и профиль проверены по опубликованным правилам приёма на 2026/27 учебный год. Другие условия отдельно не проверены.",
+      "sourceUrl": "https://abiturtogu.ru/plan-and-admission-rules"
+    },
+    {
+      "organization": "Тихоокеанский государственный университет (ТОГУ)",
+      "field": "note",
+      "statement": "В правилах приёма ТОГУ на 2026/27 учебный год указан профиль «Промышленное и гражданское строительство». Квоты, стоимость, доступные формы и следующий набор этой строкой не подтверждены.",
+      "sourceUrl": "https://abiturtogu.ru/plan-and-admission-rules"
     }
   ]
 }

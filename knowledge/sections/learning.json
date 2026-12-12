@@ -1173,7 +1173,7 @@
           "code": "08.02.01",
           "name": "Строительство и эксплуатация зданий и сооружений",
           "year": "Программа указана в источнике; актуальный год набора не подтверждён",
-          "sourceUrl": "https://www.chgsk.prof95.ru/index.php?component=public_custom_pages&page_id=30030584"
+          "sourceUrl": "https://chgsk.prof95.ru/index.php?component=public_custom_pages&page_id=30030584"
         }
       ],
       "type": "college",
@@ -1879,8 +1879,8 @@
           "year": "Программа указана в источнике; актуальный год набора не подтверждён",
           "basis": "Очная форма",
           "duration": "4 года",
-          "sourceUrl": "https://www.omgtu.ru/general_information/institutes/engineering_institute/department_quot_equipment_and_technology_of_welding_quot/OiTSP/the-applicant.php",
-          "note": "Официальная страница кафедры ОмГТУ подтверждает направление и четыре года для очного бакалавриата, 5 лет для заочного."
+          "sourceUrl": "https://abit.omgtu.ru/educationn/?eid=99687",
+          "note": "Карточка программы ОмГТУ подтверждает профиль и четыре года для очного бакалавриата. Заочная форма и её срок по этой ссылке не подтверждены."
         }
       ],
       "type": "university",
@@ -2153,18 +2153,18 @@
       "siteFetchCheckedAt": "2026-10-22",
       "sourceFetchStatus": "fetched",
       "sourceFetchCheckedAt": "2026-10-22",
-      "reviewStatus": "program_source_recorded",
-      "reviewDate": "2026-10-22",
+      "reviewStatus": "program_verified",
+      "reviewDate": "2026-12-12",
       "verifiedPrograms": [
         {
           "code": "08.03.01",
           "name": "Строительство — промышленное и гражданское строительство",
           "year": "Программа указана в источнике; актуальный год набора не подтверждён",
-          "sourceUrl": "https://togudv.ru/ru/applicant/count-reception-places/",
-          "note": "Источник найден поиском, но первичная страница при попытке чтения была недоступна. Данные об условиях набора не подтверждены."
+          "sourceUrl": "https://abiturtogu.ru/plan-and-admission-rules",
+          "note": "В правилах приёма ТОГУ на 2026/27 учебный год указан профиль «Промышленное и гражданское строительство». Квоты, стоимость, доступные формы и следующий набор этой строкой не подтверждены."
         }
       ],
-      "reviewMethod": "Наличие программы по индексу официального ресурса; HTTP-проверка текста не удалась. Подтверждения условий приёма нет.",
+      "reviewMethod": "Код и профиль проверены по опубликованным правилам приёма на 2026/27 учебный год. Другие условия отдельно не проверены.",
       "type": "university",
       "district": "Дальневосточный ФО"
     },

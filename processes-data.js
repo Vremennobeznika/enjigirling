@@ -3688,7 +3688,7 @@ window.engineeringProcesses = [
       },
       {
         "title": "Spirax Sarco — Shell Boilers",
-        "url": "https://www.spiraxsarco.com/learn-about-steam/the-boiler-house/shell-boilers?sc_lang=en-GB"
+        "url": "https://www.spiraxsteam.com/learn-about-steam/the-boiler-house/shell-boilers/"
       }
     ],
     "evidence": {
