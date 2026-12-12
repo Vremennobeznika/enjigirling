@@ -1260,7 +1260,13 @@
     },
     {
       "term": "Автоматизация",
-      "def": "Применение технических средств и систем для выполнения процессов без непосредственного участия человека.",
+      "def": "Применение технических и программных средств, чтобы выполнять часть или все операции процесса без ручного исполнения. В автоматизированном процессе человек может оставаться участником: например, оператор задаёт режим и контролирует результат.",
+      "sources": [
+        {
+          "title": "ГОСТ Р 59853-2021 · Разд. 2, термины 1 и 5: автоматизированный и автоматический процессы",
+          "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/9/gost_r_59853-2021_natsionalnyy_standart_rossiyskoy.html"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1278,7 +1284,13 @@
     },
     {
       "term": "АСУ ТП",
-      "def": "Автоматизированная система управления технологическим процессом — комплекс аппаратных и программных средств.",
+      "def": "Автоматизированная система управления технологическим процессом. Включает средства автоматизации и персонал, который обеспечивает работу системы. Отдельный контроллер или операторский экран сам по себе не АСУ ТП.",
+      "sources": [
+        {
+          "title": "ГОСТ Р 59853-2021 · Разд. 2, термин 2 и примечания 1–2: персонал и средства автоматизации; объект управления",
+          "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/9/gost_r_59853-2021_natsionalnyy_standart_rossiyskoy.html"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1347,7 +1359,13 @@
     },
     {
       "term": "Расходомер",
-      "def": "Прибор для измерения расхода жидкости, газа или пара в трубопроводе.",
+      "def": "Прибор для измерения расхода потока. Показывает, какая масса или какой объём среды проходит за единицу времени, например в кг/ч или м³/ч. Расход и накопленный объём — разные величины.",
+      "sources": [
+        {
+          "title": "Endress+Hauser: Flow measurement · Раздел Vortex measuring principle: массовый и объёмный расход жидкости, газа и пара",
+          "url": "https://www.afs.endress.com/en/field-instruments-overview/flow-measurement-product-overview"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1356,7 +1374,13 @@
     },
     {
       "term": "Уровнемер",
-      "def": "Прибор для измерения уровня жидкости или сыпучего материала в ёмкости.",
+      "def": "Прибор для измерения уровня жидкости или сыпучего материала, например в баке или силосе. В отличие от сигнализатора, который сообщает о достижении заданной отметки, уровнемер показывает значение уровня.",
+      "sources": [
+        {
+          "title": "Endress+Hauser: Level measurement · Разделы Level measurement и Level switch vs level transmitter",
+          "url": "https://www.endress.com/en/field-instruments-overview/level-measurement"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -1389,7 +1413,13 @@
     },
     {
       "term": "Микроконтроллер",
-      "def": "Микросхема, содержащая процессор, память и периферию для управления устройствами.",
+      "def": "Микросхема для встроенного управления: в одном корпусе объединены процессор, память и периферия, например таймеры и порты ввода-вывода.",
+      "sources": [
+        {
+          "title": "Microchip Developer Help: MCU and MPU · Hardware Architecture → Microcontroller Units: CPU, память и периферия",
+          "url": "https://developerhelp.microchip.com/xwiki/bin/view/products/mcu-mpu/32bit-mpu/differences-between-mcu-and-mpu-development/"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -4980,7 +5010,13 @@
     },
     {
       "term": "САПР",
-      "def": "Система автоматизированного проектирования — программно-технический комплекс для создания и управления инженерными данными.",
+      "def": "Система автоматизированного проектирования. Помогает выполнять проектные задачи, например создавать модели и чертежи. В терминологии автоматизированных систем это не только программа, но и средства её применения вместе с персоналом.",
+      "sources": [
+        {
+          "title": "ГОСТ Р 59853-2021 · Разд. 2, термин 2, примечание 1: САПР как вид автоматизированной системы",
+          "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/9/gost_r_59853-2021_natsionalnyy_standart_rossiyskoy.html"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -5082,7 +5118,13 @@
     },
     {
       "term": "Root Cause Analysis",
-      "def": "Анализ коренной причины — метод поиска первопричины проблемы, а не только её непосредственного проявления.",
+      "def": "Анализ коренных причин: группа методов, помогающих выяснить, почему возникла проблема, а не только описать её проявление. Предполагаемая причина не становится доказанной от того, что её внесли в схему.",
+      "sources": [
+        {
+          "title": "ASQ: Root Cause Analysis · Overview: семейство методов поиска причин проблемы",
+          "url": "https://asq.org/quality-resources/root-cause-analysis"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -5091,7 +5133,13 @@
     },
     {
       "term": "Pareto Analysis",
-      "def": "Метод анализа, позволяющий выделить небольшое число причин, формирующих основную долю результата или проблемы.",
+      "def": "Анализ Парето: категории сопоставляют по частоте, затратам или другой выбранной величине и располагают по убыванию вклада. Это помогает выбрать, с чего начать, но не гарантирует пропорцию 80/20 и не доказывает причины.",
+      "sources": [
+        {
+          "title": "ASQ: Pareto Chart · Введение и Pareto chart procedure, шаги 1–9: выбор метрики и сортировка категорий",
+          "url": "https://asq.org/quality-resources/pareto"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -5100,7 +5148,13 @@
     },
     {
       "term": "Диаграмма Исикавы",
-      "def": "Причинно-следственная диаграмма для структурирования возможных причин проблемы.",
+      "def": "Схема «рыбья кость»: проблема располагается в голове, а возможные причины группируются на ветвях. Она помогает не упустить варианты, но сама по себе их не подтверждает.",
+      "sources": [
+        {
+          "title": "ASQ: Fishbone Diagram · What is a fishbone diagram? и Procedure: группировка возможных причин",
+          "url": "https://asq.org/quality-resources/fishbone"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
@@ -5109,7 +5163,13 @@
     },
     {
       "term": "SPC",
-      "def": "Statistical Process Control — статистическое управление процессом по данным измерений и контрольным картам.",
+      "def": "Statistical Process Control, или статистическое управление процессом: наблюдение за процессом по данным с помощью статистических методов, например контрольных карт. Это не то же самое, что приёмка готовой партии.",
+      "sources": [
+        {
+          "title": "ASQ: Statistical Process Control · Overview и SQC versus SPC: статистические методы контроля процесса",
+          "url": "https://asq.org/quality-resources/statistical-process-control"
+        }
+      ],
       "knowledgeMeta": {
         "verificationStatus": "requires_source_review",
         "sourceRecord": "dictionary-data.js",
