@@ -10,7 +10,28 @@ const pages=['index.html','dictionary.html','map.html','compare.html','processes
 // complete page at the same thresholds without treating new definitions and
 // source links as geometry regressions. Real content is tested separately.
 const dictionaryData=fs.readFileSync('dictionary-data.js');
+// Initial rollout only: compare both changed atlas pages to the reviewed
+// compact layout, rather than expecting the old, intentionally taller pages.
+// Keep full-page geometry and the same pixel budget; compare all other pages to main.
+// As soon as main contains the compact layout, normal baseline comparison resumes.
+const atlasPages=new Set(['processes.html','materials.html']);
+const compactReference='1150d58a9cb8347d48cfe1e9f8d57340bed0e775';
+const referenceFiles=['processes.html','materials.html','processes.js','materials.js','public-interactions.css'];
+const compactBaseline=new Map();
+async function loadAtlasBaseline(){
+ const response=await fetch('http://127.0.0.1:8766/processes.js');
+ if(!response.ok)throw Error('Missing main processes.js: '+response.status);
+ if((await response.text()).includes('atlas-card-detail'))return;
+ const types={html:'text/html; charset=utf-8',js:'application/javascript; charset=utf-8',css:'text/css; charset=utf-8'};
+ for(const name of referenceFiles){
+  const r=await fetch('https://raw.githubusercontent.com/Vremennobeznika/enjigirling/'+compactReference+'/'+name);
+  if(!r.ok)throw Error('Missing pinned layout '+name+': '+r.status);
+  compactBaseline.set('/'+name,{contentType:types[name.split('.').pop()],body:Buffer.from(await r.arrayBuffer())});
+ }
+ console.log('Atlas visual reference for intentional compact-layout rollout: '+compactReference);
+}
 (async()=>{
+ await loadAtlasBaseline();
  const browser=await chromium.launch({headless:true});
  let failures=[];
  fs.mkdirSync('visual-diff',{recursive:true});
@@ -19,6 +40,10 @@ const dictionaryData=fs.readFileSync('dictionary-data.js');
    const capture=async(port)=>{
     const page=await browser.newPage({viewport:{width,height:900},deviceScaleFactor:1,reducedMotion:'reduce'});
     await page.addInitScript(selected=>localStorage.setItem('theme',selected),theme);
+    if(port===8766&&atlasPages.has(name)&&compactBaseline.size){
+      const fallback=url=>url.origin==='http://127.0.0.1:8766'&&compactBaseline.has(url.pathname);
+      await page.route(fallback,route=>route.fulfill(compactBaseline.get(new URL(route.request().url()).pathname)));
+    }
     if(name==='dictionary.html'&&port===8766) {
       await page.route(url=>url.origin==='http://127.0.0.1:8766'&&url.pathname==='/dictionary-data.js',
         route=>route.fulfill({status:200,contentType:'application/javascript; charset=utf-8',body:dictionaryData}));
