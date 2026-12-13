@@ -24,10 +24,10 @@ for(const page of ['materials.html','processes.html']){
  const scripts=[...html.matchAll(/<script\s+[^>]*src="([^"]+)"[^>]*>/g)];
  const atlas=['materials-data.js','processes-data.js','data.js',page==='materials.html'?'materials.js':'processes.js'];
  for(const file of atlas){
-  const tag=scripts.find(m=>m[1]===file)?.[0];
+  const tag=scripts.find(m=>m[1].split('?')[0]===file)?.[0];
   assert.ok(tag&&/\sdefer(?:\s|>)/.test(tag),page+' must defer '+file+' without reordering dependent scripts');
  }
- const positions=atlas.map(file=>scripts.findIndex(m=>m[1]===file));
+ const positions=atlas.map(file=>scripts.findIndex(m=>m[1].split('?')[0]===file));
  assert.deepEqual(positions,positions.slice().sort((a,b)=>a-b),page+' script dependency order changed');
 }
 const dataCount=read('materials-data.js').length+read('processes-data.js').length;

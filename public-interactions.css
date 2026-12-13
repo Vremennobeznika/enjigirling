@@ -164,3 +164,38 @@ body main.site-page :is(.ai-hub-actions>a,.ai-hub-actions>button,.robotics-quick
  }
 }
 
+
+/* Browse compact summaries; expand complete original records without clipping their text. */
+.site-page :is(#processGrid,#materialGrid) .atlas-card{align-items:stretch;min-height:0}
+.site-page :is(#processGrid,#materialGrid) .atlas-card-detail{
+ min-width:0;width:100%;margin-top:auto;border-top:1px solid var(--card-border);
+}
+.site-page .atlas-card-detail>summary{
+ min-height:44px;padding:10px 24px 10px 2px;box-sizing:border-box;
+ font-weight:700;cursor:pointer;list-style:none;overflow-wrap:anywhere;position:relative;
+}
+.site-page .atlas-card-detail>summary::-webkit-details-marker{display:none}
+.site-page .atlas-card-detail>summary::after{content:"▾";position:absolute;right:4px;top:10px}
+.site-page .atlas-card-detail[open]>summary::after{content:"▴"}
+.site-page .atlas-card-detail>summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.site-page .atlas-card-detail :is(h3,p,li){overflow-wrap:anywhere}
+.site-page :is(#processGrid,#materialGrid) .atlas-card .record-route>summary{min-height:44px;display:flex;align-items:center}
+.site-page .process-controls :is(input,select),.site-page .process-controls button{min-height:44px}
+.site-page :is(.process-show-more,.filter-reset)[hidden]{display:none!important}
+#iishnitsa~.builder :is(button,input,select,textarea),#iishnitsa :is(a,button){overflow-wrap:anywhere}
+#iishnitsa~.builder :is(button,select,input[type=text]){min-height:44px;max-width:100%;white-space:normal}
+#iishnitsa~.builder .ai-hub-actions>*{min-width:0}
+#iishnitsa~.builder :is(input,textarea,select){box-sizing:border-box;min-width:0;max-width:100%}
+@media (max-width:860px){
+ body #context-nav .crumb-compact>summary{min-height:44px;height:auto}
+ body #context-nav .crumb-compact>summary>span{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
+ body #context-nav .crumb-compact>.crumbs{top:100%}
+}
+@media (max-width:860px){
+ body #context-nav{height:auto;min-height:54px;padding-bottom:10px}
+ body #context-nav .crumb-compact>summary{font:600 14px/1.35 Arial,sans-serif}
+}
+/* Two equal actions per row when they fit; stack instead of clipping. */
+#iishnitsa~.builder .builder-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));align-items:stretch}
+#iishnitsa~.builder .builder-actions>button{width:100%;min-width:0;justify-content:center;text-align:center;padding:8px 12px}
+#iishnitsa~.builder .builder-fields>label{min-width:0;overflow-wrap:anywhere}
