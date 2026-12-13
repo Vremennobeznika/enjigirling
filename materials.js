@@ -40,6 +40,7 @@ const sourceHtml=sources.length?'<details class="material-references"><summary>�
 return '<article class="atlas-card" data-navigation-record="material:'+esc(x.id)+'" id="'+esc(x.id)+'">'+
 '<div class="material-card-meta"><span>'+esc(groupNames[x.group]||x.group)+'</span><a href="#'+encodeURIComponent(x.id)+'" aria-label="Ссылка на материал '+esc(x.name)+'"># Ссылка</a></div>'+
 '<h2>'+esc(x.name)+'</h2><p class="data-quality-note">'+esc(x.family)+'</p><p>'+esc(x.detail)+'</p>'+
+'<details class="atlas-card-detail"><summary>Применение, связи и источники</summary>'+
 '<h3>Отрасли</h3><p>'+esc((x.industries||[]).map(k=>industries[k]||k).join(' · ')||'Не определены')+'</p>'+
 '<h3>Применение</h3><p>'+esc(x.uses)+'</p>'+
 '<h3>Что уточнять перед применением</h3><p>'+esc(x.note)+'</p>'+
@@ -48,7 +49,7 @@ return '<article class="atlas-card" data-navigation-record="material:'+esc(x.id)
 '<h3>Достоверность и границы проверки</h3><p><strong>'+(isPartial?'Частичный тезис':'Контекстный источник')+'</strong>: '+esc(evidence.verifiedClaim||'Тезис отдельно не проверен.')+'</p>'+
 '<p class="data-quality-note">'+esc(evidence.reviewScope||'Не проверено.')+' Дата просмотра: '+esc(evidence.checkedAt||'не указана')+'.</p>'+
 sourceHtml+
-'<p class="data-quality-note">Редакционная связь с процессами не подтверждает применимость конкретной марки или партии.</p></article>';
+'<p class="data-quality-note">Редакционная связь с процессами не подтверждает применимость конкретной марки или партии.</p></details></article>';
 }
 function filtered(){
 const terms=norm(search.value).split(' ').filter(Boolean),c=category.value,i=industry.value;

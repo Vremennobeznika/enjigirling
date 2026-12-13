@@ -65,13 +65,14 @@ function cardMarkup(x){
   '<div class="process-card-meta"><span>'+esc(industries[x.industry]||'Отрасль не указана')+'</span>'+
   '<a href="#'+encodeURIComponent(x.id)+'" aria-label="Постоянная ссылка на процесс '+esc(x.name)+'"># Ссылка</a></div>'+
   '<h2>'+esc(x.name)+'</h2>'+parent+'<p>'+esc(x.description)+'</p>'+
+  '<details class="atlas-card-detail"><summary>Этапы, контроль и источники</summary>'+
   '<h3>Типовая последовательность</h3><ol class="process-step-list">'+
    steps.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol>'+
   '<h3>Контроль и ограничения</h3><p>'+esc(x.checks)+'</p>'+
   '<h3>Связанные материалы</h3><p class="process-related">'+related+'</p>'+
   '<h3>Связанная профессия</h3><p class="process-related">'+profession+'</p>'+
   evidence+sourceHtml+
-  '<p class="data-quality-note">Обзор; не инструкция и не подтверждение применимости к конкретному изделию.</p></article>';
+  '<p class="data-quality-note">Обзор; не инструкция и не подтверждение применимости к конкретному изделию.</p></details></article>';
 }
 function getFiltered(){
  const terms=norm(search.value).split(' ').filter(Boolean);
