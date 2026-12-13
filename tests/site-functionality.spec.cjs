@@ -173,6 +173,11 @@ test('processes link directly to a relevant profession without losing the catalo
  await page.goto(base+'processes.html');
  const links=page.locator('#processGrid a[href^="index.html#profession="]');
  expect(await links.count()).toBeGreaterThan(0);
+ const card=page.locator('#processGrid .atlas-card').filter({has:page.locator('a[href^="index.html#profession="]')}).first();
+ const details=card.locator('.atlas-card-detail');
+ await expect(details).not.toHaveAttribute('open','');
+ await details.locator(':scope > summary').click();
+ await expect(links.first()).toBeVisible();
  await links.first().click();
  await expect(page).toHaveURL(/index.html#profession=/);
  await expect(page.locator('#modalOverlay')).toHaveAttribute('aria-hidden','false');
@@ -205,6 +210,11 @@ test('material cards connect to existing engineer profiles', async ({page})=>{
  await expect(page.locator('nav.eng-tabs a[href$="document-builder.html"]')).toHaveCount(1);
  const links=page.locator('#materialGrid a[href^="index.html#profession="]');
  expect(await links.count()).toBeGreaterThan(0);
+ const card=page.locator('#materialGrid .atlas-card').filter({has:page.locator('a[href^="index.html#profession="]')}).first();
+ const details=card.locator('.atlas-card-detail');
+ await expect(details).not.toHaveAttribute('open','');
+ await details.locator(':scope > summary').click();
+ await expect(links.first()).toBeVisible();
  await links.first().click();
  await expect(page.locator('#modalOverlay')).toHaveAttribute('aria-hidden','false');
  await expect(page.locator('#professionsGrid .eng-card')).toHaveCount(54);
@@ -306,6 +316,9 @@ test('expanded process references work in reverse from materials without floodin
  await page.goto('/materials.html');
  await expect(page.locator('#materialGrid[data-ready="true"]')).toBeVisible();
  const material=page.locator('[id="09g2s"]');
+ const detail=material.locator('.atlas-card-detail');
+ await detail.locator(':scope > summary').click();
+ await expect(detail).toHaveAttribute('open','');
  await expect(material.locator('a[href="processes.html#manual-metal-arc"]')).toHaveCount(1);
  const more=material.locator('details.material-related-more');
  if(await more.count()&&await more.locator('a[href="processes.html#manual-metal-arc"]').count()){
