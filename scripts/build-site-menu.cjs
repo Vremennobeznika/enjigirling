@@ -19,12 +19,14 @@ const pages = [
  'articles/utopia-math-analysis.html',
 ];
 const region = /<!-- primary-menu:start -->[\s\S]*?<!-- primary-menu:end -->/g;
+const sectionParents = {'measurement-lab.html':'map.html','calculator-atlas.html':'calculator.html'};
 function render(page) {
  const base = '../'.repeat(page.split('/').length - 1);
+ const selected = sectionParents[page] || page;
  const rows = groups.map(([name, links]) => [
    '<div class="nav-cluster" role="group" aria-label="'+name+'">',
    '<span class="nav-cluster-title" aria-hidden="true">'+name+'</span>',
-   ...links.map(([href,label,badge]) => '<a href="'+base+href+'" class="eng-tab'+(page===href?' active" aria-current="page"':'"')+'>'+label+(badge?'<span class="age-badge">'+badge+'</span>':'')+'</a>'),
+   ...links.map(([href,label,badge]) => '<a href="'+base+href+'" class="eng-tab'+(selected===href?' active" aria-current="'+(page===href?'page':'location')+'"':'"')+'>'+label+(badge?'<span class="age-badge">'+badge+'</span>':'')+'</a>'),
    '</div>',
  ].join('\n'));
  return '<!-- primary-menu:start -->\n<details class="site-nav-wrap unified-menu'+(page==='index.html'?' home-menu':'')+'"><summary>Все разделы</summary>\n<nav id="site-main-navigation" class="eng-tabs" aria-label="Основная навигация">\n'+rows.join('\n')+'\n</nav></details>\n<!-- primary-menu:end -->';

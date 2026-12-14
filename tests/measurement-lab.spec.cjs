@@ -84,7 +84,10 @@ test('training belongs to education and calculators have no duplicate atlas or i
  await expect(page.locator('#measurementTrainingTitle')).toBeVisible();
  await page.locator('#education-practice a[href="measurement-lab.html"]').click();
  await expect(page.locator('#vernierSvg line').first()).toHaveCount(1);
- await expect(page.locator('a[href="map.html"].active')).toHaveText('Обучение');
+ await page.locator('.unified-menu>summary').click();
+ await expect(page.locator('#site-main-navigation a[href="map.html"].active')).toHaveText('Обучение');
+ await expect(page.locator('#site-main-navigation a[href="map.html"]')).toHaveAttribute('aria-current','location');
+ await page.keyboard.press('Escape');
  await page.getByRole('link',{name:'← Обучение',exact:true}).click();
  await expect(page).toHaveURL(/map\.html#education-practice$/);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(2);
