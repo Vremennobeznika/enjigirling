@@ -85,7 +85,34 @@ async function search(){
   }
   render(q);
 }
-input.addEventListener('input',search);
-input.addEventListener('keydown',e=>{if(e.key==='Escape'){input.value='';search();}});
+// Store the query on this history entry, not in the URL or across tabs.
+const queryStateKey='enjigirlingGlobalSearch';
+function savedQuery(){
+  const state=history.state;
+  return state&&typeof state[queryStateKey]==='string'?state[queryStateKey]:'';
+}
+function rememberQuery(value){
+  if(savedQuery()===value)return;
+  try{
+    history.replaceState({...history.state,[queryStateKey]:value},'');
+  }catch(error){/* Search still works if the browser blocks history writes. */}
+}
+results.addEventListener('click',e=>{
+  if(e.target.closest('a.global-result')&&!e.defaultPrevented&&e.button===0&&
+     !e.altKey&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey)rememberQuery(input.value);
+});
+function searchFromInput(){
+  // An edited or cleared query must not resurrect the previous result list.
+  if(savedQuery()!==input.value)rememberQuery('');
+  search();
+}
+input.addEventListener('input',searchFromInput);
+input.addEventListener('keydown',e=>{if(e.key==='Escape'){input.value='';searchFromInput();}});
+const initialQuery=savedQuery();
+if(initialQuery)input.value=initialQuery;
 search();
+window.addEventListener('pageshow',e=>{
+  const query=savedQuery();
+  if(e.persisted&&query&&input.value!==query){input.value=query;search();}
+});
 })();

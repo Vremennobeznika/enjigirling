@@ -27,3 +27,28 @@ test('global search retries a failed dataset request',async({page})=>{
   await page.locator('#globalSearch').fill('стали');
   await expect(page.locator('#globalSearchResults a[href^="materials.html"]')).not.toHaveCount(0);
 });
+
+test('returning from a search result restores its query and results',async({page})=>{
+  await page.setViewportSize({width:320,height:780});
+  await page.goto('/index.html');
+  await page.evaluate(()=>history.replaceState({otherFeature:true},''));
+  const input=page.locator('#globalSearch');
+  const result=page.locator('#globalSearchResults a[href="materials.html#09g2s"]');
+  await input.fill('09Г2С');
+  await result.click();
+  await expect(page).toHaveURL(/materials\.html#09g2s$/);
+  await page.goBack();
+  await expect(input).toHaveValue("09Г2С");
+  await expect(result).toBeVisible();
+  // Reload also exercises restoration when the previous DOM was not cached.
+  await page.reload();
+  await expect(input).toHaveValue('09Г2С');
+  await expect(result).toBeVisible();
+  expect(await page.evaluate(()=>history.state.otherFeature)).toBe(true);
+  await input.press('Escape');
+  await page.reload();
+  await expect(input).toHaveValue('');
+  await expect(result).toBeHidden();
+  await page.goto('/index.html');
+  await expect(input).toHaveValue('');
+});
