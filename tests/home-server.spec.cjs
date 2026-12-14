@@ -41,3 +41,22 @@ test('без JavaScript видны содержание, ссылки, форм�
     await expect(page.locator('#server-power-form')).toBeHidden();
   } finally { await ctx.close(); }
 });
+test('практические проверки доступны с телефона без JavaScript',async({browser})=>{
+  const ctx=await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:780}});
+  try {
+    const page=await ctx.newPage();
+    await page.goto('http://127.0.0.1:8765/home-server.html');
+    await page.getByRole('link',{name:'Проверки на практике'}).click();
+    await expect(page).toHaveURL(/#field-guide$/);
+    const guide=page.locator('#field-guide');
+    await expect(guide.getByRole('heading',{name:'Сервер в деле'})).toBeInViewport();
+    await expect(guide.locator('article')).toHaveCount(3);
+    await expect(guide.locator('#backup-restore')).toContainText('не поверх оригинала');
+    await expect(guide.locator('#remote-access')).toContainText('Выключите Wi‑Fi');
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(321);
+    await page.setViewportSize({width:1366,height:900});
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(1367);
+    const tops=await guide.locator('article').evaluateAll(nodes=>nodes.map(el=>el.offsetTop));
+    expect(new Set(tops).size).toBe(1);
+  } finally { await ctx.close(); }
+});
