@@ -41,12 +41,12 @@ test('returning from a search result restores its query and results',async({page
   await expect(input).toHaveValue("09Г2С");
   await expect(result).toBeVisible();
   // Reload also exercises restoration when the previous DOM was not cached.
-  await page.reload();
+  await Promise.all([page.waitForEvent('load'),page.evaluate(()=>location.reload())]);
   await expect(input).toHaveValue('09Г2С');
   await expect(result).toBeVisible();
   expect(await page.evaluate(()=>history.state.otherFeature)).toBe(true);
   await input.press('Escape');
-  await page.reload();
+  await Promise.all([page.waitForEvent('load'),page.evaluate(()=>location.reload())]);
   await expect(input).toHaveValue('');
   await expect(result).toBeHidden();
   await page.goto('/index.html');

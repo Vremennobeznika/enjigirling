@@ -111,8 +111,13 @@ input.addEventListener('keydown',e=>{if(e.key==='Escape'){input.value='';searchF
 const initialQuery=savedQuery();
 if(initialQuery)input.value=initialQuery;
 search();
-window.addEventListener('pageshow',e=>{
-  const query=savedQuery();
-  if(e.persisted&&query&&input.value!==query){input.value=query;search();}
+window.addEventListener('pageshow',()=>{
+  // The browser can restore form values after the script runs or after pageshow.
+  // Wait one task, and do not replace a query the visitor has started editing.
+  const searchId=lastSearch;
+  setTimeout(()=>{
+    const query=savedQuery();
+    if(searchId===lastSearch&&query&&input.value!==query){input.value=query;search();}
+  },0);
 });
 })();
