@@ -49,3 +49,4 @@
 @media(max-width:420px){.server-grid--four,.server-power{grid-template-columns:1fr}.server-graphic{display:none}.server-page .server-card{min-height:0}.server-links a,.server-jump a{justify-content:flex-start;text-align:left}}
 /* The shared link rule uses !important; keep the two filled buttons readable in both themes. */
 #main-content.server-page .server-primary,#main-content.server-page .server-primary:link,#main-content.server-page .server-primary:visited{color:var(--srv-ink)!important}
+#context-nav + .server-crumb{display:none}
