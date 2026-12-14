@@ -27,7 +27,7 @@
  ['Инструменты','calculator.html',[['calculator.html','Калькуляторы'],['calculator-atlas.html','Атлас расчётов'],['measurement-lab.html','Измерительная лаборатория']]],
  ['Документы','document-builder.html',[['document-builder.html','Конструктор документов'],['estimate-reference.html','Методика расчёта']]],
  ['База знаний','dictionary.html',[['dictionary.html','Словарь']]],
- ['Лаборатории','robotics.html',[['robotics.html','Робототехника'],['coding.html','Кодинг'],['ai.html','Для ИИ'],['ai-training.html','Материалы для ИИ'],['iishnitsa.html','ИИШНИЦА']]],
+ ['Лаборатории','robotics.html',[['robotics.html','Робототехника'],['coding.html','Кодинг'],['home-server.html','Домашний сервер'],['ai.html','Для ИИ'],['ai-training.html','Материалы для ИИ'],['iishnitsa.html','ИИШНИЦА']]],
  ['Сообщество','calendar.html',[['calendar.html','Календарь'],['lineage2.html','Lineage II'],['resources.html','Ресурсы'],['source-access.html','Статус внешних источников']]]
  ];
  // These routes still return 404 on the VM. Do not generate additional dead links there.

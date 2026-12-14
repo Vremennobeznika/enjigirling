@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<style data-theme-bootstrap>html{background:#101010;color-scheme:dark}html.theme-light{background:#fff;color-scheme:light}html.theme-dark{background:#101010;color-scheme:dark}</style>
+<script data-theme-bootstrap>(function(){var light=false;try{light=localStorage.getItem('theme')==='light'}catch(e){}document.documentElement.classList.add(light?'theme-light':'theme-dark')})();</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Домашний сервер на старом ПК или Raspberry Pi: Bistro, требования, альтернативы и первый запуск.">
+<meta name="author" content="Редакция ENJIGIRLING">
+<title>Домашний сервер — ENJIGIRLING</title>
+<link rel="canonical" href="https://vremennobeznika.github.io/enjigirling/home-server.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style-reference.min.css">
+<link rel="stylesheet" href="section-ui.css?v=20261125-3">
+<link rel="stylesheet" href="home-server.css"><link rel="stylesheet" href="header-stable.css?v=unified-menu-1">
+<link rel="stylesheet" href="support-links.css">
+<link rel="stylesheet" href="public-interactions.css?v=ui-20261213">
+</head>
+<body><a class="skip-link" href="#main-content">Перейти к содержимому</a>
+<div class="eng-calendar-root">
+<div class="site-topbar site-topbar--shared"><a class="site-brand" href="index.html">ENJIGIRLING <span>/ ENGINEERING INDEX</span></a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему">☾</button></div>
+<!-- primary-menu:start -->
+<details class="site-nav-wrap unified-menu"><summary>Все разделы</summary>
+<nav id="site-main-navigation" class="eng-tabs" aria-label="Основная навигация">
+<div class="nav-cluster" role="group" aria-label="Карьера">
+<span class="nav-cluster-title" aria-hidden="true">Карьера</span>
+<a href="index.html" class="eng-tab">Профессии</a>
+<a href="compare.html" class="eng-tab">Сравнение</a>
+<a href="map.html" class="eng-tab">Обучение</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Технологии">
+<span class="nav-cluster-title" aria-hidden="true">Технологии</span>
+<a href="processes.html" class="eng-tab">Процессы</a>
+<a href="materials.html" class="eng-tab">Материалы</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Инструменты">
+<span class="nav-cluster-title" aria-hidden="true">Инструменты</span>
+<a href="calculator.html" class="eng-tab">Калькуляторы инженера</a>
+<a href="document-builder.html" class="eng-tab">Документы</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="База знаний">
+<span class="nav-cluster-title" aria-hidden="true">База знаний</span>
+<a href="dictionary.html" class="eng-tab">Словарь инженера</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Сообщество">
+<span class="nav-cluster-title" aria-hidden="true">Сообщество</span>
+<a href="calendar.html" class="eng-tab">Календарь праздников</a>
+<a href="lineage2.html" class="eng-tab">Lineage II — игровая помощь</a>
+<a href="resources.html" class="eng-tab">Ресурсы сообщества<span class="age-badge">18+</span></a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Лаборатории">
+<span class="nav-cluster-title" aria-hidden="true">Лаборатории</span>
+<a href="robotics.html" class="eng-tab">Робототехника</a>
+<a href="coding.html" class="eng-tab active" aria-current="location">Кодинг</a>
+<a href="ai.html" class="eng-tab">Для ИИ</a>
+<a href="iishnitsa.html" class="eng-tab">ИИШНИЦА</a>
+</div>
+</nav></details>
+<!-- primary-menu:end -->
+<main class="site-page server-page" id="main-content">
+  <nav class="server-crumb" aria-label="Хлебные крошки"><a href="coding.html">Кодинг</a><span aria-hidden="true">/</span><span>Домашний сервер</span></nav>
+  <header class="server-hero">
+    <div><p class="server-kicker">ИТ / СВОЁ ЖЕЛЕЗО</p><h1>Домашний сервер</h1><p>Старый компьютер ещё поработает. Сначала решаем, что он будет делать: хранить файлы, отдавать сайт по домашней сети, крутить медиатеку или управлять автоматикой.</p>
+    <div class="server-links"><a class="server-primary" href="#tasks">Выбрать задачу</a><a href="#bistro">Разобраться с Bistro</a></div></div>
+    <div class="server-graphic" aria-hidden="true"><div class="server-bay">01 <span>ЖЕЛЕЗО</span><b>●</b></div><div class="server-bay">02 <span>СЕТЬ</span><b>●</b></div><div class="server-bay">03 <span>КОПИЯ</span><b>●</b></div></div>
+  </header>
+  <nav class="server-jump" aria-label="По этой странице"><a href="#hardware">Проверить железо</a><a href="#platforms">Сравнить системы</a><a href="#start">Первый запуск</a><a href="#power">Посчитать электричество</a></nav>
+  <section id="tasks" aria-labelledby="tasks-title">
+    <p class="server-kicker">01 / ЗАДАЧА</p><h2 id="tasks-title">Зачем мне сервер?</h2>
+    <div class="server-grid server-grid--four">
+      <a class="server-card" href="#files"><small>01</small><strong>Файлы и копии</strong><span>Хранить документы и проверять, что копия восстанавливается.</span></a>
+      <a class="server-card" href="#website"><small>02</small><strong>Локальный сайт</strong><span>Открывать справочник и тестовые страницы по домашней сети.</span></a>
+      <a class="server-card" href="#media"><small>03</small><strong>Медиатека</strong><span>Смотреть своё видео без перекодирования на слабой машине.</span></a>
+      <a class="server-card" href="#automation"><small>04</small><strong>Автоматика</strong><span>Собрать сценарии умного дома и оставить ручное управление.</span></a>
+    </div>
+    <div class="server-grid server-grid--two server-briefs">
+      <article id="files"><h3>Файлы и копии</h3><p>Начните с общей папки в локальной сети. Резервную копию храните на другом носителе и попробуйте восстановить один файл.</p></article>
+      <article id="website"><h3>Локальный сайт</h3><p>Начните с одной статической страницы. Проверьте её с телефона в той же сети. Локальный стенд не заменяет публичный хостинг.</p></article>
+      <article id="media"><h3>Медиатека</h3><p>Для слабого ПК сначала проверьте Direct Play на своём телевизоре или телефоне. Если клиент требует перекодирование, нагрузка уже другая. <a href="https://jellyfin.org/docs/general/clients/codec-support/">Совместимость форматов Jellyfin</a>.</p></article>
+      <article id="automation"><h3>Автоматика</h3><p>Начните с одной лампы или датчика, а не с отопления или замка. После перезагрузки проверьте сценарий и ручное управление. <a href="https://www.home-assistant.io/installation/">Документация Home Assistant</a>.</p></article>
+    </div>
+  </section>
+  <section class="server-panel server-feature" id="bistro" aria-labelledby="bistro-title">
+    <p class="server-kicker">02 / ИНСТРУМЕНТ</p><h2 id="bistro-title">Bistro: сервер с веб-панелью</h2>
+    <p>Один интерфейс для приложений, журналов, дисков и резервных копий. По документации проекта, проверки идут каждые 15 минут; обновления ставятся в отдельное окно обслуживания. Простые сбои Bistro может исправить сам, остальное попадает в очередь на проверку. В каталоге заявлено 170+ приложений.</p>
+    <div class="server-grid server-grid--two">
+      <article><h3>На чём запускается</h3><p>Для ПК есть образ amd64; он стирает выбранный диск. Для Raspberry Pi предусмотрена установка поверх Raspberry Pi OS Lite 64-bit. Debian 13 проверен авторами. Debian 12 и Ubuntu 24.04/26.04 установщик принимает, но полное тестирование авторы не заявляют.</p></article>
+      <article><h3>ИИ можно не подключать</h3><p>Ask Bistro поддерживает OpenAI, Claude, Grok и Ollama. Для облачных моделей нужно отдельно настроить подключение. По умолчанию действия помощника, меняющие систему, требуют подтверждения. На слабом ПК я бы оставила помощника выключенным.</p></article>
+    </div>
+    <div class="server-links"><a class="server-primary" href="https://bistro.ar0.eu/docs/install/">Совместимость и установка</a><a href="https://bistro.ar0.eu/docs/self-management/">Что Bistro делает сам</a><a href="https://bistro.ar0.eu/docs/ask-bistro/">Права помощника</a></div>
+  </section>
+  <section id="hardware" aria-labelledby="hardware-title">
+    <p class="server-kicker">03 / СОВМЕСТИМОСТЬ</p><h2 id="hardware-title">Подойдёт ли моё железо?</h2>
+    <div class="server-grid server-grid--three">
+      <article class="server-panel"><h3>Старый ПК или Mac, 2 ГБ</h3><p>Сначала модель, разрядность процессора и режим загрузки. У Intel Mac одного года выпуска возможности могут различаться. Если процессор только 32-битный, стандартный образ Bistro amd64 не подойдёт. 2 ГБ ОЗУ сами по себе ничего не гарантируют.</p><p><a href="https://www.debian.org/ports/i386/">Ограничения Debian для i386</a></p></article>
+      <article class="server-panel"><h3>64-битный ПК или мини-ПК</h3><p>Для первой пробы берите отдельный диск либо тестовую машину. Начните с одного сервиса, проверьте температуру, свободное место и поведение после перезапуска.</p><p><a href="https://bistro.ar0.eu/docs/hardware/">Что проверяет Bistro</a></p></article>
+      <article class="server-panel"><h3>Raspberry Pi</h3><p>Сверьте модель, питание и накопитель. Для Bistro начните с рекомендованной Raspberry Pi OS Lite 64-bit, а не с образа для обычного ПК.</p><p><a href="https://bistro.ar0.eu/docs/raspberry-pi/">Руководство для Pi</a></p></article>
+    </div>
+  </section>
+  <section id="platforms" aria-labelledby="platforms-title">
+    <p class="server-kicker">04 / ВЫБОР СИСТЕМЫ</p><h2 id="platforms-title">Не обязательно Bistro</h2>
+    <div class="server-grid server-grid--three">
+      <article class="server-panel"><h3>Bistro</h3><p>Если нужны каталог приложений и обслуживание из одной панели.</p><p><a href="https://bistro.ar0.eu/">Сайт проекта</a></p></article>
+      <article class="server-panel"><h3>Debian + Cockpit</h3><p>Если нужен обычный Linux с веб-панелью. Сервисы и правила обновлений выбираете сами.</p><p><a href="https://cockpit-project.org/running.html">Документация Cockpit</a></p></article>
+      <article class="server-panel"><h3>OpenMediaVault</h3><p>Если главная задача — сетевое хранилище. Проект рекомендует раздельные накопители для системы и данных.</p><p><a href="https://docs.openmediavault.org/en/8.x/prerequisites.html">Требования OpenMediaVault</a></p></article>
+    </div>
+  </section>
+  <section class="server-panel" id="start" aria-labelledby="start-title">
+    <p class="server-kicker">05 / ПУСК</p><h2 id="start-title">Первый запуск без подвигов</h2>
+    <ol class="server-steps"><li><strong>Проверить загрузку.</strong> Уточнить процессор и прошивку. Сделать копию нужных данных до запуска установщика.</li><li><strong>Оставить всё в домашней сети.</strong> Не открывать админку в интернет и не пробрасывать для неё порты на роутере.</li><li><strong>Запустить один сервис.</strong> Проверить вход с другого устройства и повторить после перезагрузки.</li><li><strong>Восстановить тестовый файл.</strong> Наличие копии не равно рабочему восстановлению.</li></ol>
+  </section>
+  <section class="server-panel" id="power" aria-labelledby="power-title">
+    <p class="server-kicker">06 / РАСХОД</p><h2 id="power-title">Сколько съест из розетки?</h2>
+    <p>Берите среднюю мощность по ваттметру, не цифру на блоке питания. Пример: <strong>15 Вт × 24 часа × 30 дней ÷ 1000 = 10,8 кВт·ч</strong>. Чтобы получить расход в рублях, умножьте на свой тариф.</p>
+    <form class="server-power" id="server-power-form" hidden>
+      <label>Средняя мощность, Вт<input name="watts" id="server-watts" type="number" inputmode="decimal" min="0" max="10000" step="any" value="15" required></label>
+      <label>Часов в сутки<input name="hours" id="server-hours" type="number" inputmode="decimal" min="0" max="24" step="any" value="24" required></label>
+      <label>Тариф, ₽/кВт·ч (необязательно)<input name="rubles" id="server-rubles" type="number" inputmode="decimal" min="0" max="10000" step="any" placeholder="Например, 6"></label>
+      <button class="server-primary" type="submit">Посчитать за 30 дней</button>
+      <output for="server-watts server-hours server-rubles" aria-live="polite" id="server-power-output"></output>
+    </form>
+  </section>
+  <p class="server-note">Сведения о Bistro, совместимости и аналогах сверены с документацией 14 декабря 2026 года. На конкретных моделях компьютеров установка не проверялась.</p>
+</main>
+</div>
+<footer><div class="container"><p>© 2026 ENJIGIRLING · <a href="index.html">На главную</a></p></div><div class="footer-donations footer-donations--site" aria-label="Поддержать проект"><a href="https://pay.cloudtips.ru/p/72472d16" class="footer-btn footer-btn--donate" target="_blank" rel="noopener noreferrer">Поддержать (CloudTips)</a></div>
+</footer>
+<script defer src="home-server.js"></script><script src="theme.js"></script><script src="site-shell.js?v=footer-20261213"></script><script src="navigation.js?v=home-server-1"></script>
+</body></html>
