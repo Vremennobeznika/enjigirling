@@ -55,7 +55,12 @@ test('from homepage to ИИШНИЦА and documents without JavaScript at a Page
    await expect(shell.locator('nav')).toBeHidden();
    await shell.locator('summary').click();
    await shell.getByRole('link',{name,exact:true}).click();
+   await page.waitForLoadState('load');
    expect(new URL(page.url()).pathname).toBe('/enjigirling/'+href);
   }
- }finally{await context.close();}
+ }finally{
+  // Wait for still-running route.fetch calls before closing their context.
+  await page.unrouteAll({behavior:'wait'});
+  await context.close();
+ }
 });
