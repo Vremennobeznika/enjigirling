@@ -3,14 +3,7 @@
 .home-compact>.site-page::before,.home-compact .site-nav-wrap::after{content:none!important}
 .home-utility{display:flex;align-items:flex-start;gap:.45rem;flex-wrap:wrap;margin:.6rem 0 0}
 .home-utility .footer-btn,.home-menu>summary{box-sizing:border-box;min-height:44px;display:inline-flex;align-items:center;padding:.5rem .85rem}
-.home-menu>summary{border:1px solid var(--card-border);border-radius:8px;cursor:pointer;background:var(--card-bg);color:var(--card-text)}
-.home-menu>summary::before{content:"▸";margin-inline-end:.45rem}
-.home-menu[open]>summary::before{content:"▾"}
-.home-menu[open]{flex:1 0 100%;order:1}
-.home-menu>summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
-.home-menu .site-nav-toggle{display:none!important}
-body .home-menu[open] .site-nav-wrap>nav#site-main-navigation{display:grid!important}
-body .home-menu:not([open]) .site-nav-wrap{display:none!important}
+.home-compact .home-utility .home-menu{padding:0}
 .home-compact .page-header{margin:clamp(16px,3vw,34px) 0 .65rem;padding:0}
 .home-compact .page-header h1{margin:0 0 .4rem}
 .home-compact .page-header p{margin:0}
@@ -44,15 +37,16 @@ body .home-menu:not([open]) .site-nav-wrap{display:none!important}
 @media(max-width:550px){
  .home-compact .home-utility{display:grid;grid-template-columns:minmax(0,1.43fr) minmax(0,1fr)}
  .home-compact .home-utility>a.footer-btn,.home-compact .home-menu>summary{width:100%;min-width:0;justify-content:center;text-align:center}
+ .home-compact .home-utility .home-menu:not([open]){width:100%}
  .home-compact .home-menu[open]{grid-column:1/-1}
  body.home-compact #main-content .home-menu>summary{font-size:.8rem!important}
 }
 @media(max-width:550px){
  .home-compact .home-utility{grid-template-columns:minmax(0,1fr) minmax(0,.82fr) minmax(0,1.18fr)}
- .home-compact .home-utility:has(.home-menu[open]){grid-template-columns:repeat(2,minmax(0,1fr))}
  .home-compact .home-utility>a.footer-btn,.home-compact .home-menu>summary{overflow-wrap:anywhere}
 }
 @media(max-width:550px){
  body.home-compact #main-content .home-utility>a.footer-btn,
  body.home-compact #main-content .home-menu>summary{line-height:1.2!important;padding-block:.3rem}
 }
+.home-compact .home-menu[open]{flex:1 0 100%;order:1}

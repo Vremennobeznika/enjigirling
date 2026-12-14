@@ -10,6 +10,33 @@ const pages=['index.html','dictionary.html','map.html','compare.html','processes
 // complete page at the same thresholds without treating new definitions and
 // source links as geometry regressions. Real content is tested separately.
 const dictionaryData=fs.readFileSync('dictionary-data.js');
+// Initial unified-menu rollout: render only the old baseline's approved menu
+// replacement and the moved beta shortcut with the reviewed shared shell.
+// Keep all other baseline content/styles and full-page image dimensions/pixel
+// tolerance. Menu usability and styling have a separate three-engine test.
+const {render:renderSharedMenu}=require('../scripts/build-site-menu.cjs');
+const cssJsFixture=new Map([
+ ['/header-stable.css',{contentType:'text/css; charset=utf-8',body:fs.readFileSync('header-stable.css','utf8')}],
+ ['/home-compact.css',{contentType:'text/css; charset=utf-8',body:fs.readFileSync('home-compact.css','utf8')}],
+ ['/navigation.js',{contentType:'application/javascript; charset=utf-8',body:fs.readFileSync('navigation.js','utf8')}],
+]);
+const oldSharedMenu=/<div class="site-nav-wrap">\s*<button[^>]*class="site-nav-toggle"[^>]*>[^<]*<\/button>\s*<nav id="site-main-navigation"[\s\S]*?<\/nav>\s*<noscript>[\s\S]*?<\/noscript>\s*<\/div>/;
+function normalizeBaselineMenu(name, html) {
+ if(html.includes('<!-- primary-menu:start -->'))return null;
+ let replaced=0;
+ const wrapper=name==='index.html'
+   ?new RegExp('<details class="home-menu"><summary>Все разделы</summary>'+oldSharedMenu.source+'</details>')
+   :oldSharedMenu;
+ html=html.replace(wrapper,()=>{replaced++;return renderSharedMenu(name);});
+ if(replaced!==1)throw Error('Missing old primary menu in baseline '+name);
+ if(name==='index.html'){
+  const marker=/<section class="learning-paths"[\s\S]*?<\/section>/;
+  if(!marker.test(html))throw Error('Missing old homepage learning section');
+  html=html.replace(marker,section=>section.replace('</section>','<p class="academy-beta-entry"><a href="academy-knowledge-map.html">Академия (бета)</a></p></section>'));
+ }
+ return html;
+}
+
 // Initial rollout only: compare both changed atlas pages to the reviewed
 // compact layout, rather than expecting the old, intentionally taller pages.
 // Keep full-page geometry and the same pixel budget; compare all other pages to main.
@@ -47,6 +74,18 @@ async function loadAtlasBaseline(){
     if(name==='dictionary.html'&&port===8766) {
       await page.route(url=>url.origin==='http://127.0.0.1:8766'&&url.pathname==='/dictionary-data.js',
         route=>route.fulfill({status:200,contentType:'application/javascript; charset=utf-8',body:dictionaryData}));
+    }
+    if(port===8766) {
+      const old=await fetch('http://127.0.0.1:8766/'+name);
+      if(!old.ok)throw Error('Missing main '+name+': '+old.status);
+      const html=normalizeBaselineMenu(name,await old.text());
+      if(html!==null) {
+        const isBaseline=url=>url.origin==='http://127.0.0.1:8766';
+        await page.route(url=>isBaseline(url)&&url.pathname==='/'+name,
+          route=>route.fulfill({contentType:'text/html; charset=utf-8',body:html}));
+        await page.route(url=>isBaseline(url)&&cssJsFixture.has(url.pathname),
+          route=>route.fulfill(cssJsFixture.get(new URL(route.request().url()).pathname)));
+      }
     }
     await page.goto('http://127.0.0.1:'+port+'/'+name,{waitUntil:'networkidle'});
     // Normalize only the explicitly retired destinations on the old baseline.

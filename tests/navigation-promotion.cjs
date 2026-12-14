@@ -9,7 +9,7 @@ for(const file of pages){
  const shell=html.match(/<nav id="site-main-navigation"[^>]*>([\s\S]*?)<\/nav>/);
  assert.ok(shell,file+' nav missing');
  const hrefs=[...shell[1].matchAll(/<a href="([^"]+)" class="eng-tab(?: active)?"/g)].map(m=>m[1]);
- const expected=file==='index.html'?[...all,'academy-knowledge-map.html','lineage2.html']:all;
+ const expected=[...all,'document-builder.html','lineage2.html'];
  assert.equal(hrefs.length,expected.length,file+' link count');
  assert.deepEqual(new Set(hrefs),new Set(expected),file+' leaked/duplicated nav target');
  const active=[...shell[1].matchAll(/<a href="([^"]+)" class="eng-tab active"/g)].map(m=>m[1]);

@@ -2,8 +2,8 @@ const {test,expect}=require('@playwright/test');
 test('all ten measuring instruments run locally and provide actual controls',async({page})=>{
  const errors=[];page.on('pageerror',err=>errors.push(err.message));
  await page.goto('/measurement-lab.html');
- await expect(page.locator('nav.eng-tabs a')).toHaveCount(14);
- expect(await page.locator('nav.eng-tabs a').evaluateAll(nodes=>nodes.map(a=>new URL(a.href).pathname.split('/').pop()))).toEqual(["index.html","compare.html","map.html","processes.html","materials.html","calculator.html","document-builder.html","dictionary.html","calendar.html","resources.html","robotics.html","coding.html","ai.html","iishnitsa.html"]);
+ await expect(page.locator('nav.eng-tabs a')).toHaveCount(15);
+ expect(await page.locator('nav.eng-tabs a').evaluateAll(nodes=>nodes.map(a=>new URL(a.href).pathname.split('/').pop()))).toEqual(["index.html","compare.html","map.html","processes.html","materials.html","calculator.html","document-builder.html","dictionary.html","calendar.html","lineage2.html","resources.html","robotics.html","coding.html","ai.html","iishnitsa.html"]);
  await expect(page.locator('main iframe')).toHaveCount(0);
  await expect(page.locator('#measurementExternalGrid')).toHaveCount(0);
  for(const id of ['vernier','dialcal','digital','depth','ruler','micrometer','dial-indicator','protractor','multimeter','oscilloscope']){
@@ -84,7 +84,10 @@ test('training belongs to education and calculators have no duplicate atlas or i
  await expect(page.locator('#measurementTrainingTitle')).toBeVisible();
  await page.locator('#education-practice a[href="measurement-lab.html"]').click();
  await expect(page.locator('#vernierSvg line').first()).toHaveCount(1);
- await expect(page.locator('a[href="map.html"].active')).toHaveText('Обучение');
+ await page.locator('.unified-menu>summary').click();
+ await expect(page.locator('#site-main-navigation a[href="map.html"].active')).toHaveText('Обучение');
+ await expect(page.locator('#site-main-navigation a[href="map.html"]')).toHaveAttribute('aria-current','location');
+ await page.keyboard.press('Escape');
  await page.getByRole('link',{name:'← Обучение',exact:true}).click();
  await expect(page).toHaveURL(/map\.html#education-practice$/);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(2);

@@ -7,21 +7,16 @@ for(const path of pages){
     const errors=[];
     page.on('pageerror',e=>errors.push(e.message));
     await page.goto('/'+path);
-    await expect(page.locator('nav.eng-tabs a')).toHaveCount(path==='index.html'?16:14);
-    if(path==='index.html'){
-      const menu=page.locator('.home-menu');
-      await menu.locator('summary').click();
-      await expect(menu.locator('nav')).toBeVisible();
-      await menu.locator('summary').click();
-      await expect(menu.locator('nav')).toBeHidden();
-    }else{
-      const nav=page.locator('.site-nav-toggle');
-      await expect(nav).toBeVisible();
-      await nav.click();
-      await expect(nav).toHaveAttribute('aria-expanded','true');
-      await page.keyboard.press('Escape');
-      await expect(nav).toHaveAttribute('aria-expanded','false');
-    }
+    await expect(page.locator('nav.eng-tabs a')).toHaveCount(15);
+    const menu=page.locator('.unified-menu');
+    const toggle=menu.locator('summary');
+    await expect(menu.locator('nav')).toBeHidden();
+    await toggle.click();
+    await expect(menu.locator('nav')).toBeVisible();
+    await expect(menu).toHaveAttribute('open','');
+    await page.keyboard.press('Escape');
+    await expect(menu.locator('nav')).toBeHidden();
+    await expect(toggle).toBeFocused();
     const overflow=await page.evaluate(()=>({
       viewport:document.documentElement.clientWidth,
       page:document.documentElement.scrollWidth,
@@ -40,10 +35,10 @@ for(const path of pages){
   const page=await context.newPage();
   try{
    await page.goto('/'+path);
-   await expect(page.locator('.site-nav-wrap > nav.eng-tabs a')).toHaveCount(path==='index.html'?15:13);
-   if(path==='index.html')await page.locator('.home-menu summary').click();
+   await expect(page.locator('.site-nav-wrap > nav.eng-tabs a')).toHaveCount(15);
+   await page.locator('.unified-menu>summary').click();
    await expect(page.locator('.site-nav-wrap > nav.eng-tabs a').first()).toBeVisible();
-   await expect(page.locator('.site-nav-toggle')).toBeHidden();
+   await expect(page.locator('.unified-menu')).toHaveAttribute('open','');
   }finally{await context.close();}
  });
 }
@@ -69,8 +64,8 @@ for(const width of [320,390]){
     topbarY=(await topbar.boundingBox()).y;
     headingY=(await heading.boundingBox()).y;
   }finally{resume();}
-  const toggle=page.locator('.site-nav-toggle');
-  await expect(menu).toHaveAttribute('data-enhanced','true');
+  const toggle=page.locator('.unified-menu>summary');
+  await expect(toggle).toBeVisible();
   await expect(page.locator('#context-nav')).toBeVisible();
   expect((await topbar.boundingBox()).y).toBe(topbarY);
   expect((await heading.boundingBox()).y).toBe(headingY);
@@ -87,7 +82,7 @@ for(const width of [320,390]){
   await expect(menu).toBeHidden();
   await toggle.click();
   await expect(menu).toBeVisible();
-  await expect(toggle).toHaveAttribute('aria-expanded','true');
+  await expect(page.locator('.unified-menu')).toHaveAttribute('open','');
   await page.keyboard.press('Escape');
   await expect(menu).toBeHidden();
  });
@@ -108,7 +103,7 @@ test('route without contextual navigation does not retain reserved space',async(
     await route.fulfill({response});
   });
   await page.goto('/unclassified.html');
-  await expect(page.locator('#site-main-navigation')).toHaveAttribute('data-enhanced','true');
+  await expect(page.locator('.unified-menu>summary')).toBeVisible();
   await expect(page.locator('html')).toHaveAttribute('data-context-nav-missing','');
   await expect(page.locator('#context-nav')).toHaveCount(0);
   expect(await page.locator('.site-nav-wrap').evaluate(e=>e.getBoundingClientRect().height)).toBe(60);

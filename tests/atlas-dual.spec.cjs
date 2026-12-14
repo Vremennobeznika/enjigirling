@@ -10,6 +10,7 @@ for(const [pageName,filterId,expectedP,expectedM] of [
   await expect(page.locator('#atlasAiPackage')).toHaveCount(0);
   await page.locator('#'+filterId).selectOption('food');
   await expect(page.locator('#'+filterId)).toHaveValue('food');
+  await page.locator('.unified-menu>summary').click();
   await page.locator('nav.eng-tabs a[href="ai.html"]').click();
   await expect(page).toHaveURL(/ai\.html$/);
   await expect(page.locator('#atlasAiMd')).toBeDisabled();
