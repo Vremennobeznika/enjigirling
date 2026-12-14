@@ -13,18 +13,18 @@
 ## Текст и описание раздела
 
 [ENJIGIRLING / ENGINEERING INDEX](https://vremennobeznika.github.io/enjigirling/index.html) ☾
-[Календарь праздников](https://vremennobeznika.github.io/enjigirling/calendar.html) Все разделы
-Разделы сайта
+[Календарь праздников](https://vremennobeznika.github.io/enjigirling/calendar.html)
+Все разделы
 Карьера
 [Профессии](https://vremennobeznika.github.io/enjigirling/index.html)
 [Сравнение](https://vremennobeznika.github.io/enjigirling/compare.html)
 [Обучение](https://vremennobeznika.github.io/enjigirling/map.html)
-[Академия (бета)](https://vremennobeznika.github.io/enjigirling/academy-knowledge-map.html)
 Технологии
 [Процессы](https://vremennobeznika.github.io/enjigirling/processes.html)
 [Материалы](https://vremennobeznika.github.io/enjigirling/materials.html)
 Инструменты
 [Калькуляторы инженера](https://vremennobeznika.github.io/enjigirling/calculator.html)
+[Документы](https://vremennobeznika.github.io/enjigirling/document-builder.html)
 База знаний
 [Словарь инженера](https://vremennobeznika.github.io/enjigirling/dictionary.html)
 Сообщество
@@ -54,6 +54,7 @@
 #### ИИ
 Промпты, инструменты и материалы для работы с ИИ.
 [Раздел ИИ](https://vremennobeznika.github.io/enjigirling/ai.html)[ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
+[Академия (бета)](https://vremennobeznika.github.io/enjigirling/academy-knowledge-map.html)
 ### Каталог профессий
 Поиск по профессиям
 Сортировка
@@ -7969,7 +7970,7 @@ SMV на изделие, мин
 ## Текст и описание раздела
 
 [ENJIGIRLING / ENGINEERING INDEX](https://vremennobeznika.github.io/enjigirling/index.html) ☾
-Разделы сайта
+Все разделы
 Карьера
 [Профессии](https://vremennobeznika.github.io/enjigirling/index.html)
 [Сравнение](https://vremennobeznika.github.io/enjigirling/compare.html)
@@ -7979,10 +7980,12 @@ SMV на изделие, мин
 [Материалы](https://vremennobeznika.github.io/enjigirling/materials.html)
 Инструменты
 [Калькуляторы инженера](https://vremennobeznika.github.io/enjigirling/calculator.html)
+[Документы](https://vremennobeznika.github.io/enjigirling/document-builder.html)
 База знаний
 [Словарь инженера](https://vremennobeznika.github.io/enjigirling/dictionary.html)
 Сообщество
 [Календарь праздников](https://vremennobeznika.github.io/enjigirling/calendar.html)
+[Lineage II — игровая помощь](https://vremennobeznika.github.io/enjigirling/lineage2.html)
 [Ресурсы сообщества 18+](https://vremennobeznika.github.io/enjigirling/resources.html)
 Лаборатории
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
@@ -8505,7 +8508,7 @@ SMV на изделие, мин
 ## Текст и описание раздела
 
 [ENJIGIRLING / ENGINEERING INDEX](https://vremennobeznika.github.io/enjigirling/index.html) ☾
-Разделы сайта
+Все разделы
 Карьера
 [Профессии](https://vremennobeznika.github.io/enjigirling/index.html)
 [Сравнение](https://vremennobeznika.github.io/enjigirling/compare.html)
@@ -8515,10 +8518,12 @@ SMV на изделие, мин
 [Материалы](https://vremennobeznika.github.io/enjigirling/materials.html)
 Инструменты
 [Калькуляторы инженера](https://vremennobeznika.github.io/enjigirling/calculator.html)
+[Документы](https://vremennobeznika.github.io/enjigirling/document-builder.html)
 База знаний
 [Словарь инженера](https://vremennobeznika.github.io/enjigirling/dictionary.html)
 Сообщество
 [Календарь праздников](https://vremennobeznika.github.io/enjigirling/calendar.html)
+[Lineage II — игровая помощь](https://vremennobeznika.github.io/enjigirling/lineage2.html)
 [Ресурсы сообщества 18+](https://vremennobeznika.github.io/enjigirling/resources.html)
 Лаборатории
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
@@ -11545,7 +11550,7 @@ SMV на изделие, мин
 ## Текст и описание раздела
 
 [ENJIGIRLING / ENGINEERING INDEX](https://vremennobeznika.github.io/enjigirling/index.html) ☾
-Разделы сайта
+Все разделы
 Карьера
 [Профессии](https://vremennobeznika.github.io/enjigirling/index.html)
 [Сравнение](https://vremennobeznika.github.io/enjigirling/compare.html)
@@ -11555,10 +11560,12 @@ SMV на изделие, мин
 [Материалы](https://vremennobeznika.github.io/enjigirling/materials.html)
 Инструменты
 [Калькуляторы инженера](https://vremennobeznika.github.io/enjigirling/calculator.html)
+[Документы](https://vremennobeznika.github.io/enjigirling/document-builder.html)
 База знаний
 [Словарь инженера](https://vremennobeznika.github.io/enjigirling/dictionary.html)
 Сообщество
 [Календарь праздников](https://vremennobeznika.github.io/enjigirling/calendar.html)
+[Lineage II — игровая помощь](https://vremennobeznika.github.io/enjigirling/lineage2.html)
 [Ресурсы сообщества 18+](https://vremennobeznika.github.io/enjigirling/resources.html)
 Лаборатории
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
