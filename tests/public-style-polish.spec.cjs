@@ -24,7 +24,7 @@ for(const width of [320,390,1366])for(const theme of ['dark','light']){
   if(info.project.name==='chromium'&&theme==='dark'&&[390,1366].includes(width))await page.screenshot({path:`../home-compact-${width}.png`});
   await menu.locator('summary').focus();
   await page.keyboard.press('Enter');
-  await expect(menu.locator('a.eng-tab')).toHaveCount(16);
+  await expect(menu.locator('a.eng-tab')).toHaveCount(15);
   await expect(menu.getByRole('link',{name:'Документы',exact:true})).toBeVisible();
   await expect(menu.locator('a.eng-tab').first()).toBeVisible();
   await page.keyboard.press('Enter');

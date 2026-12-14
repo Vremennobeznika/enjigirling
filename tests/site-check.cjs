@@ -162,9 +162,9 @@ for(const page of allPages){
   assert.equal((html.match(/src="navigation\.js(?:\?[^"]*)?"/g)||[]).length,1,page+': responsive navigation missing or duplicated');
 }
 const navigationJs=fs.readFileSync('navigation.js','utf8');
-assert.match(navigationJs,/aria-expanded/,'mobile menu needs expanded state');
+assert.match(home,/<details[^>]*unified-menu[^>]*><summary>Все разделы<\/summary>/,'native disclosure and label missing');
 assert.match(navigationJs,/Escape/,'mobile menu needs Escape handling');
-assert.match(fs.readFileSync('style.css','utf8'),/site-nav-open/,'mobile menu styling missing');
+assert.match(fs.readFileSync('header-stable.css','utf8'),/unified-menu\[open\]/,'shared menu styling missing');
 console.log('OK: responsive navigation enabled once on every page with keyboard handling');
 
 for(const page of allPages){
@@ -343,14 +343,14 @@ for (const file of ['index.html','calendar.html','resources.html','dictionary.ht
   assert.match(html, /src="navigation\.js(?:\?[^"]*)?"/, file + ': missing common navigation');
   assert.match(html, /href="section-ui\.css(?:\?[^"]*)?"/, file + ': missing shared responsive styles');
   const navItems = (html.match(/class="eng-tab(?: active)?"/g) || []).length;
-  assert.equal(navItems, file==='index.html'?15:13, file + ': expected core routes and home-only academy and Lineage II links');
+  assert.equal(navItems,15,file + ': expected the same 15 public destinations on every page');
 }
 assert.match(sharedShell, /skip\.className='skip-link'/, 'site shell must add skip link where missing');
-assert.match(navigation, /aria-expanded/, 'mobile menu must report expanded state');
+assert.match(navigation, /shell\.open=false/, 'menu must support keyboard dismissal');
 assert.match(navigation, /document\.addEventListener\('click'/, 'mobile menu must close on outside click');
 assert.match(sharedStyles, /focus-visible/, 'keyboard focus style missing');
 assert.match(sharedStyles, /@media\(max-width:600px\)/, 'narrow-viewport rule missing');
-console.log('OK: shared shell with 13 core destinations and two home-only links, navigation, focus and responsive checks');
+console.log('OK: shared shell with 15 public destinations, navigation, focus and responsive checks');
 
 /* Discoverability files should resolve to actual published resources. */
 const sitemap = fs.readFileSync('sitemap.xml','utf8');
