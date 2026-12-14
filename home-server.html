@@ -4,7 +4,7 @@
 <style data-theme-bootstrap>html{background:#101010;color-scheme:dark}html.theme-light{background:#fff;color-scheme:light}html.theme-dark{background:#101010;color-scheme:dark}</style>
 <script data-theme-bootstrap>(function(){var light=false;try{light=localStorage.getItem('theme')==='light'}catch(e){}document.documentElement.classList.add(light?'theme-light':'theme-dark')})();</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Домашний сервер на старом ПК или Raspberry Pi: Bistro, требования, альтернативы и первый запуск.">
+<meta name="description" content="Домашний сервер на старом ПК или Raspberry Pi: Bistro, требования, проверка железа, резервные копии и удалённый доступ.">
 <meta name="author" content="Редакция ENJIGIRLING">
 <title>Домашний сервер — ENJIGIRLING</title>
 <link rel="canonical" href="https://vremennobeznika.github.io/enjigirling/home-server.html">
@@ -63,7 +63,7 @@
     <div class="server-links"><a class="server-primary" href="#tasks">Выбрать задачу</a><a href="#bistro">Разобраться с Bistro</a></div></div>
     <div class="server-graphic" aria-hidden="true"><div class="server-bay">01 <span>ЖЕЛЕЗО</span><b>●</b></div><div class="server-bay">02 <span>СЕТЬ</span><b>●</b></div><div class="server-bay">03 <span>КОПИЯ</span><b>●</b></div></div>
   </header>
-  <nav class="server-jump" aria-label="По этой странице"><a href="#hardware">Проверить железо</a><a href="#platforms">Сравнить системы</a><a href="#start">Первый запуск</a><a href="#power">Посчитать электричество</a></nav>
+  <nav class="server-jump" aria-label="По этой странице"><a href="#hardware">Проверить железо</a><a href="#platforms">Сравнить системы</a><a href="#start">Первый запуск</a><a href="#field-guide">Проверки на практике</a><a href="#power">Посчитать электричество</a></nav>
   <section id="tasks" aria-labelledby="tasks-title">
     <p class="server-kicker">01 / ЗАДАЧА</p><h2 id="tasks-title">Зачем мне сервер?</h2>
     <div class="server-grid server-grid--four">
@@ -108,8 +108,41 @@
     <p class="server-kicker">05 / ПУСК</p><h2 id="start-title">Первый запуск без подвигов</h2>
     <ol class="server-steps"><li><strong>Проверить загрузку.</strong> Уточнить процессор и прошивку. Сделать копию нужных данных до запуска установщика.</li><li><strong>Оставить всё в домашней сети.</strong> Не открывать админку в интернет и не пробрасывать для неё порты на роутере.</li><li><strong>Запустить один сервис.</strong> Проверить вход с другого устройства и повторить после перезагрузки.</li><li><strong>Восстановить тестовый файл.</strong> Наличие копии не равно рабочему восстановлению.</li></ol>
   </section>
+  <section id="field-guide" aria-labelledby="field-guide-title">
+    <p class="server-kicker">06 / ПРАКТИКА</p><h2 id="field-guide-title">Сервер в деле</h2>
+    <p>Три проверки, которые стоит сделать до того, как на сервере останется единственная копия чего-либо важного.</p>
+    <div class="server-grid server-grid--three server-field-grid">
+      <article class="server-panel" id="hardware-check">
+        <h3>Старый ПК: ставить или нет?</h3>
+        <ol class="server-steps">
+          <li>Запишите точную модель и разрядность процессора. Попробуйте загрузить подходящую систему с флешки без установки. На старых Intel Mac совместимость загрузчика проверяйте отдельно от разрядности процессора.</li>
+          <li>Посмотрите, видны ли диск и Ethernet. Если на диске есть нужные данные, сначала скопируйте их. Затем проверьте журнал SMART; отсутствие предупреждений не гарантирует, что диск не откажет.</li>
+          <li>Для машины с 2 ГБ начните с одной папки или статической страницы. После перезагрузки откройте её с телефона в той же сети. Медиатеку с перекодированием оставьте на потом.</li>
+        </ol>
+        <p><a href="https://manpages.debian.org/trixie/smartmontools/smartctl.8.en.html">Справка по SMART</a></p>
+      </article>
+      <article class="server-panel" id="backup-restore">
+        <h3>Бэкап: открыть, а не поверить</h3>
+        <ol class="server-steps">
+          <li>Сохраните файлы, настройки сервисов и экспорт базы, если она есть. Копия на том же диске от его отказа не спасёт.</li>
+          <li>Для важного держите три экземпляра на двух типах носителей, один вне дома. Одну резервную копию держите отключённой. Пароль от шифрованной копии храните отдельно.</li>
+          <li>Восстановите папку в новое место, не поверх оригинала. Откройте пару файлов. Если копировали базу, проверьте импорт в тестовый экземпляр.</li>
+        </ol>
+        <p><a href="https://restic.readthedocs.io/en/stable/050_restore.html">Восстановление в restic</a> · <a href="https://www.cisa.gov/stopransomware/ransomware-guide">Рекомендации CISA</a></p>
+      </article>
+      <article class="server-panel" id="remote-access">
+        <h3>Доступ извне: своим, не всем</h3>
+        <ol class="server-steps">
+          <li>Если сервер нужен только дома, оставьте его в локальной сети. Не пробрасывайте порты панели, файловой шары и базы данных.</li>
+          <li>Если нужен доступ с телефона вне дома, рассмотрите частную сеть между своими устройствами. Например, Tailscale обычно работает без ручного проброса портов; проверьте доступность на своей сети и включите MFA у провайдера входа.</li>
+          <li>Разрешите доступ только нужным устройствам. Выключите Wi‑Fi на телефоне и проверьте вход через мобильную сеть, затем убедитесь, что без подключения к частной сети панель не открывается.</li>
+        </ol>
+        <p><a href="https://tailscale.com/docs/reference/faq/firewall-ports">Документация по портам</a></p>
+      </article>
+    </div>
+  </section>
   <section class="server-panel" id="power" aria-labelledby="power-title">
-    <p class="server-kicker">06 / РАСХОД</p><h2 id="power-title">Сколько съест из розетки?</h2>
+    <p class="server-kicker">07 / РАСХОД</p><h2 id="power-title">Сколько съест из розетки?</h2>
     <p>Берите среднюю мощность по ваттметру, не цифру на блоке питания. Пример: <strong>15 Вт × 24 часа × 30 дней ÷ 1000 = 10,8 кВт·ч</strong>. Чтобы получить расход в рублях, умножьте на свой тариф.</p>
     <form class="server-power" id="server-power-form" hidden>
       <label>Средняя мощность, Вт<input name="watts" id="server-watts" type="number" inputmode="decimal" min="0" max="10000" step="any" value="15" required></label>
@@ -119,7 +152,7 @@
       <output for="server-watts server-hours server-rubles" aria-live="polite" id="server-power-output"></output>
     </form>
   </section>
-  <p class="server-note">Сведения о Bistro, совместимости и аналогах сверены с документацией 14 декабря 2026 года. На конкретных моделях компьютеров установка не проверялась.</p>
+  <p class="server-note">Сведения о Bistro, совместимости и аналогах сверены с документацией 14 декабря 2026 года. Установка и удалённый доступ на конкретном железе и у конкретного провайдера не проверялись.</p>
 </main>
 </div>
 <footer><div class="container"><p>© 2026 ENJIGIRLING · <a href="index.html">На главную</a></p></div><div class="footer-donations footer-donations--site" aria-label="Поддержать проект"><a href="https://pay.cloudtips.ru/p/72472d16" class="footer-btn footer-btn--donate" target="_blank" rel="noopener noreferrer">Поддержать (CloudTips)</a></div>
