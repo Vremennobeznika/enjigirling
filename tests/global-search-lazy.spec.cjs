@@ -47,7 +47,13 @@ test('returning from a search result restores its query and results',async({page
       window.__enjiTestDocument=true;
       setTimeout(()=>location.reload(),0);
     });
-    await expect.poll(async()=>page.evaluate(()=>window.__enjiTestDocument===undefined)).toBe(true);
+    await expect.poll(async()=>{
+      try{return await page.evaluate(()=>window.__enjiTestDocument===undefined);}
+      catch(error){
+        if(!/context was destroyed/i.test(String(error)))throw error;
+        return false;
+      }
+    }).toBe(true);
   }
   await reloadCurrentEntry();
   await expect(input).toHaveValue('09Г2С');
