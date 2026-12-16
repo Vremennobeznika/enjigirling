@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<style data-theme-bootstrap>html{background:#101010;color-scheme:dark}html.theme-light{background:#fff;color-scheme:light}html.theme-dark{background:#101010;color-scheme:dark}</style>
+<script data-theme-bootstrap>(function(){var light=false;try{light=localStorage.getItem('theme')==='light'}catch(e){}document.documentElement.classList.add(light?'theme-light':'theme-dark')})();</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Как ИИ работает с инженерными данными IPS 10 SP2: доступ через MCP, операции PLM и проверка связки с ERP и MES.">
+<meta name="author" content="Редакция ENJIGIRLING">
+<title>ИНТЕРМЕХ IPS 10 SP2 и MCP — ENJIGIRLING</title>
+<link rel="canonical" href="https://vremennobeznika.github.io/enjigirling/intermech-ips-mcp.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style-reference.min.css">
+<link rel="stylesheet" href="section-ui.css?v=20261125-3">
+<link rel="stylesheet" href="home-server.css"><link rel="stylesheet" href="header-stable.css?v=unified-menu-1">
+<link rel="stylesheet" href="support-links.css">
+<link rel="stylesheet" href="public-interactions.css?v=ui-20261213">
+<style>
+.ips-article .server-hero{grid-template-columns:minmax(0,1fr)}
+.ips-article .server-hero h1{max-width:22ch}
+.ips-article section{max-width:76ch}
+</style>
+</head>
+<body><a class="skip-link" href="#main-content">Перейти к содержимому</a>
+<div class="eng-calendar-root">
+<div class="site-topbar site-topbar--shared"><a class="site-brand" href="index.html">ENJIGIRLING <span>/ ENGINEERING INDEX</span></a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему">☾</button></div>
+<!-- primary-menu:start -->
+<details class="site-nav-wrap unified-menu"><summary>Все разделы</summary>
+<nav id="site-main-navigation" class="eng-tabs" aria-label="Основная навигация">
+<div class="nav-cluster" role="group" aria-label="Карьера">
+<span class="nav-cluster-title" aria-hidden="true">Карьера</span>
+<a href="index.html" class="eng-tab">Профессии</a>
+<a href="compare.html" class="eng-tab">Сравнение</a>
+<a href="map.html" class="eng-tab">Обучение</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Технологии">
+<span class="nav-cluster-title" aria-hidden="true">Технологии</span>
+<a href="processes.html" class="eng-tab">Процессы</a>
+<a href="materials.html" class="eng-tab">Материалы</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Инструменты">
+<span class="nav-cluster-title" aria-hidden="true">Инструменты</span>
+<a href="calculator.html" class="eng-tab">Калькуляторы инженера</a>
+<a href="document-builder.html" class="eng-tab">Документы</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="База знаний">
+<span class="nav-cluster-title" aria-hidden="true">База знаний</span>
+<a href="dictionary.html" class="eng-tab">Словарь инженера</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Сообщество">
+<span class="nav-cluster-title" aria-hidden="true">Сообщество</span>
+<a href="calendar.html" class="eng-tab">Календарь праздников</a>
+<a href="lineage2.html" class="eng-tab">Lineage II — игровая помощь</a>
+<a href="resources.html" class="eng-tab">Ресурсы сообщества<span class="age-badge">18+</span></a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Лаборатории">
+<span class="nav-cluster-title" aria-hidden="true">Лаборатории</span>
+<a href="robotics.html" class="eng-tab">Робототехника</a>
+<a href="coding.html" class="eng-tab active" aria-current="location">Кодинг</a>
+<a href="ai.html" class="eng-tab">Для ИИ</a>
+<a href="iishnitsa.html" class="eng-tab">ИИШНИЦА</a>
+</div>
+</nav></details>
+<!-- primary-menu:end -->
+<main class="site-page server-page" id="main-content">
+  <nav class="server-crumb" aria-label="Хлебные крошки"><a href="coding.html">Кодинг</a><span aria-hidden="true">/</span><span>IPS 10 SP2 и MCP</span></nav>
+  <article class="ips-article" aria-labelledby="ips-title">
+    <header class="server-hero">
+      <div>
+        <p class="server-kicker">ПРОМЫШЛЕННЫЙ ИИ / PLM</p>
+        <h1 id="ips-title">ИНТЕРМЕХ открыл инженерные данные IPS для ИИ через MCP</h1>
+        <p>В IPS 10 SP2 ассистент может найти деталь, выяснить, в каких сборках она применяется, и проверить согласование техпроцесса. Если учётной записи разрешена запись, он может и менять данные. Разбираемся, где это пригодится и что проверить до пилота.</p>
+      </div>
+    </header>
+    <nav class="server-jump" aria-label="По этой статье">
+      <a href="#access">Доступ</a><a href="#operations">Операции</a><a href="#production">На производстве</a><a href="#pilot">Проверки перед пилотом</a><a href="#sources">Источники</a>
+    </nav>
+    <section id="access" aria-labelledby="access-title">
+      <h2 id="access-title">Чьими правами работает ассистент</h2>
+      <p>Встроенный чат получает инструменты MCP автоматически и работает с правами сотрудника в веб-клиенте IPS. Внешний клиент обращается к <code>/mcp/ips</code> и передаёт ключ пользователя в заголовке <code>X-Api-Key</code>. Права в этом случае берутся у учётной записи, которой принадлежит ключ.</p>
+      <p>На чтение доступны поиск объектов, карточки, атрибуты, файлы, состав и применяемость. На запись, если она разрешена, можно создавать объекты, менять атрибуты, добавлять и удалять связи. Из этого не следует, что ассистенту доступны все объекты базы или что он может удалять сами объекты.</p>
+    </section>
+    <section id="operations" aria-labelledby="operations-title">
+      <h2 id="operations-title">Как IPS подбирает редкую операцию</h2>
+      <p>Поиск детали и поиск операции для работы с ней идут отдельно. Например, чтобы узнать, где застрял техпроцесс, ассистент сначала находит сам техпроцесс обычным поиском. Дальше он может обратиться к каталогу Web API:</p>
+      <ol>
+        <li><code>op_search</code> подбирает операции по названию, идентификатору или описанию.</li>
+        <li><code>op_describe</code> показывает, какие аргументы нужны выбранной операции и что она вернёт.</li>
+        <li><code>op_call</code> запускает её и получает результат.</li>
+      </ol>
+      <p>Так модель не получает полные описания всех редких операций сразу. Зато поиск и уточнение схемы добавляют вызовы. Сколько токенов это сэкономит на деле, зависит от запроса, числа кандидатов и объёма ответа.</p>
+    </section>
+    <section id="production" aria-labelledby="production-title">
+      <h2 id="production-title">Что поручить ассистенту на производстве</h2>
+      <ul>
+        <li><strong>Изменили деталь.</strong> Найти затронутые сборки в IPS и проверить остатки и открытые заказы в ERP.</li>
+        <li><strong>Запускаем обработку.</strong> Взять маршрут из IPS и сопоставить его операции со статусами заданий в MES.</li>
+        <li><strong>Проверяем выпуск.</strong> Собрать комплект связанных документов и показать, какие из них ещё не согласованы.</li>
+      </ul>
+      <p>Для первых двух сценариев свои MCP-серверы ERP или MES нужно подключить отдельно. Нужен также общий ключ сопоставления: например, обозначение детали или код номенклатуры. Иначе поиск может свести две разные позиции с похожими названиями.</p>
+    </section>
+    <section id="pilot" aria-labelledby="pilot-title">
+      <h2 id="pilot-title">Что проверить, прежде чем пускать ИИ в рабочую PLM</h2>
+      <ul>
+        <li><strong>Куда уходят данные.</strong> В публичном описании этой интеграции не указано, какую модель использует встроенный чат и где она развёрнута. До загрузки рабочих чертежей стоит выяснить, что именно уходит модели и где хранятся запросы и ответы.</li>
+        <li><strong>Что удаётся изменить.</strong> Начать с тестовой базы и учётной записи только на чтение. Отдельно проверить журнал действий, подтверждение операций записи и возможность отката. На странице продукта наличие этих механизмов не подтверждено.</li>
+        <li><strong>Сколько это занимает.</strong> Замерить время ответа, трафик и расход токенов на нескольких реальных задачах. Сам по себе JSON-RPC ничего не говорит о том, во сколько раз будет медленнее весь сценарий.</li>
+      </ul>
+      <p>Для первого пилота я бы взяла проверку применяемости детали и остатков. Результат можно сверить с PLM и ERP вручную, а ошибка ассистента сама по себе не изменит состав изделия.</p>
+    </section>
+    <section id="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Источники</h2>
+      <ul>
+        <li><a href="https://intermech.ru/intermech_ips_mcp.html">ИНТЕРМЕХ: поддержка MCP в IPS 10 SP2</a>. Первичный источник по инструментам, правам и сценариям.</li>
+        <li><a href="https://t.me/cadmeetup_ai/12">CAD MeetUp: навигация по материалам об ИИ в производстве</a>.</li>
+        <li><a href="https://t.me/cadmeetup_ai/35">Александр Трофимов: «Гид инженера: ИИ для производства»</a>. Условия получения в посте автора.</li>
+      </ul>
+    </section>
+  </article>
+</main></div>
+<footer><div class="container"><p>© 2026 ENJIGIRLING · <a href="index.html">На главную</a></p></div><div class="footer-donations footer-donations--site" aria-label="Поддержать проект"><a href="https://pay.cloudtips.ru/p/72472d16" class="footer-btn footer-btn--donate" target="_blank" rel="noopener noreferrer">Поддержать (CloudTips)</a></div>
+</footer>
+<script src="theme.js"></script><script src="site-shell.js?v=footer-20261213"></script><script src="navigation.js?v=home-server-1"></script>
+</body></html>
