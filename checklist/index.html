@@ -49,6 +49,12 @@ async function request(params,method,data){
 function render(html){
  // All application markup is supplied only after verifying the signed server session.
  const support='<script>document.addEventListener("submit",async function(e){const f=e.target;if(!f.matches("form[action*=settings]"))return;e.preventDefault();const b=f.querySelector("button[type=submit]");if(b)b.disabled=true;const data=Object.fromEntries(new FormData(f));data.kind=data.action;data.action="settings";try{const t=localStorage.getItem("checklist_session");const r=await fetch("https://dcltykcoobhdermgauud.supabase.co/functions/v1/checklist?client=1",{method:"POST",mode:"cors",credentials:"omit",headers:{"Content-Type":"application/json","Authorization":"Bearer "+t},body:JSON.stringify(data)});const v=await r.json();if(!r.ok)throw Error(v.message||"Ошибка сохранения");if(v.token)localStorage.setItem("checklist_session",v.token);alert(v.message||"Сохранено");location.reload()}catch(err){alert(err.message);if(b)b.disabled=false}},true);<\/script>';
+ // Link to the existing shopping list without copying data or passing the planner session.
+ if(view==='app'){
+  const menu='<div class="checklist-menu-links">';
+  const shopping='<a href="../shopping/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-2 12H6zM9 10V7a3 3 0 0 1 6 0v3"/></svg>Покупки</a>';
+  html=html.replace(menu,menu+shopping);
+ }
  document.open();document.write(html.replace('</body>',support+'</body>'));document.close();
 }
 async function start(){
