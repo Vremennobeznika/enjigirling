@@ -131,3 +131,18 @@ test('coding library: 25 guides plus 15 platforms, nine groups, downloads, mobil
  }
  expect(errors).toEqual([]);
 });
+
+test('OpenCV Forum card opens the forum homepage at 320px and 1280px',async({page})=>{
+  for (const width of [320,1280]) {
+    await page.setViewportSize({width,height:800});
+    await page.goto('/resources.html');
+    await page.getByRole('searchbox',{name:'Поиск по каталогу'}).fill('OpenCV Forum');
+    const card=page.getByRole('link',{name:/OpenCV Forum/});
+    await expect(card).toHaveCount(1);
+    await expect(card).toBeVisible();
+    await expect(card).toHaveAttribute('href','https://forum.opencv.org/');
+    await expect(page.getByRole('heading',{name:'ИТ и технологии',exact:true})).toBeVisible();
+    const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth);
+    expect(overflow,'horizontal overflow at '+width+' px').toBeLessThanOrEqual(2);
+  }
+});
