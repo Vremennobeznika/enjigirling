@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Проверка показаний по фото · ИИШНИЦА</title>
+<meta name="description" content="Локальная проверка фотографии дисплея: кадрирование, каналы, поиск пересвета и раздельный экспорт факта и расчёта.">
+<link rel="icon" href="../../favicon.svg">
+<style>
+:root{color-scheme:dark;--bg:#101010;--panel:#1a1b1b;--fg:#f1f1ef;--quiet:#c4c7c5;--border:#535853;--accent:#b4edaa}
+@media(prefers-color-scheme:light){:root{color-scheme:light;--bg:#fff;--panel:#f4f6f3;--fg:#1a211a;--quiet:#39463b;--border:#758176;--accent:#175722}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.55 system-ui,sans-serif}main{max-width:65rem;margin:auto;padding:1.2rem}h1{font-size:clamp(1.8rem,5vw,3rem);line-height:1.12;margin:.8rem 0}section,details{margin:1rem 0;padding:1rem;border:1px solid var(--border);border-radius:.7rem;background:var(--panel)}a{color:var(--accent)}p{max-width:75ch}small,.quiet{color:var(--quiet)}summary{cursor:pointer;font-weight:650}button,input,select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--border);border-radius:.45rem;padding:.45rem;max-width:100%}button{cursor:pointer}button:disabled{opacity:.55;cursor:default}input[type=checkbox]{accent-color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.65rem}label{display:block}label:not(.tick)>:is(input,select){display:block;width:100%}.row{display:flex;flex-wrap:wrap;gap:.45rem;margin:.5rem 0}.screens{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem}figure{margin:0;min-width:0}canvas{display:block;width:100%;height:auto;background:#292929;border:1px solid var(--border);cursor:default}#original{cursor:crosshair}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}output{display:block;min-height:1.6em}.alert{color:var(--accent)}
+</style></head>
+<body><main>
+<a href="../../iishnitsa.html">← ИИШНИЦА</a>
+<h1>Проверка показаний по фото</h1>
+<p>Выделите дисплей, сравните исходник с обработкой и решите, какие цифры действительно читаются. Инструмент не угадывает цифры и не отправляет фото на сервер. Можно открыть JPEG, PNG или WebP, либо начать с учебного примера.</p>
+<noscript><p>Для обработки фото включите JavaScript. Методика ниже доступна и без него.</p></noscript>
+<section aria-labelledby="imageTitle">
+<h2 id="imageTitle">1. Найти читаемую область</h2>
+<label>Фото <input id="file" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<div class="row"><button id="demoClear" type="button">Чёткий дисплей</button><button id="demoGlare" type="button">Блик с различимыми цифрами</button><button id="demoClip" type="button">Белая засветка</button></div>
+<p class="quiet" id="photoState" role="status">Фото пока не открыто.</p>
+<div class="screens"><figure><canvas id="original" width="640" height="320" aria-label="Исходник. Рамку можно задать числами ниже."></canvas><figcaption>Исходник. Рамку можно выделить мышью или задать ниже.</figcaption></figure>
+<figure><canvas id="preview" width="640" height="320" aria-label="Обработанная область"></canvas><figcaption>Фрагмент для сверки. Всегда сравнивайте с исходником.</figcaption></figure></div>
+<div class="grid">
+<label>Слева, % <input id="x" type="number" min="0" max="99" value="0"></label>
+<label>Сверху, % <input id="y" type="number" min="0" max="99" value="0"></label>
+<label>Ширина, % <input id="w" type="number" min="1" max="100" value="100"></label>
+<label>Высота, % <input id="h" type="number" min="1" max="100" value="100"></label>
+<label>Режим <select id="mode"><option value="original">Исходный цвет</option><option value="luma">Яркость</option><option value="r">Красный канал</option><option value="g">Зелёный канал</option><option value="b">Синий канал</option><option value="stretch">Контраст по выбранной области</option><option value="mask">Подсветить почти белые пиксели</option></select></label>
+</div>
+<output id="pixel" aria-live="polite"></output>
+<p class="quiet">Доля почти белых пикселей относится только к выбранной области обработанной браузером копии. Блик может перекрывать цифру и без белых пикселей. Нулевой результат не доказывает читаемость, а яркие пиксели сами по себе не доказывают потерю цифры.</p>
+</section>
+<section aria-labelledby="checkTitle"><h2 id="checkTitle">2. Отделить факт от расчёта</h2>
+<p>Код объекта и код прибора должны совпасть с проверенным реестром. Для источника лучше использовать локальный псевдоним, а не адрес или ссылку с доступом.</p>
+<form id="check" autocomplete="off">
+<div class="grid">
+<label>Код объекта <input id="objectCode" maxlength="70"></label><label>Код прибора <input id="deviceCode" maxlength="70"></label>
+<label>Тариф <select id="tariff"><option selected value="">Выберите</option><option>Общий</option><option>T1</option><option>T2</option><option>T3</option><option>T4</option></select></label>
+<label>Дата съёмки <input id="date" type="date"></label><label>Псевдоним источника <input id="source" maxlength="80"></label>
+<label>Показание с фото <input id="fact" inputmode="decimal" maxlength="22" placeholder="Например, 768,42"></label>
+<label>Расчётное значение, если есть <input id="estimate" inputmode="decimal" maxlength="22"></label>
+<label>Основание расчёта <input id="basis" maxlength="250"></label>
+<label>Решение <select id="state"><option value="unreadable">Не читается</option><option value="unbound">Не привязано</option><option value="confirmed">Подтверждено</option><option value="na">Тариф неприменим</option></select></label>
+</div>
+<p><label class="tick"><input id="binding" type="checkbox"> Прибор, объект и тариф сверены</label><label class="tick"><input id="digits" type="checkbox"> Проверены все цифры и положение запятой по исходнику</label></p>
+<div class="row"><button id="save" type="submit">Добавить строку</button><button id="export" type="button" disabled>Скачать CSV</button><button id="undo" type="button" disabled>Убрать последнюю строку</button></div>
+<output id="status" role="status"></output><ol id="rows"></ol>
+</form>
+<p class="quiet">Строки хранятся только в этой открытой вкладке. CSV может содержать введённые вами данные: проверьте его перед пересылкой. На сайт CSV не возвращается.</p>
+</section>
+<details open><summary>Когда обработки фото недостаточно</summary>
+<ol><li>Сначала сохраните исходник отдельно и проверьте, где настоящий дисплей и какой тариф на нём выбран. Не берите цифры с соседнего тарифа, другого прибора или более ранней ведомости.</li>
+<li>Посмотрите исходник, каналы и контраст выделенного фрагмента. Для перспективы и ручной сверки используйте OpenCV или редактор; для OCR с семисегментного дисплея подойдут SSOCR и модели, обученные на LCD. Это внешние инструменты, они не встроены в страницу.</li>
+<li>Сравните кандидата OCR с исходником и контрольным читаемым снимком. Если методы расходятся, оставьте факт пустым. Для повторной обработки держите список инструментов и условия, при которых они сработали или нет. Не принимайте дорисованные пиксели за доказательство.</li>
+<li>Если есть другой кадр того же прибора, тарифа и момента или штатный архив прибора на нужную дату, сверьтесь с ним. Исторический расчёт держите отдельно от факта. Для однотарифного прибора лишний тариф отмечайте как неприменимый.</li></ol>
+<p><a href="method.md" download>Скачать методику и чек-лист</a> · <a href="prompt.md" download>Скачать промпт для локального разбора</a></p>
+</details>
+</main><script src="logic.js"></script><script src="app.js"></script></body></html>
