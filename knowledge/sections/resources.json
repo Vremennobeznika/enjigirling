@@ -8,7 +8,7 @@
   "sourceHtml": "resources.html",
   "canonicalDataset": null,
   "staticPageText": "## Ресурсы сообщества\nИнженерный каталог: журналы, форумы, сервисы, стандарты, справочники и образовательные материалы.\nОнлайн-измерения: [учебные тренажёры в разделе «Обучение» →](https://vremennobeznika.github.io/enjigirling/map.html#education-practice) В категории «Измерения онлайн» собраны сторонние инструменты; некоторые требуют современного браузера или мощного устройства.\nПоиск по каталогу\nСортировка По алфавиту А–Я По алфавиту Я–А\nОтображение Сетка Список\nКатегории · листайте вбок\nСбросить фильтры\nПоказать ещё\nДля поиска по каталогу нужен JavaScript. [Список ресурсов в Markdown](https://vremennobeznika.github.io/enjigirling/knowledge/sections/resources.md).\n",
-  "recordsCount": 190,
+  "recordsCount": 191,
   "records": [
     {
       "id": "mag-cadmaster",
@@ -144,6 +144,14 @@
       "name": "iXBT.com",
       "desc": "Площадка о компьютерном железе, электронике, радиотехнике и новых технологиях. Активное сообщество технических энтузиастов.",
       "link": "https://forum.ixbt.com"
+    },
+    {
+      "id": "forum-opencv",
+      "type": "Форумы",
+      "topic": "ИТ и технологии",
+      "name": "OpenCV Forum",
+      "desc": "Англоязычный форум по компьютерному зрению: OpenCV, обработка изображений и распознавание текста (OCR).",
+      "link": "https://forum.opencv.org/"
     },
     {
       "id": "forum-eng-tips",

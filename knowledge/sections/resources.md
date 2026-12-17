@@ -19,7 +19,7 @@
 Показать ещё
 Для поиска по каталогу нужен JavaScript. [Список ресурсов в Markdown](https://vremennobeznika.github.io/enjigirling/knowledge/sections/resources.md).
 
-## Полные записи справочника (190 записей/групп)
+## Полные записи справочника (191 записей/групп)
 
 ### CADmaster
 - **id:** mag-cadmaster
@@ -155,6 +155,14 @@
 - **name:** iXBT.com
 - **desc:** Площадка о компьютерном железе, электронике, радиотехнике и новых технологиях. Активное сообщество технических энтузиастов.
 - **link:** https://forum.ixbt.com
+
+### OpenCV Forum
+- **id:** forum-opencv
+- **type:** Форумы
+- **topic:** ИТ и технологии
+- **name:** OpenCV Forum
+- **desc:** Англоязычный форум по компьютерному зрению: OpenCV, обработка изображений и распознавание текста (OCR).
+- **link:** https://forum.opencv.org/
 
 ### Eng-Tips
 - **id:** forum-eng-tips
