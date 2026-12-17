@@ -30,7 +30,36 @@ function csv(rows){const q=x=>'"'+String(x).replace(/^(?:\s*[=+\-@]|[\t\r\n])/,"
  $('promptDownload').addEventListener('click',()=>out.value?download('prompt.md',out.value,'text/markdown;charset=utf-8'):ps.textContent='Сначала сформируйте промпт.');
  let rows=[],task='';const body=$('qaRows'),status=$('qaStatus'),result=$('qaResult');
  function refresh(){result.value=asMarkdown(rows,task);status.textContent=decision(rows);}
- function render(){body.replaceChildren();for(const r of rows){const tr=document.createElement('tr');for(const k of ['id','area','item','method','criterion','priority','status','evidence']){const td=document.createElement('td');if(k==='id'){td.textContent=r[k];}else{let el;if(k==='status'||k==='priority'){el=document.createElement('select');for(const v of (k==='status'?['Не проверено','Пройдено','Не пройдено','Заблокировано']:['Критический','Высокий','Средний','Низкий'])){const o=document.createElement('option');o.value=v;o.textContent=v;el.append(o);}}else{el=document.createElement('textarea');el.rows=3;}el.value=r[k];el.setAttribute('aria-label',r.id+' '+({area:'Область',item:'Проверка',method:'Метод',criterion:'Критерий',priority:'Приоритет',status:'Статус',evidence:'Доказательство'}[k]));el.addEventListener('input',()=>{r[k]=el.value;refresh();});td.append(el);}tr.append(td);}const td=document.createElement('td'),b=document.createElement('button');b.type='button';b.textContent='Удалить';b.setAttribute('aria-label','Удалить '+r.id);b.addEventListener('click',()=>{rows=rows.filter(x=>x!==r);render();});td.append(b);tr.append(td);body.append(tr);}refresh();}
+ const qaFieldLabels={id:'ID',area:'Область',item:'Проверка',method:'Метод',criterion:'Критерий',priority:'Приоритет',status:'Статус',evidence:'Доказательство'};
+ function render(){
+  body.replaceChildren();
+  for(const r of rows){
+   const tr=document.createElement('tr');tr.setAttribute('role','row');
+   for(const [k,label] of Object.entries(qaFieldLabels)){
+    const td=document.createElement('td');td.setAttribute('role','cell');
+    if(k==='id'){td.textContent=r[k];}
+    else{
+     const caption=document.createElement('span');caption.className='qa-mobile-label';caption.textContent=label;caption.setAttribute('aria-hidden','true');
+     let el;
+     if(k==='status'||k==='priority'){
+      el=document.createElement('select');
+      for(const v of (k==='status'?['Не проверено','Пройдено','Не пройдено','Заблокировано']:['Критический','Высокий','Средний','Низкий'])){
+       const o=document.createElement('option');o.value=v;o.textContent=v;el.append(o);
+      }
+     }else{el=document.createElement('textarea');el.rows=3;}
+     el.value=r[k];el.setAttribute('aria-label',r.id+' '+label);
+     el.addEventListener('input',()=>{r[k]=el.value;refresh();});
+     td.append(caption,el);
+    }
+    tr.append(td);
+   }
+   const td=document.createElement('td'),button=document.createElement('button');td.setAttribute('role','cell');
+   button.type='button';button.textContent='Удалить';button.setAttribute('aria-label','Удалить '+r.id);
+   button.addEventListener('click',()=>{rows=rows.filter(x=>x!==r);render();});
+   td.append(button);tr.append(td);body.append(tr);
+  }
+  refresh();
+ }
  $('qaTask').addEventListener('input',()=>{task=$('qaTask').value.trim();if(rows.length)refresh();});
  $('qaBuilder').addEventListener('submit',e=>{e.preventDefault();if(!$('qaTask').value.trim()){status.textContent='Введите содержательную задачу.';return;}if(rows.length&&!confirm('Заменить текущую матрицу? Несохранённые изменения будут потеряны.'))return;task=$('qaTask').value;rows=buildRows($('qaDomain').value,$('qaCustom').value);render();});
  $('qaAdd').addEventListener('click',()=>{task=$('qaTask').value.trim();if(!task){status.textContent='Введите задачу перед добавлением проверки.';return;}let n=1;while(rows.some(r=>r.id==='QA-'+String(n).padStart(2,'0')))n++;rows.push({id:'QA-'+String(n).padStart(2,'0'),area:'',item:'',method:'',criterion:'',priority:'Критический',status:'Не проверено',evidence:''});render();});
