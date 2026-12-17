@@ -27,9 +27,12 @@ for(const id of [...asuIds,...relatedAsuForumIds]){
  assert.ok(item&&item.type==='Форумы'&&item.topic==='АСУ ТП','forum not in ASU TP subsection: '+id);
 }
 assert.equal(items.filter(x=>x.type==='Форумы'&&x.topic==='АСУ ТП').length,17,'unexpected ASU TP subsection count');
-const forumTopics={'АСУ ТП':17,'ЧПУ и металлообработка':5,'САПР и конструирование':9,'Электроника и микроконтроллеры':9,'ИТ и технологии':2,'Общая инженерия':3};
+const forumTopics={'АСУ ТП':17,'ЧПУ и металлообработка':5,'САПР и конструирование':9,'Электроника и микроконтроллеры':9,'ИТ и технологии':3,'Общая инженерия':3};
 const forumItems=items.filter(x=>x.type==='Форумы');
-assert.equal(forumItems.length,45,'unexpected forum catalog size');
+assert.equal(forumItems.length,46,'unexpected forum catalog size');
+const openCvForum=forumItems.find(x=>x.id==='forum-opencv');
+assert.ok(openCvForum&&openCvForum.topic==='ИТ и технологии','OpenCV Forum is missing from IT and technology forums');
+assert.equal(openCvForum.link,'https://forum.opencv.org/','OpenCV Forum must link to the forum homepage');
 const newIds=['forum-owen','forum-plctalk','forum-mrplc','forum-control-com','forum-codesys','forum-rockwell','forum-plcforums','forum-krug2000','forum-cccp3d','forum-onshape','forum-freecad-official','forum-cxem','forum-promelec','forum-rlocman','forum-eham','forum-tehnari-electronics','forum-chipmaker','forum-lightburn','forum-meztool','forum-alfa-industry','forum-metalorezzka','forum-abok'];
 for(const id of newIds)assert.ok(forumItems.some(x=>x.id===id),'missing researched forum: '+id);
 const archived=JSON.parse(fs.readFileSync('audit/additional-resource-link-review-2026-10-27.json','utf8')).archived;
@@ -56,7 +59,7 @@ assert.ok(html.includes('class="resource-secondary-controls"'),'toolbar left-ali
 assert.ok(js.includes('resource-topic-header'),'journal topical grouping missing');
 assert.ok(js.includes("type === 'Журналы' || type === 'Форумы'")&&js.includes("type === 'Форумы' ? forumTopics"),'forum subsection headings missing');
 assert.ok(js.includes("forumTopics.indexOf(a.topic)-forumTopics.indexOf(b.topic)"),'forum category order missing');
-assert.ok(js.includes("activeType === 'Форумы' ? 64"),'forum filter must show all 51 without pagination');
+assert.ok(js.includes("activeType === 'Форумы' ? 64"),'forum filter must show all forums without pagination');
 const declared=js.match(/const forumTopics = \[([^\]]+)\]/);
 assert.ok(declared,'forum headings configuration missing');
 const forumOrder=[...declared[1].matchAll(/'([^']+)'/g)].map(x=>x[1]);
