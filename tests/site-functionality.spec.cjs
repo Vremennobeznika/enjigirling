@@ -86,18 +86,18 @@ test('catalog filters can show empty results and recover',async({page})=>{
   }
 });
 
-test('forums show five thematic groups without hidden entries',async({page})=>{
+test('forums show six thematic groups without hidden entries',async({page})=>{
   const errors=[];
   page.on('pageerror',error=>errors.push(error.message));
   await page.goto(base+'resources.html');
   await page.locator('#resourcesFilter .resource-chip').filter({hasText:'Форумы'}).click();
   const sections=page.locator('#resourcesGrid .resource-topic');
   const headings=['АСУ ТП','ЧПУ и металлообработка','САПР и конструирование','Электроника и микроконтроллеры','ИТ и технологии','Общая инженерия'];
-  const counts=[17,5,9,9,2,3];
+  const counts=[17,5,9,9,3,3];
   await expect(sections).toHaveCount(6);
   expect(await sections.locator('.resource-topic-header h3').allTextContents()).toEqual(headings);
   for(let i=0;i<counts.length;i++)await expect(sections.nth(i).locator('.resource-card')).toHaveCount(counts[i]);
-  await expect(page.locator('#resourcesGrid .resource-card')).toHaveCount(45);
+  await expect(page.locator('#resourcesGrid .resource-card')).toHaveCount(46);
   await expect(page.locator('#resourceShowMore')).toBeHidden();
   await page.locator('#resourceSort').selectOption('za');
   const names=await sections.first().locator('.eng-title').allTextContents();
@@ -106,7 +106,7 @@ test('forums show five thematic groups without hidden entries',async({page})=>{
   await page.locator('#resourceSearch').fill('Inductive');
   await expect(page.locator('#resourcesGrid .resource-card')).toHaveCount(1);
   await page.locator('#resourceSearch').fill('');
-  await expect(page.locator('#resourcesGrid .resource-card')).toHaveCount(45);
+  await expect(page.locator('#resourcesGrid .resource-card')).toHaveCount(46);
   expect(errors).toEqual([]);
 });
 
