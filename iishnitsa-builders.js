@@ -37,4 +37,39 @@ function csv(rows){const q=x=>'"'+String(x).replace(/^(?:\s*[=+\-@]|[\t\r\n])/,"
  $('qaCopy').addEventListener('click',()=>rows.length?copy(result.value,status):status.textContent='Сначала создайте матрицу.');
  $('qaMd').addEventListener('click',()=>rows.length?download('qa-matrix.md',result.value,'text/markdown;charset=utf-8'):status.textContent='Сначала создайте матрицу.');
  $('qaCsv').addEventListener('click',()=>rows.length?download('qa-matrix.csv',csv(rows),'text/csv;charset=utf-8'):status.textContent='Сначала создайте матрицу.');
+
+ const examples={
+  checklist:{domain:"Программирование",task:"Сделай учебный чек-лист на выставку.",context:"Три пункта: бейдж, блокнот, зарядка. Данные вымышленные.",output:"Рабочий список и короткий отчёт о проверке.",constraints:"Не отмечай проверку как пройденную, если страницу открыть не удалось.",criteria:"Отметка «Блокнот» остаётся после перезагрузки.",tools:"Браузер, если доступен.",method:"Отметить «Блокнот», перезагрузить страницу и сравнить состояние.",check:"Сохранение отметки после перезагрузки"},
+  source:{domain:"Исследование",task:"Определи, во сколько откроется вымышленная мастерская.",context:"Учебные объявления: 12 мая — открытие в 10:00; 13 мая — исправление: вместо 10:00 открытие в 11:00.",output:"Время открытия и фраза из объявления, на которое ты опираешься.",constraints:"Пользуйся только приведёнными объявлениями. Не придумывай ссылки.",criteria:"Названо 11:00, указано исправление от 13 мая.",tools:"Два объявления в исходных данных.",method:"Сравнить время и дату в ответе с исправлением от 13 мая.",check:"Ответ опирается на исправленное объявление"},
+  handoff:{domain:"Организация",task:"Передай следующему исполнителю учебный чек-лист.",context:"Список из трёх вещей уже готов. Сохранение отметок после обновления никто не проверял.",output:"Короткая записка: что готово, что не проверено и что делать дальше.",constraints:"Не передавай весь диалог. Не выдавай ещё не проведённую проверку за результат.",criteria:"Указано, что сохранение не проверено; следующий шаг — отметить пункт и обновить страницу.",tools:"Только эта вводная.",method:"Прочитать записку и сверить статус и следующий шаг с вводной.",check:"Передача задачи сохраняет статус непроверенного"}
+ };
+ const practiceStatus=$("practiceStatus");
+ for(const button of document.querySelectorAll("[data-example][data-mode]")){
+  button.hidden=false;
+  button.addEventListener("click",()=>{
+   const ex=examples[button.dataset.example];
+   if(!ex || !practiceStatus)return;
+   if(button.dataset.mode==="prompt"){
+    const input=[...pf.querySelectorAll("textarea")];
+    if(input.some(el=>el.value.trim())||out.value.trim()||pf.elements.namedItem("domain").selectedIndex!==0){
+     practiceStatus.textContent="В конструкторе промптов уже есть твои данные. Ничего не заменила.";return;
+    }
+    for(const key of ["domain","task","context","output","constraints","criteria","tools"])pf.elements.namedItem(key).value=ex[key];
+    ps.textContent="Учебный пример подставлен. Можно изменить поля перед формированием промпта.";
+    practiceStatus.textContent="Запрос подставлен.";
+    pf.elements.namedItem("task").focus();
+   }else{
+    if(rows.length||$("qaTask").value.trim()||$("qaCustom").value.trim()||$("qaDomain").selectedIndex!==0){
+     practiceStatus.textContent="В конструкторе проверок уже есть твои данные. Ничего не заменила.";return;
+    }
+    $("qaDomain").value=ex.domain;
+    $("qaTask").value=ex.task;
+    task=ex.task;
+    rows=[{id:"QA-01",area:ex.domain,item:ex.check,method:ex.method,criterion:ex.criteria,priority:"Высокий",status:"Не проверено",evidence:""}];
+    render();
+    practiceStatus.textContent="Одна учебная проверка подставлена.";
+    $("qaTask").focus();
+   }
+  });
+ }
 })();
