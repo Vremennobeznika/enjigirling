@@ -121,8 +121,8 @@ window.engineeringProcesses = [
     "profession": "materials-engineer",
     "sources": [
       {
-        "title": "NIST — обзор производственных технологий (общий контекст)",
-        "url": "https://www.nist.gov/publications/current-state-and-emerging-trends-advanced-manufacturing-process-technologies"
+        "title": "NBS Monograph 88 — термообработка сталей, §5.7b и §6 (механизм; не техкарта)",
+        "url": "https://nvlpubs.nist.gov/nistpubs/legacy/mono/nbsmonograph88.pdf#page=22"
       },
       {
         "title": "Bodycote — технический словарь термической обработки",
@@ -130,9 +130,9 @@ window.engineeringProcesses = [
       }
     ],
     "evidence": {
-      "verifiedClaim": "Термическая обработка относится к производственным процессам изменения свойств без изменения формы.",
-      "reviewScope": "Проверено только приведённое утверждение, не вся карточка.",
-      "checkedAt": "2026-10-22"
+      "verifiedClaim": "Термообработка меняет структуру и свойства; при закалке охлаждение и превращения по сечению происходят неодновременно. Внутренние напряжения могут привести к короблению, поэтому сохранение геометрии не гарантировано.",
+      "reviewScope": "Сопоставлено с NBS Monograph 88, §5.7b и §6. Проверен механизм, а не пригодность режима для конкретной детали.",
+      "checkedAt": "2026-12-19"
     },
     "industry": "metals"
   },
