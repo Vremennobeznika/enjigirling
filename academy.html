@@ -200,7 +200,7 @@
 <section class="group" id="group-A"><h2>Автоматизация</h2>
 <details id="A01" class="lesson">
 <summary><span class="code">A01</span> Ошибка регулирования</summary>
-<p>В этих задачах принята ошибка e = задание − измерение. Разность значений, записанных в процентах, выражается в процентных пунктах. Знак ошибки сам по себе не определяет команду приводу.</p>
+<p>В этих задачах принята ошибка <strong>e = SP − PV</strong>: SP — заданное значение, PV — измеренное. Сравниваем значения в одних единицах. Положительная ошибка означает, что измерение ниже задания; отрицательная — что выше. Разность двух значений в процентах выражаем в процентных пунктах. Знак ошибки сам по себе не определяет направление действия регулятора или команду приводу.</p>
 <div class="exercise">
 <p><strong>Задача 1.</strong> Задание 80 °C, измерено 74 °C. Ошибка e, °C?</p>
 <form data-id="A01-1" data-answer="6">
@@ -216,7 +216,8 @@
 </details>
 <details id="A02" class="lesson">
 <summary><span class="code">A02</span> Дискретная логика</summary>
-<p>Операция И даёт 1, когда оба входа равны 1. Для ИЛИ достаточно одного входа со значением 1. Здесь рассматривается только таблица истинности.</p>
+<p>Операция И даёт 1, только когда оба входа равны 1. ИЛИ даёт 1, когда хотя бы один вход равен 1, в том числе когда оба равны 1. Здесь рассматривается только таблица истинности.</p>
+<ul><li>Входы 0 и 0: И → 0, ИЛИ → 0.</li><li>Входы 0 и 1 либо 1 и 0: И → 0, ИЛИ → 1.</li><li>Входы 1 и 1: И → 1, ИЛИ → 1.</li></ul>
 <div class="exercise">
 <p><strong>Задача 1.</strong> Входы И: 1 и 0. Выход?</p>
 <form data-id="A02-1" data-answer="0">
@@ -228,7 +229,7 @@
 <label for="A02-2">Числовой ответ</label><div class="controls"><input id="A02-2" name="answer" inputmode="decimal" autocomplete="off" required><button type="submit">Проверить</button></div>
 <p role="status" class="result"></p></form>
 <details class="solution"><summary>Разбор решения</summary><p>0 ИЛИ 1 = 1.</p></details></div>
-
+<p class="reference"><a href="https://cache.industry.siemens.com/dl/files/511/109973511/att_1294041/v1/s7jbib_b_en-US.pdf">Siemens · CFC, справочник блоков AND и OR (англ., PDF)</a></p>
 </details>
 <details id="A04" class="lesson">
 <summary><span class="code">A04</span> Диагностика аналогового сигнала</summary>
