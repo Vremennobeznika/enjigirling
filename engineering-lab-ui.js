@@ -141,7 +141,7 @@ function sewingInit(){
  }));
  attach(['fabricLength','fabricPieces','fabricAllowance','fabricOrder'],()=>status('fabricOutput',()=>{
   const x=math.fabricBooking(...['fabricLength','fabricPieces','fabricAllowance','fabricOrder'].map(id=>math.number(val(id))));
-  return 'На изделие '+fmt(x.perPiece)+' м · на заказ '+fmt(x.totalM)+' м';
+  return 'На изделие '+fmt(x.perPiece)+' м · пропорциональная оценка партии '+fmt(x.totalM)+' м';
  }));
  attach(['threadSeam','threadRatio','threadLoss','threadOrder'],()=>status('threadOutput',()=>{
   const x=math.threadBooking(...['threadSeam','threadRatio','threadLoss','threadOrder'].map(id=>math.number(val(id))));
@@ -177,7 +177,7 @@ function moreSewingInit(){
  const safe=(id,fn)=>{try{message(by(id),fn(),false);}catch(e){message(by(id),e.message,true);}};
  attach(['shrinkBefore','shrinkAfter'],()=>safe('shrinkOutput',()=>{const x=math.shrinkage(math.number(val('shrinkBefore')),math.number(val('shrinkAfter')));return 'Усадка '+fmt(x.percent)+' % · изменение '+fmt(x.change)+' см';}));
  attach(['layPieces','layPlies','layLength','layAllowance'],()=>safe('layOutput',()=>{const x=math.layLength(...['layPieces','layPlies','layLength','layAllowance'].map(id=>math.number(val(id))));return 'Изделий '+fmt(x.output)+' · материал '+fmt(x.consumption)+' м · на изделие '+fmt(x.perPiece)+' м';}));
- attach(['balanceOps','balanceTakt'],()=>safe('balanceOutput',()=>{const x=math.lineBalance(val('balanceOps'),math.number(val('balanceTakt')));return 'Всего '+fmt(x.sum)+' с · минимум постов '+x.theoretical+' · самая длинная операция '+fmt(x.bottleneck)+' с · '+(x.withinTakt?'все операции укладываются в такт':'есть операция длиннее такта');}));
+ attach(['balanceOps','balanceTakt'],()=>safe('balanceOutput',()=>{const x=math.lineBalance(val('balanceOps'),math.number(val('balanceTakt')));return 'Всего '+fmt(x.sum)+' с · нижняя оценка числа постов: '+x.theoretical+' · самая длинная операция '+fmt(x.bottleneck)+' с · '+(x.withinTakt?'каждая операция по отдельности укладывается в такт':'есть операция длиннее такта');}));
 }
 function moreMarineInit(){
  const safe=(id,fn)=>{try{message(by(id),fn(),false);}catch(e){message(by(id),e.message,true);}};

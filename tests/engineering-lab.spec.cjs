@@ -103,6 +103,25 @@ test('sewing studio calculates marker, cloth, thread and SMV efficiency',async({
  await page.locator('#markerArea').fill('62000');
  await expect(page.locator('#markerOutput')).toContainText('82,666');
 });
+test('sewing results distinguish marker estimates and station bounds from workable plans', async ({page})=>{
+ await page.setViewportSize({width:320,height:720});
+ await page.goto('/calculator.html#labSewing');
+ for (const [field,value] of Object.entries({fabricLength:'6,2',fabricPieces:'4',fabricAllowance:'0',fabricOrder:'5'})) {
+  await page.locator('#'+field).fill(value);
+ }
+ await expect(page.locator('#fabricOutput')).toHaveText('На изделие 1,55 м · пропорциональная оценка партии 7,75 м');
+ await expect(page.locator('#fabricExample')).toBeVisible();
+ await expect(page.locator('#fabricExample')).toContainText('12,4 м');
+ await page.goto('/calculator.html#labMoreSewing');
+ await expect(page.locator('#balanceOutput')).toContainText('есть операция длиннее такта');
+ await page.locator('#balanceOps').fill('6\n6\n6');
+ await page.locator('#balanceTakt').fill('10');
+ await expect(page.locator('#balanceOutput')).toContainText('нижняя оценка числа постов: 2');
+ await expect(page.locator('#balanceOutput')).toContainText('каждая операция по отдельности укладывается в такт');
+ await expect(page.locator('#balanceExample')).toBeVisible();
+ await expect(page.locator('#balanceExample')).toContainText('но нужны 3');
+ await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)).toBeTruthy();
+});
 test('marine studio calculates voyage, fuel, hull-speed estimate and draft',async({page})=>{
  await page.goto('/calculator.html#labMarine');
  await expect(page.locator('#labMarine')).toHaveAttribute('open','');
