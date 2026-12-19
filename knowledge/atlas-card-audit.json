@@ -7,8 +7,8 @@
     "materials": 172,
     "total": 382,
     "P0": 0,
-    "P1": 135,
-    "P2": 247,
+    "P1": 136,
+    "P2": 246,
     "claimCheckedEntries": 380
   },
   "methodology": [
@@ -27,11 +27,12 @@
     "Все карточки требуют индивидуальной предметной проверки содержимого документов"
   ],
   "issueCounts": {
-    "S07": 129,
+    "S07": 128,
     "E02": 380,
     "L02": 74,
+    "S04": 5,
+    "S06": 2,
     "T02": 179,
-    "S04": 4,
     "E01": 2,
     "T03": 108,
     "L03": 7
@@ -141,16 +142,23 @@
       "sourceCount": 2,
       "primaryAuthorityLinks": 1,
       "sourceUrls": [
-        "https://www.nist.gov/publications/current-state-and-emerging-trends-advanced-manufacturing-process-technologies",
+        "https://nvlpubs.nist.gov/nistpubs/legacy/mono/nbsmonograph88.pdf#page=22",
         "https://www.bodycote.com/technical-glossary/"
       ],
-      "additionalRegistryUrls": [],
+      "additionalRegistryUrls": [
+        "https://www.nist.gov/publications/current-state-and-emerging-trends-advanced-manufacturing-process-technologies"
+      ],
       "claimCheckedInRegistry": 1,
       "issues": [
         {
-          "code": "S07",
+          "code": "S04",
           "level": "P1",
-          "details": "Общие источники (R03); они не подтверждают параметры конкретного процесса/марки"
+          "details": "Зарегистрировано дополнительных ссылок, не показанных в карточке: 1"
+        },
+        {
+          "code": "S06",
+          "level": "P1",
+          "details": "Нет реестровой записи для 1 URL карточки"
         },
         {
           "code": "E02",
@@ -7064,17 +7072,23 @@
         "construction"
       ],
       "page": "https://vremennobeznika.github.io/enjigirling/materials.html#09g2s",
-      "priority": "P2",
+      "priority": "P1",
       "technicalVerification": "не завершена",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "primaryAuthorityLinks": 0,
       "sourceUrls": [
         "https://nora.nerc.ac.uk/id/eprint/541620/",
+        "https://protect.gost.ru/gost/details/285c2ff3-99d2-4255-9ea6-6c9fb32c3c21",
         "https://files.stroyinf.ru/Data/581/58183.pdf"
       ],
       "additionalRegistryUrls": [],
       "claimCheckedInRegistry": 1,
       "issues": [
+        {
+          "code": "S06",
+          "level": "P1",
+          "details": "Нет реестровой записи для 1 URL карточки"
+        },
         {
           "code": "E02",
           "level": "P2",

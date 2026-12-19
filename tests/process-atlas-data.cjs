@@ -70,5 +70,9 @@ assert.equal(section.recordsCount,processes.length,'stale AI section record coun
 assert.equal(section.records.length,processes.length,'stale AI section JSON');
 const headings=fs.readFileSync('knowledge/sections/processes.md','utf8');
 assert.ok(headings.includes('('+processes.length+' записей/групп)'), 'stale AI Markdown process count');
+const heat=processes.find(p=>p.id==='heat');
+assert.match(heat.evidence.verifiedClaim,/короблению/);
+assert.match(heat.evidence.reviewScope,/не пригодность режима/);
+assert.ok(heat.sources.some(s=>s.url==='https://nvlpubs.nist.gov/nistpubs/legacy/mono/nbsmonograph88.pdf#page=22'));
 console.log('PASS: '+processes.length+' unique processes, '+allowedIndustries.size+' industries, all parent/material/profession/source links, canonical and AI exports structurally consistent.');
 console.log('LIMITATION: structure and evidence-link coverage do not confirm individual process claims or compliance.');

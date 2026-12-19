@@ -100,7 +100,11 @@ window.engineeringMaterials = [
         "url": "https://nora.nerc.ac.uk/id/eprint/541620/"
       },
       {
-        "title": "ГОСТ 19281–2014 — Прокат повышенной прочности (копия)",
+        "title": "Росстандарт — ГОСТ 19281-2025, действует в РФ с 01.12.2026",
+        "url": "https://protect.gost.ru/gost/details/285c2ff3-99d2-4255-9ea6-6c9fb32c3c21"
+      },
+      {
+        "title": "ГОСТ 19281-2014 — архивная редакция (копия); заменён в РФ",
         "url": "https://files.stroyinf.ru/Data/581/58183.pdf"
       }
     ],

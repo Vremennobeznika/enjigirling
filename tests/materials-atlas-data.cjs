@@ -69,4 +69,8 @@ for(const [id,sourceId] of Object.entries(ipcByMaterial)){
 assert.equal(quality.byDataset.materials.records,materials.length,'Quality metadata stale');
 assert.equal(quality.byDataset.materials.recordsWithEvidenceLinks,materials.length,'Evidence coverage metadata stale');
 assert.ok(read('ai-transfer.css').includes('@media(max-width:650px)'), 'Missing responsive material controls');
+const steel09=materials.find(m=>m.id==='09g2s');
+assert.ok(steel09.sources.some(source=>source.url==='https://protect.gost.ru/gost/details/285c2ff3-99d2-4255-9ea6-6c9fb32c3c21'&&source.title.includes('01.12.2026')));
+assert.ok(steel09.sources.some(source=>source.url==='https://files.stroyinf.ru/Data/581/58183.pdf'&&source.title.includes('архивная')));
+assert.equal(steel09.evidence.checkedAt,'2026-10-25','Retain the dated scope of the historical evidence');
 console.log('OK: '+materials.length+' materials, '+industries.size+' sectors, '+evidence.length+' evidence links; exports and graph match source data.');
