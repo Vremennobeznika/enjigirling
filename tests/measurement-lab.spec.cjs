@@ -106,3 +106,43 @@ test('oscilloscope does not draw aliased waves at excessive cycles per screen',a
  await expect(page.locator('#oscDetails')).not.toContainText('График скрыт');
  await expect(page.locator('#oscSvg path')).toHaveCount(1);
 });
+
+test('worked examples explain readings and retain the reference line at full vernier travel',async({page})=>{
+ await page.setViewportSize({width:320,height:820});
+ await page.goto('/measurement-lab.html#vernier');
+ const vernier=page.locator('#vernier');
+ const example=vernier.locator('.measurement-exercise');
+ await example.locator(':scope > summary').click();
+ await example.locator('details > summary').click();
+ await expect(example.getByRole('link',{name:/Mitutoyo/})).toBeVisible();
+ await expect(example).toContainText('23 мм + 9 × 0,05 мм = 23,45 мм');
+ await page.locator('#vernierStep').selectOption('0.02');
+ await page.locator('#vernierValue').fill('49.98');
+ await expect(page.locator('#vernierDetails')).toContainText('№49');
+ expect(await page.locator('#vernierSvg').evaluate(svg=>{
+  const selected=svg.querySelector('line[y1="122"].meter-pointer');
+  const main=[...svg.querySelectorAll('line[y1="62"]')];
+  return main.some(line=>Math.abs(Number(line.getAttribute('x1'))-Number(selected.getAttribute('x1')))<1e-8);
+ })).toBe(true);
+ const meter=page.locator('#multimeter .measurement-exercise');
+ await meter.locator(':scope > summary').click();
+ await meter.locator('details > summary').click();
+ await expect(meter).toContainText('0,006 А = 6 мА');
+ await expect(page.locator('#multimeter').getByRole('link',{name:/Fluke/})).toBeVisible();
+ await page.locator('#meterMode').selectOption('current');
+ await page.locator('#meterResistance').fill('2000');
+ await expect(page.locator('#meterOutput')).toHaveText('6,000 мА');
+ const scope=page.locator('#oscilloscope .measurement-exercise');
+ await scope.locator(':scope > summary').click();
+ await scope.locator('details > summary').click();
+ await expect(scope.getByRole('link',{name:/Tektronix/})).toBeVisible();
+ await expect(scope).toContainText('2 деления × 0,5 мс/дел. = 1 мс');
+ await expect(page.locator('#oscOutput')).toHaveText('Период 1,000 мс · Vpp 4,00 В');
+ await page.locator('#oscAmplitude').fill('8');
+ await expect(page.locator('#oscDetails')).not.toContainText('График обрезан');
+ await page.locator('#oscOffset').fill('1');
+ await expect(page.locator('#oscDetails')).toContainText('Vpp рассчитан по параметрам сигнала');
+ await expect(page.locator('#oscOutput')).toContainText('Vpp 16,00 В');
+ await expect(page.locator('#oscSvg path')).toHaveCount(1);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(2);
+});

@@ -24,6 +24,7 @@ return '<section class="instrument-card embedded-meter" id="'+id+'" aria-labelle
 '<div class="instrument-svg-wrap"><svg id="'+id+'Svg" viewBox="'+def.vb+'" role="img" aria-label="Учебная шкала: '+def.name+'"></svg></div>'+
 (id==='vernier'?'<div class="built-in-option"><label for="vernierStep">Цена деления нониуса</label><select id="vernierStep"><option value="0.1">0,1 мм (10 штрихов)</option><option value="0.05" selected>0,05 мм (20 штрихов)</option><option value="0.02">0,02 мм (50 штрихов)</option></select></div>':'')+
 '<div class="instrument-fields"><div><label for="'+id+'Range">Передвинуть прибор, мм</label><input id="'+id+'Range" type="range" min="0" max="'+def.max+'" step="'+def.step+'" value="'+def.value+'"></div><div><label for="'+id+'Value">Положение, мм</label><input id="'+id+'Value" type="number" min="0" max="'+def.max+'" step="'+def.step+'" value="'+def.value+'" inputmode="decimal"></div></div>'+
+(id==='vernier'?'<details class="measurement-exercise"><summary>Упражнение: ноль нониуса и совпавший штрих</summary><p>Установите шаг 0,05 мм и положение 23,45 мм, затем скройте ответ. Найдите последнее целое деление основной шкалы слева от нуля нониуса и номер штриха нониуса, совпавшего со штрихом основной шкалы. Введите отсчёт в самопроверку.</p><details><summary>Разбор</summary><p>23 мм + 9 × 0,05 мм = 23,45 мм. Шаг 0,05 мм показывает, с каким шагом читают шкалу, а не гарантированную погрешность прибора. <a href="https://manual.mitutoyo.co.jp/download/pdf?id=74658&amp;type=web#page=8">Mitutoyo: руководство, чтение нониуса и допускаемая погрешность</a>.</p></details></details>':'')+
 (id==='digital'?'<div class="instrument-actions"><button id="digitalZero" type="button">Установить ноль</button><button id="digitalUnit" type="button">Единицы: мм</button><button id="digitalReset" type="button">Сбросить ноль</button></div>':'')+
 '<output id="'+id+'Output" class="instrument-reading" aria-live="polite">—</output><p class="instrument-hint" id="'+id+'Details"></p>'+
 '<div class="instrument-actions"><button id="'+id+'Random" type="button">Случайное положение</button><button id="'+id+'Reveal" type="button" aria-pressed="true">Скрыть ответ</button></div>'+
@@ -41,7 +42,8 @@ function drawVernier(v,step){
  const x0=55,px=12.1,n=Math.round(1/step),jaw=x0+v*px;
  const camera=Math.max(0,jaw+n*px*.99-760);
  let s='<rect x="25" y="35" width="730" height="75" rx="8" class="instrument-fill"/>';
- s+='<g transform="translate('+(-camera)+' 0)">'+mainScale(50,px,x0,62,1,5);
+ // The main scale must still show the matching line at the far end of slide travel.
+ s+='<g transform="translate('+(-camera)+' 0)">'+mainScale(50+n-1,px,x0,62,1,5);
  s+=line(x0,80,x0,212,'meter-axis')+line(jaw,91,jaw,215,'meter-pointer');
  s+='<rect x="'+jaw+'" y="113" width="'+(n*px+20)+'" height="76" rx="6" class="instrument-fill"/>';
  const k=Math.round((v-Math.floor(v+1e-9))/step);
