@@ -28,6 +28,19 @@ for(const page of pages){
  assert.equal(attr(html,'author','name'),'Редакция ENJIGIRLING');
  assert.ok(!/name="robots"\s+content="noindex"/i.test(html),page+': accidentally blocked indexing');
 }
+const sitemap=fs.readFileSync('sitemap.xml','utf8');
+for(const [page,kind] of [['document-builder.html',/документ/i],['estimate-reference.html',/расчёт/i]]){
+ const head=fs.readFileSync(page,'utf8').split('</head>',1)[0];
+ assert.match(attr(head,'description','name'),kind,page+': description must describe the page');
+ const canonicals=[...head.matchAll(/<link rel="canonical" href="([^"]+)"/ig)].map(m=>m[1]);
+ assert.deepEqual(canonicals,[base+page],page+': expected a single self-canonical URL');
+ assert.doesNotMatch(head,/<meta name="robots"[^>]*noindex/i,page+': public page must not be excluded');
+ assert.ok(sitemap.includes('<loc>'+base+page+'</loc>'),page+': sitemap missing canonical URL');
+}
+const legacy=fs.readFileSync('estimate-matrix.html','utf8');
+assert.match(legacy,/<meta name="robots" content="noindex,follow">/);
+assert.match(legacy,/url=document-builder\.html#estimateSection/);
+assert.ok(!sitemap.includes('<loc>'+base+'estimate-matrix.html</loc>'),'old bookmark must not be indexed as a second tool');
 const home=fs.readFileSync('index.html','utf8');
 assert.match(home,/>210 процессов<\/a>/,'homepage process count outdated');
 assert.match(home,/>172 материала<\/a>/,'homepage material count outdated');
