@@ -55,3 +55,22 @@ test('supplier descriptions are inert text and long options fit a narrow display
  expect(await page.locator('#mcPriceItem img').count()).toBe(0);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth)).toBeLessThanOrEqual(2);
 });
+
+test('missing snapshot does not look like a manual rate after switching back',async({page})=>{
+ await page.route('**/mc-prices.json',route=>route.fulfill({status:404}));
+ await page.goto('/calculator.html#labManufacturing');
+ const select=page.locator('#mcPriceMode'), price=page.locator('#manufacturingPrice');
+ const status=page.locator('#mcPriceStatus'), result=page.locator('#manufacturingResult');
+ const submit=page.locator('#manufacturingForm button[type=submit]');
+ await expect(status).toContainText('временно недоступен');
+ await select.selectOption('manual');
+ await price.fill('12345');
+ await submit.click();
+ await expect(result).toContainText(/Материал: 123[,.]45 ₽/);
+ await select.selectOption('mc');
+ await expect(status).toContainText('временно недоступен');
+ await expect(price).toHaveValue('');
+ await expect(price).toHaveJSProperty('readOnly',true);
+ await submit.click();
+ await expect(result).not.toContainText('Материал:');
+});

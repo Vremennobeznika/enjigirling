@@ -32,11 +32,17 @@ window.MCPrices=api;
 const mode=document.getElementById('mcPriceMode'),search=document.getElementById('mcPriceSearch'),group=document.getElementById('mcPriceGroup'),item=document.getElementById('mcPriceItem'),status=document.getElementById('mcPriceStatus'),details=document.getElementById('mcPriceDetails'),price=document.getElementById('manufacturingPrice'),link=document.getElementById('mcPriceSource');
 if(!mode||!price)return;
 let snapshot=null,selected=null;
+let autoStatus='Получаем автоматически обновляемый прайс mc.ru…';
+const initialSource={href:link.href,text:link.textContent};
 const fmt=n=>n.toLocaleString('ru-RU',{maximumFractionDigits:2});
-function clear(){selected=null;if(mode.value==='mc')price.value='';details.textContent='';document.getElementById('manufacturingResult').textContent='Выберите позицию прайса и выполните расчёт.';}
+function clear(){
+ selected=null;if(mode.value==='mc')price.value='';details.textContent='';
+ link.href=initialSource.href;link.textContent=initialSource.text;
+ document.getElementById('manufacturingResult').textContent=mode.value==='mc'?'Выберите позицию прайса и выполните расчёт.':'Введите собственную ставку и выполните расчёт.';
+}
 function render(){
  clear();item.replaceChildren(new Option('Выберите строку прайса…',''));
- if(!snapshot)return;
+ if(!snapshot){status.textContent=autoStatus;return;}
  const term=search.value.trim().toLocaleLowerCase('ru-RU');
  const rows=snapshot.items.filter(r=>(!group.value||r.document===group.value)&&[r.section,r.description,r.sizes].join(' ').toLocaleLowerCase('ru-RU').includes(term));
  for(const row of rows.slice(0,150)){const label=row.section+' · '+row.description+' · '+row.sizes+' · '+fmt(row.priceRUBPerTonne)+' ₽/т · строка '+row.sourceRow+'/'+row.sourceColumn;item.add(new Option(label,row.id));}
@@ -56,9 +62,9 @@ item.addEventListener('change',()=>{
 });
 let timer;search.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(render,120);});group.addEventListener('change',render);mode.addEventListener('change',changeMode);
 api.beforeResult=(result,input)=>{if(mode.value==='mc'){const expected=guard(snapshot,selected,result,input.mass);if(Number(input.priceTonne)!==expected)throw Error('Цена не совпадает с выбранной строкой mc.ru. Выберите позицию заново.');}};
-changeMode();status.textContent='Получаем автоматически обновляемый прайс mc.ru…';
+changeMode();
 const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),12000);
 fetch('mc-prices.json',{cache:'no-cache',signal:controller.signal}).then(async response=>{if(!response.ok)throw Error('Прайс временно недоступен.');const text=await response.text();if(text.length>4000000)throw Error('Превышен размер прайса.');return validate(JSON.parse(text));}).then(data=>{
  snapshot=data;for(const d of data.documents)group.add(new Option(d.title,d.file));if(mode.value==='mc')changeMode();
-}).catch(error=>{snapshot=null;if(mode.value==='mc'){price.value='';status.textContent='Автопрайс временно недоступен: '+(error.name==='AbortError'?'превышено время ожидания.':error.message)+' Сервер обновляет его по расписанию; загружать файл вручную не требуется.';}}).finally(()=>clearTimeout(timeout));
+}).catch(error=>{snapshot=null;autoStatus='Автопрайс временно недоступен: '+(error.name==='AbortError'?'превышено время ожидания.':error.message)+' Можно ввести собственную ставку.';if(mode.value==='mc')changeMode();}).finally(()=>clearTimeout(timeout));
 })();
