@@ -76,6 +76,14 @@ const resources = [
         link: "https://www.freecad.org/"
     },
     {
+        id: "dev-humanoit",
+        type: "САПР и конструирование",
+        topic: "3D-моделирование персонажей",
+        name: "Humanoit",
+        desc: "Открытый редактор Аветиса Захаряна для моделирования тела и лица, работы с волосами, выкройками одежды и анимацией. Нужны настольный Chrome или Edge и Humanoit Companion. Код под MIT; у сторонних материалов свои лицензии.",
+        link: "https://github.com/azakhary/humanoit"
+    },
+    {
         id: "dev-partcommunity",
         type: "САПР и конструирование",
         name: "3Dfindit / PARTcommunity",
