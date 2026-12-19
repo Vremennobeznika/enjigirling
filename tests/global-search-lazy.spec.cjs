@@ -65,3 +65,45 @@ test('returning from a search result restores its query and results',async({page
   await page.goto('/index.html');
   await expect(input).toHaveValue('');
 });
+
+test('Back dismisses a profession opened from global search; Forward reopens it',async({page})=>{
+  await page.goto('/index.html');
+  const input=page.locator('#globalSearch');
+  const query='Проектировщик АСУ ТП';
+  const link=page.locator('#globalSearchResults a[href="index.html#profession=asu-tp-designer"]');
+  const modal=page.locator('#modalOverlay');
+  await input.fill(query);
+  await link.focus();
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/#profession=asu-tp-designer$/);
+  await expect(modal).toHaveAttribute('aria-hidden','false');
+  await expect(page.locator('#modalTitle')).toHaveText(query);
+  await page.goBack({waitUntil:'commit'});
+  await expect(page).toHaveURL(/\/index\.html$/);
+  await expect(modal).toHaveAttribute('aria-hidden','true');
+  await expect(input).toHaveValue(query);
+  await expect(link).toBeVisible();
+  await expect(input).toBeEnabled();
+  await page.goForward({waitUntil:'commit'});
+  await expect(modal).toHaveAttribute('aria-hidden','false');
+  await expect(page.locator('#modalTitle')).toHaveText(query);
+});
+
+for(const [query,target] of [['Дуговая сварка','processes.html#'],['Допуск','dictionary.html?q=']]){
+  test('Back restores '+target+' search results',async({page})=>{
+    await page.goto('/index.html');
+    const input=page.locator('#globalSearch');
+    const results=page.locator('#globalSearchResults');
+    await input.fill(query);
+    const link=results.locator('a[href^="'+target+'"]').filter({has:page.locator('strong',{hasText:new RegExp('^'+query+'$','i')})}).first();
+    const href=await link.getAttribute('href');
+    await link.click();
+    expect(page.url()).toContain('/'+href);
+    await page.goBack({waitUntil:'commit'});
+    await expect(input).toHaveValue(query);
+    await expect(link).toBeVisible();
+    await input.fill('qa-empty-result-198971');
+    await expect(page.locator('#globalSearchStatus')).toContainText('Ничего не найдено');
+    await expect(results.locator('a')).toHaveCount(0);
+  });
+}
