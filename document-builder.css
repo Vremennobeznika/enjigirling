@@ -236,3 +236,86 @@
 #documentBuilder .estimate-hero h1{font:700 var(--eng-type-h1,2rem)/1.2 var(--font);letter-spacing:normal}
 #documentBuilder .estimate-hero p{font:400 var(--eng-type-body,1rem)/1.55 var(--font);max-width:660px}
 #documentBuilder :is(.estimate-panel h2,#review h2,#results h2){font:700 var(--eng-type-h2,1.5rem)/1.3 var(--font)}
+
+/* Pilot: match the first panel to the calculator workbench, not the nested sheet. */
+#documentBuilder > .builder-input {
+  --builder-control-radius: 9px;
+  min-inline-size: 0;
+  gap: .55rem;
+  padding: clamp(12px, 2.5vw, 22px);
+  border-radius: 14px;
+}
+#documentBuilder > .builder-input > label {
+  margin: .35rem 0 0;
+  font: 600 var(--fs-sm, .875rem)/1.45 var(--font);
+}
+#documentBuilder > .builder-input > :is(#task, #works, #source) {
+  min-height: 46px;
+  font-size: 1rem;
+  background: var(--card-bg);
+  border-radius: var(--builder-control-radius);
+}
+#documentBuilder > .builder-input > :is(#works, #source) { min-height: 4.1rem; }
+#documentBuilder > .builder-input > :is(#taskHint, #docChoiceStatus) {
+  font-size: var(--fs-sm, .875rem);
+  color: var(--card-muted);
+}
+#documentBuilder > .builder-input > #docTypeChoices { gap: .4rem; }
+#documentBuilder > .builder-input > details {
+  min-width: 0;
+  padding: 0 .7rem;
+  border: 1px solid var(--card-border);
+  border-radius: var(--builder-control-radius);
+  background: var(--soft-bg);
+}
+#documentBuilder > .builder-input > details[open] { padding-block-end: .65rem; }
+#documentBuilder > .builder-input > details > summary {
+  box-sizing: border-box;
+  min-height: 44px;
+  padding-block: .7rem;
+  font: 600 var(--fs-sm, .875rem)/1.45 var(--font);
+  cursor: pointer;
+}
+#documentBuilder > .builder-input > details > summary:focus-visible,
+#documentBuilder > .builder-input > :is(#task, #works, #source, #allDocTypes):focus-visible,
+#documentBuilder > .builder-input > .estimate-actions > button:focus-visible {
+  outline: 3px solid var(--text-primary);
+  outline-offset: 3px;
+}
+#documentBuilder > .builder-input > #allDocTypes,
+#documentBuilder > .builder-input > .estimate-actions > button {
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: .5rem .7rem;
+  border: 1px solid var(--card-border);
+  border-radius: var(--builder-control-radius);
+  background: var(--soft-bg);
+  color: var(--card-text);
+  font: 600 var(--fs-sm, .875rem)/1.35 var(--font);
+  white-space: normal;
+}
+#documentBuilder > .builder-input > #allDocTypes { justify-self: start; }
+#documentBuilder > .builder-input > .estimate-actions > button:enabled:hover,
+#documentBuilder > .builder-input > #allDocTypes:enabled:hover { border-color: var(--text-primary); }
+#documentBuilder > .builder-input > .estimate-actions > #prepare,
+#documentBuilder > .builder-input > .estimate-actions > button[aria-pressed=true] {
+  background: var(--eng-invert-bg);
+  color: var(--eng-invert-fg);
+  border-color: var(--eng-invert-bg);
+  font-weight: 700;
+}
+#documentBuilder > .builder-input > .estimate-actions > #prepare:enabled:hover { text-decoration: underline; }
+#documentBuilder > .builder-input > .estimate-actions > button:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+}
+@media (max-width: 600px) {
+  #documentBuilder > .builder-input > .estimate-actions:has(> #prepare) {
+    grid-template-columns: minmax(0, 1fr);
+    margin: .35rem 0 0;
+  }
+  #documentBuilder > .builder-input > .estimate-actions:has(> #prepare) > button {
+    justify-self: stretch;
+    width: 100%;
+  }
+}
