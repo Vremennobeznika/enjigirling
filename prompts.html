@@ -5,15 +5,15 @@
 <title>Библиотека промптов ИИШНИЦЫ | ENJIGIRLING</title>
 <meta name="description" content="Актуальные публичные редакции промптов: инструкции для ИИ, QA, инженерия, исследования, разработка и организационные задачи.">
 <link rel="canonical" href="https://vremennobeznika.github.io/enjigirling/prompts.html">
-<link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="style-reference.min.css"><link rel="stylesheet" href="section-ui.css"><link rel="stylesheet" href="header-stable.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="style-reference.min.css"><link rel="stylesheet" href="section-ui.css"><link rel="stylesheet" href="header-stable.css?v=unified-menu-1"><link rel="stylesheet" href="public-interactions.css?v=ui-20261213">
 <style>
 .prompt-library{max-width:970px;margin:0 auto;padding:20px clamp(14px,4vw,36px) 44px;color:var(--text-primary)}
 .prompt-library h1{font-size:clamp(1.7rem,5vw,2.65rem);line-height:1.16;margin:.45em 0}
 .prompt-library h2{margin:1.2em 0 .45em}
 .prompt-library h3,.prompt-library p{margin:0 0 .5em}
 .prompt-library a{text-decoration:underline;text-underline-offset:.2em;color:inherit}
-.prompt-library nav,.prompt-controls{display:flex;flex-wrap:wrap;gap:.45rem 1rem}
-.prompt-library nav a,.prompt-library summary,.prompt-library button{display:inline-flex;align-items:center;min-height:44px}
+.prompt-library nav[aria-label="Темы промптов"],.prompt-controls{display:flex;flex-wrap:wrap;gap:.45rem 1rem}
+.prompt-library nav[aria-label="Темы промптов"] a,.prompt-library summary,.prompt-library button{display:inline-flex;align-items:center;min-height:44px}
 .prompt-library details summary{display:list-item;align-content:center;cursor:pointer}
 .prompt-card{background:var(--soft-bg,transparent);border:1px solid var(--card-border,currentColor);border-radius:8px;padding:.85rem 1rem;margin:.75rem 0;scroll-margin-top:1rem}
 .prompt-card pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;margin:.4rem 0 1rem;font:inherit;line-height:1.5}
@@ -22,7 +22,47 @@
 .prompt-library :is(a,summary,button):focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .prompt-status:empty{margin:0}
 </style></head>
-<body><main id="main-content" class="site-page prompt-library">
+<body><a class="skip-link" href="#main-content">Перейти к содержимому</a>
+<div class="eng-calendar-root"><div class="site-topbar site-topbar--shared"><a class="site-brand" href="index.html">ENJIGIRLING <span>/ ENGINEERING INDEX</span></a><button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" type="button">☾</button></div>
+<!-- primary-menu:start -->
+<details class="site-nav-wrap unified-menu"><summary>Все разделы</summary>
+<nav id="site-main-navigation" class="eng-tabs" aria-label="Основная навигация">
+<div class="nav-cluster" role="group" aria-label="Карьера">
+<span class="nav-cluster-title" aria-hidden="true">Карьера</span>
+<a href="index.html" class="eng-tab">Профессии</a>
+<a href="compare.html" class="eng-tab">Сравнение</a>
+<a href="map.html" class="eng-tab">Обучение</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Технологии">
+<span class="nav-cluster-title" aria-hidden="true">Технологии</span>
+<a href="processes.html" class="eng-tab">Процессы</a>
+<a href="materials.html" class="eng-tab">Материалы</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Инструменты">
+<span class="nav-cluster-title" aria-hidden="true">Инструменты</span>
+<a href="calculator.html" class="eng-tab">Калькуляторы инженера</a>
+<a href="document-builder.html" class="eng-tab">Документы</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="База знаний">
+<span class="nav-cluster-title" aria-hidden="true">База знаний</span>
+<a href="dictionary.html" class="eng-tab">Словарь инженера</a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Сообщество">
+<span class="nav-cluster-title" aria-hidden="true">Сообщество</span>
+<a href="calendar.html" class="eng-tab">Календарь праздников</a>
+<a href="lineage2.html" class="eng-tab">Lineage II — игровая помощь</a>
+<a href="resources.html" class="eng-tab">Ресурсы сообщества<span class="age-badge">18+</span></a>
+</div>
+<div class="nav-cluster" role="group" aria-label="Лаборатории">
+<span class="nav-cluster-title" aria-hidden="true">Лаборатории</span>
+<a href="robotics.html" class="eng-tab">Робототехника</a>
+<a href="coding.html" class="eng-tab">Кодинг</a>
+<a href="ai.html" class="eng-tab">Для ИИ</a>
+<a href="iishnitsa.html" class="eng-tab active" aria-current="page">ИИШНИЦА</a>
+</div>
+</nav></details>
+<!-- primary-menu:end -->
+<main id="main-content" class="site-page prompt-library">
 <p><a href="iishnitsa.html">← ИИШНИЦА</a></p><h1>Библиотека промптов</h1>
 <p>26 публичных редакций актуальных инструкций ENJIGIRLING: от базовых правил и QA до отраслевых профилей. Закрытые примеры и данные удалены, часть рабочих инструкций адаптирована. Частный архив сюда не входит.</p>
 <nav aria-label="Темы промптов"><a href="#group-0">Основы</a><a href="#group-1">Инженерия и QA</a><a href="#group-2">Исследование и тексты</a><a href="#group-3">Разработка продуктов</a><a href="#group-4">Практика</a></nav>
@@ -286,4 +326,22 @@ ROLLBACK: как восстановить прежнее состояние
 <article class="prompt-card" id="plant-cards"><h3>Карточки растений: полный шаблон</h3><p>Подтверждённые поля, уход и движение экземпляров</p><details><summary>Читать промпт</summary><pre># Карточки растений: полный шаблон
 
 На каждый экземпляр заведи ID, название и уровень уверенности, источник, дату получения, группу, размеры, субстрат, свет, полив, фото, состояние и действия. Для размножения добавь связь с маточником, метод, даты, число экземпляров и потери. Отдельно укажи торговую готовность, подтверждённые признаки, упаковку и ограничения пересылки. Не подменяй вид сортом, не обещай цветение по одному фото и не удаляй историю. Дай таблицу, очередь осмотров, критерии эскалации и резервную копию.</pre><div class="prompt-controls"><button type="button" class="prompt-copy" hidden>Скопировать промпт</button><button type="button" class="prompt-download" hidden>Скачать TXT</button></div><p class="prompt-status" role="status"></p></details></article></section>
-</main><script src="prompt-library.js" defer></script></body></html>
+</main></div>
+<footer>
+        <div class="container">
+            <div class="footer-mission">
+                <p class="footer-mission-text">Этот проект — благотворительный. Он существует лишь благодаря упорству его создательницы.</p>
+                <p class="footer-mission-contact">По всем вопросам: <a href="https://t.me/evosif" class="footer-contact-link" target="_blank" rel="noopener noreferrer">@evosif</a> · <a href="mailto:eva.tselikina@ya.ru" class="footer-contact-link">eva.tselikina@ya.ru</a></p>
+            </div>
+            <div class="footer-links">
+                <a href="https://vk.ru/engigirling" class="footer-btn" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+
+            </div>
+            <div class="footer-donations">
+
+                <a href="https://pay.cloudtips.ru/p/72472d16" class="footer-btn footer-btn--donate" target="_blank" rel="noopener noreferrer">Поддержать (CloudTips)</a>
+            </div>
+            <p class="footer-copy">© 2026 — База данных профессий инженеров</p>
+        </div>
+    </footer>
+<script src="theme.js" defer></script><script src="site-shell.js?v=footer-20261213" defer></script><script src="navigation.js?v=prompts-20261222" defer></script><script src="prompt-library.js" defer></script></body></html>
