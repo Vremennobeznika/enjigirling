@@ -1140,7 +1140,7 @@
 Показать ещё
 Для поиска по каталогу нужен JavaScript. [Список ресурсов в Markdown](https://vremennobeznika.github.io/enjigirling/knowledge/sections/resources.md).
 
-## Полные записи справочника (191 записей/групп)
+## Полные записи справочника (192 записей/групп)
 
 ### CADmaster
 - **id:** mag-cadmaster
@@ -1407,6 +1407,14 @@
 - **name:** FreeCAD
 - **desc:** Открытая параметрическая CAD-платформа для 3D-моделирования и разработки инженерных решений.
 - **link:** https://www.freecad.org/
+
+### Humanoit
+- **id:** dev-humanoit
+- **type:** САПР и конструирование
+- **topic:** 3D-моделирование персонажей
+- **name:** Humanoit
+- **desc:** Открытый редактор Аветиса Захаряна для моделирования тела и лица, работы с волосами, выкройками одежды и анимацией. Нужны настольный Chrome или Edge и Humanoit Companion. Код под MIT; у сторонних материалов свои лицензии.
+- **link:** https://github.com/azakhary/humanoit
 
 ### 3Dfindit / PARTcommunity
 - **id:** dev-partcommunity
