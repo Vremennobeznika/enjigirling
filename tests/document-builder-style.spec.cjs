@@ -26,3 +26,50 @@ for(const width of [320,390,1366])test("consistent Documents typography, contain
  const pending=page.waitForEvent("download");await page.locator("#bookDownload").click();
  expect((await pending).suggestedFilename()).toBe("Книга.xlsx");
 });
+
+for (const width of [320, 390, 1280]) {
+  for (const theme of ["dark", "light"]) {
+    test("document start panel: "+width+"px / "+theme, async ({page}) => {
+      await page.route(url => url.hostname !== "127.0.0.1", route => route.abort());
+      await page.addInitScript(theme => localStorage.setItem("theme", theme), theme);
+      await page.setViewportSize({width, height: 900});
+      await page.goto("/document-builder.html");
+      await expect(page.locator("html")).toHaveClass(new RegExp("theme-"+theme));
+      await expect(page.locator("#task")).toBeVisible();
+      const bounds = await page.evaluate(() => {
+        const panel = document.querySelector(".builder-input").getBoundingClientRect();
+        const get = id => {
+          const el = document.getElementById(id);
+          const rect = el.getBoundingClientRect();
+          return {left: rect.left, right: rect.right, width: rect.width, height: rect.height,
+            background: getComputedStyle(el).backgroundColor};
+        };
+        return {
+          contained: ["task","works","source","allDocTypes","prepare","quickEstimate"].every(id => {
+            const b=get(id); return b.left >= panel.left && b.right <= panel.right;
+          }),
+          viewport:document.documentElement.clientWidth, page:document.documentElement.scrollWidth,
+          prepare:get("prepare"), estimate:get("quickEstimate")
+        };
+      });
+      expect(bounds.contained).toBe(true);
+      expect(bounds.page).toBeLessThanOrEqual(bounds.viewport);
+      expect(bounds.prepare.height).toBeGreaterThanOrEqual(44);
+      expect(bounds.estimate.height).toBeGreaterThanOrEqual(44);
+      expect(bounds.prepare.background).not.toBe(bounds.estimate.background);
+      if (width <= 600) expect(bounds.prepare.width).toBe(bounds.estimate.width);
+      await page.locator("#task").focus();
+      await page.keyboard.press("Tab");
+      await expect(page.locator("#documentBuilder :focus-visible")).toHaveCount(1);
+      const all = page.locator("#allDocTypes");
+      await all.click();
+      await expect(all).toHaveAttribute("aria-expanded", "true");
+      await expect(page.locator("#docTypeChoices button").first()).toBeVisible();
+      await page.locator("#task").fill("кп монтаж");
+      await page.locator("#task").press("Enter");
+      await expect(page.locator("#docTypeChoices [aria-pressed=true]")).toContainText("Коммерческое предложение");
+      await page.locator("#prepare").click();
+      await expect(page.locator("#review")).toBeVisible();
+    });
+  }
+}
