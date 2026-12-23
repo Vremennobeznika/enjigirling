@@ -34,8 +34,13 @@ test('demo theme survives reload and evidence links point to the quoted message'
  await expect(page.locator('html')).toHaveAttribute('data-theme','light');
  await page.reload();
  await expect(page.locator('html')).toHaveAttribute('data-theme','light');
- await page.getByRole('link',{name:'Проверить по репликам'}).click();
- await expect(page).toHaveURL(/#qa$/);
+ await page.getByRole('link',{name:'К выводу и сообщениям',exact:true}).click();
+ await expect(page).toHaveURL(/#conclusion$/);
+ await page.locator('#evidence > summary').click();
+ await expect(page.locator('#evidence')).toHaveAttribute('open','');
+ await page.locator('#evidence').getByRole('link',{name:'04 · Просьба ответить',exact:true}).click();
+ await expect(page).toHaveURL(/#m4$/);
+ await expect(page.locator('#source :target')).toHaveAttribute('id','m4');
  await page.locator('#qa').getByRole('link',{name:'Реплика 1',exact:true}).first().click();
  await expect(page).toHaveURL(/#m1$/);
  await expect(page.locator('#m1 blockquote')).toContainText('чуть не набрал');
