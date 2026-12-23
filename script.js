@@ -404,25 +404,30 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  let modalFromHash = false;
   function openModal(profession) {
-    modalTrigger = document.activeElement;
+    if (!modalOverlay.classList.contains("active")) {
+      modalTrigger = document.activeElement;
+    }
     setModalOpen(true);
     renderModalWithTechnology(profession);
     modalClose.focus();
   }
 
-  const closeModal = () => {
+  function dismissModal(updateUrl) {
     ++modalRequest;
+    modalFromHash = false;
     setModalOpen(false);
     // A closed dialog must not remain encoded as the active profession in the URL.
-    if (/^#profession=[a-z0-9-]+$/.test(location.hash)) {
+    if (updateUrl && /^#profession=[a-z0-9-]+$/.test(location.hash)) {
       history.replaceState(history.state, "", location.pathname + location.search);
     }
     delete modalContent.dataset.navigationRecord;
     document.dispatchEvent(new Event('enjigirling:records-rendered'));
     if (modalTrigger instanceof HTMLElement && modalTrigger.isConnected) modalTrigger.focus();
     modalTrigger = null;
-  };
+  }
+  const closeModal = () => dismissModal(true);
 
   modalContent.addEventListener("click", (event) => {
     const button = event.target instanceof Element ? event.target.closest("[data-related-id]") : null;
@@ -468,9 +473,15 @@ document.addEventListener("DOMContentLoaded", () => {
   // A stable URL lets other reference sections open a specific profession.
   function openProfessionFromHash() {
     const match = location.hash.match(/^#profession=([a-z0-9-]+)$/);
-    if (!match) return;
-    const profession = professionsData.find(item => item.id === match[1]);
-    if (profession) openModal(profession);
+    const profession = match && professionsData.find(item => item.id === match[1]);
+    if (!profession) {
+      // Back may only change the hash. Close the dialog without rewriting the
+      // history entry the browser just restored, including its search state.
+      if (modalFromHash) dismissModal(false);
+      return;
+    }
+    modalFromHash = true;
+    openModal(profession);
   }
   openProfessionFromHash();
   window.addEventListener('hashchange', openProfessionFromHash);
