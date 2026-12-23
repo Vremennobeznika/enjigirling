@@ -1,6 +1,10 @@
-# ENJIGIRLING — инженерный справочник
+# ENJIGIRLING — инженерный справочник и рабочая мастерская
 
-Сайт: https://vremennobeznika.github.io/enjigirling/
+Инженерный справочник, который помогает перейти от «что это?» к «как это проверить и рассчитать?». Профессии, материалы, процессы, практические инструменты для расчётов, документы и машиночитаемые базы. Сведения редакционные: источники и ограничения учитываются при применении; это не замена нормативной или проектной проверке.
+
+[**Открыть сайт**](https://vremennobeznika.github.io/enjigirling/) · [Калькуляторы](calculator.html) · [Для ИИ](ai.html) · [Матрица качества](QUALITY-MATRIX.md)
+
+**EN:** Engineering reference and browser-based workbench for careers, industrial processes, materials, practical calculators, document tools and source-linked knowledge packs.
 
 ## Скриншоты сайта
 
