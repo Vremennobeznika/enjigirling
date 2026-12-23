@@ -20,7 +20,8 @@ mount.innerHTML=[
 '<div><label for="meterResistance">Резистор, Ом (1–10 000)</label><input type="number" id="meterResistance" min="1" max="10000" step="1" value="1000"></div>',
 '<div><label for="meterMode">Режим измерения</label><select id="meterMode"><option value="voltage">DC V — напряжение</option><option value="current">DC mA — ток</option><option value="ohms">Ω — сопротивление</option></select></div></div>',
 '<output id="meterOutput" class="instrument-reading" aria-live="polite">—</output><p id="meterDetails" class="instrument-hint"></p>',
-'<p class="measurement-limit">Это вычислительная модель, а не управление измерительным прибором. Сопротивление в режиме Ω определяется при условно отключённом источнике. Реальные измерения требуют правильного выбора разъёмов, категории защиты и инструкции прибора.</p>',
+'<p class="measurement-limit">Это вычислительная модель. В режиме Ω питание условно отключено, а сопротивление задано в модели. Для цепи под напряжением режим Ω не предназначен. Маркировку CAT рассматривают вместе с указанным напряжением для прибора и щупов: ориентируются на ограничение самого слабого элемента комплекта. Эта страница не инструкция по работе с сетью. <a href="https://assets.fluke.com/manuals/3000fc__sseng0000.pdf">Fluke: требования безопасности к мультиметру и принадлежностям</a>.</p>',
+'<details class="measurement-exercise"><summary>Упражнение: 12 В и 2 000 Ом</summary><p>В виртуальном режиме DC mA установите 12 В и 2 000 Ом. Предскажите ток в миллиамперах и сверьтесь с дисплеем.</p><details><summary>Разбор</summary><p>12 В ÷ 2 000 Ом = 0,006 А = 6 мА. Дисплей показывает 6,000 мА; три десятичные цифры здесь лишь формат вывода модели.</p></details></details>',
 '</section>',
 '<section class="instrument-card embedded-meter" id="oscilloscope" aria-labelledby="scopeHeading">',
 '<header><div><p class="measurement-index">10 / ЭЛЕКТРИЧЕСКИЕ СИГНАЛЫ</p><h2 id="scopeHeading">Виртуальный осциллограф</h2><p>Синусоидальный, прямоугольный и треугольный сигналы: измените амплитуду, частоту, смещение и временную развёртку.</p></div><span class="measurement-spec">2 В/дел.</span></header>',
@@ -32,6 +33,7 @@ mount.innerHTML=[
 '<div><label for="oscTimebase">Развёртка, мс/дел.</label><select id="oscTimebase"><option value="0.1">0,1</option><option value="0.2">0,2</option><option value="0.5" selected>0,5</option><option value="1">1</option><option value="2">2</option><option value="5">5</option><option value="10">10</option></select></div></div>',
 '<output id="oscOutput" class="instrument-reading" aria-live="polite">—</output><p id="oscDetails" class="instrument-hint"></p>',
 '<p class="measurement-limit">Шкалы виртуальные: десять делений по времени и восемь по вертикали. При выходе сигнала за пределы ±8 В график обрезается. Подключения к реальному оборудованию нет.</p>',
+'<details class="measurement-exercise"><summary>Упражнение: период и размах по сетке</summary><p>Выберите синус, 1 000 Гц, пик 2 В, смещение 0 В и развёртку 0,5 мс/дел. Посчитайте горизонтальные деления между двумя соседними максимумами и вертикальные деления от минимума до максимума.</p><details><summary>Разбор</summary><p>Период: 2 деления × 0,5 мс/дел. = 1 мс. Размах Vpp: 2 деления × 2 В/дел. = 4 В. Пиковая амплитуда относительно средней линии вдвое меньше размаха симметричной волны. При обрезанном графике полный размах по сетке не прочитать. <a href="https://www.tek.com/en/blog/basic-time-and-amplitude-measurements-tbs2000-oscilloscope-part-3-3-xyzs-series">Tektronix: как читать время и напряжение по делениям</a>.</p></details></details>',
 '</section>'
 ].join('');
 function renderMeter(){
@@ -87,13 +89,13 @@ function renderScope(){
   for(let i=0;i<=1000;i++){
    const x=40+.72*i,t=i/1000*10*tb/1000,v=offset+amp*wave(f*t,kind);
    const y=153-16*v;
-   path.push((i===0?'M':'L')+x.toFixed(2)+' '+Math.max(26,Math.min(281,y)).toFixed(2));
+   path.push((i===0?'M':'L')+x.toFixed(2)+' '+Math.max(25,Math.min(281,y)).toFixed(2));
   }
   s+='<path d="'+path.join(' ')+'" stroke="var(--text-primary)" stroke-width="2.8" fill="none" stroke-linejoin="round"/>';
   }
   const rms=amp*(kind==='sine'?Math.SQRT1_2:kind==='triangle'?1/Math.sqrt(3):1);
   $('oscOutput').textContent='Период '+fmt(1000/f,3)+' мс · Vpp '+fmt(amp*2)+' В';
-  $('oscDetails').textContent='Амплитуда '+fmt(amp)+' В · смещение '+fmt(offset)+' В · RMS '+fmt(Math.hypot(rms,offset),3)+' В · '+fmt(tb)+' мс/дел.'+(cycles>125?' График скрыт: недостаточно отсчётов на период при этой развёртке. Уменьшите мс/дел.':'');
+  $('oscDetails').textContent='Амплитуда '+fmt(amp)+' В · смещение '+fmt(offset)+' В · RMS '+fmt(Math.hypot(rms,offset),3)+' В · '+fmt(tb)+' мс/дел.'+(cycles>125?' График скрыт: недостаточно отсчётов на период при этой развёртке. Уменьшите мс/дел.':(offset+amp>8||offset-amp< -8)?' График обрезан по ±8 В; Vpp рассчитан по параметрам сигнала, а не по видимой кривой.':'');
  }
  s+=text(400,314,'10 × 8 делений · горизонталь: время · вертикаль: 2 В/дел.');
  $('oscSvg').innerHTML=s;
