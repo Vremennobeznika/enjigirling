@@ -13,32 +13,32 @@
     {
       "id": "civil-engineer",
       "title": "Инженер-строитель (ПГС)",
-      "reviewDate": "2026-10-22",
-      "assessment": "Организация стройки, ПТО и производство работ — разные функции. Для руководителей строительной организации отдельно действуют требования ГрК РФ, ст. 55.5-1.",
+      "reviewDate": "2026-12-19",
+      "assessment": "Приказ № 231н разделяет организацию отдельных видов работ, отдельных этапов и строительства объекта в целом. № 585н касается объектов жилищно-гражданского комплекса. Для установленных законом функций специалистов по организации строительства отдельно проверяются требования ст. 55.5-1 ГрК РФ; название «инженер-строитель» само по себе их не определяет.",
       "evidenceStatus": "published_standards_for_specific_functions",
       "legalObligationStatus": "conditional_statutory_construction_roles",
       "documents": [
         {
           "name": "Специалист по организации строительства",
           "order": "231н от 21.04.2022",
-          "url": "https://www.consultant.ru/document/cons_doc_LAW_418026/",
+          "url": "https://mintrud.gov.ru/docs/mintrud/orders/2349",
           "effectiveFrom": "2022-09-01",
           "effectiveUntil": "2028-09-01",
           "periodStatus": "in_force_on_review_date",
           "relationship": "functional_overlap",
-          "sourceLabel": "КонсультантПлюс — копия текста приказа Минтруда",
-          "linkCheckedAt": "2026-10-27"
+          "sourceLabel": "Минтруд России — приказ и приложение",
+          "linkCheckedAt": "2026-12-19"
         },
         {
-          "name": "Организация строительства жилищно-гражданского комплекса",
+          "name": "Специалист по организации строительства объектов жилищно-гражданского комплекса",
           "order": "585н от 13.07.2023",
-          "url": "https://meganorm.ru/mega_doc/dop1/11/spravochnaya_informatsiya_professionalnye_standarty_i/1/prikaz_mintruda_rossii_ot_13_07_2023_N_585n_ob_utverzhdenii.html",
+          "url": "https://mintrud.gov.ru/docs/mintrud/orders/2725",
           "effectiveFrom": "2024-09-01",
           "effectiveUntil": "2030-09-01",
           "periodStatus": "in_force_on_review_date",
           "relationship": "functional_overlap",
-          "sourceLabel": "Меганорм — копия текста приказа Минтруда",
-          "linkCheckedAt": "2026-10-27"
+          "sourceLabel": "Минтруд России — приказ и приложение",
+          "linkCheckedAt": "2026-12-19"
         }
       ]
     },
@@ -296,21 +296,21 @@
     {
       "id": "chemical-engineer",
       "title": "Инженер-химик-технолог",
-      "reviewDate": "2026-10-22",
-      "assessment": "Производство химических волокон — документированная узкая специализация инженера химической технологии; правила синтеза, реакторного производства и лабораторного контроля отличаются.",
+      "reviewDate": "2026-12-19",
+      "assessment": "Приказ № 461н описывает одну специализацию: производство химических волокон. В ней выделены контроль технологических параметров по регламенту и аналитический контроль качества волокна. Для другого химического производства применимость этого стандарта нельзя выводить из названия должности.",
       "evidenceStatus": "published_standards_for_specific_functions",
       "legalObligationStatus": "not_determined_for_unspecified_employer_role",
       "documents": [
         {
           "name": "Специалист по производству химических волокон",
           "order": "461н от 04.08.2022",
-          "url": "https://meganorm.ru/mega_doc/dop1/11/spravochnaya_informatsiya_professionalnye_standarty_i/2/prikaz_mintruda_rossii_ot_04_08_2022_N_461n_ob_utverzhdenii.html",
+          "url": "https://mintrud.gov.ru/docs/mintrud/orders/2414",
           "effectiveFrom": "2023-03-01",
           "effectiveUntil": "2029-03-01",
           "periodStatus": "in_force_on_review_date",
           "relationship": "related_or_narrower_function",
-          "sourceLabel": "Меганорм — копия текста приказа Минтруда",
-          "linkCheckedAt": "2026-10-27"
+          "sourceLabel": "Минтруд России — приказ и приложение",
+          "linkCheckedAt": "2026-12-19"
         }
       ]
     },
@@ -495,21 +495,32 @@
     {
       "id": "asu-tp-designer",
       "title": "Проектировщик АСУ ТП",
-      "reviewDate": "2026-10-22",
-      "assessment": "Проектирование промышленной автоматизации не совпадает с управлением цифровыми системами машиностроительного предприятия. Приведён смежный стандарт для конкретного типа организации.",
+      "reviewDate": "2026-12-19",
+      "assessment": "Приказ № 723н относится к проектированию АСУ ТП: рабочая документация, обследование автоматизируемого объекта и разработка проекта. Приказ № 658н касается АСУ машиностроительного предприятия и приведён как смежный. Для конкретной должности проверяют трудовые функции и отрасль.",
       "evidenceStatus": "published_standards_for_specific_functions",
       "legalObligationStatus": "not_determined_for_unspecified_employer_role",
       "documents": [
         {
+          "name": "Специалист по проектированию автоматизированных систем управления технологическими процессами",
+          "order": "723н от 12.10.2021",
+          "url": "https://mintrud.gov.ru/docs/mintrud/orders/2137",
+          "effectiveFrom": "2022-03-01",
+          "effectiveUntil": "2028-03-01",
+          "periodStatus": "in_force_on_review_date",
+          "relationship": "functional_overlap",
+          "sourceLabel": "Минтруд России — приказ и приложение",
+          "linkCheckedAt": "2026-12-19"
+        },
+        {
           "name": "Специалист по автоматизированным системам управления машиностроительным предприятием",
           "order": "658н от 28.09.2020",
-          "url": "https://meganorm.ru/mega_doc/dop1/11/spravochnaya_informatsiya_professionalnye_standarty_i/2/prikaz_mintruda_rossii_ot_28_09_2020_N_658n_ob_utverzhdenii.html",
-          "effectiveFrom": "2020-09-28",
+          "url": "https://mintrud.gov.ru/docs/mintrud/orders/1631",
+          "effectiveFrom": "2020-11-03",
           "effectiveUntil": null,
           "periodStatus": "in_force_on_review_date",
           "relationship": "related_or_narrower_function",
-          "sourceLabel": "Меганорм — копия текста приказа Минтруда",
-          "linkCheckedAt": "2026-10-27"
+          "sourceLabel": "Минтруд России — приказ и приложение",
+          "linkCheckedAt": "2026-12-19"
         }
       ]
     },
@@ -537,7 +548,7 @@
     {
       "id": "asu-tp-commissioning",
       "title": "Пуско-наладчик АСУ ТП",
-      "reviewDate": "2026-10-22",
+      "reviewDate": "2026-12-19",
       "assessment": "Пусконаладка на промышленном объекте не совпадает с программированием и управлением АСУ машиностроительного предприятия. Для допуска нужны требования конкретного оборудования и площадки.",
       "evidenceStatus": "published_standards_for_specific_functions",
       "legalObligationStatus": "not_determined_for_unspecified_employer_role",
@@ -545,13 +556,13 @@
         {
           "name": "Специалист по автоматизированным системам управления машиностроительным предприятием",
           "order": "658н от 28.09.2020",
-          "url": "https://meganorm.ru/mega_doc/dop1/11/spravochnaya_informatsiya_professionalnye_standarty_i/2/prikaz_mintruda_rossii_ot_28_09_2020_N_658n_ob_utverzhdenii.html",
-          "effectiveFrom": "2020-09-28",
+          "url": "https://mintrud.gov.ru/docs/mintrud/orders/1631",
+          "effectiveFrom": "2020-11-03",
           "effectiveUntil": null,
           "periodStatus": "in_force_on_review_date",
           "relationship": "related_or_narrower_function",
-          "sourceLabel": "Меганорм — копия текста приказа Минтруда",
-          "linkCheckedAt": "2026-10-27"
+          "sourceLabel": "Минтруд России — приказ и приложение",
+          "linkCheckedAt": "2026-12-19"
         }
       ]
     },

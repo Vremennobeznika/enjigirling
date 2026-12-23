@@ -51,3 +51,21 @@ test('patent engineer shows the exact order, accessible text and stated expiry d
  await expect(row.getByRole('link')).toHaveAttribute('href','https://www.consultant.ru/document/cons_doc_LAW_401272/');
  await expect(row).toContainText('Срок действия ограничен: 2028-03-01');
 });
+
+test('three career cards show scoped primary Ministry links and in-force dates',async({page})=>{
+ const checks=[
+  ['asu-tp-designer','723н от 12.10.2021',2137,'2028-03-01','обследование автоматизируемого объекта'],
+  ['civil-engineer','585н от 13.07.2023',2725,'2030-09-01','отдельных видов работ'],
+  ['chemical-engineer','461н от 04.08.2022',2414,'2029-03-01','контроль качества волокна']
+ ];
+ for(const [id,order,docId,until,scope] of checks){
+  await page.goto('/index.html#profession='+id);
+  const content=page.locator('#modalContent');
+  await content.locator('summary').filter({hasText:'Профессиональные стандарты и нормативные документы'}).click();
+  const row=content.locator('li').filter({hasText:order});
+  await expect(row.getByRole('link')).toHaveAttribute('href','https://mintrud.gov.ru/docs/mintrud/orders/'+docId);
+  await expect(row).toContainText(until);
+  await expect(content.getByText(scope,{exact:false})).toBeVisible();
+  await expect(content.getByText('Похожее название должности само по себе',{exact:false})).toBeVisible();
+ }
+});
