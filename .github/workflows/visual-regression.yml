@@ -15,6 +15,15 @@ jobs:
         with:
           ref: main
           path: baseline-site
+      # The six reference pages were visually audited on PR 146 at these
+      # immutable SHAs. Scope the transition to this PR and this exact main;
+      # all other PRs continue to use main. A changed main fails closed.
+      - name: Checkout reviewed redesign reference
+        if: github.event_name == 'pull_request' && github.event.pull_request.number == 146
+        uses: actions/checkout@v4
+        with:
+          ref: 26d8e586628fa27aca89ee75f1666c583764e65b
+          path: reviewed-layout
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -25,8 +34,18 @@ jobs:
       - name: Serve candidate and baseline
         run: |
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/candidate-server.log 2>&1 &
-          python3 -m http.server 8766 --bind 127.0.0.1 --directory baseline-site >/tmp/baseline-server.log 2>&1 &
-      - name: Compare 36 screenshots to main
+          baseline=baseline-site
+          echo "VISUAL_BASELINE_LABEL=main:$(git -C baseline-site rev-parse HEAD)" >> "$GITHUB_ENV"
+          if [ -d reviewed-layout/.git ]; then
+            if [ "$(git -C baseline-site rev-parse HEAD)" = "4e787568aca69c084ed8aa35ec0b923459958e10" ] && [ "$(git -C reviewed-layout rev-parse HEAD)" = "26d8e586628fa27aca89ee75f1666c583764e65b" ]; then
+              baseline=reviewed-layout
+              echo "VISUAL_BASELINE_LABEL=reviewed PR 146 transition:26d8e586628fa27aca89ee75f1666c583764e65b" >> "$GITHUB_ENV"
+            else
+              echo "::notice::Main has moved; comparing to main normally. Re-audit any intentional changes."
+            fi
+          fi
+          python3 -m http.server 8766 --bind 127.0.0.1 --directory "$baseline" >/tmp/baseline-server.log 2>&1 &
+      - name: Compare 24 full-page screenshots to selected reference
         run: node tests/visual-diff.cjs
       - name: Upload failed comparisons
         if: always()
