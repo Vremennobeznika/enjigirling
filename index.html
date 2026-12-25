@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 
-<style data-theme-bootstrap>html{background:#101010;color-scheme:dark}html.theme-light{background:#fff;color-scheme:light}html.theme-dark{background:#101010;color-scheme:dark}</style>
+<style data-theme-bootstrap>html{background:#191b1d;color-scheme:dark}html.theme-light{background:#f8f6f0;color-scheme:light}html.theme-dark{background:#191b1d;color-scheme:dark}</style>
 <script data-theme-bootstrap>(function(){var light=false;try{light=localStorage.getItem('theme')==='light'}catch(e){}document.documentElement.classList.add(light?'theme-light':'theme-dark')})();</script>
 
 
@@ -14,16 +14,16 @@
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="ENJIGIRLING">
 <meta property="og:title" content="ENJIGIRLING — инженерные профессии, материалы и технологии">
-<meta property="og:description" content="ENJIGIRLING — независимый редакционный справочник: 54 инженерные профессии, 210 производственных процессов, 172 материала, словарь, расчёты и источники.">
+<meta property="og:description" content="ENJIGIRLING — независимый редакционный справочник: 54 инженерные профессии, 210 производственных процессов, Материалы, словарь, расчёты и источники.">
 <meta property="og:url" content="https://vremennobeznika.github.io/enjigirling/">
 <meta property="og:image" content="https://vremennobeznika.github.io/enjigirling/social-preview.webp">
 <meta property="og:image:alt" content="Главная страница инженерного справочника ENJIGIRLING">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ENJIGIRLING — инженерные профессии, материалы и технологии">
-<meta name="twitter:description" content="ENJIGIRLING — независимый редакционный справочник: 54 инженерные профессии, 210 производственных процессов, 172 материала, словарь, расчёты и источники.">
+<meta name="twitter:description" content="ENJIGIRLING — независимый редакционный справочник: 54 инженерные профессии, 210 производственных процессов, Материалы, словарь, расчёты и источники.">
 <meta name="twitter:image" content="https://vremennobeznika.github.io/enjigirling/social-preview.webp">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ENJIGIRLING — независимый редакционный справочник: 54 инженерные профессии, 210 производственных процессов, 172 материала, словарь, расчёты и источники.">
+<meta name="description" content="ENJIGIRLING — независимый редакционный справочник: 54 инженерные профессии, 210 производственных процессов, Материалы, словарь, расчёты и источники.">
 <title>ENJIGIRLING — инженерные профессии, материалы и технологии</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,11 +44,14 @@
 <link rel="stylesheet" href="support-links.css">
 <link rel="stylesheet" href="home-compact.css?v=unified-menu-1">
 <link rel="stylesheet" href="public-interactions.css?v=ui-20261213">
+<link rel="stylesheet" href="reference-ui.css">
+<script defer src="reference-ui.js"></script>
+<link rel="stylesheet" href="reference-shared.css">
 </head>
-<body class="home-compact">
+<body data-reference="index" class="home-compact">
 <a class="skip-link" href="#main-content">Перейти к содержимому</a>
 <main class="site-page" id="main-content">
-  <div class="site-topbar"><a class="site-brand" href="index.html" aria-label="ENJIGIRLING — главная">ENJIGIRLING <span>/ ENGINEERING INDEX</span></a><button class="theme-toggle theme-toggle-top" id="themeToggle" type="button" aria-label="Переключить тему">☾</button></div>
+  <div class="site-topbar"><a class="site-brand" href="index.html" aria-label="ENJIGIRLING / ENGINEERING INDEX — главная">ENJIGIRLING <span>/ ENGINEERING INDEX</span></a><button class="theme-toggle theme-toggle-top" id="themeToggle" type="button" aria-label="Переключить тему">☾</button></div>
   <div class="home-utility"><a class="footer-btn" href="calendar.html">Календарь праздников</a><!-- primary-menu:start -->
 <details class="site-nav-wrap unified-menu home-menu"><summary>Все разделы</summary>
 <nav id="site-main-navigation" class="eng-tabs" aria-label="Основная навигация">
@@ -92,7 +95,7 @@
 <header class="page-header">
     <h1>Инженерия: профессии, материалы и технологии.</h1>
 
-    <p>Найдите нужный раздел или начните с поиска.</p>
+    <p id="catalogStats">Найдите нужный раздел или начните с поиска.</p>
   </header>
   <section class="global-search" aria-labelledby="globalSearchTitle">
     <h2 class="sr-only" id="globalSearchTitle">Поиск по инженерному справочнику</h2>
@@ -104,10 +107,10 @@
   <section class="learning-paths" aria-labelledby="learningPathsHeading">
     <div class="catalog-section-heading"><h2 id="learningPathsHeading">С чего начать</h2></div>
     <div class="learning-path-grid">
-      <article class="learning-path-card"><h3>Учиться и выбирать профессию</h3><p>Задачи, направления подготовки и практикумы.</p><div class="learning-path-links"><a href="map.html">Обучение</a><a href="#profession-catalog">Профессии</a></div></article>
-      <article class="learning-path-card"><h3>Найти процесс или материал</h3><p>Производственные процессы и свойства материалов.</p><div class="learning-path-links"><a href="processes.html">210 процессов</a><a href="materials.html">172 материала</a></div></article>
-      <article class="learning-path-card"><h3>Посчитать</h3><p>Инженерные калькуляторы и практика измерений.</p><div class="learning-path-links"><a href="calculator.html">Калькуляторы</a><a href="measurement-lab.html">Измерения</a></div></article>
-      <article class="learning-path-card"><h3>ИИ</h3><p>Промпты, инструменты и материалы для работы с ИИ.</p><div class="learning-path-links"><a href="ai.html">Раздел ИИ</a><a href="iishnitsa.html">ИИШНИЦА</a></div></article>
+      <article class="learning-path-card"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 5h6l4 2 4-2h6v14h-6l-4 2-4-2H2z M12 7v14"/></svg><h3>Учиться и выбирать профессию</h3><p>Задачи, направления подготовки и практикумы.</p><div class="learning-path-links"><a href="map.html">Обучение</a><a href="#profession-catalog">Профессии</a></div></article>
+      <article class="learning-path-card"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 7l10-5 10 5-10 5z M2 12l10 5 10-5 M2 17l10 5 10-5"/></svg><h3>Найти процесс или материал</h3><p>Производственные процессы и свойства материалов.</p><div class="learning-path-links"><a href="processes.html">210 процессов</a><a href="materials.html">172 материала</a></div></article>
+      <article class="learning-path-card"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 2h16v20H4z M7 6h10v3H7z M7 13h2m2 0h2m2 0h2M7 17h2m2 0h2m2 0h2"/></svg><h3>Посчитать</h3><p>Инженерные калькуляторы и практика измерений.</p><div class="learning-path-links"><a href="calculator.html">Калькуляторы</a><a href="measurement-lab.html">Измерения</a></div></article>
+      <article class="learning-path-card"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5h14v14H5z M9 9h6v6H9z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg><h3>ИИ</h3><p>Промпты, инструменты и материалы для работы с ИИ.</p><div class="learning-path-links"><a href="ai.html">Раздел ИИ</a><a href="iishnitsa.html">ИИШНИЦА</a></div></article>
     </div>
     <p class="academy-beta-entry"><a href="academy-knowledge-map.html">Академия (бета)</a></p>
   </section>
@@ -129,12 +132,15 @@
 
   <div class="catalog-section-heading"><h2>Направления</h2><span>Выберите область или воспользуйтесь поиском</span></div>
   <div class="eng-filters" id="categories" aria-label="Разделы профессий"></div>
+  <button id="clearCatalog" type="button" hidden>Сбросить фильтры</button>
   <div class="eng-subfilters" id="asuSubcategories" hidden aria-label="Профессии АСУ ТП"></div>
   <aside class="standards-note" aria-labelledby="standards-note-title">
     <div class="standards-note-kicker">ВАЖНО О ПРОФСТАНДАРТАХ</div>
     <h2 id="standards-note-title">Профстандарт — не всегда обязательное требование</h2>
+    <details><summary>Когда применение обязательно</summary>
     <p>Профессиональные стандарты применяются в обязательном порядке <strong>в части требований к квалификации</strong>, если такие требования установлены Трудовым кодексом РФ, другими федеральными законами или иными нормативными правовыми актами РФ. В остальных случаях квалификационные характеристики профстандартов используются работодателем как основа для определения требований к работникам с учётом выполняемой работы.</p>
     <p class="standards-note-source">Правовая основа: <a href="https://www.consultant.ru/document/cons_doc_LAW_34683/e76d6076ad800a12efcec206f99ad6c59b58517e/" target="_blank" rel="noopener noreferrer">статья 195.3 ТК РФ</a>. Наличие ссылки на профстандарт в карточке профессии само по себе не означает его обязательности для каждой должности или организации.</p>
+    </details>
   </aside>
 
   <div class="eng-grid" id="professionsGrid"></div>

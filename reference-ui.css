@@ -1,0 +1,119 @@
+/* Reference pages share a restrained palette. Keep legacy calculations and layouts independent. */
+body[data-reference] {
+  --paper:#191b1d; --sheet:#232629; --print:#f5f3ed; --sub:#c0c6c9;
+  --edge:#757d82; --mark:#f3be70; --corner:5px;
+  background:var(--paper)!important; color:var(--print)!important;
+}
+html.theme-light body[data-reference] {
+  --paper:#f8f6f0; --sheet:#fffefa; --print:#23272b; --sub:#47525a;
+  --edge:#85837c; --mark:#864707;
+}
+body[data-reference] :is(button,input,select,textarea,.footer-btn,summary,.global-result,.eng-card,.learning-path-card,.prompt-card,.calc-lab,.estimate-panel,.standards-note) {
+  border-radius:var(--corner)!important;
+}
+body[data-reference] :focus-visible {outline:3px solid var(--mark)!important;outline-offset:2px}
+body[data-reference] .site-brand {
+  font-weight:800!important;letter-spacing:.055em;color:var(--print)!important;
+  border-left:5px solid var(--mark);padding-left:9px;
+}
+body[data-reference] .site-brand span {font:600 .68rem monospace!important;vertical-align:super;color:var(--mark)!important}
+@media(min-width:768px){
+  body.home-compact #main-content .home-utility {
+    display:flex!important;flex-flow:row nowrap!important;align-items:center!important;
+    gap:8px;width:100%!important;position:relative;
+  }
+  body.home-compact #main-content .home-utility > :is(a.footer-btn,details.home-menu) {
+    flex:0 1 auto!important;width:auto!important;min-width:0!important;margin:0!important;
+  }
+  body.home-compact #main-content .home-menu {position:static!important}
+  body.home-compact #main-content .home-menu[open] .eng-tabs {
+    position:absolute!important;inset:100% 0 auto!important;z-index:100;width:100%!important;
+    background:var(--sheet)!important;max-height:65vh;overflow:auto;
+  }
+}
+#catalogStats {display:flex;flex-wrap:wrap;gap:.45rem 1.25rem}
+#catalogStats a,body[data-reference] footer :is(a,summary),#globalSearchResults h3 {
+  color:var(--print)!important;text-decoration-color:var(--mark)!important;text-underline-offset:4px;
+}
+#globalSearchResults h3 {grid-column:1/-1;font-size:.95rem;margin:.75rem 0 .2rem}
+#main-content .learning-path-card {--stripe:#718ea2;padding:12px!important;border-top:3px solid var(--stripe)!important}
+#main-content .learning-path-card:nth-child(2){--stripe:#689781}
+#main-content .learning-path-card:nth-child(3){--stripe:#b48645}
+#main-content .learning-path-card:nth-child(4){--stripe:#9582ad}
+#main-content .learning-path-card svg {color:var(--print);margin-bottom:6px}
+#main-content .learning-path-card p {display:none}
+#main-content .learning-path-card h3 {font-size:1.125rem!important;line-height:1.2}
+#main-content .learning-path-links {display:flex;flex-wrap:wrap;gap:0 .7rem;margin-top:auto}
+#main-content .learning-path-links a {font-size:.875rem!important;color:var(--print)!important}
+#main-content :is(.learning-path-card,.eng-card,.prompt-card,.standards-note),
+body[data-reference] #modalOverlay .modal {
+  background:var(--sheet)!important;color:var(--print)!important;
+}
+#categories {display:flex!important;flex-wrap:wrap;gap:6px!important}
+#categories button,#clearCatalog,.prompt-library .prompt-controls button {
+  background:var(--sheet)!important;color:var(--print)!important;border:1px solid var(--edge)!important;
+  min-height:44px;padding:7px 11px!important;cursor:pointer;max-width:100%;white-space:normal;
+}
+#categories button::after {content:attr(data-total);font:600 .84rem monospace;margin-left:.5em;color:var(--mark)}
+#categories button.active,#categories button:hover,#clearCatalog:hover,.prompt-library .prompt-controls button:hover {
+  border-color:var(--mark)!important;box-shadow:inset 0 -3px var(--mark)!important;
+}
+#professionsGrid .eng-card {display:block!important;text-align:left!important;height:auto!important;padding:16px!important}
+#professionsGrid .eng-card:hover {border-color:var(--mark)!important}
+#professionsGrid small,.prompt-card small {font:600 .8rem/1.35 monospace;color:var(--mark)}
+#professionsGrid .eng-title {margin:.5rem 0!important;color:var(--print)!important}
+#professionsGrid p {font-size:1rem;line-height:1.5;color:var(--sub);margin:0}
+#main-content .standards-note {padding:12px 16px!important;margin-block:1rem!important;border-left:3px solid var(--mark)}
+#main-content .standards-note h2 {margin:.25rem 0}
+#main-content .standards-note summary,body[data-reference] footer summary {cursor:pointer;padding-block:.5rem}
+body.home-compact #modalOverlay.active {display:flex!important;justify-content:flex-end!important;padding:0!important}
+body.home-compact #modalOverlay.active .modal {
+  margin:0!important;width:min(760px,100%)!important;max-width:none!important;
+  height:100dvh!important;max-height:100dvh!important;overflow:auto;box-sizing:border-box;border-radius:var(--corner)!important;
+}
+@media(max-width:767px){body.home-compact #modalOverlay.active .modal{width:100%!important}}
+.prompt-library [hidden] {display:none!important}
+.prompt-library output {display:block;padding:.5rem 0;color:var(--sub)}
+.prompt-library .prompt-controls {gap:8px;margin-top:.5rem}
+body[data-reference] :is(#globalSearch,#professionSearch,#professionSort,#atlasQuery,#atlasCategory,.prompt-library input,.calc-section input,.calc-lab input,#estimateSection input,.calc-lab select,#estimateSection select):not([type=checkbox],[type=radio],[type=file]) {
+  box-sizing:border-box;background:var(--sheet)!important;color:var(--print)!important;
+  border:1px solid var(--edge)!important;min-height:44px;padding:.55rem .65rem;font-variant-numeric:tabular-nums;
+}
+body[data-reference] input::placeholder {color:var(--sub)!important;opacity:1}
+.prompt-library input {width:100%}
+body[data-reference] :is(.calc-result,.calc-lab-output,#estimateSection #summary):not(:empty) {
+  background:var(--sheet)!important;color:var(--print)!important;border-left:3px solid var(--mark);
+  padding:12px;border-radius:var(--corner);font-variant-numeric:tabular-nums;
+}
+body[data-reference] :is(.calc-lab-field label,.calc-field label,#estimateSection th,.calc-result-hint,.calc-lab-note) {
+  font-size:.9rem;line-height:1.45;font-variant-numeric:tabular-nums;
+}
+body[data-reference] :is(.calc-lab-output,#estimateSection) :is(code,output,td) {font-variant-numeric:tabular-nums}
+body[data-reference] footer {padding-block:1rem!important;font-size:.875rem;line-height:1.5}
+body[data-reference] footer details a,body[data-reference] footer .reference-directory>a {display:inline-block;margin:.35rem .65rem}
+body[data-reference] footer p {margin:.35rem 0}
+body.home-compact #main-content .home-menu[open] {order:0}
+body[data-reference] #atlasToolFormula:not(:empty) {
+  font:500 .92rem/1.55 ui-monospace,monospace;overflow-wrap:anywhere;
+  padding:.65rem .8rem;border:1px solid var(--edge);border-radius:var(--corner);
+}
+body[data-reference] #estimateSection #summary {display:block;overflow-wrap:anywhere}
+@media(max-width:360px) {
+  body.home-compact #main-content .page-header h1 {font-size:1.36rem!important;line-height:1.12!important}
+  #catalogStats {font-size:.875rem!important;line-height:1.3;gap:.2rem .7rem}
+  #main-content .learning-path-card {padding:7px!important}
+  #main-content .learning-path-card svg {width:17px;height:17px;margin-bottom:3px}
+  #main-content .learning-path-card h3 {font-size:.91rem!important;line-height:1.2}
+  #main-content .learning-path-links a {font-size:.8rem!important;padding-inline:4px!important}
+}
+@media(max-width:480px) {
+  #main-content .learning-path-card svg {margin-bottom:0}
+}
+@media(hover:hover), (pointer:none) {
+  body #main-content :is(.learning-path-card,#professionsGrid .eng-card):hover {
+    background:var(--eng-invert-bg)!important;color:var(--eng-invert-fg)!important;
+  }
+  body #main-content :is(.learning-path-card,#professionsGrid .eng-card):hover :is(h3,p,small,svg) {
+    color:var(--eng-invert-fg)!important;
+  }
+}

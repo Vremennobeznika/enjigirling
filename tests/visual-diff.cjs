@@ -1,4 +1,6 @@
-// Compare the current branch against the main branch rendered in the same CI run.
+// Compare the current branch against the separately checked-out main/ref in the same CI run.
+// The only reviewed redesign transition is selected by CI for PR 146, at exact SHAs;
+// the immutable reference is never generated from the branch under test.
 const {chromium}=require('@playwright/test');
 const {PNG}=require('pngjs');
 const fs=require('node:fs');
@@ -57,8 +59,43 @@ async function loadAtlasBaseline(){
  }
  console.log('Atlas visual reference for intentional compact-layout rollout: '+compactReference);
 }
+// Chromium can return unpainted white/black bands for very tall screenshots,
+// even on two identical commits (observed on the 49,712px dictionary).
+// Capture large pages in bounded document-coordinate strips, without changing
+// viewport, content, tolerance, or dropping pixels. Reject blank dictionary strips.
+async function captureFullPage(page,name){
+ const size=await page.evaluate(()=>({
+  width:Math.max(innerWidth,document.body.scrollWidth,document.documentElement.scrollWidth,document.body.offsetWidth,document.documentElement.offsetWidth,document.body.clientWidth,document.documentElement.clientWidth),
+  height:Math.max(innerHeight,document.body.scrollHeight,document.documentElement.scrollHeight,document.body.offsetHeight,document.documentElement.offsetHeight,document.body.clientHeight,document.documentElement.clientHeight)
+ }));
+ if(size.height<=24000) return await page.screenshot({fullPage:true,animations:'disabled'});
+ const combined=new PNG(size);
+ const stripHeight=4096;
+ console.log(name,'tiled full page',size.width+'x'+size.height);
+ for(let y=0;y<size.height;y+=stripHeight){
+  const height=Math.min(stripHeight,size.height-y);
+  const bytes=await page.screenshot({fullPage:true,clip:{x:0,y,width:size.width,height},animations:'disabled'});
+  const strip=PNG.sync.read(bytes);
+  if(strip.width!==size.width||strip.height!==height)throw Error('Incomplete visual strip '+name+' y='+y);
+  if(name==='dictionary.html'&&height>=1000){
+   // Dictionary is a continuous dense card grid. A uniform/near-uniform strip
+   // means a screenshot paint failure, not a successfully checked blank page.
+   let different=0,samples=0;
+   const bg=[strip.data[0],strip.data[1],strip.data[2]];
+   for(let yy=4;yy<height;yy+=8)for(let x=32;x<size.width-32;x+=8){
+    const i=(yy*size.width+x)*4;
+    if(Math.max(Math.abs(strip.data[i]-bg[0]),Math.abs(strip.data[i+1]-bg[1]),Math.abs(strip.data[i+2]-bg[2]))>30)different++;
+    samples++;
+   }
+   if(different<samples*.001)throw Error('Unpainted dictionary strip '+y+' for '+name);
+  }
+  strip.data.copy(combined.data,y*size.width*4);
+ }
+ return PNG.sync.write(combined);
+}
 (async()=>{
  await loadAtlasBaseline();
+ console.log('Visual reference: '+(process.env.VISUAL_BASELINE_LABEL||'main (local)'));
  const browser=await chromium.launch({headless:true});
  let failures=[];
  fs.mkdirSync('visual-diff',{recursive:true});
@@ -96,13 +133,23 @@ async function loadAtlasBaseline(){
       document.querySelectorAll('a[href*="://web.tribute.tg/"],a[href="https://t.me/enjigirling"]').forEach(a=>a.remove());
     });
     await page.evaluate(()=>document.fonts.ready);
-    const image=PNG.sync.read(await page.screenshot({fullPage:true,animations:'disabled'}));
+    const bytes=await captureFullPage(page,name);
+    const image=PNG.sync.read(bytes);
     await page.close();
-    return image;
+    return {image,bytes};
    };
-   const base=await capture(8766),current=await capture(8765);
+   const baseCapture=await capture(8766), currentCapture=await capture(8765);
+   const base=baseCapture.image,current=currentCapture.image;
+   const stem='visual-diff/'+name.replace('.html','')+'-'+theme+'-'+width;
+   const savePair=()=>{
+    fs.writeFileSync(stem+'-baseline.png',baseCapture.bytes);
+    fs.writeFileSync(stem+'-candidate.png',currentCapture.bytes);
+   };
    let changed=0,total=0;
-   if(base.width!==current.width||base.height!==current.height){failures.push(name+' '+theme+' '+width+': dimension mismatch '+base.width+'x'+base.height+' vs '+current.width+'x'+current.height);continue;}
+   if(base.width!==current.width||base.height!==current.height){
+    failures.push(name+' '+theme+' '+width+': dimension mismatch '+base.width+'x'+base.height+' vs '+current.width+'x'+current.height);
+    savePair();continue;
+   }
    const diff=new PNG({width:base.width,height:base.height});
    for(let i=0;i<base.data.length;i+=4){
     const delta=Math.max(Math.abs(base.data[i]-current.data[i]),Math.abs(base.data[i+1]-current.data[i+1]),Math.abs(base.data[i+2]-current.data[i+2]));
@@ -118,10 +165,11 @@ async function loadAtlasBaseline(){
    console.log(name,theme,width,percent.toFixed(3)+'% pixels changed');
    if(percent>0.75){
     failures.push(name+' '+theme+' '+width+': '+percent.toFixed(3)+'% changed');
-    fs.writeFileSync('visual-diff/'+name.replace('.html','')+'-'+theme+'-'+width+'.png',PNG.sync.write(diff));
+    savePair();
+    fs.writeFileSync(stem+'-difference.png',PNG.sync.write(diff));
    }
   }
  }finally{await browser.close();}
  if(failures.length){console.error('Visual differences over tolerance:\n'+failures.join('\n'));process.exitCode=1;}
- else console.log('PASS: 24 full-page comparisons against main; dictionary uses identical current data in both renderers');
+ else console.log('PASS: 24 full-page comparisons against the selected reference; dictionary uses identical current data in both renderers');
 })().catch(e=>{console.error(e);process.exitCode=1;});

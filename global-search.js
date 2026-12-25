@@ -60,7 +60,14 @@ function render(q){
   const matches=types.flatMap(type=>groups.get(type).sort((a,b)=>Number(b.normalizedTitle.startsWith(q))-Number(a.normalizedTitle.startsWith(q))));
   status.textContent=total?'Найдено: '+total+'. Показано: '+matches.length+(total>matches.length?' (не более пяти на категорию)':''):'Ничего не найдено.';
   results.hidden=false;
+  let previousType;
   for(const item of matches){
+    if(previousType!==item.type){
+      const heading=document.createElement('h3');
+      heading.textContent=item.type+' · '+groups.get(item.type).length;
+      results.append(heading);
+      previousType=item.type;
+    }
     const a=document.createElement('a');a.href=item.url;a.className='global-result';
     const kind=document.createElement('small');kind.textContent=item.type;
     const name=document.createElement('strong');name.textContent=item.title;
