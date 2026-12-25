@@ -1,5 +1,5 @@
 const {test,expect}=require('@playwright/test');
-test('career cards show title only and all 54 open with cautious internal text',async({page})=>{
+test('career cards show verified catalog fields and all 54 open with cautious internal text',async({page})=>{
  test.setTimeout(120000);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/index.html');
@@ -8,8 +8,14 @@ test('career cards show title only and all 54 open with cautious internal text',
  for(let i=0;i<54;i++){
   const card=cards.nth(i);
   const label=await card.locator('.eng-title').textContent();
-  expect((await card.innerText()).trim(),String(i)).toBe(label.trim());
-  expect(await card.getAttribute('aria-labelledby')).toBe('profession-card-title-'+await card.locator('.eng-title').evaluate(n=>n.id.replace('profession-card-title-','')));
+  const id=await card.locator('.eng-title').getAttribute('id');
+  const record=await page.evaluate(key=>{
+    const entry=window.professionsData.find(item=>'profession-card-title-'+item.id===key);
+    return [entry.title, categoryById[entry.id], entry.shortDesc];
+  },id);
+  await expect(card.locator('h3,small,p')).toHaveText(record);
+  await expect(card).toHaveAttribute('aria-labelledby',id+' '+id+'-industry '+id+'-description');
+  await expect(card).toHaveAccessibleName(record.join(' ').replace(/\s+/g,' ').trim());
   await card.click();
   await expect(page.locator('#modalTitle')).toHaveText(label);
   await expect(page.locator('#modalContent')).toContainText('Профессиональные стандарты и нормативные документы');

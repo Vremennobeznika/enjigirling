@@ -308,22 +308,30 @@ document.addEventListener("DOMContentLoaded", () => {
     button.type = "button";
     button.className = "eng-filter-btn" + (isActive ? " active" : "");
     button.textContent = label;
+    button.setAttribute("aria-pressed", String(isActive));
     button.addEventListener("click", onClick);
     return button;
   }
 
   // Основные кнопки: «Все» и разделы по алфавиту
   function renderFilters() {
-    const names = [...new Set(professionsData.map(getCategory))].sort((a, b) => a.localeCompare(b, "ru"));
-    categoriesEl.replaceChildren(...[ALL, ...names].map((name) =>
+    const names = [ALL, ...[...new Set(professionsData.map(getCategory))].sort((a, b) => a.localeCompare(b, "ru"))];
+    categoriesEl.replaceChildren(...names.map((name) =>
       createFilterButton(name, name === activeCategory, () => {
         activeCategory = name;
         activeProfessionId = ALL;
         renderFilters();
+        categoriesEl.children[names.indexOf(name)].focus({preventScroll:true});
         renderSubfilters();
         renderGrid();
       })
     ));
+    [...categoriesEl.children].forEach((button, i) => {
+      const total = professionsData.filter(item => !i || getCategory(item) === names[i]).length;
+      button.dataset.total = total;
+      button.setAttribute("aria-label", names[i]);
+      button.setAttribute("aria-description", "Профессий: " + total);
+    });
   }
 
   // Вторая строка кнопок: «Все» и каждая профессия раздела «АСУ ТП»
@@ -369,14 +377,22 @@ document.addEventListener("DOMContentLoaded", () => {
     const title = document.createElement("h3");
     title.className = "eng-title";
     title.id = `profession-card-title-${profession.id}`;
-    // The role=button uses its only visible content as accessible name.
+    const industry = document.createElement("small");
+    industry.textContent = getCategory(profession);
     title.textContent = profession.title;
-    card.append(title);
-    // Внешняя карточка содержит только название; всё описание открывается внутри.
-    // Доступное имя кнопки совпадает с видимым текстом.
-    card.setAttribute("aria-labelledby", title.id);
+    const description = document.createElement("p");
+    description.textContent = profession.shortDesc;
+    description.id = title.id + "-description";
+    industry.id = title.id + "-industry";
+    card.append(title, " ", industry, " ", description);
+    card.setAttribute("aria-labelledby", [title.id, industry.id, description.id].join(" "));
 
-    const open = () => openModal(profession);
+    const open = () => {
+      card.focus({preventScroll:true});
+      const state = {...history.state, fromCatalog:profession.id};
+      location.hash = "profession=" + profession.id;
+      history.replaceState(state, "");
+    };
     card.addEventListener("click", open);
     card.addEventListener("keydown", (event) => {
       if (event.key === "Enter" || event.key === " ") {
@@ -387,7 +403,18 @@ document.addEventListener("DOMContentLoaded", () => {
     return card;
   }
 
+  const reset = document.getElementById("clearCatalog");
+  reset.addEventListener("click", () => {
+    searchInput.value = searchQuery = "";
+    activeCategory = activeProfessionId = ALL;
+    renderFilters();
+    renderSubfilters();
+    renderGrid();
+    searchInput.focus();
+  });
+
   function renderGrid() {
+    reset.hidden = !searchQuery && activeCategory === ALL;
     const items = getVisibleProfessions();
     grid.replaceChildren(...items.map(buildCard));
     const count = document.getElementById("professionCount");
@@ -405,13 +432,25 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function openModal(profession) {
-    modalTrigger = document.activeElement;
+    if (!modalOverlay.classList.contains("active")) {
+      const trigger = document.getElementById("profession-card-title-" + history.state?.fromCatalog);
+      modalTrigger = trigger?.parentElement || document.activeElement;
+    }
+    modalContent.closest(".modal").scrollTop = 0;
     setModalOpen(true);
     renderModalWithTechnology(profession);
     modalClose.focus();
   }
 
   const closeModal = () => {
+    if (history.state?.fromCatalog && location.hash.startsWith("#profession=")) {
+      history.back();
+      return;
+    }
+    dismissModal();
+  };
+
+  function dismissModal() {
     ++modalRequest;
     setModalOpen(false);
     // A closed dialog must not remain encoded as the active profession in the URL.
@@ -429,6 +468,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!button) return;
     const related = professionsData.find(item => item.id === button.dataset.relatedId);
     if (!related) return;
+    history.replaceState(history.state, "", "#profession=" + related.id);
     renderModalWithTechnology(related);
     const modal = modalContent.closest(".modal");
     if (modal) modal.scrollTop = 0;
@@ -468,8 +508,8 @@ document.addEventListener("DOMContentLoaded", () => {
   // A stable URL lets other reference sections open a specific profession.
   function openProfessionFromHash() {
     const match = location.hash.match(/^#profession=([a-z0-9-]+)$/);
-    if (!match) return;
-    const profession = professionsData.find(item => item.id === match[1]);
+    const profession = match && professionsData.find(item => item.id === match[1]);
+    if (!profession && modalOverlay.classList.contains("active")) dismissModal();
     if (profession) openModal(profession);
   }
   openProfessionFromHash();

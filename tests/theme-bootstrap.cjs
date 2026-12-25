@@ -12,8 +12,9 @@ for(const path of paths){
  assert.equal((s.match(/<style data-theme-bootstrap>/g)||[]).length,1,path+': duplicate theme style');
  assert.equal((s.match(/<script data-theme-bootstrap>/g)||[]).length,1,path+': duplicate theme logic');
  assert.match(s,/localStorage\.getItem\('theme'\)/,path+': saved theme preference unavailable');
- assert.match(s,/html\.theme-light\{background:#fff/,path+': light background not initialized');
- assert.match(s,/html\.theme-dark\{background:#101010/,path+': dark background not initialized');
+ const redesigned=['index.html','calculator.html'].includes(path);
+ assert.match(s,redesigned?/html\.theme-light\{background:#f8f6f0/:/html\.theme-light\{background:#fff/,path+': light background not initialized');
+ assert.match(s,redesigned?/html\.theme-dark\{background:#191b1d/:/html\.theme-dark\{background:#101010/,path+': dark background not initialized');
  assert.ok(s.includes('src="theme.js"'),path+': theme controls missing');
 }
 const script=fs.readFileSync('theme.js','utf8');

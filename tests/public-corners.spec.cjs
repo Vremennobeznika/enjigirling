@@ -9,10 +9,12 @@ const selectors=[
  'main textarea','main input:not([type=checkbox],[type=radio],[type=range],[type=color],[type=hidden])'
 ];
 const verify=async(page,selector)=>{
- const off=await page.locator(selector).evaluateAll(nodes=>nodes.filter(n=>n.getBoundingClientRect().width).map(n=>{
+ const route=new URL(page.url()).pathname;
+ const expected=/^\/(academy[^/]*|404|articles\/utopia-math-analysis)\.html$/.test(route)?'8px':'5px';
+ const off=await page.locator(selector).evaluateAll((nodes,expected)=>nodes.filter(n=>n.getBoundingClientRect().width).map(n=>{
   const c=getComputedStyle(n);
   return [n.tagName,n.className,c.borderTopLeftRadius,c.borderTopRightRadius,c.borderBottomLeftRadius,c.borderBottomRightRadius];
- }).filter(n=>n.slice(2).some(r=>r!=='8px')));
+ }).filter(n=>n.slice(2).some(r=>r!==expected)),expected);
  expect(off).toEqual([]);
 };
 for(const width of [390,1366])for(const theme of ['dark','light']){

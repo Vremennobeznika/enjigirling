@@ -84,8 +84,8 @@ const script=fs.readFileSync('script.js','utf8'),compare=fs.readFileSync('compar
 const audit=fs.readFileSync('audit/career-51-card-review-2026-10-21.md','utf8');
 assert.equal((audit.match(/^\| \d+ \|/gm)||[]).length,51,'each reviewed profession must appear in report');
 for(const p of cards.filter(p=>!fs.readFileSync('audit/professions-additions-2026-10-26.md','utf8').includes(p.id)))assert.ok(audit.includes('\`'+p.id+'\`'),p.id+' missing reviewed row');
-assert.ok(script.includes('aria-labelledby", title.id'),'title-only accessible card name missing');
-assert.ok(!script.includes('card.append(desc)'),'external card must not show description');
+assert.ok(script.includes('aria-labelledby", [title.id, industry.id, description.id]'),'accessible card name must include all visible text');
+assert.ok(script.includes('description.textContent = profession.shortDesc;'),'card must display the catalog description');
 assert.ok(script.includes('Условия и особенности работы'),'work conditions section missing');
 assert.ok(!script.includes('Пример рабочего дня'),'fabricated schedule visible');
 assert.ok(script.includes('Опубликованный диапазон'),'salary attribution missing');

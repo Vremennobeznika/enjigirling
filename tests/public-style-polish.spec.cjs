@@ -12,7 +12,7 @@ for(const width of [320,390,1366])for(const theme of ['dark','light']){
   await expect(docs).toBeVisible();
   await expect(docs).toBeInViewport();
   await expect(docs).toHaveAttribute('href','document-builder.html');
-  await expect(docs).toHaveCSS('border-radius','8px');
+  await expect(docs).toHaveCSS('border-radius','5px');
 
   await expect(page.locator('#context-nav')).toBeHidden();
   const cards=page.locator('.learning-path-card');
@@ -107,7 +107,7 @@ for(const width of [320,390,1366])for(const theme of ['dark','light']){
   expect((await skip.boundingBox()).y).toBeGreaterThanOrEqual(0);
   if(width<600){
    const row=page.locator('.source-access-table tbody tr').first();
-   await expect(row).toHaveCSS('border-radius','8px');
+   await expect(row).toHaveCSS('border-radius','5px');
   }
   if(width>600){
    const link=page.getByRole('link',{name:'← К ресурсам',exact:true});

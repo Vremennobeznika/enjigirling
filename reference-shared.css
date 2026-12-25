@@ -1,0 +1,46 @@
+/* Shared only by pages that expose the public reference menu. */
+body {
+  --eng-tile-radius:5px;
+  --reference-accent:#f3be70;
+}
+.theme-light body {--reference-accent:#864707}
+html body :is(.site-page,main,footer,.site-topbar,.unified-menu,#context-nav,.modal)
+:is(button,input:not([type=radio],[type=checkbox],[type=range],[type=color]),select,textarea,
+summary,.footer-btn,.eng-tab,.eng-card,.atlas-card,.field-guide,.calc-lab-sub,.calc-lab-output,
+.calc-lab,.estimate-panel,.prompt-card,.learning-path-card,.data-quality-note,.global-result,
+.measurement-disclaimer,.robotics-disclaimer,.server-note,.learning-editorial-note) {
+  border-radius:var(--eng-tile-radius)!important;
+}
+body .reference-important {
+  display:inline-block;border-inline-start:3px solid var(--reference-accent);
+  padding-inline:.55rem;font-weight:700;
+}
+body :is(.field-guide,.standards-note) details>summary {
+  cursor:pointer;min-height:44px;align-content:center;font-weight:600;
+}
+body footer .reference-directory {
+  display:flex;flex-wrap:wrap;gap:0 1rem;align-items:center;justify-content:center;
+  width:100%;min-width:0;grid-column:1/-1;margin:0 auto .5rem;
+  font-size:.9rem;line-height:1.4;
+}
+body footer .reference-directory details[open] {flex-basis:100%;text-align:center}
+body footer .reference-directory :is(summary,a) {
+  margin:0!important;min-height:44px;box-sizing:border-box;
+  padding:.45rem .5rem;align-content:center;cursor:pointer;
+  text-underline-offset:4px;color:inherit!important;overflow-wrap:anywhere;
+}
+body footer .reference-directory a {display:inline-block;max-width:100%}
+body footer .reference-directory :focus-visible {
+  outline:2px solid currentColor!important;outline-offset:1px;
+}
+@media print {
+  body footer .reference-directory {display:none}
+  .field-guide details::details-content,.standards-note details::details-content {
+    content-visibility:visible;
+  }
+}
+body footer .footer-copy {opacity:1;color:inherit}
+#professionsGrid .eng-card small {display:block;margin-block:.35rem .65rem}
+html body details.unified-menu > nav#site-main-navigation a.eng-tab {
+  border-radius:var(--eng-tile-radius)!important;
+}
