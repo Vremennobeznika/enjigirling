@@ -31,11 +31,11 @@ test("document builder blocks incomplete data and fits mobile",async({page})=>{
  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(322);
 });
 
-test("integrated estimate takes works and exports the same amount into DOCX and XLSX",async({page})=>{
+test("integrated estimate takes works and exports the the gross amount into PDF, DOCX and XLSX",async({page},info)=>{
  const errors=[];page.on("pageerror",e=>errors.push(e.message));
  await page.goto("/document-builder.html");
  await page.getByLabel("Вид работ или перечень работ").fill("Монтаж СКУД — 10 шт.\nПрокладка кабеля — 120 м");
- await page.getByLabel("Реквизиты и условия").fill("Заказчик: ООО Тест\nИсполнитель: ООО Монтаж\nНДС: без НДС\nСрок: 5 дней\nОплата: после согласования\nДата: 01.01.2020");
+ await page.getByLabel("Реквизиты и условия").fill("Заказчик: ООО Тест\nИсполнитель: ООО Монтаж\nНДС: включён в стоимость\nСрок: 5 дней\nОплата: после согласования\nДата: 01.01.2020");
  await page.locator("#estimateSection > summary").click();
  await page.locator("#seedWorks").click();
  await expect(page.locator("#includeEstimate")).toBeChecked();
@@ -69,6 +69,13 @@ test("integrated estimate takes works and exports the same amount into DOCX and 
  const docBytes=await fs.readFile(await (await doc).path());
  const extracted=await page.evaluate(list=>window.documentBuilder.extractDocx(new Uint8Array(list)),Array.from(docBytes));
  expect(extracted).toMatch(/3\s400/);expect(extracted).toContain("Прокладка кабеля");
+ expect(extracted).toContain("включён в стоимость");
+ expect(extracted).not.toContain("ПРОЕКТ");
+ const pdf=page.waitForEvent("download");
+ await page.getByRole("button",{name:"Скачать Коммерческое предложение.pdf",exact:true}).click();
+ const pdfBytes=await fs.readFile(await (await pdf).path());
+ expect(pdfBytes.subarray(0,5).toString()).toBe("%PDF-");
+ if(process.env.PTO_PDF_CHECK&&info.project.name.startsWith("chromium"))await fs.writeFile(process.env.PTO_PDF_CHECK,pdfBytes);
  const xlsx=page.waitForEvent("download");await page.getByRole("button",{name:"Скачать Смета.xlsx",exact:true}).click();
  const xlsxBytes=await fs.readFile(await (await xlsx).path(),"utf8");expect(xlsxBytes).toContain("<v>3400</v>");
  await page.getByLabel("Исходная расценка",{exact:true}).fill("21");
