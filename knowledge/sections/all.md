@@ -29,7 +29,6 @@
 [Словарь инженера](https://vremennobeznika.github.io/enjigirling/dictionary.html)
 Сообщество
 [Календарь праздников](https://vremennobeznika.github.io/enjigirling/calendar.html)
-[Lineage II — игровая помощь](https://vremennobeznika.github.io/enjigirling/lineage2.html)
 [Ресурсы сообщества 18+](https://vremennobeznika.github.io/enjigirling/resources.html)
 Лаборатории
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
@@ -54,7 +53,6 @@
 #### ИИ
 Промпты, инструменты и материалы для работы с ИИ.
 [Раздел ИИ](https://vremennobeznika.github.io/enjigirling/ai.html)[ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
-[Академия (бета)](https://vremennobeznika.github.io/enjigirling/academy-knowledge-map.html)
 ### Каталог профессий
 Поиск по профессиям
 Сортировка
@@ -5731,7 +5729,7 @@
 [Инженерный практикум](#engineering-lessons)
 ### Учиться здесь: инженерный практикум
 Три первых занятия с самостоятельными расчётами и проверкой ответов: закон Ома, сигнал 4–20 мА, размер с допуском. Разбор ошибок, прогресс в браузере, без регистрации.
-[Открыть инженерную академию →](https://vremennobeznika.github.io/enjigirling/academy.html)
+[Открыть вводный практикум →](https://vremennobeznika.github.io/enjigirling/engineering-lessons.html)
 Это вводные учебные модели, а не аттестованная программа. Применимость расчётов к оборудованию проверяйте по документации.
 ### Практика измерений
 Научитесь читать шкалы и проверять отсчёт: 10 учебных тренажёров — штангенциркули, микрометр, глубиномер, индикатор, угломер, линейка, мультиметр и осциллограф.
@@ -8003,7 +8001,6 @@ SMV на изделие, мин
 [Словарь инженера](https://vremennobeznika.github.io/enjigirling/dictionary.html)
 Сообщество
 [Календарь праздников](https://vremennobeznika.github.io/enjigirling/calendar.html)
-[Lineage II — игровая помощь](https://vremennobeznika.github.io/enjigirling/lineage2.html)
 [Ресурсы сообщества 18+](https://vremennobeznika.github.io/enjigirling/resources.html)
 Лаборатории
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
@@ -8541,7 +8538,6 @@ SMV на изделие, мин
 [Словарь инженера](https://vremennobeznika.github.io/enjigirling/dictionary.html)
 Сообщество
 [Календарь праздников](https://vremennobeznika.github.io/enjigirling/calendar.html)
-[Lineage II — игровая помощь](https://vremennobeznika.github.io/enjigirling/lineage2.html)
 [Ресурсы сообщества 18+](https://vremennobeznika.github.io/enjigirling/resources.html)
 Лаборатории
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
@@ -11584,7 +11580,6 @@ SMV на изделие, мин
 [Словарь инженера](https://vremennobeznika.github.io/enjigirling/dictionary.html)
 Сообщество
 [Календарь праздников](https://vremennobeznika.github.io/enjigirling/calendar.html)
-[Lineage II — игровая помощь](https://vremennobeznika.github.io/enjigirling/lineage2.html)
 [Ресурсы сообщества 18+](https://vremennobeznika.github.io/enjigirling/resources.html)
 Лаборатории
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)

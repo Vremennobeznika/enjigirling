@@ -24,7 +24,6 @@
 [Словарь инженера](https://vremennobeznika.github.io/enjigirling/dictionary.html)
 Сообщество
 [Календарь праздников](https://vremennobeznika.github.io/enjigirling/calendar.html)
-[Lineage II — игровая помощь](https://vremennobeznika.github.io/enjigirling/lineage2.html)
 [Ресурсы сообщества 18+](https://vremennobeznika.github.io/enjigirling/resources.html)
 Лаборатории
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)

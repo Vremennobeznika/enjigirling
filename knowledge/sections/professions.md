@@ -25,7 +25,6 @@
 [Словарь инженера](https://vremennobeznika.github.io/enjigirling/dictionary.html)
 Сообщество
 [Календарь праздников](https://vremennobeznika.github.io/enjigirling/calendar.html)
-[Lineage II — игровая помощь](https://vremennobeznika.github.io/enjigirling/lineage2.html)
 [Ресурсы сообщества 18+](https://vremennobeznika.github.io/enjigirling/resources.html)
 Лаборатории
 [Робототехника](https://vremennobeznika.github.io/enjigirling/robotics.html)
@@ -50,7 +49,6 @@
 #### ИИ
 Промпты, инструменты и материалы для работы с ИИ.
 [Раздел ИИ](https://vremennobeznika.github.io/enjigirling/ai.html)[ИИШНИЦА](https://vremennobeznika.github.io/enjigirling/iishnitsa.html)
-[Академия (бета)](https://vremennobeznika.github.io/enjigirling/academy-knowledge-map.html)
 ### Каталог профессий
 Поиск по профессиям
 Сортировка
