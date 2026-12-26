@@ -12,7 +12,7 @@
     document.body.classList.toggle('theme-light', !dark);
     document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
     document.querySelectorAll('.theme-toggle').forEach(button => {
-      button.textContent = dark ? '☀' : '☾';
+      button.textContent = dark ? '☼' : '☾';
       button.setAttribute('aria-label', dark ? 'Включить светлую тему' : 'Включить тёмную тему');
       button.setAttribute('title', dark ? 'Светлая тема' : 'Тёмная тема');
       button.setAttribute('aria-pressed', String(dark));

@@ -1,12 +1,12 @@
 /* Reference pages share a restrained palette. Keep legacy calculations and layouts independent. */
 body[data-reference] {
-  --paper:#191b1d; --sheet:#232629; --print:#f5f3ed; --sub:#c0c6c9;
-  --edge:#757d82; --mark:#f3be70; --corner:5px;
+  --paper:#101010; --sheet:#202020; --print:#f5f5f5; --sub:#c5c5c5;
+  --edge:#777777; --mark:#d5d5d5; --corner:5px;
   background:var(--paper)!important; color:var(--print)!important;
 }
 html.theme-light body[data-reference] {
-  --paper:#f8f6f0; --sheet:#fffefa; --print:#23272b; --sub:#47525a;
-  --edge:#85837c; --mark:#864707;
+  --paper:#ffffff; --sheet:#f7f7f7; --print:#181818; --sub:#4c4c4c;
+  --edge:#777777; --mark:#404040;
 }
 body[data-reference] :is(button,input,select,textarea,.footer-btn,summary,.global-result,.eng-card,.learning-path-card,.prompt-card,.calc-lab,.estimate-panel,.standards-note) {
   border-radius:var(--corner)!important;
@@ -36,10 +36,7 @@ body[data-reference] .site-brand span {font:600 .68rem monospace!important;verti
   color:var(--print)!important;text-decoration-color:var(--mark)!important;text-underline-offset:4px;
 }
 #globalSearchResults h3 {grid-column:1/-1;font-size:.95rem;margin:.75rem 0 .2rem}
-#main-content .learning-path-card {--stripe:#718ea2;padding:12px!important;border-top:3px solid var(--stripe)!important}
-#main-content .learning-path-card:nth-child(2){--stripe:#689781}
-#main-content .learning-path-card:nth-child(3){--stripe:#b48645}
-#main-content .learning-path-card:nth-child(4){--stripe:#9582ad}
+#main-content .learning-path-card {--stripe:var(--edge);padding:12px!important;border-top:3px solid var(--stripe)!important}
 #main-content .learning-path-card svg {color:var(--print);margin-bottom:6px}
 #main-content .learning-path-card p {display:none}
 #main-content .learning-path-card h3 {font-size:1.125rem!important;line-height:1.2}

@@ -96,7 +96,7 @@ for(const width of [320,390,1366])for(const theme of ['dark','light']){
    expect(await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth),name).toBeLessThanOrEqual(1);
    const toggle=top.locator('.theme-toggle');
    await expect(toggle).toHaveAccessibleName(theme==='dark'?'Включить светлую тему':'Включить тёмную тему');
-   await expect(toggle).toHaveText(theme==='dark'?'☀':'☾');
+   await expect(toggle).toHaveText(theme==='dark'?'☼':'☾');
   }
   await page.goto('/source-access.html');
   const skip=page.getByRole('link',{name:'Перейти к содержимому'});

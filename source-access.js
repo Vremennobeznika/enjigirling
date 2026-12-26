@@ -243,27 +243,34 @@
     58,
     "Вакансии и зарплаты",
     "Архивное объявление «Арсенала» № 137874704",
-    "https://nesiditsa.ru/vacancy/137874704",
-    "pending",
-    "Та же вакансия найдена по ID. Прямой вход вернул 403; текущая ставка и состояние объявления не подтверждены."
+    null,
+    "expired",
+    "26.12.2026: исходный адрес вернул HTTP 404. Точная читаемая копия не найдена; сумма не подтверждена.",
+    null,
+    null,
+    "https://nesiditsa.ru/vacancy/137874704"
   ],
   [
     62,
     "Вакансии и зарплаты",
     "Архивное объявление НПО ЛИТ № 137958986",
-    "https://nesiditsa.ru/vacancy/137958986",
-    "limited",
-    "В индексе сохранилось исходное объявление НПО ЛИТ от 30.09.2026 с суммой. Сейчас адрес не открылся; это исторический пример, не текущая зарплата по профессии."
+    null,
+    "archive",
+    "26.12.2026: исходный адрес вернул HTTP 404. Читаемая копия Finder совпадает по работодателю, должности, дате публикации и сумме; вакансия в архиве с 31.10.2026. Не текущая зарплата по профессии.",
+    "https://finder.work/vacancies/36831348",
+    "Архивная копия Finder от 30.09.2026",
+    "https://nesiditsa.ru/vacancy/137958986"
   ],
   [
     63,
     "Вакансии и зарплаты",
     "Архивное объявление НПЦАП № 138601476",
-    "https://nesiditsa.ru/vacancy/138601476",
+    null,
     "archive",
-    "Читаемая копия с тем же ID, подразделением и работодателем помечена «Вакансия в архиве». Исходная ссылка всё ещё возвращает 403.",
+    "26.12.2026: исходный адрес вернул HTTP 404. Читаемая копия с тем же ID и работодателем помечена «Вакансия в архиве»; название должности смежное, а не идентичное карточке материаловеда.",
     "https://dreamjob.ru/employers/338170/vakansii/138601476",
-    "Копия архивного объявления № 138601476"
+    "Копия архивного объявления № 138601476",
+    "https://nesiditsa.ru/vacancy/138601476"
   ],
   [
     85,
@@ -386,15 +393,17 @@
     pending: 'Доступ не подтверждён',
     limited: 'Подтверждена только часть',
     alternate: 'Есть другой источник',
-    archive: 'Архив'
+    archive: 'Архив',
+    expired: 'Исходный адрес недоступен'
   };
   const labelsOnLink = {
     pending: 'доступ не подтверждён',
     limited: 'проверено частично',
     alternate: 'есть другой источник',
-    archive: 'архив'
+    archive: 'архив',
+    expired: 'исходный адрес недоступен'
   };
-  const index = new Map(rows.map(row => [new URL(row[3]).href, row]));
+  const index = new Map(rows.filter(row => row[3]).map(row => [new URL(row[3]).href, row]));
   const create = (tag, text, className) => {
     const node = document.createElement(tag);
     if (text) node.textContent = text;
@@ -447,7 +456,7 @@
   }
   function directory(body) {
     const frag = document.createDocumentFragment();
-    for (const [id, group, title, source, kind, note, alternative, alternateLabel] of rows) {
+    for (const [id, group, title, source, kind, note, alternative, alternateLabel, retiredSource] of rows) {
       const row = create('tr');
       row.id = 'source-' + id;
       row.dataset.kind = kind;
@@ -457,7 +466,8 @@
       const status = create('td');
       status.append(create('strong', labels[kind]), create('p', note));
       const links = create('td');
-      links.append(external(source, 'Исходный адрес'));
+      if (source) links.append(external(source, 'Исходный адрес'));
+      if (retiredSource) links.append(create('p', 'Недоступный исходный адрес (сохранён для истории): ' + retiredSource, 'retired-source'));
       if (alternative) {
         const second = create('p');
         second.append(external(alternative, alternateLabel));

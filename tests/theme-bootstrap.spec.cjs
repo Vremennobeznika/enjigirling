@@ -19,9 +19,7 @@ for(const mode of ['dark','light']){
    }));
    expect(info.dark,path).toBe(mode==='dark');
    expect(info.light,path).toBe(mode==='light');
-   const paper=['index.html','calculator.html','calculator-atlas.html'].includes(path)
-     ? (mode==='dark'?'rgb(25, 27, 29)':'rgb(248, 246, 240)')
-     : (mode==='dark'?'rgb(16, 16, 16)':'rgb(255, 255, 255)');
+   const paper=mode==='dark'?'rgb(16, 16, 16)':'rgb(255, 255, 255)';
    expect(info.bg,path).toBe(paper);
    expect(info.bodyBg,path).toBe(paper);
    expect(info.scheme,path).toBe(mode);
@@ -39,7 +37,7 @@ test('dark background appears before delayed CSS response',async({page})=>{
  await page.goto('/index.html',{waitUntil:'commit'});
  await expect.poll(async()=>page.evaluate(()=>{
   const html=document.documentElement;
-  return Boolean(html&&html.classList.contains('theme-dark')&&getComputedStyle(html).backgroundColor==='rgb(25, 27, 29)');
+  return Boolean(html&&html.classList.contains('theme-dark')&&getComputedStyle(html).backgroundColor==='rgb(16, 16, 16)');
  }),{timeout:1600}).toBe(true);
 });
 test('user theme toggle persists after navigation',async({page})=>{

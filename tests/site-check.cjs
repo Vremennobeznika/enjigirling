@@ -241,7 +241,8 @@ for(const entry of salaryEvidenceRows){
  if(entry.status==='source_snapshot')assert.match(entry.sourceUrl,/^https:\/\//,'claimed salary must have source URL: '+entry.id);
  else assert.ok(entry.sourceUrl===null||/^https?:\/\//.test(entry.sourceUrl),'invalid optional source URL: '+entry.id);
  assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(entry.checkedAt),'missing salary check date: '+entry.id);
- assert.ok(['source_page_checked','adjacent_occupation_checked','employer_vacancy_checked','source_linked_not_independently_verified'].includes(entry.validationStatus),'unknown salary evidence status: '+entry.id);
+ assert.ok(['source_page_checked','adjacent_occupation_checked','employer_vacancy_checked','source_linked_not_independently_verified','source_unavailable_for_verification'].includes(entry.validationStatus),'unknown salary evidence status: '+entry.id);
+ if(entry.validationStatus==='source_unavailable_for_verification')assert.equal(entry.sourceUrl,null,'unavailable source must not expose dead link: '+entry.id);
  if(entry.status==='unverified')assert.ok(entry.rangeMinRub===null&&entry.rangeMaxRub===null,'unverified salary must not have numeric range: '+entry.id);
  else assert.ok(Number.isFinite(entry.rangeMinRub)&&Number.isFinite(entry.rangeMaxRub)&&entry.rangeMinRub<=entry.rangeMaxRub,'invalid salary range: '+entry.id);
 }
