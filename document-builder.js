@@ -417,6 +417,6 @@ $("screenNorms").addEventListener("click",()=>{
  }
 });
 let light=false;try{light=localStorage.getItem("theme")==="light";}catch{}
-function theme(){document.documentElement.classList.toggle("estimate-light",light);document.documentElement.classList.toggle("estimate-dark",!light);document.documentElement.classList.toggle("theme-light",light);document.documentElement.classList.toggle("theme-dark",!light);$("theme").textContent=light?"☾":"☀";$("theme").setAttribute("aria-label",light?"Включить тёмную тему":"Включить светлую тему");$("theme").setAttribute("aria-pressed",String(!light));}
+function theme(){document.documentElement.classList.toggle("estimate-light",light);document.documentElement.classList.toggle("estimate-dark",!light);document.documentElement.classList.toggle("theme-light",light);document.documentElement.classList.toggle("theme-dark",!light);$("theme").textContent=light?"☾":"☼";$("theme").setAttribute("aria-label",light?"Включить тёмную тему":"Включить светлую тему");$("theme").setAttribute("aria-pressed",String(!light));}
 $("theme").addEventListener("click",()=>{light=!light;theme();try{localStorage.setItem("theme",light?"light":"dark");}catch{}});theme();
 })();
