@@ -7,7 +7,7 @@ for(const path of pages){
     const errors=[];
     page.on('pageerror',e=>errors.push(e.message));
     await page.goto('/'+path);
-    await expect(page.locator('nav.eng-tabs a')).toHaveCount(15);
+    await expect(page.locator('nav.eng-tabs a')).toHaveCount(14);
     const menu=page.locator('.unified-menu');
     const toggle=menu.locator('summary');
     await expect(menu.locator('nav')).toBeHidden();
@@ -35,7 +35,7 @@ for(const path of pages){
   const page=await context.newPage();
   try{
    await page.goto('/'+path);
-   await expect(page.locator('.site-nav-wrap > nav.eng-tabs a')).toHaveCount(15);
+   await expect(page.locator('.site-nav-wrap > nav.eng-tabs a')).toHaveCount(14);
    await page.locator('.unified-menu>summary').click();
    await expect(page.locator('.site-nav-wrap > nav.eng-tabs a').first()).toBeVisible();
    await expect(page.locator('.unified-menu')).toHaveAttribute('open','');

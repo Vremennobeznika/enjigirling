@@ -13,7 +13,7 @@
       document.documentElement.classList.toggle('theme-light',theme==='light');
       const toggle=document.querySelector('.theme-toggle');
       if(toggle){
-        toggle.textContent=theme==='dark'?'☀':'☾';
+        toggle.textContent=theme==='dark'?'☼':'☾';
         toggle.setAttribute('aria-label',theme==='dark'?'Включить светлую тему':'Включить тёмную тему');
         toggle.setAttribute('aria-pressed',String(theme==='dark'));
       }
@@ -44,7 +44,7 @@
 <body>
   <header class="site-topbar">
     <a class="site-brand" href="https://vremennobeznika.github.io/enjigirling/index.html">ENJIGIRLING</a>
-    <button class="theme-toggle" type="button" aria-label="Переключить тему">☀</button>
+    <button class="theme-toggle" type="button" aria-label="Переключить тему">☼</button>
   </header>
   <main>
     <p>ENJIGIRLING · 404</p>

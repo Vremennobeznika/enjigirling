@@ -49,7 +49,7 @@ test('public directories keep menu destinations, contacts and keyboard access',a
   const fs = require('node:fs');
   const pages = fs.readdirSync('.').filter(file=>file.endsWith('.html') &&
     fs.readFileSync(file,'utf8').includes('href="reference-shared.css"'));
-  expect(pages.length).toBeGreaterThanOrEqual(23);
+  expect(pages).toHaveLength(22); // Exactly one retired reading page was removed.
   await page.route('https://**/*',route=>route.abort());
   await page.setViewportSize({width:320,height:800});
   for(const name of pages){
@@ -109,4 +109,26 @@ test('each atlas calculator exposes labeled inputs, result and formula at phone 
     return failures;
   },definitions.map(d=>[d.id,d.fields.length,d.formula]));
   expect(failures).toEqual([]);
+});
+
+test('monochrome UI surfaces and accents in both themes', async ({page}) => {
+  for (const mode of ['dark','light']) {
+    for (const path of ['index.html','calculator.html','document-builder.html','prompts.html']) {
+      await page.goto('/'+path);
+      await page.evaluate(value=>localStorage.setItem('theme',value),mode);
+      await page.reload();
+      const colors=await page.evaluate(() => {
+        const body=getComputedStyle(document.body);
+        const names=['--paper','--sheet','--print','--sub','--edge','--mark','--reference-accent'];
+        return Object.fromEntries(names.map(name=>[name,body.getPropertyValue(name).trim()]));
+      });
+      for(const [name,value] of Object.entries(colors)){
+        const rgb=value.match(/^#([a-f0-9]{2})([a-f0-9]{2})([a-f0-9]{2})$/i);
+        expect(rgb,name+' on '+path).not.toBeNull();
+        expect(rgb[1],name).toBe(rgb[2]);
+        expect(rgb[2],name).toBe(rgb[3]);
+      }
+      await expect(page.locator('body')).toHaveCSS('background-color',mode==='dark'?'rgb(16, 16, 16)':'rgb(255, 255, 255)');
+    }
+  }
 });

@@ -7,16 +7,16 @@ const groups = [
  ['Технологии', [['processes.html','Процессы'],['materials.html','Материалы']]],
  ['Инструменты', [['calculator.html','Калькуляторы инженера'],['document-builder.html','Документы']]],
  ['База знаний', [['dictionary.html','Словарь инженера']]],
- ['Сообщество', [['calendar.html','Календарь праздников'],['lineage2.html','Lineage II — игровая помощь'],['resources.html','Ресурсы сообщества','18+']]],
+ ['Сообщество', [['calendar.html','Календарь праздников'],['resources.html','Ресурсы сообщества','18+']]],
  ['Лаборатории', [['robotics.html','Робототехника'],['coding.html','Кодинг'],['ai.html','Для ИИ'],['iishnitsa.html','ИИШНИЦА']]],
 ];
 const pages = [
  'index.html','compare.html','map.html','processes.html','materials.html','calculator.html',
- 'document-builder.html','dictionary.html','calendar.html','lineage2.html','resources.html',
+ 'document-builder.html','dictionary.html','calendar.html','resources.html',
  'robotics.html','coding.html','ai.html','iishnitsa.html','ai-training.html','calculator-atlas.html',
  'measurement-lab.html','source-access.html','estimate-reference.html','academy.html',
  'academy-knowledge-map.html','academy-preview.html','engineering-lessons.html',
- 'articles/utopia-math-analysis.html',
+ 'articles/utopia-math-analysis.html','home-server.html','prompts.html',
 ];
 const region = /<!-- primary-menu:start -->[\s\S]*?<!-- primary-menu:end -->/g;
 const sectionParents = {'measurement-lab.html':'map.html','calculator-atlas.html':'calculator.html'};

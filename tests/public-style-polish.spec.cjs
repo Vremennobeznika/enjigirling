@@ -1,5 +1,5 @@
 const {test,expect}=require('@playwright/test');
-const reading=['academy-preview.html','academy.html','academy-knowledge-map.html','engineering-lessons.html','estimate-reference.html','lineage2.html','articles/utopia-math-analysis.html'];
+const reading=['academy-preview.html','academy.html','academy-knowledge-map.html','engineering-lessons.html','estimate-reference.html','articles/utopia-math-analysis.html'];
 for(const width of [320,390,1366])for(const theme of ['dark','light']){
  test(`home compact ${width} ${theme}`,async({page},info)=>{
   await page.setViewportSize({width,height:768});
@@ -24,7 +24,7 @@ for(const width of [320,390,1366])for(const theme of ['dark','light']){
   if(info.project.name==='chromium'&&theme==='dark'&&[390,1366].includes(width))await page.screenshot({path:`../home-compact-${width}.png`});
   await menu.locator('summary').focus();
   await page.keyboard.press('Enter');
-  await expect(menu.locator('a.eng-tab')).toHaveCount(15);
+  await expect(menu.locator('a.eng-tab')).toHaveCount(14);
   await expect(menu.getByRole('link',{name:'Документы',exact:true})).toBeVisible();
   await expect(menu.locator('a.eng-tab').first()).toBeVisible();
   await page.keyboard.press('Enter');
@@ -54,10 +54,7 @@ for(const route of reading)test(`shared reading shell: ${route}`,async({page},in
  expect(errors).toEqual([]);
  if(info.project.name==='chromium'&&route==='estimate-reference.html')await page.screenshot({path:'../standalone-style-reference.png'});
 });
-test('existing Lineage help and estimate reference filters still work',async({page})=>{
- await page.goto('/lineage2.html');
- await page.locator('#q').fill('перегруз');
- await expect(page.getByText('Перегруз',{exact:true})).toBeVisible();
+test('estimate reference filters still work',async({page})=>{
  await page.goto('/estimate-reference.html');
  await page.locator('#search').fill('кабель');
  await expect(page.getByRole('cell',{name:'Кабель',exact:true})).toBeVisible();
@@ -96,7 +93,7 @@ for(const width of [320,390,1366])for(const theme of ['dark','light']){
    expect(await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth),name).toBeLessThanOrEqual(1);
    const toggle=top.locator('.theme-toggle');
    await expect(toggle).toHaveAccessibleName(theme==='dark'?'Включить светлую тему':'Включить тёмную тему');
-   await expect(toggle).toHaveText(theme==='dark'?'☀':'☾');
+   await expect(toggle).toHaveText(theme==='dark'?'☼':'☾');
   }
   await page.goto('/source-access.html');
   const skip=page.getByRole('link',{name:'Перейти к содержимому'});

@@ -11,7 +11,7 @@ for(const section of sections){
   });
   await page.goto('/'+section,{waitUntil:'load'});
   await expect(page.locator('main')).toHaveCount(1);
-  await expect(page.locator('nav.eng-tabs a')).toHaveCount(15);
+  await expect(page.locator('nav.eng-tabs a')).toHaveCount(14);
   const main=page.locator('main');
   await expect(main).toBeVisible();
   const dimensions=await page.evaluate(()=>({document:document.documentElement.scrollWidth,viewport:document.documentElement.clientWidth}));
@@ -22,7 +22,7 @@ for(const section of sections){
 }
 test('shared navigation reaches every section without 404',async({page})=>{
  await page.goto('/index.html');
- const expected=new Set([...sections,'robotics.html','coding.html','ai.html','iishnitsa.html','lineage2.html','document-builder.html']);
+ const expected=new Set([...sections,'robotics.html','coding.html','ai.html','iishnitsa.html','document-builder.html']);
  const links=page.locator('nav.eng-tabs a');
  const urls=await links.evaluateAll(nodes=>nodes.map(a=>new URL(a.href).pathname.split('/').pop()));
  expect(new Set(urls)).toEqual(expected);

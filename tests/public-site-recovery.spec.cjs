@@ -23,7 +23,22 @@ test('sitemap lists public document tools and does not index the estimate alias'
  const response=await request.get('/sitemap.xml');
  expect(response.ok()).toBeTruthy();
  const xml=await response.text();
- for(const path of ['document-builder.html','estimate-reference.html','lineage2.html','ai-training.html'])
+ for(const path of ['document-builder.html','estimate-reference.html','ai-training.html'])
   expect(xml).toContain('<loc>'+origin+path+'</loc>');
- expect(xml).not.toContain('<loc>'+origin+'estimate-matrix.html</loc>');
+ for(const retired of ['estimate-matrix.html','lineage2.html','academy.html','academy-preview.html','academy-knowledge-map.html']) expect(xml).not.toContain('<loc>'+origin+retired+'</loc>');
+});
+
+test('calendar remains prominent; removed game and academy drafts disappear from public navigation',async({page,request})=>{
+ const gone=await request.get('/lineage2.html');
+ expect(gone.status()).toBe(404);
+ for(const route of ['index.html','map.html','engineering-lessons.html','resources.html','prompts.html','home-server.html']){
+  await page.goto('/'+route);
+  await expect(page.locator('a[href*="lineage2.html"], a[href*="academy.html"], a[href*="academy-knowledge-map.html"], a[href*="academy-preview.html"]')).toHaveCount(0);
+  await expect(page.locator('#site-main-navigation a[href$="calendar.html"]')).toHaveCount(1);
+  if(route==='index.html')await expect(page.locator('.home-utility > a[href="calendar.html"]')).toBeVisible();
+ }
+ for(const route of ['academy.html','academy-preview.html','academy-knowledge-map.html']){
+  await page.goto('/'+route);
+  await expect(page.locator('meta[name=robots]')).toHaveAttribute('content','noindex,nofollow');
+ }
 });

@@ -2,7 +2,7 @@ const {test,expect}=require('@playwright/test');
 const {groups}=require('../scripts/build-site-menu.cjs');
 const names=groups.map(([name])=>name);
 const routes=groups.flatMap(([,links])=>links.map(([href])=>href));
-const samples=['/index.html','/iishnitsa.html','/document-builder.html','/lineage2.html','/articles/utopia-math-analysis.html'];
+const samples=['/index.html','/iishnitsa.html','/document-builder.html','/articles/utopia-math-analysis.html'];
 for(const width of [320,390,1366])for(const theme of ['dark','light']){
  test('one public menu: '+width+'px '+theme,async({page})=>{
   test.setTimeout(50000);
