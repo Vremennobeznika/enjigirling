@@ -15,14 +15,14 @@ jobs:
         with:
           ref: main
           path: baseline-site
-      # The six reference pages were visually audited for the monochrome restoration on PR 147 at these
+      # The six reference pages were visually audited for the monochrome restoration and menu cleanup on PR 147 at these
       # immutable SHAs. Scope the transition to this PR and this exact main;
       # all other PRs continue to use main. A changed main fails closed.
-      - name: Checkout reviewed monochrome reference
+      - name: Checkout reviewed palette and navigation reference
         if: github.event_name == 'pull_request' && github.event.pull_request.number == 147
         uses: actions/checkout@v4
         with:
-          ref: 8e1ccc063d85b3893e74c414a7412b8c7e154ca6
+          ref: ed88915a4c37b215fa6156a11a4b4d9f0cc061f3
           path: reviewed-layout
       - uses: actions/setup-node@v4
         with:
@@ -37,9 +37,9 @@ jobs:
           baseline=baseline-site
           echo "VISUAL_BASELINE_LABEL=main:$(git -C baseline-site rev-parse HEAD)" >> "$GITHUB_ENV"
           if [ -d reviewed-layout/.git ]; then
-            if [ "$(git -C baseline-site rev-parse HEAD)" = "f35535c0e55b1968a042601f2674fc793dc50c8d" ] && [ "$(git -C reviewed-layout rev-parse HEAD)" = "8e1ccc063d85b3893e74c414a7412b8c7e154ca6" ]; then
+            if [ "$(git -C baseline-site rev-parse HEAD)" = "f35535c0e55b1968a042601f2674fc793dc50c8d" ] && [ "$(git -C reviewed-layout rev-parse HEAD)" = "ed88915a4c37b215fa6156a11a4b4d9f0cc061f3" ]; then
               baseline=reviewed-layout
-              echo "VISUAL_BASELINE_LABEL=reviewed PR 147 transition:8e1ccc063d85b3893e74c414a7412b8c7e154ca6" >> "$GITHUB_ENV"
+              echo "VISUAL_BASELINE_LABEL=reviewed PR 147 transition:ed88915a4c37b215fa6156a11a4b4d9f0cc061f3" >> "$GITHUB_ENV"
             else
               echo "::notice::Main has moved; comparing to main normally. Re-audit any intentional changes."
             fi

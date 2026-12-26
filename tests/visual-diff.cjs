@@ -1,5 +1,5 @@
 // Compare the current branch against the separately checked-out main/ref in the same CI run.
-// The only reviewed palette transition is selected by CI for PR 147, at exact SHAs;
+// The only reviewed palette and navigation transition is selected by CI for PR 147, at exact SHAs;
 // the immutable reference is never generated from the branch under test.
 const {chromium}=require('@playwright/test');
 const {PNG}=require('pngjs');
@@ -13,7 +13,7 @@ const pages=['index.html','dictionary.html','map.html','compare.html','processes
 // source links as geometry regressions. Real content is tested separately.
 const dictionaryData=fs.readFileSync('dictionary-data.js');
 // Initial unified-menu rollout: render only the old baseline's approved menu
-// replacement and the moved beta shortcut with the reviewed shared shell.
+// replacement with the reviewed shared shell.
 // Keep all other baseline content/styles and full-page image dimensions/pixel
 // tolerance. Menu usability and styling have a separate three-engine test.
 const {render:renderSharedMenu}=require('../scripts/build-site-menu.cjs');
