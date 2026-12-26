@@ -1,5 +1,5 @@
 // Compare the current branch against the separately checked-out main/ref in the same CI run.
-// The only reviewed redesign transition is selected by CI for PR 146, at exact SHAs;
+// The only reviewed palette transition is selected by CI for PR 147, at exact SHAs;
 // the immutable reference is never generated from the branch under test.
 const {chromium}=require('@playwright/test');
 const {PNG}=require('pngjs');
