@@ -49,7 +49,7 @@ test('public directories keep menu destinations, contacts and keyboard access',a
   const fs = require('node:fs');
   const pages = fs.readdirSync('.').filter(file=>file.endsWith('.html') &&
     fs.readFileSync(file,'utf8').includes('href="reference-shared.css"'));
-  expect(pages.length).toBeGreaterThanOrEqual(23);
+  expect(pages).toHaveLength(22); // Exactly one retired reading page was removed.
   await page.route('https://**/*',route=>route.abort());
   await page.setViewportSize({width:320,height:800});
   for(const name of pages){

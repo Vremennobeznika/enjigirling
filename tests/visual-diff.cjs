@@ -34,7 +34,8 @@ function normalizeBaselineMenu(name, html) {
  if(name==='index.html'){
   const marker=/<section class="learning-paths"[\s\S]*?<\/section>/;
   if(!marker.test(html))throw Error('Missing old homepage learning section');
-  html=html.replace(marker,section=>section.replace('</section>','<p class="academy-beta-entry"><a href="academy-knowledge-map.html">Академия (бета)</a></p></section>'));
+  // The retired academy shortcut must never be injected into a baseline.
+  html=html.replace(marker,section=>section);
  }
  return html;
 }

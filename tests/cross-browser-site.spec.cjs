@@ -7,7 +7,7 @@ const pages=[
  ['engineering-lessons.html','практикум'],['measurement-lab.html','Измерительные'],
  ['document-builder.html','Конструктор документов'],['estimate-reference.html','Методика расчёта'],
  ['academy.html','академия'],['academy-preview.html','академия'],
- ['iishnitsa.html','ИИШНИЦА'],['lineage2.html','Lineage II'],
+ ['iishnitsa.html','ИИШНИЦА'],
  ['tochka-vitrina/','Точка отказа'],['tochka-vitrina/oferta/','оферта'],
  ['tochka-vitrina/demo/index.html','Пример отчёта']
 ];

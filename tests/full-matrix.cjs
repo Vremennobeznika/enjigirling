@@ -15,7 +15,7 @@ check('all nine HTML pages and shared navigation', () => {
   assert.equal((h.match(/<main\b/gi)||[]).length,1,name+' main');
   assert.ok(h.includes('class="skip-link" href="#main-content"'),name+' missing skip link');
   assert.ok(h.includes('id="main-content"'),name+' missing main target');
-  assert.equal((h.match(/class="eng-tab(?: active)?"/g)||[]).length,15,name+' navigation');
+  assert.equal((h.match(/class="eng-tab(?: active)?"/g)||[]).length,14,name+' navigation');
   const ids = [...h.matchAll(/\bid=["']([^"']+)["']/g)].map(x=>x[1]);
   assert.equal(ids.length,new Set(ids).size,name+' duplicate DOM id');
  }
@@ -200,7 +200,9 @@ check('every reference page has one identical native menu before scripts load', 
   assert.ok(html.includes(primary.render(page)),page+' generated shared menu differs');
   assert.ok(!html.includes('class="site-nav-toggle"'),page+' duplicate scripted toggle');
  }
- assert.ok(fs.readFileSync('index.html','utf8').includes('href="academy-knowledge-map.html"'),'beta link must remain available outside the global menu');
+ assert.ok(!fs.readFileSync('index.html','utf8').includes('href="academy-knowledge-map.html"'),'unpublished academy must not be linked on homepage');
+ assert.ok(!fs.existsSync('lineage2.html'),'retired game page must not be published');
+ assert.ok(fs.readFileSync('index.html','utf8').includes('href="calendar.html"'),'calendar remains on homepage');
 });
 
 check('parallel font loading and nonduplicated main CI checks', () => {
@@ -234,7 +236,7 @@ check('five navigation groups preserve all nine original page routes', () => {
   const groups=[...match[1].matchAll(/class="nav-cluster" role="group" aria-label="([^"]+)"/g)].map(x=>x[1]);
   assert.deepEqual(groups,expectedGroups,page+' incorrect navigation groups');
   const hrefs=[...match[1].matchAll(/<a href="([^"]+)" class="eng-tab(?: active)?"/g)].map(x=>x[1]);
-  const expected=[...pages,'robotics.html','coding.html','ai.html','iishnitsa.html','document-builder.html','lineage2.html'];
+  const expected=[...pages,'robotics.html','coding.html','ai.html','iishnitsa.html','document-builder.html'];
   assert.equal(hrefs.length,expected.length,page+' navigation count');
   assert.equal(new Set(hrefs).size,expected.length,page+' repeated nav destinations');
   assert.deepEqual(new Set(hrefs),new Set(expected),page+' missing route');

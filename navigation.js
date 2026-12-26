@@ -20,15 +20,17 @@
 (function(){
  'use strict';
  const assetBase=new URL('.',document.currentScript?.src||location.href);
+ const draftAcademy=new Set(['academy.html','academy-knowledge-map.html','academy-preview.html']);
+ const isAcademyDraft=draftAcademy.has(location.pathname.split('/').pop());
  const groups=[
  ['Карьера','index.html',[['index.html','Профессии'],['compare.html','Сравнение'],['map.html','Обучение']]],
  ['Академия','academy-knowledge-map.html',[['academy-knowledge-map.html','Карта знаний'],['academy.html','Каталог задач'],['engineering-lessons.html','Вводный практикум'],['academy-preview.html','Об академии']]],
  ['Технологии','processes.html',[['processes.html','Процессы'],['materials.html','Материалы']]],
- ['Инструменты','calculator.html',[['calculator.html','Калькуляторы'],['calculator-atlas.html','Атлас расчётов'],['measurement-lab.html','Измерительная лаборатория']]],
+ ['Инструменты','calculator.html',[['calculator.html','Калькуляторы'],['calculator-atlas.html','Атлас расчётов'],['measurement-lab.html','Измерительная лаборатория'],['engineering-lessons.html','Вводный практикум']]],
  ['Документы','document-builder.html',[['document-builder.html','Конструктор документов'],['estimate-reference.html','Методика расчёта']]],
  ['База знаний','dictionary.html',[['dictionary.html','Словарь']]],
  ['Лаборатории','robotics.html',[['robotics.html','Робототехника'],['coding.html','Кодинг'],['home-server.html','Домашний сервер'],['ai.html','Для ИИ'],['ai-training.html','Материалы для ИИ'],['iishnitsa.html','ИИШНИЦА'],['prompts.html','Библиотека промптов']]],
- ['Сообщество','calendar.html',[['calendar.html','Календарь'],['lineage2.html','Lineage II'],['resources.html','Ресурсы'],['source-access.html','Статус внешних источников']]]
+ ['Сообщество','calendar.html',[['calendar.html','Календарь'],['resources.html','Ресурсы'],['source-access.html','Статус внешних источников']]]
  ];
  // These routes still return 404 on the VM. Do not generate additional dead links there.
  const unavailable=/^(?:www\.)?enjigirling\.ru$/i.test(location.hostname)
@@ -37,11 +39,12 @@
   group[2]=group[2].filter(([url])=>!unavailable.has(url));
   if(unavailable.has(group[1]))group[1]=group[2][0]?.[0];
  }
+ if(!isAcademyDraft)groups.splice(1,1);
  const pages=new Map(groups.flatMap(g=>g[2]));
  // Secondary memberships are editorial, not inferred similarity.
- const memberships=[["engineering-lessons.html","Инструменты"],["measurement-lab.html","Академия"],["dictionary.html","Академия"],["calculator.html","Технологии"],["materials.html","База знаний"],["processes.html","База знаний"],["robotics.html","Технологии"],["map.html","Академия"]];
+ const memberships=[["measurement-lab.html","Академия"],["dictionary.html","Академия"],["calculator.html","Технологии"],["materials.html","База знаний"],["processes.html","База знаний"],["robotics.html","Технологии"],["map.html","Академия"]];
  for(const [url,name] of memberships){const target=groups.find(g=>g[0]===name);if(target&&pages.has(url)&&!target[2].some(p=>p[0]===url))target[2].push([url,pages.get(url)]);}
- const groupIds=['career','academy','technology','tools','documents','knowledge','labs','community'];
+ const groupIds=['career',...(isAcademyDraft?['academy']:[]),'technology','tools','documents','knowledge','labs','community'];
  const primary=new Map();for(const [url] of pages){const secondary=new Set(memberships.filter(m=>m[0]===url).map(m=>m[1]));primary.set(url,groups.find(g=>g[2].some(p=>p[0]===url)&&!secondary.has(g[0])));}
  const related=(page)=>groups.filter(g=>g[2].some(p=>p[0]===page));
  const contextUrl=(url,g)=>url+'?navctx='+encodeURIComponent(groupIds[groups.indexOf(g)]);
